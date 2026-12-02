@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><meta name="theme-color" content="#151310"><title>LUNAIRE · 月蚀大酒店</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="app">
+<header class="masthead"><a class="brand" href="#" aria-label="Lunaire">☾ <span>LUNAIRE</span><i>月蚀大酒店</i></a><div class="chapter">CHAPTER I <b>午夜访客</b><span>THE MIDNIGHT GUESTS</span></div><div class="header-actions"><button id="ambienceBtn" class="ambience-toggle" title="氛围与景深：开启，点击切换" aria-label="切换场景氛围与景深" aria-pressed="true">景深</button><button id="helpBtn" title="操作指南">?</button><button id="soundBtn" title="切换声音" aria-label="切换声音">♫</button><button id="pauseBtn" title="暂停 Esc" aria-label="暂停">Ⅱ</button><button id="fullBtn" title="全屏" aria-label="全屏">⛶</button></div></header>
+<main class="game-shell">
+<section class="arena-wrap" aria-label="游戏区域">
+<canvas id="game" width="1080" height="720" tabindex="0" aria-label="顶视角射击游戏，WASD移动，鼠标瞄准，按住左键射击"></canvas>
+<div class="hud-top"><div class="vital"><div class="avatar"><img id="avatar" alt="女仆诺艾尔"></div><div><div class="tiny">NOELLE <span>夜班女仆</span></div><div id="hearts" class="hearts">♥ ♥ ♥ ♥ ♥</div><div class="health-rule"></div></div></div><div class="wave-info"><div id="phaseLabel">大堂 · 午夜十二点</div><strong id="waveLabel">等待夜幕降临</strong><div class="wave-track"><i id="waveFill"></i></div></div></div>
+<div class="location-tag"><span class="live-dot"></span> GRAND LOBBY <i>01 / 大堂</i></div>
+<div id="banner" class="banner"><span id="bannerSmall"></span><strong id="bannerText"></strong></div>
+<div id="bossHud" class="boss-hud" hidden><div>THE NIGHT CONCIERGE <b>噬夜领班</b></div><div class="boss-track"><i id="bossFill"></i></div></div>
+<div id="toast" class="toast"></div>
+<div class="bottom-hud"><div class="weapon"><span class="weapon-icon">▰≋</span><div><span class="tiny">GATLING / 黄铜夜莺</span><div class="ammo"><strong id="ammo">90</strong><span>/ 90</span><b id="reloadState">READY</b></div></div><div id="ammoBars" class="ammo-bars"></div></div><div class="abilities"><div id="dashSkill" class="ability"><span>↠</span><div><b>暗影步</b><small>SPACE <i id="dashCd">就绪</i></small></div><em></em></div><div id="novaSkill" class="ability"><span>☼</span><div><b>月光净化</b><small>Q <i id="novaCd">就绪</i></small></div><em></em></div></div></div>
+<div id="overlay" class="overlay"><div id="modal" class="modal"></div></div>
+<div class="touch-controls"><div id="joystick"><i></i></div><button id="touchDash">冲刺</button><button id="touchNova">净化</button><button id="touchFire">开火</button></div>
+<div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
+</section>
+<aside class="sidebar"><div class="side-top"><span>THE LUNAIRE COLLECTION</span><div class="moon-mark">☾</div><small>EST. 1893 · NIGHT SERVICE</small></div><div class="portrait-stage"><div class="portrait-halo"></div><img id="portrait" alt="诺艾尔，守护大堂的夜班女仆"><div class="portrait-ornament">✦</div></div><div class="character-name"><span>NOELLE</span><h1>诺艾尔</h1><p>「请不要弄脏，我刚打扫的地板。」</p></div><div class="side-divider">✧</div><div class="mission"><span class="eyebrow">TONIGHT'S ASSIGNMENT</span><h2>午夜清扫</h2><p id="objective">守住酒店大堂。<br>让每一位不速之客，安静退房。</p><div class="objective-list"><div id="obj1"><i>01</i><span>清除三波墨影</span><b>◇</b></div><div id="obj2"><i>02</i><span>击退噬夜领班</span><b>◇</b></div><div id="obj3"><i>03</i><span>抵达月光电梯</span><b>◇</b></div></div></div><div class="stats"><div><span>净化数量</span><strong id="kills">000</strong></div><div><span>夜班时长</span><strong id="timer">00:00</strong></div></div><div class="rank-line"><span id="rank">NIGHT SHIFT</span><b id="combo">✦ 专属夜间服务</b></div><div class="side-bottom">愿月光照亮您的归途<br><span>PLEASE ENJOY YOUR STAY</span></div></aside>
+</main>
+<footer><div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 移动 <span class="sep">/</span> 鼠标瞄准 · 左键射击 <span class="sep">/</span> <kbd>R</kbd> 换弹 <span class="sep">/</span> <kbd>F</kbd> 自动瞄准</div><span>HEADPHONES RECOMMENDED <i>◆</i> 请佩戴耳机</span></footer>
+</div><script src="assets.js"></script><script src="audio.js"></script><script src="animation-data.js"></script><script src="animator.js"></script><script src="scene-ambience.js"></script><script src="game.js"></script>
+</body></html>

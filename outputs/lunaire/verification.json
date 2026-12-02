@@ -1,0 +1,27 @@
+{
+  "project": "LUNAIRE · 月蚀大酒店 / 第一章：午夜访客",
+  "date": "2026-09-17",
+  "status": "PASS",
+  "runtime": "Chromium browser, local file URL, 1440x1000 viewport",
+  "checks": [
+    "game.js and audio.js syntax checks passed",
+    "Offline bundled HTML loads with embedded artwork",
+    "Start button enters playing state",
+    "Continuous shooting consumes ammo (90 to 60)",
+    "Reload starts and restores 90 rounds after 1.65 simulated seconds",
+    "Dash and nova activate and apply cooldowns",
+    "Pause and resume state transitions passed",
+    "Three waves advance to boss spawn",
+    "Boss defeat opens elevator",
+    "Entering elevator produces victory modal and 49 kills",
+    "Damage at one heart produces loss modal",
+    "Restart enters a new playable run",
+    "Game arena and side panel both measured 712px high",
+    "Browser errors command returned no JavaScript errors"
+  ],
+  "notes": [
+    "Wave and victory tests use ?test=1 deterministic hooks and accelerated simulation; they are not a full human difficulty playthrough.",
+    "Audio synthesis implemented; subjective audio quality and mobile touch controls require device review.",
+    "Fixed enemy spawns that could appear outside the navigation boundary."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "version": "noelle-2d-v2",
+  "status": "PASS functional tests; cutout-animation quality tier",
+  "directions": 8,
+  "states": ["idle", "move", "shoot", "move_shoot", "reload", "dash", "hurt", "cast", "victory", "defeat"],
+  "framesPerDirectionPerState": 12,
+  "totalFrames": 960,
+  "frameSize": [160, 192],
+  "atlasSize": [1920, 1536],
+  "checks": [
+    "All ten runtime animation states triggered in Chromium",
+    "All eight direction bins matched expected angles",
+    "All 80 state-direction combinations rendered nonempty pixels",
+    "Every baked sequence has at least 10 distinct frame hashes",
+    "Three waves, boss defeat, exit victory, loss and restart regression passed",
+    "Standalone preview loaded 8 cards and 10 action controls",
+    "No JavaScript errors reported by browser",
+    "Visual review of front, side, rear and rear-oblique art completed"
+  ],
+  "scope": "Player Noelle only; existing enemies unchanged",
+  "technique": "Offline cutout animation baked from multi-view artwork, not hand-drawn full-body frames",
+  "sourceReuse": "W mirrors E; SW mirrors SE; N, NE, NW use separate rear-view artwork",
+  "knownLimits": [
+    "Large arm rotations use painted sleeve connections; not a fully retouched production skeletal rig",
+    "Weapon remains a separate continuous-aim layer rather than per-direction hand-painted weapon animation",
+    "Automated gameplay regression uses test hooks, not human difficulty playthrough"
+  ]
+}

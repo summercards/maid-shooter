@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>露娜蕾 · 八方向精灵序列帧检视器</title>
+<style>
+  :root{
+    --bg:#0a0a0c;
+    --panel:#141417;
+    --panel-2:#1b1b20;
+    --card:#101013;
+    --line:#2a2a31;
+    --gold:#d4af37;
+    --gold-soft:#c9a227;
+    --gold-dim:#8a7420;
+    --text:#e8e6df;
+    --muted:#8c8a82;
+    --danger:#e06a5a;
+    --ok:#6fb37a;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;
+    -webkit-font-smoothing:antialiased;}
+  .wrap{max-width:1280px;margin:0 auto;padding:18px 16px 40px;}
+  header h1{font-size:20px;margin:0 0 6px;letter-spacing:.5px;font-weight:600;
+    color:var(--gold);}
+  header h1 .sub{color:var(--muted);font-size:13px;font-weight:400;margin-left:8px;}
+  .intro{font-size:13px;line-height:1.7;color:var(--muted);
+    background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold-dim);
+    border-radius:8px;padding:10px 14px;margin:10px 0 16px;}
+  .intro b{color:var(--gold-soft);font-weight:600;}
+  .intro .rule{color:var(--text);}
+
+  .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px;}
+  .states{display:flex;flex-wrap:wrap;gap:6px;}
+  button{font-family:inherit;cursor:pointer;color:var(--text);
+    background:var(--panel);border:1px solid var(--line);border-radius:7px;
+    padding:7px 12px;font-size:13px;transition:.12s;outline:none;}
+  button:hover{border-color:var(--gold-dim);background:var(--panel-2);}
+  button:active{transform:translateY(1px);}
+  button.state.active{background:linear-gradient(180deg,#3a3115,#241f0e);
+    border-color:var(--gold);color:var(--gold);box-shadow:0 0 0 1px var(--gold-dim) inset;}
+  button.ctrl{background:var(--panel-2);}
+  button.on{border-color:var(--gold);color:var(--gold);}
+  .spacer{flex:1 1 auto;}
+  select{font-family:inherit;background:var(--panel);color:var(--text);
+    border:1px solid var(--line);border-radius:7px;padding:7px 8px;font-size:13px;}
+
+  .timeline{display:flex;align-items:center;gap:12px;margin:6px 0 14px;
+    background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;}
+  .timeline input[type=range]{flex:1 1 auto;height:6px;-webkit-appearance:none;appearance:none;
+    background:linear-gradient(90deg,var(--gold-dim),var(--line));border-radius:4px;outline:none;}
+  .timeline input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;
+    width:16px;height:16px;border-radius:50%;background:var(--gold);border:2px solid #1a1a10;cursor:pointer;}
+  .timeline input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;
+    background:var(--gold);border:2px solid #1a1a10;cursor:pointer;}
+  .stat{font-size:13px;color:var(--muted);white-space:nowrap;}
+  .stat b{color:var(--gold-soft);}
+  .badge{font-size:11px;color:#0a0a0c;background:var(--gold);border-radius:5px;
+    padding:2px 7px;font-weight:600;white-space:nowrap;}
+  .badge.note{background:#3a2f12;color:var(--gold-soft);border:1px solid var(--gold-dim);}
+
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+  @media(max-width:920px){.grid{grid-template-columns:repeat(2,1fr);}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;
+    overflow:hidden;display:flex;flex-direction:column;}
+  .card .label{text-align:center;padding:7px 4px 5px;font-size:13px;color:var(--gold-soft);
+    border-bottom:1px solid var(--line);background:var(--panel);letter-spacing:.4px;}
+  .card .label .code{color:var(--gold);font-weight:600;margin-right:6px;}
+  .card .label .zh{color:var(--muted);font-size:12px;}
+  .card .stage{flex:1 1 auto;position:relative;
+    background:radial-gradient(120% 90% at 50% 38%,#1a1a20 0%,#0c0c0f 70%,#08080a 100%);}
+  .card canvas{display:block;width:100%;}
+
+  footer{margin-top:22px;font-size:12px;line-height:1.7;color:var(--muted);
+    background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;}
+  footer .ttl{color:var(--gold-soft);font-weight:600;margin-right:8px;}
+  footer .pri{color:var(--text);}
+
+  /* overlay */
+  #overlay{position:fixed;inset:0;background:rgba(8,8,10,.96);z-index:50;
+    display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;
+    text-align:center;padding:24px;}
+  #overlay .spinner{width:34px;height:34px;border:3px solid var(--line);
+    border-top-color:var(--gold);border-radius:50%;animation:spin 1s linear infinite;}
+  @keyframes spin{to{transform:rotate(360deg);}}
+  #overlay .msg{font-size:14px;color:var(--text);max-width:520px;line-height:1.7;}
+  #overlay.err .spinner{display:none;}
+  #overlay .msg.err{color:var(--danger);}
+  #overlay .hint{font-size:12px;color:var(--muted);}
+</style>
+</head>
+<body>
+<div id="overlay">
+  <div class="spinner"></div>
+  <div class="msg" id="ovMsg">正在加载动画资源…</div>
+  <div class="hint" id="ovHint">等待 NoelleAnimator.ready</div>
+</div>
+
+<div class="wrap" id="app" style="visibility:hidden">
+  <header>
+    <h1>露娜蕾 · 八方向精灵序列帧检视器<span class="sub">Lunaire 2D Sprite Inspector</span></h1>
+  </header>
+
+  <div class="intro">
+    本检视器用于逐方向、逐动作、逐帧查看已烘焙的 2D 角色精灵。
+    <b>规格：8 方向 × 10 动作 × 12 帧</b>；角色采用 <b>分层骨片烘焙（rig-to-sprite bake）</b>，
+    最终输出为带透明通道的静态帧。
+    关于朝向：<span class="rule">W 由 E 的侧视图镜像，SW 由 SE 的斜前图镜像；N / NE / NW 使用独立背面视图，
+    不用正面旋转冒充背面</span>。武器由游戏独立图层绘制，本预览仅显示人物本体透明帧。
+  </div>
+
+  <div class="bar">
+    <div class="states" id="stateBar"></div>
+  </div>
+
+  <div class="bar">
+    <button class="ctrl" id="btnPlay" title="空格">▶ 播放</button>
+    <button class="ctrl" id="btnPrev" title="←">◀ 上一帧</button>
+    <button class="ctrl" id="btnNext" title="→">下一帧 ▶</button>
+    <span style="width:1px;height:22px;background:var(--line);margin:0 4px"></span>
+    <span class="stat">速度</span>
+    <select id="speedSel">
+      <option value="0.25">0.25×</option>
+      <option value="0.5">0.5×</option>
+      <option value="1" selected>1×</option>
+      <option value="2">2×</option>
+    </select>
+    <span class="stat">倍率</span>
+    <button class="ctrl" data-zoom="1" id="zoom1">1×</button>
+    <button class="ctrl" data-zoom="2" id="zoom2">2×</button>
+    <button class="ctrl" data-zoom="3" id="zoom3">3×</button>
+    <div class="spacer"></div>
+    <button class="ctrl" id="btnAtlas" title="下载当前动作图集 PNG">⬇ 图集 PNG</button>
+    <button class="ctrl" id="btnFrame" title="下载东向当前帧 PNG">⬇ 当前帧 PNG</button>
+  </div>
+
+  <div class="timeline">
+    <span class="stat">进度</span>
+    <input type="range" id="range" min="0" max="1" step="0.001" value="0">
+    <span class="stat" id="frameStat">帧 0 / 12</span>
+    <span class="stat" id="timeStat">0.00s / 1.20s</span>
+    <span class="stat" id="stateStat">动作：idle</span>
+    <span id="loopBadge"></span>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <footer>
+    <div><span class="ttl">状态优先级</span>
+      <span class="pri">倒地 / 胜利 &gt; 受击 &gt; 冲刺 &gt; 技能 &gt; 换弹 &gt; 移动射击 &gt; 射击 &gt; 移动 &gt; 待机</span>
+    </div>
+    <div style="margin-top:6px;color:var(--muted)">
+      说明：标签为「游戏中只播一次」的动作（如受击 / 冲刺 / 技能 / 换弹 / 倒地 / 胜利）在本预览中可循环回放以便检视，
+      实际游戏内仅触发一次。切换动作会回到第 0 帧。键盘：空格 播放/暂停，← / → 逐帧。
+    </div>
+  </footer>
+</div>
+
+<!-- 主代理制作的资源与动画器（同目录） -->
+<script src="animation-data.js" onerror="window.__loadErr='animation-data.js 加载失败：请确认该文件与本预览位于同一目录'"></script>
+<script src="animator.js" onerror="window.__loadErr='animator.js 加载失败：请确认该文件与本预览位于同一目录'"></script>
+
+<script>
+"use strict";
+(function(){
+  // 方向定义：按 NOELLE_ANIM.directions 顺序，角度：0=右, PI/2=下, PI=左, -PI/2=上
+  var DIR_DEFS = {
+    E:  {zh:'东 · 右',  ang:0},
+    SE: {zh:'东南',     ang:Math.PI/4},
+    S:  {zh:'南 · 下',  ang:Math.PI/2},
+    SW: {zh:'西南',     ang:3*Math.PI/4},
+    W:  {zh:'西 · 左',  ang:Math.PI},
+    NW: {zh:'西北',     ang:-3*Math.PI/4},
+    N:  {zh:'北 · 上',  ang:-Math.PI/2},
+    NE: {zh:'东北',     ang:-Math.PI/4}
+  };
+  var STATE_ORDER = ['idle','move','shoot','move_shoot','reload','dash','hurt','cast','victory','defeat'];
+
+  var FW=160, FH=192, PX=80, PY=176;
+  var DATA=null, ANIM=null;
+  var state='idle', playing=true, speed=1, zoom=1, currentTime=0, dragging=false;
+  var cards=[]; // {key, canvas, ctx, ang}
+
+  var els={};
+
+  function $(id){return document.getElementById(id);}
+
+  function fail(msg){
+    var ov=$('overlay'); ov.classList.add('err');
+    $('ovMsg').textContent='加载出错';
+    $('ovMsg').className='msg err';
+    $('ovHint').textContent=msg;
+  }
+
+  function meta(){
+    var s=DATA.states[state];
+    return {frames:s.frames||12, duration:s.duration||1.2, loop:s.loop!==false};
+  }
+  function frameIndex(){
+    var m=meta(); var d=m.duration, f=m.frames;
+    var t=Math.min(currentTime,d-0.000001); if(t<0) t+=d;
+    return Math.floor(t/(d/f))%f;
+  }
+
+  function buildGrid(){
+    var grid=$('grid'); grid.innerHTML='';
+    cards=[];
+    var dirs = (DATA.directions&&DATA.directions.length) ? DATA.directions
+              : ['E','SE','S','SW','W','NW','N','NE'];
+    dirs.forEach(function(key){
+      var def=DIR_DEFS[key]||{zh:key,ang:0};
+      var card=document.createElement('div'); card.className='card';
+      var label=document.createElement('div'); label.className='label';
+      label.innerHTML='<span class="code">'+key+'</span><span class="zh">'+def.zh+'</span>';
+      var stage=document.createElement('div'); stage.className='stage';
+      var cv=document.createElement('canvas');
+      stage.appendChild(cv); card.appendChild(label); card.appendChild(stage);
+      grid.appendChild(card);
+      cards.push({key:key, canvas:cv, ctx:cv.getContext('2d'), ang:def.ang});
+    });
+  }
+
+  function buildStates(){
+    var bar=$('stateBar'); bar.innerHTML='';
+    var keys=STATE_ORDER.filter(function(k){return DATA.states[k];});
+    Object.keys(DATA.states).forEach(function(k){ if(keys.indexOf(k)<0) keys.push(k); });
+    keys.forEach(function(k){
+      var b=document.createElement('button');
+      b.className='state'+(k===state?' active':'');
+      b.textContent=DATA.states[k].label||k; b.dataset.k=k;
+      b.onclick=function(){ selectState(k); };
+      bar.appendChild(b);
+    });
+  }
+
+  function selectState(k){
+    state=k; currentTime=0; // 切动作归零
+    Array.prototype.forEach.call($('stateBar').children,function(b){
+      b.classList.toggle('active', b.dataset.k===k);
+    });
+    updateLoopBadge();
+    updateStatus();
+  }
+
+  function updateLoopBadge(){
+    var m=meta(); var el=$('loopBadge');
+    if(m.loop){ el.innerHTML='<span class="badge note">循环</span>'; }
+    else { el.innerHTML='<span class="badge">游戏中只播一次</span>'; }
+  }
+
+  function resizeCanvases(){
+    var dpr=Math.min(window.devicePixelRatio||1, 2);
+    cards.forEach(function(c){
+      var cw=c.canvas.clientWidth || c.canvas.parentElement.clientWidth;
+      var ch=Math.max(1, Math.round(cw*(FH/FW)));
+      c.canvas.width=Math.round(cw*dpr);
+      c.canvas.height=Math.round(ch*dpr);
+    });
+  }
+
+  function render(){
+    var m=meta();
+    var d=m.duration, f=m.frames;
+    var s=DATA.states[state];
+    cards.forEach(function(c){
+      var ctx=c.ctx, w=c.canvas.width, h=c.canvas.height;
+      ctx.clearRect(0,0,w,h);
+      if(!s || !s.image){ return; }
+      var fit=Math.min(w/FW, h/FH)*0.88*zoom;
+      var x=w/2;
+      var frameTop=(h-FH*fit)/2;
+      var y=frameTop + PY*fit;
+      try{
+        ANIM.draw(ctx, {x:x, y:y, scale:fit, angle:c.ang, state:state, time:currentTime, alpha:1});
+      }catch(e){ /* 单帧绘制异常不中断循环 */ }
+    });
+  }
+
+  function updateStatus(){
+    var m=meta();
+    $('frameStat').textContent='帧 '+frameIndex()+' / '+m.frames;
+    $('timeStat').textContent=currentTime.toFixed(2)+'s / '+m.duration.toFixed(2)+'s';
+    $('stateStat').textContent='动作：'+state;
+    var r=$('range'); r.max=m.duration; r.step=(m.duration/m.frames/4);
+    r.value=Math.min(currentTime, m.duration);
+  }
+
+  var lastT=0;
+  function tick(now){
+    if(!lastT) lastT=now;
+    var dt=(now-lastT)/1000; lastT=now;
+    if(playing && !dragging){
+      var m=meta();
+      currentTime += dt*speed;
+      if(currentTime > m.duration){
+        currentTime = currentTime % m.duration;
+      }
+    }
+    render();
+    updateStatus();
+    requestAnimationFrame(tick);
+  }
+
+  function setPlay(p){
+    playing=p;
+    $('btnPlay').textContent = p ? '❚❚ 暂停' : '▶ 播放';
+    $('btnPlay').classList.toggle('on', p);
+  }
+  function stepFrame(dir){
+    var m=meta(); var dFrame=m.duration/m.frames;
+    currentTime += dir*dFrame;
+    var d=m.duration;
+    if(currentTime<0) currentTime = m.loop ? (d - (Math.abs(currentTime)%d)) : 0;
+    if(currentTime>d) currentTime = m.loop ? (currentTime % d) : d;
+  }
+
+  function download(href, name){
+    var a=document.createElement('a');
+    a.href=href; a.download=name;
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  }
+
+  function bind(){
+    $('btnPlay').onclick=function(){ setPlay(!playing); };
+    $('btnPrev').onclick=function(){ stepFrame(-1); };
+    $('btnNext').onclick=function(){ stepFrame(1); };
+    $('speedSel').onchange=function(e){ speed=parseFloat(e.target.value); };
+    ['zoom1','zoom2','zoom3'].forEach(function(id){
+      $(id).onclick=function(){
+        zoom=parseInt(this.dataset.zoom,10);
+        ['zoom1','zoom2','zoom3'].forEach(function(x){ $(x).classList.toggle('on', x===id); });
+      };
+    });
+    $('zoom1').classList.add('on');
+    var r=$('range');
+    r.addEventListener('input', function(){ dragging=true; currentTime=parseFloat(r.value); });
+    r.addEventListener('change', function(){ dragging=false; });
+    r.addEventListener('pointerdown', function(){ dragging=true; });
+    window.addEventListener('pointerup', function(){ dragging=false; });
+    $('btnAtlas').onclick=function(){
+      var s=DATA.states[state];
+      if(s && s.image){ download(s.image, 'noelle_'+state+'_atlas.png'); }
+      else { alert('当前动作暂无图集数据'); }
+    };
+    $('btnFrame').onclick=function(){
+      var east=cards.find(function(c){return c.key==='E';}) || cards[0];
+      if(east){ download(east.canvas.toDataURL('image/png'), 'noelle_'+state+'_E_frame'+frameIndex()+'.png'); }
+    };
+    window.addEventListener('keydown', function(e){
+      if(e.target && (e.target.tagName==='INPUT'||e.target.tagName==='SELECT')) return;
+      if(e.code==='Space'){ e.preventDefault(); setPlay(!playing); }
+      else if(e.code==='ArrowLeft'){ e.preventDefault(); stepFrame(-1); }
+      else if(e.code==='ArrowRight'){ e.preventDefault(); stepFrame(1); }
+    });
+    var rt=null;
+    window.addEventListener('resize', function(){
+      clearTimeout(rt); rt=setTimeout(function(){ resizeCanvases(); render(); }, 80);
+    });
+  }
+
+  async function init(){
+    if(window.__loadErr){ return fail(window.__loadErr); }
+    if(!window.NOELLE_ANIM){ return fail('未找到 NOELLE_ANIM 数据（animation-data.js 未正确加载）'); }
+    if(!window.NoelleAnimator || !window.NoelleAnimator.draw){ return fail('未找到 NoelleAnimator（animator.js 未正确加载）'); }
+    DATA=window.NOELLE_ANIM;
+    ANIM=window.NoelleAnimator;
+    FW=DATA.frameWidth||160; FH=DATA.frameHeight||192;
+    PX=(DATA.pivot&&DATA.pivot[0])||80; PY=(DATA.pivot&&DATA.pivot[1])||176;
+    if(!DATA.states || !Object.keys(DATA.states).length){ return fail('NOELLE_ANIM.states 为空，无可预览动作'); }
+
+    var ready=(ANIM.ready && typeof ANIM.ready.then==='function') ? ANIM.ready : Promise.resolve();
+    try{
+      await ready;
+    }catch(e){
+      return fail('动画资源初始化失败：'+((e&&e.message)||e));
+    }
+
+    // 默认动作
+    state = DATA.states.idle ? 'idle' : Object.keys(DATA.states)[0];
+
+    buildStates();
+    buildGrid();
+    bind();
+    // 显示应用
+    $('app').style.visibility='visible';
+    $('overlay').style.display='none';
+    resizeCanvases();
+    updateLoopBadge();
+    updateStatus();
+    setPlay(true);
+    requestAnimationFrame(tick);
+  }
+
+  if(document.readyState==='loading'){
+    document.addEventListener('DOMContentLoaded', init);
+  } else { init(); }
+})();
+</script>
+</body>
+</html>

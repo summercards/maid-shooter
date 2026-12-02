@@ -1,0 +1,24 @@
+# ---- ImageGen 原始出图（约 53M，可重生成）----
+generated-images/
+
+# ---- outputs 根目录下的构建产物（outputs/lunaire/build.py 一键重建）----
+outputs/*.zip
+outputs/Lunaire*.html
+outputs/*-preview.html
+outputs/*-check.png
+outputs/*-before.png
+outputs/*-after.png
+outputs/*gameplay*.png
+outputs/*.gif
+
+# ---- 本地智能体会话记忆（只在本机，不入仓库）----
+.workbuddy/
+
+# ---- 系统 / 编辑器 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+__pycache__/
+*.pyc

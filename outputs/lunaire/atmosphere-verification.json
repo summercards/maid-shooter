@@ -1,0 +1,26 @@
+{
+  "version": "lunaire-v3-atmosphere",
+  "date": "2026-09-17",
+  "status": "PASS",
+  "scope": "2D layered atmosphere; original furniture and elevator artwork remains static",
+  "changes": ["9 fixture-aligned breathing light pools", "floor reflections and slow light sweep", "articulated foliage overlays at existing plants", "floating dust and low fog", "table steam", "four-edge preblurred foreground plants, top drapes and hanging crystal ornaments", "bounded mouse/player parallax", "masked edge blur with unblurred center", "vignette", "nova impulse on foreground", "runtime atmosphere toggle"],
+  "tests": {
+    "dynamicPixelsBetweenT3AndT6": 60030,
+    "toggleOffAndOn": "PASS",
+    "pausedStateDoesNotTickAmbientTime": "PASS",
+    "novaImpulse": "PASS",
+    "threeWavesBossExitVictory": "PASS via existing test hooks",
+    "standaloneAtmospherePreview": "PASS",
+    "javascriptErrors": 0,
+    "centralBlurRadiusPx": 0,
+    "gameplayCollisionChanges": false,
+    "hudBlur": false
+  },
+  "performanceProbe": {
+    "samples": 60,
+    "cpuDrawSubmissionMedianMs": 0.2,
+    "cpuDrawSubmissionP95Ms": 0.4,
+    "caveat": "Canvas CPU command submission timing only, not GPU completion or a sustained frame-rate benchmark."
+  },
+  "implementation": {"module":"scene-ambience.js", "blur":"cached during preparation", "parallaxMaxPx":[5,3], "beforeAfter":"same preview time t=10", "previousV2Bundle":"preserved"}
+}

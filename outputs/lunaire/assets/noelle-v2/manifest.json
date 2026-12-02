@@ -1,0 +1,229 @@
+{
+  "version": "noelle-2d-v2",
+  "technique": "8-view source artwork + offline cutout animation bake; not hand-drawn frame-by-frame",
+  "frameWidth": 160,
+  "frameHeight": 192,
+  "pivot": [
+    80,
+    176
+  ],
+  "directions": [
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW",
+    "N",
+    "NE"
+  ],
+  "states": {
+    "idle": {
+      "frames": 12,
+      "duration": 1.2,
+      "loop": true,
+      "label": "待机呼吸",
+      "path": "noelle-idle.png",
+      "layout": "columns=frames, rows=E SE S SW W NW N NE",
+      "uniqueFramesPerDirection": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "sha256": "80326d027368644cd46109edd3427aa957ddb341746321434b6ee6181e5f230f"
+    },
+    "move": {
+      "frames": 12,
+      "duration": 0.72,
+      "loop": true,
+      "label": "移动步态",
+      "path": "noelle-move.png",
+      "layout": "columns=frames, rows=E SE S SW W NW N NE",
+      "uniqueFramesPerDirection": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "sha256": "0ba1f919ebc66a5d603bd554c6bf7cb1baeb9137964792d15a6d1de1f5e3d1e9"
+    },
+    "shoot": {
+      "frames": 12,
+      "duration": 0.36,
+      "loop": true,
+      "label": "站立射击",
+      "path": "noelle-shoot.png",
+      "layout": "columns=frames, rows=E SE S SW W NW N NE",
+      "uniqueFramesPerDirection": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "sha256": "5e96dd9c4cfd9ce8c8575a6e0e0b2df4f69131a3378cbee2ddc2243dfb9a6187"
+    },
+    "move_shoot": {
+      "frames": 12,
+      "duration": 0.72,
+      "loop": true,
+      "label": "移动射击",
+      "path": "noelle-move_shoot.png",
+      "layout": "columns=frames, rows=E SE S SW W NW N NE",
+      "uniqueFramesPerDirection": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "sha256": "01829b31ee190c252034004331774239cf6c183aed5ba8175c9dd217afe93016"
+    },
+    "reload": {
+      "frames": 12,
+      "duration": 1.65,
+      "loop": false,
+      "label": "换弹",
+      "path": "noelle-reload.png",
+      "layout": "columns=frames, rows=E SE S SW W NW N NE",
+      "uniqueFramesPerDirection": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "sha256": "0f186d60823565074eb91ce857f8607c65c5d2c86cdf0c0f0431825dbfb36fb0"
+    },
+    "dash": {
+      "frames": 12,
+      "duration": 0.19,
+      "loop": false,
+      "label": "冲刺",
+      "path": "noelle-dash.png",
+      "layout": "columns=frames, rows=E SE S SW W NW N NE",
+      "uniqueFramesPerDirection": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "sha256": "ad585c4716035c0737c1f484361243fff06ce15b4bd128f3b5ac2ba49a2834e4"
+    },
+    "hurt": {
+      "frames": 12,
+      "duration": 0.32,
+      "loop": false,
+      "label": "受击",
+      "path": "noelle-hurt.png",
+      "layout": "columns=frames, rows=E SE S SW W NW N NE",
+      "uniqueFramesPerDirection": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "sha256": "93a407491c5116bde0c99a1bdcbfd0e73f1652e42e015f04406d5e6bbb613c0f"
+    },
+    "cast": {
+      "frames": 12,
+      "duration": 0.72,
+      "loop": false,
+      "label": "月光净化",
+      "path": "noelle-cast.png",
+      "layout": "columns=frames, rows=E SE S SW W NW N NE",
+      "uniqueFramesPerDirection": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "sha256": "8cbdbe44e0b202beedad9232ac50cfd2c89d0a3eeb471f28c5299c1a8137c865"
+    },
+    "victory": {
+      "frames": 12,
+      "duration": 1.1,
+      "loop": false,
+      "label": "胜利致意",
+      "path": "noelle-victory.png",
+      "layout": "columns=frames, rows=E SE S SW W NW N NE",
+      "uniqueFramesPerDirection": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "sha256": "60d125905ab6480559f7da1ebf3a843bac8037e4f6c5f480ae5cceac9f986a42"
+    },
+    "defeat": {
+      "frames": 12,
+      "duration": 0.75,
+      "loop": false,
+      "label": "倒地",
+      "path": "noelle-defeat.png",
+      "layout": "columns=frames, rows=E SE S SW W NW N NE",
+      "uniqueFramesPerDirection": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "sha256": "a4a012fbfc938b9e03dd3ecdfe6432703ef76baf3ff48d9bfbaf52d9d1a06343"
+    }
+  },
+  "contract": {
+    "consumer": "game.js / drawMaid via animator.js",
+    "worldHeight": 105,
+    "worldPivot": "feet",
+    "collisionOwner": "existing player controller",
+    "directionFormula": "round(angle/(PI/4)) modulo 8; +Y screen down",
+    "weapon": "separate continuous aim layer, rear views occlude weapon",
+    "mirroredSources": [
+      "W from E side artwork",
+      "SW from SE artwork"
+    ],
+    "notMirrored": [
+      "N",
+      "NE",
+      "NW"
+    ]
+  }
+}
