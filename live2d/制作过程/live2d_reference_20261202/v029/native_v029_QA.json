@@ -1,0 +1,27 @@
+{
+  "native_pose_samples": 49,
+  "lower_vertices_match_live_source": 6,
+  "only_upper_channels_changed": [
+    [
+      "\u80cc\u9762\u5c04\u51fb\uff5c\u56db\u5c42\u88d9\u6446 12 \u5e27\u5faa\u73af",
+      "pose.bones[\"lace_return_top_edge\"].location#0"
+    ],
+    [
+      "\u80cc\u9762\u5c04\u51fb\uff5c\u56db\u5c42\u88d9\u6446 12 \u5e27\u5faa\u73af",
+      "pose.bones[\"lace_return_top_edge\"].location#1"
+    ],
+    [
+      "\u80cc\u9762\u5c04\u51fb\uff5c\u56db\u5c42\u88d9\u6446 12 \u5e27\u5faa\u73af",
+      "pose.bones[\"lace_return_top_in\"].location#0"
+    ],
+    [
+      "\u80cc\u9762\u5c04\u51fb\uff5c\u56db\u5c42\u88d9\u6446 12 \u5e27\u5faa\u73af",
+      "pose.bones[\"lace_return_top_in\"].location#1"
+    ]
+  ],
+  "mesh_uv_skin_atlas_identical": true,
+  "lower_motion_identical": true,
+  "largest_upper_lift_px": 12.102381885051727,
+  "local_area_ratio_min": 1.0,
+  "endpoints_identical": true
+}

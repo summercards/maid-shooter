@@ -1,0 +1,31 @@
+{
+  "rgba_loop_matches": true,
+  "stance_pixels_changed": [
+    0,
+    0
+  ],
+  "central_hem_lift_f6": {
+    "red": {
+      "median_up_px": 5.5,
+      "count": 42,
+      "upper_percentile": 7.0
+    },
+    "ivory": {
+      "median_up_px": 5.0,
+      "count": 42,
+      "upper_percentile": 7.0
+    }
+  },
+  "isolated_right_edge_f2": {
+    "thigh": {
+      "p95_retracted_px": 18.0,
+      "median_retracted_px": 13.0,
+      "rows": 48
+    },
+    "red_tail": {
+      "p95_retracted_px": 10.0,
+      "median_retracted_px": 7.0,
+      "rows": 46
+    }
+  }
+}

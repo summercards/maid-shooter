@@ -1,0 +1,59 @@
+{
+  "version": "v006",
+  "source": "V5 amplified sway trial",
+  "areas": {
+    "skirt_front": {
+      "deep_red_texels": 22703,
+      "right_join_texels": 1075,
+      "alpha_components_over_30_px": 1,
+      "rgba_changed_px": 21800
+    },
+    "skirt_back": {
+      "deep_red_texels": 57229,
+      "alpha_components_over_30_px": 1,
+      "rgba_changed_px": 55318
+    },
+    "skirt_lace": {
+      "ivory_texels": 26157,
+      "connected_right_overlap_px": 229,
+      "foreign_pigment_px": 6,
+      "alpha_components_over_30_px": 1,
+      "rgba_changed_px": 26157
+    },
+    "skirt_edge": {
+      "ivory_piping_texels": 2421,
+      "alpha_components_over_30_px": 1,
+      "rgba_changed_px": 2348
+    },
+    "leg_left": {
+      "upper_tissue_texels": 5746,
+      "concealed_alpha_repaired_px": 36,
+      "alpha_components_over_30_px": 1,
+      "rgba_changed_px": 4865
+    },
+    "leg_right": {
+      "upper_tissue_texels": 8523,
+      "concealed_alpha_repaired_px": 4,
+      "remaining_baked_white_or_wine_px": 4534,
+      "alpha_components_over_30_px": 1,
+      "rgba_changed_px": 7176
+    },
+    "pelvis": {
+      "upper_waistcloth_texels": 18444,
+      "removed_baked_peach_px": 1488,
+      "alpha_components_over_30_px": 1,
+      "rgba_changed_px": 17458
+    },
+    "torso": {
+      "duplicate_right_hem_pigment_px": 1245,
+      "concealed_alpha_repaired_px": 231,
+      "corrected_bodice_texels": 2865,
+      "alpha_components_over_30_px": 1,
+      "rgba_changed_px": 1502
+    }
+  },
+  "rest_silhouette_iou": 1.0,
+  "rgba_changed_px": 35931,
+  "outside_hem_rgb_footprint_px": 0,
+  "manifest_sha256": "6c6d0ecc4381ddb2ad37a33af599d147251cbb0f40de382a3e19547e1aaa0029"
+}

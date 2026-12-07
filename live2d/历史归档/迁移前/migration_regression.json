@@ -1,0 +1,16 @@
+{
+  "frames": 23,
+  "meshes": 29,
+  "frame": 6,
+  "pose_mesh_sha": "a31ba7cf1a01e40b9535f3df6ea9f2d329ea39a707a69d7f2c4f454e63eb6f41",
+  "uv_sha": "3ab5217eadcc2f0cd55d9c730588a86c61f4b5c080554d830c45fa0b425239b4",
+  "packed": {
+    "live2d_reference_atlas_v016.png": "4670b63aa60ea35e2c70fd7911cb38c7ddf337ab850f88fa33444f1166bb6be4",
+    "live2d_reference_atlas_v018.png": "5c88dbdd31de1b06926ed07084bff866098921e5c6f4a80a5deec0378b119d1b"
+  },
+  "legacy": {
+    "file": "live2d_reference_puppet_v003.blend",
+    "objects": 28,
+    "external_unpacked_images": []
+  }
+}

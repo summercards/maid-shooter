@@ -1,0 +1,73 @@
+16:08:22 - tripo_addon - [task.py:21] - INFO - WebSocket server started on port 60600
+16:08:22 - tripo_addon - [ws_server.py:113] - INFO - WebSocket server running on ws://127.0.0.1:60600
+16:08:22 - tripo_addon - [ws_server.py:118] - INFO - Heartbeat monitoring started (timeout: 120s)
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "I:\工作项目\女仆射击\live2d\live2d_reference_puppet_v032.blend"
+帧:1 内存:90.49M (峰值 92.45M) | 时间:00:00.49 | Rendering 1 / 64 samples
+帧:1 内存:90.49M (峰值 92.45M) | 时间:00:00.49 | Rendering 25 / 64 samples
+帧:1 内存:90.49M (峰值 92.45M) | 时间:00:00.49 | Rendering 50 / 64 samples
+帧:1 内存:90.49M (峰值 92.45M) | 时间:00:00.49 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v032\renders\isolate_torso.png'
+Time: 00:00.59 (Saving: 00:00.04)
+
+帧:1 内存:90.47M (峰值 90.47M) | 时间:00:00.03 | Rendering 1 / 64 samples
+帧:1 内存:90.47M (峰值 90.47M) | 时间:00:00.03 | Rendering 25 / 64 samples
+帧:1 内存:90.47M (峰值 90.47M) | 时间:00:00.03 | Rendering 50 / 64 samples
+帧:1 内存:90.47M (峰值 90.47M) | 时间:00:00.03 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v032\renders\isolate_neck.png'
+Time: 00:00.14 (Saving: 00:00.05)
+
+帧:1 内存:90.48M (峰值 90.48M) | 时间:00:00.03 | Rendering 1 / 64 samples
+帧:1 内存:90.48M (峰值 90.48M) | 时间:00:00.03 | Rendering 25 / 64 samples
+帧:1 内存:90.48M (峰值 90.48M) | 时间:00:00.03 | Rendering 50 / 64 samples
+帧:1 内存:90.48M (峰值 90.48M) | 时间:00:00.03 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v032\renders\isolate_arm_far.png'
+Time: 00:00.11 (Saving: 00:00.04)
+
+帧:1 内存:90.48M (峰值 90.48M) | 时间:00:00.11 | Rendering 1 / 64 samples
+帧:1 内存:90.48M (峰值 90.48M) | 时间:00:00.11 | Rendering 25 / 64 samples
+帧:1 内存:90.48M (峰值 90.48M) | 时间:00:00.11 | Rendering 50 / 64 samples
+帧:1 内存:90.48M (峰值 90.48M) | 时间:00:00.11 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v032\renders\isolate_arm_near.png'
+Time: 00:00.20 (Saving: 00:00.06)
+
+帧:1 内存:90.48M (峰值 90.48M) | 时间:00:00.10 | Rendering 1 / 64 samples
+帧:1 内存:90.48M (峰值 90.48M) | 时间:00:00.10 | Rendering 25 / 64 samples
+帧:1 内存:90.48M (峰值 90.48M) | 时间:00:00.10 | Rendering 50 / 64 samples
+帧:1 内存:90.48M (峰值 90.48M) | 时间:00:00.10 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v032\renders\isolate_gun.png'
+Time: 00:00.20 (Saving: 00:00.05)
+
+帧:1 内存:94.50M (峰值 98.47M) | 时间:00:00.30 | Rendering 1 / 64 samples
+帧:1 内存:94.50M (峰值 98.47M) | 时间:00:00.30 | Rendering 25 / 64 samples
+帧:1 内存:94.50M (峰值 98.47M) | 时间:00:00.30 | Rendering 50 / 64 samples
+帧:1 内存:94.50M (峰值 98.47M) | 时间:00:00.30 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v032\renders\isolate_head_v032_face.png'
+Time: 00:00.40 (Saving: 00:00.05)
+
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+Custom bone list not found.
+Custom name list file is not a valid name list file
+### Loaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon registered
+[Tripo3D] Log file: C:\Users\ZHUANG~1\AppData\Local\Temp\tripo3d_blender_bridge.log
+Reloading external rigs...
+Reloading external metarigs...
+16:08:24 - tripo_addon - [ws_server.py:88] - INFO - Stopping WebSocket server...
+16:08:24 - tripo_addon - [task.py:27] - INFO - WebSocket server stop requested
+16:08:24 - tripo_addon - [ws_server.py:77] - INFO - Event loop closed
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon unregistered
+
+Blender quit

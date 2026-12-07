@@ -1,0 +1,21 @@
+{
+  "model": "gpt-image-2",
+  "input": "ivory_costume_panel_image2.png",
+  "canvas_size": [
+    1024,
+    1024
+  ],
+  "crop_bbox_raw": [
+    42,
+    167,
+    1009,
+    764
+  ],
+  "estimated_background_rgb": [
+    43,
+    184,
+    190
+  ],
+  "opaque_pixels": 300537,
+  "feathered_pixels": 6356
+}

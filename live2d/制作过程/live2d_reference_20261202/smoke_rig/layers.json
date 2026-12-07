@@ -1,0 +1,44 @@
+{
+  "canvas": [
+    150,
+    150
+  ],
+  "layers": [
+    {
+      "id": "torso",
+      "name": "透明样例",
+      "file": "component_0.png",
+      "bbox": [
+        10,
+        10,
+        100,
+        100
+      ],
+      "order": 0,
+      "hidden_fill_px": 101,
+      "group": "身体",
+      "pivot": [
+        30,
+        30
+      ]
+    },
+    {
+      "id": "hair_back",
+      "name": "透明样例",
+      "file": "component_1.png",
+      "bbox": [
+        40,
+        30,
+        130,
+        120
+      ],
+      "order": 1,
+      "hidden_fill_px": 101,
+      "group": "头发",
+      "pivot": [
+        70,
+        50
+      ]
+    }
+  ]
+}

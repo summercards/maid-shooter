@@ -1,0 +1,7 @@
+fire BODY {'samples': 49, 'max': 0.0} FOOT 0.0 SEAM 0.0 CONTACT 0.6270102671261726 MIN ('skirt_front', 0.22184141394350063) FLIP []
+idle BODY {'samples': 193, 'max': 0.0} FOOT 0.0 SEAM 0.0 CONTACT 0.21303521630739367 MIN ('skirt_edge', 0.39893718576697285) FLIP []
+lift_review BODY {'samples': 97, 'max': 0.0} FOOT 0.0 SEAM 0.0 CONTACT 8.881784197001252e-14 MIN ('skirt_lace', 0.189999643464892) FLIP []
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v007\draft_v007.blend"
+
+Blender quit

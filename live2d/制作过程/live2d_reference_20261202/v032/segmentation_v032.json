@@ -1,0 +1,52 @@
+{
+  "back": {
+    "source_color": 383147,
+    "underlap": 195309,
+    "alpha_bounds": [
+      48,
+      24,
+      883,
+      702
+    ]
+  },
+  "face": {
+    "source_color": 84591,
+    "underlap": 60935,
+    "alpha_bounds": [
+      500,
+      375,
+      895,
+      725
+    ]
+  },
+  "fringe": {
+    "source_color": 93909,
+    "underlap": 7667,
+    "alpha_bounds": [
+      743,
+      164,
+      1012,
+      639
+    ]
+  },
+  "side": {
+    "source_color": 97755,
+    "underlap": 0,
+    "alpha_bounds": [
+      592,
+      190,
+      833,
+      717
+    ]
+  },
+  "bow": {
+    "source_color": 166395,
+    "underlap": 0,
+    "alpha_bounds": [
+      159,
+      168,
+      557,
+      608
+    ]
+  }
+}

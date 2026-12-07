@@ -1,0 +1,33 @@
+13:05:43 - tripo_addon - [task.py:21] - INFO - WebSocket server started on port 60600
+13:05:43 - tripo_addon - [ws_server.py:113] - INFO - WebSocket server running on ws://127.0.0.1:60600
+13:05:43 - tripo_addon - [ws_server.py:118] - INFO - Heartbeat monitoring started (timeout: 120s)
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+Custom bone list not found.
+Custom name list file is not a valid name list file
+### Loaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon registered
+[Tripo3D] Log file: C:\Users\ZHUANG~1\AppData\Local\Temp\tripo3d_blender_bridge.log
+Reloading external rigs...
+Reloading external metarigs...
+{"quarter_frame_samples": 909, "min_projected_area_ratio": 0.0996, "same_camera_and_feet": true, "first_pose_same": true, "loop_closes": true, "same_view_bone_for_face_and_hair": true, "torso_behind_thighs_from": 96, "extra_red_upper_lift_px": 8.76, "extra_red_right_lift_px": 9.47, "same_existing_scenes": ["01\uff5c\u5c04\u51fb\u5faa\u73af\uff08V035\uff09", "02\uff5c\u5f85\u673a\u6446\u52a8\uff08V043\uff09"], "packed_textures_unchanged": 4}
+13:05:45 - tripo_addon - [ws_server.py:88] - INFO - Stopping WebSocket server...
+13:05:45 - tripo_addon - [task.py:27] - INFO - WebSocket server stop requested
+13:05:45 - tripo_addon - [ws_server.py:77] - INFO - Event loop closed
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon unregistered
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "I:\工作项目\女仆射击\live2d\live2d_reference_puppet_v046.blend"
+Read blend: "I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v046\V045_修改前现场.blend"
+
+Blender quit

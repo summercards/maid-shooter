@@ -1,0 +1,129 @@
+{
+  "canvas": [
+    1672,
+    941
+  ],
+  "source_green_bg_criterion": "green >= 170 and green exceeds both red and blue by at least 160",
+  "source_foreground_criterion": "green exceeds the maximum of red, blue by at most 30",
+  "translucent_green_tint_criterion": "8 <= alpha <= 247 and green exceeds red and blue by more than 8",
+  "whole_canvas": {
+    "v1": {
+      "definite_source_foreground_px": 200619,
+      "alpha_ge_128_on_definite_source_foreground_px": 200615,
+      "definite_source_bg_alpha_ge_128_px": 0,
+      "definite_source_bg_alpha_ge_8_px": 3307,
+      "translucent_green_tint_gt_8_px": 0,
+      "alpha_ge_250_foreground_mean_abs_rgb_error": 0.0213
+    },
+    "v2": {
+      "definite_source_foreground_px": 200619,
+      "alpha_ge_128_on_definite_source_foreground_px": 200615,
+      "definite_source_bg_alpha_ge_128_px": 0,
+      "definite_source_bg_alpha_ge_8_px": 3307,
+      "translucent_green_tint_gt_8_px": 0,
+      "alpha_ge_250_foreground_mean_abs_rgb_error": 0.0213
+    }
+  },
+  "regions": [
+    {
+      "name": "发丝和面部",
+      "bbox": [
+        921,
+        60,
+        1178,
+        231
+      ],
+      "v1": {
+        "definite_source_foreground_px": 27966,
+        "alpha_ge_128_on_definite_source_foreground_px": 27962,
+        "definite_source_bg_alpha_ge_128_px": 0,
+        "definite_source_bg_alpha_ge_8_px": 877,
+        "translucent_green_tint_gt_8_px": 0,
+        "alpha_ge_250_foreground_mean_abs_rgb_error": 0.0316
+      },
+      "v2": {
+        "definite_source_foreground_px": 27966,
+        "alpha_ge_128_on_definite_source_foreground_px": 27962,
+        "definite_source_bg_alpha_ge_128_px": 0,
+        "definite_source_bg_alpha_ge_8_px": 877,
+        "translucent_green_tint_gt_8_px": 0,
+        "alpha_ge_250_foreground_mean_abs_rgb_error": 0.0316
+      }
+    },
+    {
+      "name": "手臂和枪械",
+      "bbox": [
+        1003,
+        176,
+        1305,
+        369
+      ],
+      "v1": {
+        "definite_source_foreground_px": 34746,
+        "alpha_ge_128_on_definite_source_foreground_px": 34746,
+        "definite_source_bg_alpha_ge_128_px": 0,
+        "definite_source_bg_alpha_ge_8_px": 1037,
+        "translucent_green_tint_gt_8_px": 0,
+        "alpha_ge_250_foreground_mean_abs_rgb_error": 0.0313
+      },
+      "v2": {
+        "definite_source_foreground_px": 34746,
+        "alpha_ge_128_on_definite_source_foreground_px": 34746,
+        "definite_source_bg_alpha_ge_128_px": 0,
+        "definite_source_bg_alpha_ge_8_px": 1037,
+        "translucent_green_tint_gt_8_px": 0,
+        "alpha_ge_250_foreground_mean_abs_rgb_error": 0.0313
+      }
+    },
+    {
+      "name": "裙摆和大腿",
+      "bbox": [
+        618,
+        197,
+        978,
+        429
+      ],
+      "v1": {
+        "definite_source_foreground_px": 72946,
+        "alpha_ge_128_on_definite_source_foreground_px": 72946,
+        "definite_source_bg_alpha_ge_128_px": 0,
+        "definite_source_bg_alpha_ge_8_px": 269,
+        "translucent_green_tint_gt_8_px": 0,
+        "alpha_ge_250_foreground_mean_abs_rgb_error": 0.0095
+      },
+      "v2": {
+        "definite_source_foreground_px": 72946,
+        "alpha_ge_128_on_definite_source_foreground_px": 72946,
+        "definite_source_bg_alpha_ge_128_px": 0,
+        "definite_source_bg_alpha_ge_8_px": 269,
+        "translucent_green_tint_gt_8_px": 0,
+        "alpha_ge_250_foreground_mean_abs_rgb_error": 0.0095
+      }
+    },
+    {
+      "name": "鞋与短袜",
+      "bbox": [
+        997,
+        657,
+        1170,
+        906
+      ],
+      "v1": {
+        "definite_source_foreground_px": 14278,
+        "alpha_ge_128_on_definite_source_foreground_px": 14278,
+        "definite_source_bg_alpha_ge_128_px": 0,
+        "definite_source_bg_alpha_ge_8_px": 233,
+        "translucent_green_tint_gt_8_px": 0,
+        "alpha_ge_250_foreground_mean_abs_rgb_error": 0.0383
+      },
+      "v2": {
+        "definite_source_foreground_px": 14278,
+        "alpha_ge_128_on_definite_source_foreground_px": 14278,
+        "definite_source_bg_alpha_ge_128_px": 0,
+        "definite_source_bg_alpha_ge_8_px": 233,
+        "translucent_green_tint_gt_8_px": 0,
+        "alpha_ge_250_foreground_mean_abs_rgb_error": 0.0383
+      }
+    }
+  ]
+}

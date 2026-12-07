@@ -1,0 +1,65 @@
+Traceback (most recent call last):
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Program Files\Blender Foundation\Blender 4.5\4.5\scripts\modules\addon_utils.py", line 432, in enable
+    mod = importlib.import_module(module_name)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Program Files\Blender Foundation\Blender 4.5\4.5\python\Lib\importlib\__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\__init__.py", line 32, in <module>
+    from . import core
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\__init__.py", line 9, in <module>
+    from . import state_manager
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\state_manager.py", line 5, in <module>
+    from ..operators import receiver
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\operators\__init__.py", line 8, in <module>
+    from . import info
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\operators\info.py", line 4, in <module>
+    from ..core import login_manager as lm
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\login_manager.py", line 40, in <module>
+    library_manager.lib_manager.reset_current_library_installation()
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\library_manager.py", line 64, in reset_current_library_installation
+    shutil.rmtree(self.libs_dir)
+  File "D:\Program Files\Blender Foundation\Blender 4.5\4.5\python\Lib\shutil.py", line 787, in rmtree
+    return _rmtree_unsafe(path, onerror)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Program Files\Blender Foundation\Blender 4.5\4.5\python\Lib\shutil.py", line 615, in _rmtree_unsafe
+    onerror(os.scandir, path, sys.exc_info())
+  File "D:\Program Files\Blender Foundation\Blender 4.5\4.5\python\Lib\shutil.py", line 612, in _rmtree_unsafe
+    with os.scandir(path) as scandir_it:
+         ^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 3] 系统找不到指定的路径。: 'C:\\Users\\zhuangmenghong\\AppData\\Roaming\\Blender Foundation\\Blender\\4.5\\scripts\\addons\\Rokoko Libraries\\python311'
+19:09:50 - tripo_addon - [task.py:21] - INFO - WebSocket server started on port 60600
+19:09:50 - tripo_addon - [ws_server.py:66] - ERROR - Error in event loop: [Errno 10048] error while attempting to bind on address ('127.0.0.1', 60600): 通常每个套接字地址(协议/网络地址/端口)只允许使用一次。
+19:09:50 - tripo_addon - [ws_server.py:77] - INFO - Event loop closed
+LOADED UPDATER!
+Library info is missing, deleting library folder.
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+BlenderMCP addon registered
+[Tripo3D] Log file: C:\Users\ZHUANG~1\AppData\Local\Temp\tripo3d_blender_bridge.log
+Reloading external rigs...
+Reloading external metarigs...
+{"period": 96, "fps": 24, "shoot_digest": "70b43dea2c99fb0465a5a8c4f96f813b37dd288de81767e83eaa58eb0907395b", "idle_mesh_digest": "9354bea2beecb90dfea74646e3bb64d67aab8accfcb49a5d615c0d227951ad70", "sample_count": 193, "flips": [], "shoe_delta_px": 0.0, "grip_error_px": 0.0003814697265625, "head_depth_clearance": 0.022999972105026245, "loop_delta_px": 0.0, "loop_slope_difference": 4.4854724987931655e-08, "motion_ranges_px": {"waist": [2.4913744926452637, 1.323507845401764], "shoulder": [5.346603870391846, 11.064978778362274], "head": [5.9518327713012695, 12.244564890861511], "elbow": [5.780120372772217, 14.564251184463501], "knee_left": [0.0, 0.0], "knee_right": [0.0, 0.0], "waist_tail": [2.50203800201416, 0.6507326364517212], "hem_near_left": [3.215695858001709, 1.4062376022338867], "hem_near_right": [5.381285190582275, 2.3065056204795837]}}
+19:09:50 - tripo_addon - [task.py:27] - INFO - WebSocket server stop requested
+BlenderMCP addon unregistered
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v037\V036_优化前现场.blend"
+
+Blender quit

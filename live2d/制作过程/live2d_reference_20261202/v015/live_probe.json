@@ -1,0 +1,885 @@
+{
+  "frame": 2,
+  "objects": [
+    {
+      "id": "leg_left",
+      "uv": {
+        "Source pixels": [
+          -0.005905511789023876,
+          -0.003118503140285611,
+          0.9271653294563293,
+          1.0176715850830078
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "leg_left｜附件直拆",
+          "size": [
+            254,
+            481
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        },
+        {
+          "name": "抬摆时的大腿原色贴图",
+          "image": "leg_left｜接边遮罩",
+          "size": [
+            254,
+            481
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": true,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "leg_right",
+      "uv": {
+        "Source pixels": [
+          -0.025773195549845695,
+          -0.0030612244736403227,
+          1.0051546096801758,
+          0.949999988079071
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "leg_right_v014_base.png",
+          "size": [
+            291,
+            490
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        },
+        {
+          "name": "抬摆时的大腿原色贴图",
+          "image": "leg_right_v014_lift.png",
+          "size": [
+            291,
+            490
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": true,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "sock_left",
+      "uv": {
+        "Source pixels": [
+          -0.012295082211494446,
+          -0.007425742689520121,
+          1.012295126914978,
+          1.0074257850646973
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "sock_left.png",
+          "size": [
+            122,
+            202
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "sock_right",
+      "uv": {
+        "Source pixels": [
+          -0.010638297535479069,
+          -0.0024999999441206455,
+          1.0106383562088013,
+          1.0075000524520874
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "sock_right.png",
+          "size": [
+            141,
+            200
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "shoe_left",
+      "uv": {
+        "Source pixels": [
+          -0.004629629664123058,
+          0.005376344081014395,
+          1.0046296119689941,
+          1.0053763389587402
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "shoe_left.png",
+          "size": [
+            108,
+            93
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "shoe_right",
+      "uv": {
+        "Source pixels": [
+          -0.005319148767739534,
+          0.004999999888241291,
+          1.0053191184997559,
+          0.9950000047683716
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "shoe_right.png",
+          "size": [
+            94,
+            100
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "pelvis",
+      "uv": {
+        "Source pixels": [
+          -0.013725490309298038,
+          -0.01655629090964794,
+          1.0137255191802979,
+          1.0231788158416748
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "左胯｜独立贴图",
+          "image": "pelvis_left｜附件直拆",
+          "size": [
+            255,
+            151
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        },
+        {
+          "name": "右胯｜独立贴图",
+          "image": "pelvis_right｜附件直拆",
+          "size": [
+            255,
+            151
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "skirt_back",
+      "uv": {
+        "Source pixels": [
+          -0.004411714151501656,
+          -0.006437735632061958,
+          0.9985292553901672,
+          1.00643789768219
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "skirt_back_v014.png",
+          "size": [
+            340,
+            233
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "skirt_lace",
+      "uv": {
+        "Source pixels": [
+          -0.004559455905109644,
+          -0.0024271567817777395,
+          1.0015196800231934,
+          1.0072815418243408
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "skirt_lace_v014.png",
+          "size": [
+            329,
+            206
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "skirt_front",
+      "uv": {
+        "Source pixels": [
+          -0.004273661877959967,
+          -0.006000129505991936,
+          1.0014244318008423,
+          1.0059999227523804
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "skirt_front_v014.png",
+          "size": [
+            351,
+            250
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "skirt_edge",
+      "uv": {
+        "Source pixels": [
+          -0.013761958107352257,
+          -0.002604146720841527,
+          1.004587173461914,
+          0.9973958730697632
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "skirt_binding_v014.png",
+          "size": [
+            109,
+            192
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "skirt_bow",
+      "uv": {
+        "Source pixels": [
+          -0.0071090045385062695,
+          -0.014705882407724857,
+          1.0071090459823608,
+          1.0147058963775635
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "skirt_bow.png",
+          "size": [
+            211,
+            102
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "skirt_lace_back",
+      "uv": {
+        "Source pixels": [
+          -0.01562495343387127,
+          -0.03169022127985954,
+          1.0190973281860352,
+          1.0387322902679443
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "skirt_lace_back_v014.png",
+          "size": [
+            288,
+            142
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "torso",
+      "uv": {
+        "Source pixels": [
+          0.0022522523067891598,
+          -0.002659574383869767,
+          1.0067567825317383,
+          1.0079786777496338
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "torso.png",
+          "size": [
+            222,
+            188
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "neck",
+      "uv": {
+        "Source pixels": [
+          -0.0058823530562222,
+          -0.006329114083200693,
+          1.0058823823928833,
+          1.00632905960083
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "neck.png",
+          "size": [
+            85,
+            79
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "arm_far",
+      "uv": {
+        "Source pixels": [
+          -0.0019083969527855515,
+          -0.0062500000931322575,
+          1.0019084215164185,
+          1.006250023841858
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "arm_far.png",
+          "size": [
+            262,
+            80
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "arm_near",
+      "uv": {
+        "Source pixels": [
+          -0.0076530613005161285,
+          -0.009316770359873772,
+          1.0076531171798706,
+          1.003105640411377
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "arm_near.png",
+          "size": [
+            196,
+            161
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "hand_far",
+      "uv": {
+        "Source pixels": [
+          0.008474576286971569,
+          0.008196720853447914,
+          0.991525411605835,
+          0.9918032884597778
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "hand_far.png",
+          "size": [
+            59,
+            61
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "hand_near",
+      "uv": {
+        "Source pixels": [
+          0.008333333767950535,
+          0.00909090880304575,
+          0.9916666746139526,
+          0.9909090995788574
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "hand_near.png",
+          "size": [
+            60,
+            55
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "hair_back",
+      "uv": {
+        "Source pixels": [
+          -0.007692307699471712,
+          -0.009999999776482582,
+          1.0076923370361328,
+          1.003333330154419
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "hair_back.png",
+          "size": [
+            195,
+            150
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "hair_front",
+      "uv": {
+        "Source pixels": [
+          -0.00909090880304575,
+          -0.009259259328246117,
+          1.0090909004211426,
+          1.0092592239379883
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "hair_front.png",
+          "size": [
+            165,
+            162
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "hair_bow",
+      "uv": {
+        "Source pixels": [
+          -0.015306122601032257,
+          -0.014705882407724857,
+          1.0153061151504517,
+          1.0147058963775635
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "hair_bow.png",
+          "size": [
+            98,
+            102
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "face",
+      "uv": {
+        "Source pixels": [
+          -0.013392857275903225,
+          -0.011111111380159855,
+          1.0133928060531616,
+          1.0111111402511597
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "face.png",
+          "size": [
+            112,
+            135
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "eye",
+      "uv": {
+        "Source pixels": [
+          -0.016129031777381897,
+          -0.01666666753590107,
+          1.0161290168762207,
+          1.0166666507720947
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "eye.png",
+          "size": [
+            31,
+            30
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "brow",
+      "uv": {
+        "Source pixels": [
+          0.10000000149011612,
+          0.0357142873108387,
+          0.9666666388511658,
+          0.9642857313156128
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "brow.png",
+          "size": [
+            15,
+            14
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "mouth",
+      "uv": {
+        "Source pixels": [
+          0.0833333358168602,
+          0.03125,
+          0.9166666865348816,
+          0.96875
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "mouth.png",
+          "size": [
+            18,
+            16
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "gun",
+      "uv": {
+        "Source pixels": [
+          -0.0062761506997048855,
+          -0.0028409091755747795,
+          1.0062761306762695,
+          1.0028408765792847
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "gun.png",
+          "size": [
+            239,
+            176
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": false,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "flash_impact",
+      "uv": {
+        "Source pixels": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "flash_impact.png",
+          "size": [
+            75,
+            104
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": true,
+      "other_coord_nodes": []
+    },
+    {
+      "id": "flash_bloom",
+      "uv": {
+        "Source pixels": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      },
+      "active_uv": "Source pixels",
+      "nodes": [
+        {
+          "name": "Image Texture",
+          "image": "flash_bloom.png",
+          "size": [
+            75,
+            104
+          ],
+          "space": "sRGB",
+          "alpha_mode": "STRAIGHT",
+          "extension": "CLIP",
+          "interpolation": "Linear",
+          "input": []
+        }
+      ],
+      "nt_animation": true,
+      "other_coord_nodes": []
+    }
+  ]
+}

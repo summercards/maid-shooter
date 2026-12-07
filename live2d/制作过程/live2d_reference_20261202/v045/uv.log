@@ -1,0 +1,41 @@
+09:01:57 - tripo_addon - [task.py:21] - INFO - WebSocket server started on port 60600
+09:01:57 - tripo_addon - [ws_server.py:113] - INFO - WebSocket server running on ws://127.0.0.1:60600
+09:01:57 - tripo_addon - [ws_server.py:118] - INFO - Heartbeat monitoring started (timeout: 120s)
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+Custom bone list not found.
+Custom name list file is not a valid name list file
+### Loaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon registered
+[Tripo3D] Log file: C:\Users\ZHUANG~1\AppData\Local\Temp\tripo3d_blender_bridge.log
+Reloading external rigs...
+Reloading external metarigs...
+projection 160 [(985, None), (1006, None), (1019, None), (1028, None), (1037, None), (1046, None), (1055, None), (1064, None), (1073, None), (1082, None)]
+projection 169 [(985, None), (1006, None), (1019, None), (1028, [0.589, 0.736]), (1037, [0.606, 0.735]), (1046, [0.618, 0.734]), (1055, [0.63, 0.733]), (1064, [0.643, 0.732]), (1073, [0.657, 0.732]), (1082, None)]
+projection 177 [(985, None), (1006, None), (1019, None), (1028, [0.587, 0.73]), (1037, [0.606, 0.729]), (1046, [0.618, 0.728]), (1055, [0.63, 0.727]), (1064, [0.643, 0.726]), (1073, [0.657, 0.725]), (1082, None)]
+projection 185 [(985, None), (1006, None), (1019, [0.538, 0.723]), (1028, [0.585, 0.724]), (1037, [0.605, 0.723]), (1046, [0.617, 0.722]), (1055, [0.63, 0.721]), (1064, [0.642, 0.72]), (1073, [0.656, 0.719]), (1082, [0.668, 0.719])]
+projection 193 [(985, None), (1006, None), (1019, [0.537, 0.717]), (1028, [0.582, 0.718]), (1037, [0.604, 0.717]), (1046, [0.617, 0.716]), (1055, [0.629, 0.715]), (1064, [0.642, 0.714]), (1073, [0.656, 0.713]), (1082, [0.667, 0.713])]
+projection 201 [(985, None), (1006, None), (1019, [0.535, 0.711]), (1028, [0.58, 0.711]), (1037, [0.602, 0.711]), (1046, [0.617, 0.71]), (1055, [0.629, 0.709]), (1064, [0.642, 0.708]), (1073, [0.655, 0.707]), (1082, [0.666, 0.707])]
+projection 209 [(985, None), (1006, None), (1019, [0.534, 0.705]), (1028, [0.578, 0.705]), (1037, [0.6, 0.705]), (1046, [0.616, 0.704]), (1055, [0.629, 0.703]), (1064, [0.641, 0.702]), (1073, [0.654, 0.701]), (1082, [0.665, 0.701])]
+projection 218 [(985, None), (1006, None), (1019, [0.533, 0.698]), (1028, [0.575, 0.698]), (1037, [0.598, 0.698]), (1046, [0.616, 0.697]), (1055, [0.628, 0.696]), (1064, [0.641, 0.695]), (1073, [0.653, 0.695]), (1082, [0.665, 0.694])]
+projection 228 [(985, None), (1006, None), (1019, [0.531, 0.69]), (1028, [0.574, 0.69]), (1037, [0.597, 0.69]), (1046, [0.615, 0.689]), (1055, [0.627, 0.688]), (1064, [0.64, 0.687]), (1073, [0.652, 0.687]), (1082, [0.664, 0.686])]
+material [('Image Texture', 'live2d_parts_atlas_v035.png')]
+09:01:57 - tripo_addon - [ws_server.py:88] - INFO - Stopping WebSocket server...
+09:01:57 - tripo_addon - [task.py:27] - INFO - WebSocket server stop requested
+09:01:57 - tripo_addon - [ws_server.py:77] - INFO - Event loop closed
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon unregistered
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "I:\工作项目\女仆射击\live2d\live2d_reference_puppet_v045.blend"
+
+Blender quit

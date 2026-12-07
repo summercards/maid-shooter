@@ -1,0 +1,30 @@
+{
+  "origin": "I:\\工作项目\\shellstrom2\\ShellStorm2-work\\live2d_reference_20261202\\layers\\12_pelvis.png",
+  "origin_sha256": "97f530e49768b377668260c5c09a5fb1404b1a2418943f726be06c04f7fbae5f",
+  "origin_bbox": [
+    707,
+    209,
+    876,
+    338
+  ],
+  "modern_bbox": [
+    676,
+    196,
+    931,
+    347
+  ],
+  "crop_embedded_byte_exact": true,
+  "placed_sha256": "2cd3fb798c37904bbfc47c4db2dad966c7abc3afe07d13318afbd09e079efaf6",
+  "optional_leg_alpha_compatibility": {
+    "leg_left": {
+      "lift_skin_fill_px": 676,
+      "file": "leg_left_cleaned_lift_original_hips_alpha.png",
+      "sha256": "a41edc8c19e678e97b4a58a838cae22755abdf96ddf373a1c0f4d425940e20a7"
+    },
+    "leg_right": {
+      "lift_skin_fill_px": 1275,
+      "file": "leg_right_cleaned_lift_original_hips_alpha.png",
+      "sha256": "67e2b6b3f4026a8551a95bed4cf725877e29db3d958c0627ceef1785c13f7afa"
+    }
+  }
+}

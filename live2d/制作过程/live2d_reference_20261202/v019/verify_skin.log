@@ -1,0 +1,12 @@
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v019\live2d_reference_puppet_v019.blend"
+Fra:6 Mem:79.61M (Peak 81.55M) | Time:00:00.54 | Rendering 1 / 64 samples
+Fra:6 Mem:79.61M (Peak 81.55M) | Time:00:00.54 | Rendering 25 / 64 samples
+Fra:6 Mem:79.61M (Peak 81.55M) | Time:00:00.54 | Rendering 50 / 64 samples
+Fra:6 Mem:79.61M (Peak 81.55M) | Time:00:00.54 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v019\render_v019\frame_06.png'
+Time: 00:00.68 (Saving: 00:00.07)
+
+{"skirt_front": {"count": 64, "frame1_uv_rest_error_px": 0.0001856311807341986, "max_skin_pixel_movement": 34.793015895120746, "min_signed_area_ratio": 0.7860755920410156, "max_principal_stretch": 1.42301154066678, "reversed_triangles": 0}, "skirt_back": {"count": 60, "frame1_uv_rest_error_px": 0.00020471813758848173, "max_skin_pixel_movement": 46.50725900739431, "min_signed_area_ratio": 0.7975205183029175, "max_principal_stretch": 1.4331432936018336, "reversed_triangles": 0}, "skirt_lace": {"count": 64, "frame1_uv_rest_error_px": 0.00024604058069758756, "max_skin_pixel_movement": 34.84372897981429, "min_signed_area_ratio": 0.6985138654708862, "max_principal_stretch": 1.373849294198345, "reversed_triangles": 0}, "skirt_lace_back": {"count": 52, "frame1_uv_rest_error_px": 0.00013647875839232116, "max_skin_pixel_movement": 33.6173681510949, "min_signed_area_ratio": 0.7681921124458313, "max_principal_stretch": 1.4842980342187297, "reversed_triangles": 0}}
+
+Blender quit

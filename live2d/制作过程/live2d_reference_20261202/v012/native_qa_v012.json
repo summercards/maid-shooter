@@ -1,0 +1,10 @@
+{
+  "structural_identity_with_v011": true,
+  "same_pose_samples": 339,
+  "logical_meshes": 27,
+  "bones": 83,
+  "independent_image_hashes": {
+    "左胯｜独立贴图": "8ca0c565dc8effc823e1ee5549f2e056714f85a9e584582b21611335eb9e19e4",
+    "右胯｜独立贴图": "ea3410ade6923c6bf87d3fa87571fb9a7721febf48d11880136540483c3589a6"
+  }
+}

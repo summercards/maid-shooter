@@ -1,0 +1,169 @@
+{
+  "annotation": "C:\\Users\\ZHUANG~1\\AppData\\Local\\Temp\\codex-clipboard-82b58a97-37b7-4c23-b7d8-83d6dcef94e7.png",
+  "calibration_frame": "v009\\renders\\frame_06.png",
+  "selection_frame": 6,
+  "native_to_screenshot": [
+    [
+      0.8235730384851039,
+      9.075694969704217e-05,
+      302.4408149751059
+    ],
+    [
+      -9.075694969704217e-05,
+      0.8235730384851039,
+      82.09261445341474
+    ]
+  ],
+  "fit_inliers": 482,
+  "median_fit_residual_px": 0.11901045590639114,
+  "scale": 0.8235730434857678,
+  "regions": [
+    {
+      "name": "marked_region",
+      "box": [
+        599,
+        208,
+        905,
+        373
+      ]
+    },
+    {
+      "name": "upper_scallops",
+      "box": [
+        667,
+        208,
+        858,
+        277
+      ]
+    },
+    {
+      "name": "left_falling_return",
+      "box": [
+        599,
+        252,
+        699,
+        373
+      ]
+    },
+    {
+      "name": "right_join",
+      "box": [
+        850,
+        219,
+        905,
+        296
+      ]
+    },
+    {
+      "name": "f10_left_scallop",
+      "box": [
+        667,
+        249,
+        726,
+        292
+      ],
+      "selection_frame": 10
+    },
+    {
+      "name": "f10_right_thigh",
+      "box": [
+        813,
+        281,
+        867,
+        323
+      ],
+      "selection_frame": 10
+    },
+    {
+      "name": "f10_right_piping_join",
+      "box": [
+        881,
+        312,
+        948,
+        374
+      ],
+      "selection_frame": 10
+    },
+    {
+      "name": "f10_right_wine_tip",
+      "box": [
+        945,
+        376,
+        977,
+        416
+      ],
+      "selection_frame": 10
+    }
+  ],
+  "secondary_registration": {
+    "matched_v009_frame": 10,
+    "ncc": 0.9933,
+    "native_scale": 1.212,
+    "native_image_offset": [
+      509.0,
+      146.0
+    ],
+    "boxes": [
+      {
+        "label": "left pale/scallop and upper thigh",
+        "screen_px": [
+          131,
+          85,
+          179,
+          120
+        ],
+        "native_px": [
+          667.8,
+          249.0,
+          725.9,
+          291.4
+        ]
+      },
+      {
+        "label": "center pale and face of right thigh",
+        "screen_px": [
+          251,
+          112,
+          295,
+          146
+        ],
+        "native_px": [
+          813.2,
+          281.7,
+          866.5,
+          323.0
+        ]
+      },
+      {
+        "label": "right pale/right binding join",
+        "screen_px": [
+          307,
+          137,
+          362,
+          188
+        ],
+        "native_px": [
+          881.1,
+          312.0,
+          947.7,
+          373.9
+        ]
+      },
+      {
+        "label": "right extreme wine tip",
+        "screen_px": [
+          360,
+          190,
+          386,
+          222
+        ],
+        "native_px": [
+          945.3,
+          376.3,
+          976.8,
+          415.1
+        ]
+      }
+    ]
+  }
+}

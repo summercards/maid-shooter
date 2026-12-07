@@ -1,0 +1,58 @@
+{
+  "annotation": "C:\\Users\\ZHUANG~1\\AppData\\Local\\Temp\\codex-clipboard-82b58a97-37b7-4c23-b7d8-83d6dcef94e7.png",
+  "calibration_frame": "v009\\renders\\frame_06.png",
+  "selection_frame": 6,
+  "native_to_screenshot": [
+    [
+      0.8235730384851039,
+      9.075694969704217e-05,
+      302.4408149751059
+    ],
+    [
+      -9.075694969704217e-05,
+      0.8235730384851039,
+      82.09261445341474
+    ]
+  ],
+  "fit_inliers": 482,
+  "median_fit_residual_px": 0.11901045590639114,
+  "scale": 0.8235730434857678,
+  "regions": [
+    {
+      "name": "marked_region",
+      "box": [
+        599,
+        208,
+        905,
+        373
+      ]
+    },
+    {
+      "name": "upper_scallops",
+      "box": [
+        667,
+        208,
+        858,
+        277
+      ]
+    },
+    {
+      "name": "left_falling_return",
+      "box": [
+        599,
+        252,
+        699,
+        373
+      ]
+    },
+    {
+      "name": "right_join",
+      "box": [
+        850,
+        219,
+        905,
+        296
+      ]
+    }
+  ]
+}

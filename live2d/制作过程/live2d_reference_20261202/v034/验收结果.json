@@ -1,0 +1,25 @@
+{
+  "native_rendered_frames": [
+    1,
+    13
+  ],
+  "unchanged_old_curves": 194,
+  "subframe_samples": 49,
+  "waist_bow_area_ratio": [
+    0.8446117562306444,
+    1.7625055101123326
+  ],
+  "loop_difference": 0,
+  "cutout_component_sizes": {
+    "arm_near": [
+      11327
+    ],
+    "gun": [
+      16594
+    ],
+    "skirt_bow": [
+      5637
+    ]
+  },
+  "waist_bow_drop_motion_px_max": 4.967336837602062
+}

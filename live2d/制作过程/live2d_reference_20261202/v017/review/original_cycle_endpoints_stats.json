@@ -1,0 +1,154 @@
+{
+  "frame12_to_01": {
+    "whole_image": {
+      "px_any": 18624,
+      "px_gt7": 2316,
+      "maximum": 40.0
+    },
+    "skirt_roi": {
+      "px_any": 4853,
+      "px_gt7": 427,
+      "maximum": 29.545098039215702
+    }
+  },
+  "frame13_to_01": {
+    "whole_image": {
+      "px_any": 0,
+      "px_gt7": 0,
+      "maximum": 0.0
+    },
+    "skirt_roi": {
+      "px_any": 0,
+      "px_gt7": 0,
+      "maximum": 0.0
+    }
+  },
+  "original": {
+    "overall": {
+      "bbox": [
+        625,
+        143,
+        988,
+        465
+      ],
+      "px": 88597,
+      "iou_vs_original": 1.0
+    },
+    "white_simple": {
+      "bbox": [
+        632,
+        143,
+        988,
+        465
+      ],
+      "px": 15642,
+      "iou_vs_original": 1.0
+    },
+    "wine_simple": {
+      "bbox": [
+        626,
+        143,
+        988,
+        449
+      ],
+      "px": 33208,
+      "iou_vs_original": 1.0
+    }
+  },
+  "frame1": {
+    "overall": {
+      "bbox": [
+        625,
+        143,
+        988,
+        465
+      ],
+      "px": 88375,
+      "iou_vs_original": 0.987533832728743
+    },
+    "white_simple": {
+      "bbox": [
+        647,
+        143,
+        988,
+        465
+      ],
+      "px": 18807,
+      "iou_vs_original": 0.6504886929858184
+    },
+    "wine_simple": {
+      "bbox": [
+        625,
+        143,
+        988,
+        448
+      ],
+      "px": 31687,
+      "iou_vs_original": 0.6614183307731695
+    }
+  },
+  "frame12": {
+    "overall": {
+      "bbox": [
+        625,
+        143,
+        988,
+        465
+      ],
+      "px": 88386,
+      "iou_vs_original": 0.9873895320764039
+    },
+    "white_simple": {
+      "bbox": [
+        647,
+        143,
+        988,
+        465
+      ],
+      "px": 18797,
+      "iou_vs_original": 0.6503258577726663
+    },
+    "wine_simple": {
+      "bbox": [
+        625,
+        143,
+        988,
+        436
+      ],
+      "px": 31695,
+      "iou_vs_original": 0.6610277934176179
+    }
+  },
+  "frame13": {
+    "overall": {
+      "bbox": [
+        625,
+        143,
+        988,
+        465
+      ],
+      "px": 88375,
+      "iou_vs_original": 0.987533832728743
+    },
+    "white_simple": {
+      "bbox": [
+        647,
+        143,
+        988,
+        465
+      ],
+      "px": 18807,
+      "iou_vs_original": 0.6504886929858184
+    },
+    "wine_simple": {
+      "bbox": [
+        625,
+        143,
+        988,
+        448
+      ],
+      "px": 31687,
+      "iou_vs_original": 0.6614183307731695
+    }
+  }
+}

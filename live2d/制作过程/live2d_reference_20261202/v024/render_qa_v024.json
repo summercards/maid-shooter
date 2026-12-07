@@ -1,0 +1,32 @@
+{
+  "1": {
+    "rear_pixels_near_left_overlap": 0,
+    "rear_pixels_in_center_gap": 1147,
+    "rear_pixels_total": 1693
+  },
+  "5": {
+    "rear_pixels_near_left_overlap": 0,
+    "rear_pixels_in_center_gap": 975,
+    "rear_pixels_total": 1357
+  },
+  "6": {
+    "rear_pixels_near_left_overlap": 0,
+    "rear_pixels_in_center_gap": 592,
+    "rear_pixels_total": 1162
+  },
+  "8": {
+    "rear_pixels_near_left_overlap": 0,
+    "rear_pixels_in_center_gap": 838,
+    "rear_pixels_total": 1504
+  },
+  "9": {
+    "rear_pixels_near_left_overlap": 0,
+    "rear_pixels_in_center_gap": 1048,
+    "rear_pixels_total": 1585
+  },
+  "12": {
+    "rear_pixels_near_left_overlap": 0,
+    "rear_pixels_in_center_gap": 1147,
+    "rear_pixels_total": 1693
+  }
+}

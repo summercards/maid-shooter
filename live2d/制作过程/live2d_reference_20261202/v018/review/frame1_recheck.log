@@ -1,0 +1,42 @@
+{
+  "reference": {
+    "dark_gap_target_pixels": 1938,
+    "dark_gap_recovered": 1.0,
+    "gap_white_like_pixels": 0,
+    "front_white_target_pixels": 3206,
+    "front_white_recovered_within_3px": 1.0,
+    "front_white_recovered_direct": 1.0,
+    "central_white_recovered_direct": 1.0,
+    "right_drape_white_recovered_direct": 1.0
+  },
+  "v016": {
+    "dark_gap_target_pixels": 1938,
+    "dark_gap_recovered": 0.9525,
+    "gap_white_like_pixels": 0,
+    "front_white_target_pixels": 3206,
+    "front_white_recovered_within_3px": 0.9956,
+    "front_white_recovered_direct": 0.8322,
+    "central_white_recovered_direct": 0.832,
+    "right_drape_white_recovered_direct": 0.8272
+  },
+  "v017": {
+    "dark_gap_target_pixels": 1938,
+    "dark_gap_recovered": 1.0,
+    "gap_white_like_pixels": 0,
+    "front_white_target_pixels": 3206,
+    "front_white_recovered_within_3px": 1.0,
+    "front_white_recovered_direct": 0.9988,
+    "central_white_recovered_direct": 0.999,
+    "right_drape_white_recovered_direct": 0.9938
+  },
+  "candidate": {
+    "dark_gap_target_pixels": 1938,
+    "dark_gap_recovered": 1.0,
+    "gap_white_like_pixels": 0,
+    "front_white_target_pixels": 3206,
+    "front_white_recovered_within_3px": 0.98,
+    "front_white_recovered_direct": 0.9311,
+    "central_white_recovered_direct": 0.9386,
+    "right_drape_white_recovered_direct": 0.9877
+  }
+}

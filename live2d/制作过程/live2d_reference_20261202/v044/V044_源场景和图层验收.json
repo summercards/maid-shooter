@@ -1,0 +1,25 @@
+{
+  "frame_count": 228,
+  "arrival": 192,
+  "camera_changes_x_only": true,
+  "minimum_depth_clearance": {
+    "arm_near / head_occlusion_collar": 0.006000012159347534,
+    "head_occlusion_collar / head_v032_bow": 0.02299998700618744,
+    "hand_near / arm_near": 0.009999990463256836,
+    "hand_far / gun": 0.04900000989437103,
+    "skirt_front / skirt_lace": 0.01199999451637268,
+    "skirt_lace_back / skirt_back": 0.004999999888241291
+  },
+  "original_scenes_same": {
+    "01｜射击循环（V035）": [
+      1,
+      12
+    ],
+    "02｜待机摆动（V043）": [
+      1,
+      37
+    ]
+  },
+  "packed_textures_same": 4,
+  "idle_action_same": true
+}

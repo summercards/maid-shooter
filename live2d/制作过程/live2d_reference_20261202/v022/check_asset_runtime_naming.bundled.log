@@ -1,0 +1,14 @@
+Timeout (0:00:25)!
+Thread 0x00001ff0 (most recent call first):
+  File "D:\Program Files\Blender Foundation\Blender 4.5\4.5\python\Lib\pathlib.py", line 938 in _scandir
+  File "D:\Program Files\Blender Foundation\Blender 4.5\4.5\python\Lib\pathlib.py", line 355 in _select_from
+  File "D:\Program Files\Blender Foundation\Blender 4.5\4.5\python\Lib\pathlib.py", line 408 in _select_from
+  File "D:\Program Files\Blender Foundation\Blender 4.5\4.5\python\Lib\pathlib.py", line 968 in rglob
+  File "scripts/check_asset_runtime_naming.py", line 65 in scan_art
+  File "scripts/check_asset_runtime_naming.py", line 107 in current_state
+  File "scripts/check_asset_runtime_naming.py", line 148 in main
+  File "scripts/check_asset_runtime_naming.py", line 254 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 98 in _run_module_code
+  File "<frozen runpy>", line 291 in run_path
+  File "<string>", line 1 in <module>

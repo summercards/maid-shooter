@@ -1,0 +1,22 @@
+{
+  "output": "skirt_lace_image2_retarget.png",
+  "source": "I:\\\u5de5\u4f5c\u9879\u76ee\\shellstrom2\\ShellStorm2-work\\live2d_reference_20261202\\v009\\source\\17_skirt_lace.png",
+  "donor": "front_petticoat_rgba.png",
+  "dimensions": [
+    329,
+    206
+  ],
+  "alpha_byte_equal": true,
+  "alpha_sha256": "8fa441e4ed5fc1fdcb214c7d1a54989aee7ad457f9e9f5665ef96d82e4884108",
+  "opaque_texture_pixels": 25795,
+  "opaque_rgb_changed_pixels": 25795,
+  "red_contamination_threshold_count_old_new": [
+    369,
+    0
+  ],
+  "opaque_median_rgb": [
+    242,
+    232,
+    223
+  ]
+}

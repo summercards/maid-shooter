@@ -1,0 +1,11 @@
+{
+  "model": "gpt-image-2",
+  "base_url": "https://llm-api-proxy.hnfunny.com",
+  "endpoint": "https://llm-api-proxy.hnfunny.com/v1/images/edits",
+  "protocol": "openai-images",
+  "returned_image_count": 1,
+  "saved_image_count": 1,
+  "outputs": [
+    "I:\\工作项目\\shellstrom2\\ShellStorm2-work\\live2d_reference_20261202\\v016\\pieces_image2_raw.png"
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  [
+    "pose.bones[\"knee_guide_left\"].location",
+    0
+  ],
+  [
+    "pose.bones[\"knee_guide_left\"].location",
+    1
+  ],
+  [
+    "pose.bones[\"knee_guide_right\"].location",
+    0
+  ],
+  [
+    "pose.bones[\"knee_guide_right\"].location",
+    1
+  ],
+  [
+    "pose.bones[\"pelvis\"].location",
+    1
+  ]
+]

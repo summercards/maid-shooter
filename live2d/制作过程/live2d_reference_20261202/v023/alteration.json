@@ -1,0 +1,47 @@
+{
+  "rear_source": "skirt_parts_v017/white_back.png",
+  "source_asset_sha256": "088a85a3bfff5f34237e98d178654a4d91a1a86685fe66dde66639c10859bc38",
+  "image_reference": "codex-clipboard-1c4972ae-3fd2-41e0-a5e3-aa8db9ed8f91.png",
+  "size": [
+    1024,
+    1024
+  ],
+  "atlas_changed_pixels": 20361,
+  "rear_slot": [
+    510,
+    433,
+    705,
+    561
+  ],
+  "front_update_area": [
+    19,
+    857,
+    87,
+    945
+  ],
+  "fit_scale": 1.34,
+  "fit_offset": [
+    18,
+    0
+  ],
+  "fit_pivot": [
+    771,
+    196
+  ],
+  "fit_inset_max": 6.0,
+  "right_hip_vertices": {
+    "1": 0.22,
+    "2": 0.66,
+    "3": 1.0,
+    "4": 0.91,
+    "5": 0.32
+  },
+  "right_hip_xy_delta": [
+    -5.5,
+    -0.6
+  ],
+  "right_hip_uv_delta_texels": [
+    2.5,
+    0.15
+  ]
+}

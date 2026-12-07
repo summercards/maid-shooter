@@ -1,0 +1,32 @@
+{
+  "errors": [],
+  "warnings": [],
+  "atlas_unchanged_outside_skirting": true,
+  "contribution_pixels_at_1_4_6_9": {
+    "skirt_front": [
+      18798,
+      17735,
+      16203,
+      18051
+    ],
+    "skirt_back": [
+      7199,
+      6739,
+      6930,
+      7484
+    ],
+    "skirt_lace": [
+      7736,
+      8552,
+      7882,
+      7002
+    ],
+    "skirt_lace_back": [
+      276,
+      484,
+      725,
+      452
+    ]
+  },
+  "cycle_endpoint_rgba_exact": true
+}

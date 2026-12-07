@@ -1,0 +1,429 @@
+{
+  "start": 1,
+  "end": 12,
+  "fps": 24,
+  "action": "背面射击｜四层裙摆 12 帧循环",
+  "group_names": [
+    "pelvis",
+    "knee_guide_left",
+    "knee_guide_right",
+    "chest",
+    "bust",
+    "neck",
+    "head",
+    "arm_upper_near",
+    "arm_fore_near",
+    "hand_near",
+    "hair_back",
+    "hair_front",
+    "hair_bow",
+    "参考闪光",
+    "skirt_yoke",
+    "skirt_front",
+    "skirt_front_l",
+    "skirt_front_c",
+    "skirt_front_r",
+    "petticoat",
+    "petticoat_l",
+    "petticoat_c",
+    "petticoat_r",
+    "skirt_back",
+    "skirt_back_l",
+    "skirt_back_r",
+    "petticoat_back",
+    "petticoat_back_l",
+    "petticoat_back_r",
+    "skirt_gap_tab",
+    "skirt_bow",
+    "skirt_lift_outer",
+    "skirt_lift_inner",
+    "cloth_red_near_01_fold",
+    "cloth_red_near_01_hem",
+    "cloth_red_near_02_fold",
+    "cloth_red_near_02_hem",
+    "cloth_red_near_03_fold",
+    "cloth_red_near_03_hem",
+    "cloth_red_near_04_fold",
+    "cloth_red_near_04_hem",
+    "cloth_red_near_05_fold",
+    "cloth_red_near_05_hem",
+    "cloth_lace_near_01_fold",
+    "cloth_lace_near_01_hem",
+    "cloth_lace_near_02_fold",
+    "cloth_lace_near_02_hem",
+    "cloth_lace_near_03_fold",
+    "cloth_lace_near_03_hem",
+    "cloth_lace_near_04_fold",
+    "cloth_lace_near_04_hem",
+    "cloth_lace_near_05_fold",
+    "cloth_lace_near_05_hem",
+    "cloth_red_far_01_fold",
+    "cloth_red_far_01_hem",
+    "cloth_red_far_02_fold",
+    "cloth_red_far_02_hem",
+    "cloth_red_far_03_fold",
+    "cloth_red_far_03_hem",
+    "cloth_red_far_04_fold",
+    "cloth_red_far_04_hem",
+    "cloth_lace_far_01_fold",
+    "cloth_lace_far_01_hem",
+    "cloth_lace_far_02_fold",
+    "cloth_lace_far_02_hem",
+    "cloth_lace_far_03_fold",
+    "cloth_lace_far_03_hem",
+    "cloth_lace_far_04_fold",
+    "cloth_lace_far_04_hem"
+  ],
+  "bones": [
+    "root",
+    "pelvis",
+    "chest",
+    "bust",
+    "neck",
+    "head",
+    "hair_back",
+    "hair_front",
+    "hair_bow",
+    "eye",
+    "brow",
+    "mouth",
+    "arm_upper_near",
+    "arm_fore_near",
+    "hand_near",
+    "gun",
+    "hold_far",
+    "arm_upper_far",
+    "arm_fore_far",
+    "hand_far",
+    "thigh_left",
+    "calf_left",
+    "thigh_right",
+    "calf_right",
+    "skirt_yoke",
+    "skirt_back",
+    "skirt_back_l",
+    "skirt_back_r",
+    "skirt_gap_tab",
+    "skirt_front",
+    "skirt_front_l",
+    "skirt_front_c",
+    "skirt_front_r",
+    "petticoat",
+    "petticoat_l",
+    "petticoat_c",
+    "petticoat_r",
+    "skirt_bow",
+    "petticoat_back",
+    "petticoat_back_l",
+    "petticoat_back_r",
+    "cloth_red_near_01_fold",
+    "cloth_red_near_01_hem",
+    "cloth_red_near_02_fold",
+    "cloth_red_near_02_hem",
+    "cloth_red_near_03_fold",
+    "cloth_red_near_03_hem",
+    "cloth_red_near_04_fold",
+    "cloth_red_near_04_hem",
+    "cloth_red_near_05_fold",
+    "cloth_red_near_05_hem",
+    "cloth_lace_near_01_fold",
+    "cloth_lace_near_01_hem",
+    "cloth_lace_near_02_fold",
+    "cloth_lace_near_02_hem",
+    "cloth_lace_near_03_fold",
+    "cloth_lace_near_03_hem",
+    "cloth_lace_near_04_fold",
+    "cloth_lace_near_04_hem",
+    "cloth_lace_near_05_fold",
+    "cloth_lace_near_05_hem",
+    "cloth_red_far_01_fold",
+    "cloth_red_far_01_hem",
+    "cloth_red_far_02_fold",
+    "cloth_red_far_02_hem",
+    "cloth_red_far_03_fold",
+    "cloth_red_far_03_hem",
+    "cloth_red_far_04_fold",
+    "cloth_red_far_04_hem",
+    "cloth_lace_far_01_fold",
+    "cloth_lace_far_01_hem",
+    "cloth_lace_far_02_fold",
+    "cloth_lace_far_02_hem",
+    "cloth_lace_far_03_fold",
+    "cloth_lace_far_03_hem",
+    "cloth_lace_far_04_fold",
+    "cloth_lace_far_04_hem",
+    "knee_guide_left",
+    "knee_guide_right",
+    "foot_left",
+    "foot_right",
+    "skirt_lift_outer",
+    "skirt_lift_inner"
+  ],
+  "row_count": 34,
+  "curves": {
+    "pose.bones[\"skirt_yoke\"].location@0": [
+      0.0,
+      0.0010194216156378388,
+      -0.0015291323652490973,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_yoke\"].location@1": [
+      0.0,
+      -0.0013991289306432009,
+      0.002098693512380123,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_yoke\"].rotation_euler@2": [
+      -0.0,
+      -0.002234021434560418,
+      0.003351032268255949,
+      -0.0,
+      -0.0
+    ],
+    "pose.bones[\"skirt_front\"].location@0": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_front\"].location@1": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_front\"].rotation_euler@2": [
+      -0.0,
+      -0.0008377580670639873,
+      0.00125663704238832,
+      -0.0,
+      -0.0
+    ],
+    "pose.bones[\"skirt_front_l\"].location@0": [
+      0.0,
+      0.0057389684952795506,
+      -0.008608452044427395,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_front_l\"].location@1": [
+      0.0,
+      0.0015408912440761924,
+      -0.0023113363422453403,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_front_l\"].rotation_euler@2": [
+      -0.0,
+      -0.008028514683246613,
+      0.012042772024869919,
+      -0.0,
+      -0.0
+    ],
+    "pose.bones[\"skirt_front_c\"].location@0": [
+      0.0,
+      0.0007550045265816152,
+      -0.0011325065279379487,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_front_c\"].location@1": [
+      0.0,
+      -0.0028090476989746094,
+      0.004213571548461914,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_front_c\"].rotation_euler@2": [
+      0.0,
+      0.0018151424592360854,
+      -0.002722713630646467,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_front_r\"].location@0": [
+      0.0,
+      0.00038853829028084874,
+      -0.0005828074063174427,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_front_r\"].location@1": [
+      0.0,
+      -0.0017184369498863816,
+      0.0025776552502065897,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_front_r\"].rotation_euler@2": [
+      0.0,
+      0.002722713630646467,
+      -0.0040840706788003445,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_back\"].location@0": [
+      0.0,
+      -0.001625702832825482,
+      -0.0024385543074458838,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_back\"].location@1": [
+      0.0,
+      0.0011649419320747256,
+      0.0017474127234891057,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_back\"].rotation_euler@2": [
+      -0.0,
+      0.002373647876083851,
+      0.0035604715812951326,
+      -0.0,
+      -0.0
+    ],
+    "pose.bones[\"skirt_back_l\"].location@0": [
+      0.0,
+      -0.012355132028460503,
+      -0.01853269897401333,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_back_l\"].location@1": [
+      0.0,
+      0.003733135526999831,
+      0.005599703639745712,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_back_l\"].rotation_euler@2": [
+      -0.0,
+      0.009354964829981327,
+      0.014032446779310703,
+      -0.0,
+      -0.0
+    ],
+    "pose.bones[\"skirt_back_r\"].location@0": [
+      0.0,
+      0.001917708432301879,
+      0.0028765625320374966,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_back_r\"].location@1": [
+      0.0,
+      0.001801997423171997,
+      0.0027029961347579956,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_back_r\"].rotation_euler@2": [
+      0.0,
+      -0.0035604715812951326,
+      -0.005340707488358021,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_gap_tab\"].location@0": [
+      0.0,
+      0.02517572231590748,
+      0.010070288553833961,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_gap_tab\"].location@1": [
+      0.0,
+      0.04894560948014259,
+      0.019578244537115097,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_gap_tab\"].rotation_euler@2": [
+      -0.0,
+      0.0460766926407814,
+      0.0184306763112545,
+      -0.0,
+      -0.0
+    ],
+    "pose.bones[\"skirt_bow\"].location@0": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_bow\"].location@1": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_bow\"].rotation_euler@2": [
+      -0.0,
+      -0.015707964077591896,
+      -0.010471975430846214,
+      -0.0,
+      -0.0
+    ],
+    "pose.bones[\"skirt_lift_outer\"].location@0": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_lift_outer\"].location@1": [
+      0.0,
+      0.010160000063478947,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_lift_inner\"].location@0": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pose.bones[\"skirt_lift_inner\"].location@1": [
+      0.0,
+      0.02419999986886978,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "markers": [
+    [
+      1,
+      "原图裙姿"
+    ],
+    [
+      3,
+      "射击峰值"
+    ],
+    [
+      5,
+      "红外裙外甩到顶"
+    ],
+    [
+      6,
+      "浅衬裙跟上"
+    ],
+    [
+      9,
+      "垂片反摆"
+    ],
+    [
+      12,
+      "裙骨回位"
+    ]
+  ]
+}

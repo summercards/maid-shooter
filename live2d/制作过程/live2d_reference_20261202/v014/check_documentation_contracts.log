@@ -1,0 +1,22 @@
+{
+  "engine_version": "0.1.0",
+  "documents": 722,
+  "local_links": 3874,
+  "features": 44,
+  "test_references": 142,
+  "issues": [
+    "Broken link docs\\CREATION_PIPELINE_OUTLINE.md:14: ������·_���ṹ.png",
+    "Broken link docs\\PRODUCTION_FRAMEWORK.md:14: �������_����ṹ.png",
+    "Broken link docs\\v0.1\\04_����ʩ��_ս������ڳɳ�.md:585: development/2026-11-18_enchant_hit_feedback.md",
+    "Broken link docs\\v0.1\\14.6_��Чϵͳ�������淶.md:265: development/2026-11-18_enchant_hit_feedback.md",
+    "Broken link docs\\v0.1\\14.6_��Чϵͳ�������淶.md:332: development/2026-11-18_enchant_hit_feedback.md",
+    "Broken link docs\\v0.1\\audits\\2026-11-17_parallel_task_collision_audit.md:100: 2026-11-17_small_zombie_v007_eyes_head.md",
+    "Broken link docs\\v0.1\\development\\CHANGELOG.md:633: 2026-11-18_enchant_hit_feedback.md",
+    "Broken link docs\\v0.1\\development\\CHANGELOG.md:665: 2026-11-17_small_zombie_v007_eyes_head.md",
+    "Broken link docs\\v0.1\\development\\README.md:116: 2026-11-18_enchant_hit_feedback.md",
+    "Broken link docs\\v0.1\\development\\README.md:148: 2026-11-17_small_zombie_v007_eyes_head.md",
+    "Broken link docs\\v0.1\\MODULE_INDEX.md:231: development/2026-11-18_enchant_hit_feedback.md",
+    "Verification registry invalid: VERIFICATION_REGISTRY_FAILED\n- unregistered: verify_stair_landing_elevators"
+  ],
+  "limits": "Does not validate design semantics, Markdown anchors, runtime behavior, or test results. Not installed as a CI/hook gate."
+}

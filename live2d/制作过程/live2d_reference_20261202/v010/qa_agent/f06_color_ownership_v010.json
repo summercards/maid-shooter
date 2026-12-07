@@ -1,0 +1,183 @@
+{
+  "frame": 6,
+  "sample_pixels_front_to_back": {
+    "710,261": [
+      {
+        "id": "pelvis",
+        "order": 3,
+        "source_texel_xy": [
+          722,
+          253
+        ],
+        "texture_rgba_8bit": [
+          214,
+          121,
+          117,
+          255
+        ]
+      },
+      {
+        "id": "skirt_lace_back",
+        "order": 1,
+        "source_texel_xy": [
+          726,
+          261
+        ],
+        "texture_rgba_8bit": [
+          174,
+          166,
+          171,
+          255
+        ]
+      },
+      {
+        "id": "skirt_back",
+        "order": 0,
+        "source_texel_xy": [
+          725,
+          260
+        ],
+        "texture_rgba_8bit": [
+          55,
+          26,
+          33,
+          255
+        ]
+      }
+    ],
+    "795,276": [
+      {
+        "id": "pelvis",
+        "order": 3,
+        "source_texel_xy": [
+          806,
+          269
+        ],
+        "texture_rgba_8bit": [
+          222,
+          122,
+          116,
+          255
+        ]
+      },
+      {
+        "id": "skirt_lace_back",
+        "order": 1,
+        "source_texel_xy": [
+          807,
+          278
+        ],
+        "texture_rgba_8bit": [
+          140,
+          132,
+          137,
+          255
+        ]
+      },
+      {
+        "id": "skirt_back",
+        "order": 0,
+        "source_texel_xy": [
+          806,
+          277
+        ],
+        "texture_rgba_8bit": [
+          64,
+          26,
+          39,
+          255
+        ]
+      }
+    ],
+    "807,281": [
+      {
+        "id": "pelvis",
+        "order": 3,
+        "source_texel_xy": [
+          818,
+          274
+        ],
+        "texture_rgba_8bit": [
+          222,
+          122,
+          116,
+          255
+        ]
+      },
+      {
+        "id": "skirt_lace_back",
+        "order": 1,
+        "source_texel_xy": [
+          818,
+          283
+        ],
+        "texture_rgba_8bit": [
+          140,
+          133,
+          137,
+          255
+        ]
+      },
+      {
+        "id": "skirt_back",
+        "order": 0,
+        "source_texel_xy": [
+          818,
+          282
+        ],
+        "texture_rgba_8bit": [
+          49,
+          20,
+          31,
+          255
+        ]
+      }
+    ],
+    "835,286": [
+      {
+        "id": "pelvis",
+        "order": 3,
+        "source_texel_xy": [
+          846,
+          279
+        ],
+        "texture_rgba_8bit": [
+          222,
+          122,
+          116,
+          255
+        ]
+      },
+      {
+        "id": "skirt_back",
+        "order": 0,
+        "source_texel_xy": [
+          846,
+          286
+        ],
+        "texture_rgba_8bit": [
+          47,
+          21,
+          31,
+          255
+        ]
+      }
+    ],
+    "821,297": [
+      {
+        "id": "skirt_back",
+        "order": 0,
+        "source_texel_xy": [
+          831,
+          298
+        ],
+        "texture_rgba_8bit": [
+          49,
+          23,
+          33,
+          255
+        ]
+      }
+    ]
+  }
+}

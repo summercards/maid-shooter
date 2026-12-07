@@ -1,0 +1,30 @@
+{
+  "skirt_front": {
+    "old_vertices": 893,
+    "vertices": 64,
+    "faces": 90,
+    "maximum_bone_weights": 4,
+    "uv_similarity_scale": 1.18
+  },
+  "skirt_back": {
+    "old_vertices": 893,
+    "vertices": 60,
+    "faces": 84,
+    "maximum_bone_weights": 4,
+    "uv_similarity_scale": 1.201
+  },
+  "skirt_lace": {
+    "old_vertices": 893,
+    "vertices": 64,
+    "faces": 90,
+    "maximum_bone_weights": 4,
+    "uv_similarity_scale": 1.1
+  },
+  "skirt_lace_back": {
+    "old_vertices": 893,
+    "vertices": 52,
+    "faces": 72,
+    "maximum_bone_weights": 4,
+    "uv_similarity_scale": 1.052
+  }
+}

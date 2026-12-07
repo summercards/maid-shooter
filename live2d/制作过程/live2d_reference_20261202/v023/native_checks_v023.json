@@ -1,0 +1,47 @@
+{
+  "samples": 49,
+  "weights_topology_actions_preserved": true,
+  "unchanged_shoes": true,
+  "right_root_vertices": 5,
+  "right_root_uv_texels": 2.504497419606336,
+  "right_root_max_px": 5.532606694814725,
+  "depth_order_verified": true,
+  "parts": {
+    "skirt_back": {
+      "vertices": 60,
+      "flips": 0,
+      "min_relative_area": 0.4191190233684803,
+      "max_loop_delta_px": 0.0
+    },
+    "skirt_lace_back": {
+      "vertices": 52,
+      "flips": 0,
+      "min_relative_area": 0.7032992175740536,
+      "max_loop_delta_px": 0.0
+    },
+    "leg_right": {
+      "vertices": 70,
+      "flips": 0,
+      "min_relative_area": 0.7188211918379097,
+      "max_loop_delta_px": 0.0
+    },
+    "skirt_lace": {
+      "vertices": 64,
+      "flips": 0,
+      "min_relative_area": 0.26019261845571906,
+      "max_loop_delta_px": 0.0
+    },
+    "skirt_front": {
+      "vertices": 64,
+      "flips": 0,
+      "min_relative_area": 0.30666329472963166,
+      "max_loop_delta_px": 0.0
+    },
+    "skirt_edge": {
+      "vertices": 72,
+      "flips": 0,
+      "min_relative_area": 0.42177533912553167,
+      "max_loop_delta_px": 0.0
+    }
+  }
+}

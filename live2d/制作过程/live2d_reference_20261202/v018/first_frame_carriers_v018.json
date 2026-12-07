@@ -1,0 +1,42 @@
+{
+  "skirt_front": {
+    "new_vertices": 893,
+    "source_atlas_rect": [
+      484,
+      18,
+      777,
+      202
+    ],
+    "max_influences": 11
+  },
+  "skirt_back": {
+    "new_vertices": 893,
+    "source_atlas_rect": [
+      484,
+      228,
+      766,
+      420
+    ],
+    "max_influences": 12
+  },
+  "skirt_lace": {
+    "new_vertices": 893,
+    "source_atlas_rect": [
+      5,
+      846,
+      280,
+      1004
+    ],
+    "max_influences": 14
+  },
+  "skirt_lace_back": {
+    "new_vertices": 893,
+    "source_atlas_rect": [
+      510,
+      433,
+      705,
+      561
+    ],
+    "max_influences": 10
+  }
+}

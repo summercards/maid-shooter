@@ -1,0 +1,64 @@
+{
+  "quarter_frame_samples": 909,
+  "min_projected_area_ratio": 0.0996,
+  "same_camera_and_feet": true,
+  "first_pose_same": true,
+  "other_scenes_same": [
+    "01｜射击循环（V035）",
+    "02｜待机摆动（V043）"
+  ],
+  "head": {
+    "head_v032_back": {
+      "relative_width_height_change_px": 5e-05,
+      "translation_px": [
+        -218.0,
+        25.0
+      ]
+    },
+    "head_v032_fringe": {
+      "relative_width_height_change_px": 5e-05,
+      "translation_px": [
+        -218.0,
+        25.0
+      ]
+    },
+    "head_v032_side": {
+      "relative_width_height_change_px": 5e-05,
+      "translation_px": [
+        -218.0,
+        25.0
+      ]
+    },
+    "head_v032_bow": {
+      "relative_width_height_change_px": 5e-05,
+      "translation_px": [
+        -218.0,
+        25.0
+      ]
+    }
+  },
+  "extra_upper_lining_px": {
+    "18": 4.41,
+    "19": 3.381,
+    "35": 11.466,
+    "36": 11.76,
+    "48": 0.0,
+    "51": 14.7,
+    "52": 14.7
+  },
+  "rear_overlap_lift_px": {
+    "0": 19.1,
+    "1": 17.572,
+    "2": 10.696,
+    "3": 9.932,
+    "8": 0.0,
+    "9": 0.0
+  },
+  "skirt_mid_right_extra_lift_px": {
+    "skirt_front": 39.14,
+    "skirt_lace": 38.52,
+    "skirt_back": 28.89,
+    "skirt_lace_back": 27.43
+  },
+  "lining_cycle_closes": true
+}

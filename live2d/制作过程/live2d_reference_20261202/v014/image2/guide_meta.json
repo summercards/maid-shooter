@@ -1,0 +1,66 @@
+{
+  "skirt_front": {
+    "guide_offset": [
+      119,
+      232
+    ],
+    "guide_dimensions": [
+      785,
+      559
+    ],
+    "original_bbox": [
+      624,
+      178,
+      975,
+      428
+    ]
+  },
+  "skirt_back": {
+    "guide_offset": [
+      119,
+      243
+    ],
+    "guide_dimensions": [
+      785,
+      538
+    ],
+    "original_bbox": [
+      621,
+      186,
+      961,
+      419
+    ]
+  },
+  "skirt_lace": {
+    "guide_offset": [
+      119,
+      266
+    ],
+    "guide_dimensions": [
+      785,
+      492
+    ],
+    "original_bbox": [
+      630,
+      182,
+      959,
+      388
+    ]
+  },
+  "skirt_lace_back": {
+    "guide_offset": [
+      119,
+      318
+    ],
+    "guide_dimensions": [
+      785,
+      387
+    ],
+    "original_bbox": [
+      653,
+      201,
+      941,
+      343
+    ]
+  }
+}

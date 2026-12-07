@@ -1,0 +1,27 @@
+{
+  "crown": {
+    "vertices": 36,
+    "triangles": 50,
+    "groups": [
+      "hair_front",
+      "head"
+    ]
+  },
+  "back": {
+    "vertices": 36,
+    "triangles": 50,
+    "groups": [
+      "hair_back",
+      "head",
+      "neck"
+    ]
+  },
+  "fringe": {
+    "vertices": 36,
+    "triangles": 50,
+    "groups": [
+      "hair_front",
+      "head"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+### 2026-12-03 · Live2D 单张 1024 图集与 UV
+
+- ASSET-PIPELINE · [v015 制作与验收](2026-12-03_live2d_reference_puppet_v015.md)。把 32 张纹理打包至同一张透明 PNG 并重排模型 UV。实渲对照检查循环、裙摆和腿部。
+

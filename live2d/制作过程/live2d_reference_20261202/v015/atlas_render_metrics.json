@@ -1,0 +1,174 @@
+{
+  "composite_ranges": {
+    "rgb_mae_over_gray": [
+      1.1711,
+      1.2612
+    ],
+    "alpha_iou_at_128": [
+      0.999127,
+      0.999373
+    ]
+  },
+  "closing_frame_identical": true,
+  "metrics": {
+    "flash_bloom_02": {
+      "invisible_in_both": true
+    },
+    "flash_impact_02": {
+      "rgb_mae_over_gray": 0.4157,
+      "rgb_p95_over_gray": 1.6,
+      "alpha_iou_at_128": 0.995693,
+      "visibility_pixels": 6279
+    },
+    "frame_01": {
+      "rgb_mae_over_gray": 1.2612,
+      "rgb_p95_over_gray": 7.0,
+      "alpha_iou_at_128": 0.999373,
+      "visibility_pixels": 210303
+    },
+    "frame_02": {
+      "rgb_mae_over_gray": 1.1794,
+      "rgb_p95_over_gray": 7.0,
+      "alpha_iou_at_128": 0.999143,
+      "visibility_pixels": 213300
+    },
+    "frame_03": {
+      "rgb_mae_over_gray": 1.1711,
+      "rgb_p95_over_gray": 7.0,
+      "alpha_iou_at_128": 0.999148,
+      "visibility_pixels": 216875
+    },
+    "frame_04": {
+      "rgb_mae_over_gray": 1.1734,
+      "rgb_p95_over_gray": 7.0,
+      "alpha_iou_at_128": 0.999179,
+      "visibility_pixels": 215151
+    },
+    "frame_05": {
+      "rgb_mae_over_gray": 1.1862,
+      "rgb_p95_over_gray": 7.0,
+      "alpha_iou_at_128": 0.999164,
+      "visibility_pixels": 212041
+    },
+    "frame_06": {
+      "rgb_mae_over_gray": 1.1829,
+      "rgb_p95_over_gray": 7.0,
+      "alpha_iou_at_128": 0.999165,
+      "visibility_pixels": 213329
+    },
+    "frame_07": {
+      "rgb_mae_over_gray": 1.192,
+      "rgb_p95_over_gray": 7.0,
+      "alpha_iou_at_128": 0.999127,
+      "visibility_pixels": 213705
+    },
+    "frame_08": {
+      "rgb_mae_over_gray": 1.1915,
+      "rgb_p95_over_gray": 7.0,
+      "alpha_iou_at_128": 0.999204,
+      "visibility_pixels": 212397
+    },
+    "frame_09": {
+      "rgb_mae_over_gray": 1.195,
+      "rgb_p95_over_gray": 7.0,
+      "alpha_iou_at_128": 0.99922,
+      "visibility_pixels": 211412
+    },
+    "frame_10": {
+      "rgb_mae_over_gray": 1.2076,
+      "rgb_p95_over_gray": 7.0,
+      "alpha_iou_at_128": 0.99929,
+      "visibility_pixels": 210682
+    },
+    "frame_11": {
+      "rgb_mae_over_gray": 1.2051,
+      "rgb_p95_over_gray": 7.0,
+      "alpha_iou_at_128": 0.999274,
+      "visibility_pixels": 210319
+    },
+    "frame_12": {
+      "rgb_mae_over_gray": 1.2601,
+      "rgb_p95_over_gray": 7.0,
+      "alpha_iou_at_128": 0.999363,
+      "visibility_pixels": 210289
+    },
+    "frame_13": {
+      "rgb_mae_over_gray": 1.2612,
+      "rgb_p95_over_gray": 7.0,
+      "alpha_iou_at_128": 0.999373,
+      "visibility_pixels": 210303
+    },
+    "leg_right_04": {
+      "rgb_mae_over_gray": 0.452,
+      "rgb_p95_over_gray": 3.0118,
+      "alpha_iou_at_128": 0.999334,
+      "visibility_pixels": 41926
+    },
+    "leg_right_06": {
+      "rgb_mae_over_gray": 0.4604,
+      "rgb_p95_over_gray": 3.102,
+      "alpha_iou_at_128": 0.999448,
+      "visibility_pixels": 43102
+    },
+    "pelvis_04": {
+      "rgb_mae_over_gray": 0.7897,
+      "rgb_p95_over_gray": 4.0,
+      "alpha_iou_at_128": 0.999369,
+      "visibility_pixels": 11923
+    },
+    "pelvis_06": {
+      "rgb_mae_over_gray": 0.8038,
+      "rgb_p95_over_gray": 4.1523,
+      "alpha_iou_at_128": 0.999007,
+      "visibility_pixels": 11924
+    },
+    "skirt_back_04": {
+      "rgb_mae_over_gray": 0.3066,
+      "rgb_p95_over_gray": 1.4373,
+      "alpha_iou_at_128": 0.999595,
+      "visibility_pixels": 58051
+    },
+    "skirt_back_06": {
+      "rgb_mae_over_gray": 0.3081,
+      "rgb_p95_over_gray": 1.4314,
+      "alpha_iou_at_128": 0.999524,
+      "visibility_pixels": 57901
+    },
+    "skirt_front_04": {
+      "rgb_mae_over_gray": 0.9044,
+      "rgb_p95_over_gray": 5.0,
+      "alpha_iou_at_128": 0.998613,
+      "visibility_pixels": 22401
+    },
+    "skirt_front_06": {
+      "rgb_mae_over_gray": 0.873,
+      "rgb_p95_over_gray": 5.0,
+      "alpha_iou_at_128": 0.998634,
+      "visibility_pixels": 21956
+    },
+    "skirt_lace_04": {
+      "rgb_mae_over_gray": 0.6734,
+      "rgb_p95_over_gray": 3.9733,
+      "alpha_iou_at_128": 0.99897,
+      "visibility_pixels": 26477
+    },
+    "skirt_lace_06": {
+      "rgb_mae_over_gray": 0.6579,
+      "rgb_p95_over_gray": 3.8831,
+      "alpha_iou_at_128": 0.999214,
+      "visibility_pixels": 25339
+    },
+    "skirt_lace_back_04": {
+      "rgb_mae_over_gray": 0.6993,
+      "rgb_p95_over_gray": 3.8314,
+      "alpha_iou_at_128": 0.999039,
+      "visibility_pixels": 18679
+    },
+    "skirt_lace_back_06": {
+      "rgb_mae_over_gray": 0.6757,
+      "rgb_p95_over_gray": 3.4945,
+      "alpha_iou_at_128": 0.99888,
+      "visibility_pixels": 17939
+    }
+  }
+}

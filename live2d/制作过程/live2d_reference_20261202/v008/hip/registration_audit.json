@@ -1,0 +1,27 @@
+{
+  "source_blender_canvas": [
+    1672,
+    941
+  ],
+  "mesh_bbox_unchanged": [
+    676,
+    196,
+    931,
+    347
+  ],
+  "model_label": "gpt-image-2",
+  "donor_sha256": "b31d9004905477bbaa6cbe80c5bf3da42a7a7ca5a7017369f9eda5abb3a2ca62",
+  "reference_file": "codex-clipboard-16f842a3-7ae7-44b3-986e-bf589968c0a3.png",
+  "registration_landmarks": 55,
+  "direct_registered_model_px": 18716,
+  "lift_active_px": 19754,
+  "fraction_of_active_lift_from_model_direct": 0.9474536802672876,
+  "recolored_overlaps_rest_px": 17083,
+  "visible_rest_rgba_changed_px": 0,
+  "static_pelvis_alpha_same": true,
+  "lift_pelvis_alpha_same": true,
+  "leg_and_other_source_images_same": true,
+  "source_manifest_sha256": "af5eaa01578701740423f97519836d382d33281601fe907ebbe42622de98a5f1",
+  "new_manifest_sha256": "6b03627fdfc254231e049433966a01ae3cb512b7301d0e3aebce24c20a3782ca",
+  "new_pelvis_lift_sha256": "d03d7992c747f53523b12e808998d63f22443d828c684d7a306fe14457ea688c"
+}

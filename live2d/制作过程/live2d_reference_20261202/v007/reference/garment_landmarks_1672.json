@@ -1,0 +1,47 @@
+{
+  "source": {
+    "fps": 24,
+    "figure_1_nearest_frame": 0,
+    "figure_2_nearest_frame": 15,
+    "figure_3_nearest_frame": 39,
+    "figure_3_competing_frames": [40, 41, 38],
+    "figure_3_match_correlation": 0.7833,
+    "figure_4_unique_match": false,
+    "converted_canvas": [1672, 941],
+    "foot_registered_scale": 1.96581,
+    "note": "Figure 3 is a close sampled pose, not a pixel-identical frame match. The file was checked across all 243 frames."
+  },
+  "waist_pins_zero_based_video_px": {
+    "rest_f15": [444, 101],
+    "raised_figure_3_registered": [437, 116],
+    "delta": [-7, 15],
+    "marker": "visible bow knot near attached waistband, approximately +/- 2 source pixels"
+  },
+  "paired_edges": {
+    "outer_left_wing": [
+      {"rest_xy": [352, 137], "raised_xy": [345, 128], "relative_up_px": 47.2},
+      {"rest_xy": [343, 191], "raised_xy": [336, 192], "relative_up_px": 27.5}
+    ],
+    "outer_center": [
+      {"rest_xy": [394, 133], "raised_xy": [387, 138], "relative_up_px": 19.7},
+      {"rest_xy": [409, 133], "raised_xy": [402, 137], "relative_up_px": 21.6}
+    ],
+    "outer_right": [
+      {"rest_xy": [440, 147], "raised_xy": [433, 160], "relative_up_px": 3.9},
+      {"rest_xy": [454, 159], "raised_xy": [447, 164], "relative_up_px": 19.7}
+    ],
+    "light_free_left": [
+      {"rest_xy": [352, 144], "raised_xy": [345, 143], "relative_up_px": 31.5}
+    ],
+    "light_center": [
+      {"rest_xy": [409, 149], "raised_xy": [402, 150], "relative_up_px": 27.5}
+    ],
+    "right_termination": "Narrow right piping remains near the attached body path. Shape and visibility vary with perspective, preliminary target within 8 px vertical relative displacement."
+  },
+  "outer_and_light_peak_guidance": [
+    {"blender_frame": 5, "outer": 1.0, "light": 0.85},
+    {"blender_frame": 6, "outer": 0.90, "light": 1.0},
+    {"blender_frame": 7, "outer": 0.60, "light": 0.75}
+  ],
+  "limitations": "Landmarks measure visible color transitions in the projected pose and do not uniquely recover separate cloth transforms. White-gray coverage below the lace includes an underlying base garment."
+}

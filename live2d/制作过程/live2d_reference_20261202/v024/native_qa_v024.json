@@ -1,0 +1,36 @@
+{
+  "samples": 49,
+  "stats": {
+    "skirt_lace": {
+      "flips": 0,
+      "minimum_area_ratio": 0.13151869701809757
+    },
+    "skirt_lace_back": {
+      "flips": 0,
+      "minimum_area_ratio": 0.3718629101985165
+    },
+    "torso": {
+      "flips": 0,
+      "minimum_area_ratio": 0.42770433454825185
+    }
+  },
+  "bust_v023": {
+    "effective_vertical_travel_px": 13.780595666170122,
+    "peak_down_f": 4.25,
+    "peak_up_f": 8.0,
+    "small_return_px": 0.31684655547142027,
+    "min_y_px": -7.737122428417206,
+    "max_y_px": 6.043473237752915
+  },
+  "bust_v024": {
+    "effective_vertical_travel_px": 16.94008714556694,
+    "peak_down_f": 4.5,
+    "peak_up_f": 8.0,
+    "small_return_px": 2.6849367678165437,
+    "min_y_px": -9.55344722867012,
+    "max_y_px": 7.38663991689682
+  },
+  "static_mesh_uv_skin_kept": true,
+  "other_actions_identical": true,
+  "leg_and_foot_motion_identical": true
+}

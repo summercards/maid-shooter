@@ -1,0 +1,79 @@
+{
+  "frames_with_subframes": 97,
+  "max_sole_displacement_px": 0.0,
+  "min_mesh_area_ratio": {
+    "leg_left": 1,
+    "leg_right": 1,
+    "sock_left": 1,
+    "sock_right": 1,
+    "shoe_left": 1,
+    "shoe_right": 1,
+    "pelvis": 1,
+    "skirt_back": 0.6273926084387365,
+    "skirt_lace": 0.18999962258593653,
+    "skirt_front": 0.19000077892724646,
+    "skirt_edge": 0.4358075626928443,
+    "skirt_bow": 1,
+    "torso": 1,
+    "neck": 1,
+    "arm_far": 1,
+    "arm_near": 1,
+    "hand_far": 1,
+    "hand_near": 1,
+    "hair_back": 1,
+    "hair_front": 1,
+    "hair_bow": 1,
+    "face": 1,
+    "eye": 1,
+    "brow": 1,
+    "mouth": 1,
+    "gun": 1
+  },
+  "triangle_flips": 0,
+  "keyframes": {
+    "1": {
+      "skirt_front": 0.0,
+      "skirt_lace": 0.0
+    },
+    "16": {
+      "skirt_front": 1.0,
+      "skirt_lace": 0.7400004267692566
+    },
+    "21": {
+      "skirt_front": 1.0,
+      "skirt_lace": 1.0
+    },
+    "39": {
+      "skirt_front": 0.26000022888183594,
+      "skirt_lace": 0.43999990820884705
+    },
+    "49": {
+      "skirt_front": 0.0,
+      "skirt_lace": 0.0
+    }
+  },
+  "peak_lift_px": {
+    "1": {
+      "skirt_front": 0.0,
+      "skirt_lace": 0.0
+    },
+    "16": {
+      "skirt_front": 66.1865234375,
+      "skirt_lace": 39.644670486450195
+    },
+    "21": {
+      "skirt_front": 66.1865234375,
+      "skirt_lace": 53.5738468170166
+    },
+    "39": {
+      "skirt_front": 17.208528518676758,
+      "skirt_lace": 23.572492599487305
+    },
+    "49": {
+      "skirt_front": 0.0,
+      "skirt_lace": 0.0
+    }
+  },
+  "loop_rejoin_error_px": 0.0,
+  "max_high_lift_contact_slip_px": 0.0
+}

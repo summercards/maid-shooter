@@ -1,0 +1,10 @@
+{
+  "leg_left": {
+    "new_skin_margin_texels": 4671,
+    "shifted_hem_alpha_px": 1057
+  },
+  "leg_right": {
+    "new_skin_margin_texels": 4190,
+    "shifted_hem_alpha_px": 1694
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "frame_count": 49,
+  "original_tracks_match_v025": true,
+  "front_and_body_match_v025": true,
+  "rear_flip_count": 0,
+  "rear_min_area_ratio": 0.26120457569227656,
+  "rear_only_new_bone_curves": 4,
+  "first_frame_delta_px": 9.965896606445312e-05
+}

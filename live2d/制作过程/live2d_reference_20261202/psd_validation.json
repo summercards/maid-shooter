@@ -1,0 +1,36 @@
+{
+  "layers": 30,
+  "canvas": [
+    1672,
+    941
+  ],
+  "mode": "RGB",
+  "bits_per_channel": 8,
+  "icc_srgb_embedded": true,
+  "pillow_psd_merged_image_verified": true,
+  "exact_raster_and_alpha_round_trip": true,
+  "composite_alpha_weighted_rgb_max_error": 0.996,
+  "composite_alpha_128_rgb_max_error": 1,
+  "composite_visible_rgb_mean_error": 0.074,
+  "composite_alpha_max_error": 0,
+  "reference_alignment": {
+    "source_foreground_criterion": "green_minus_max_red_blue <= 30",
+    "source_background_criterion": "green >= 170 and green_minus_max_red_blue >= 160",
+    "source_definite_foreground_px": 200619,
+    "coverage_alpha_at_least_128_percent": 99.998,
+    "definite_background_alpha_at_least_128_px": 0,
+    "opaque_foreground_rgb_mean_absolute_error": 0.021,
+    "opaque_foreground_rgb_exact_percent": 98.116
+  },
+  "independent_layer_check": {
+    "independent_psd_layer_decoder": "Adobe PSD layer entries and PackBits decode",
+    "pixel_exact_rgba_layers": 30,
+    "source_draw_order_preserved": true
+  },
+  "psd_sha256": "1d2760e61ed37196f7a56110a32e0121e484b8effe72d4fb51e925ff0801479a",
+  "ag_psd_reopen": {
+    "all_rgba_arrays_decoded": true,
+    "correct_layer_names_and_rectangles": 30,
+    "version": "34.2.3"
+  }
+}

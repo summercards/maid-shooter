@@ -1,0 +1,33 @@
+18:10:52 - tripo_addon - [task.py:21] - INFO - WebSocket server started on port 60600
+18:10:52 - tripo_addon - [ws_server.py:113] - INFO - WebSocket server running on ws://127.0.0.1:60600
+18:10:52 - tripo_addon - [ws_server.py:118] - INFO - Heartbeat monitoring started (timeout: 120s)
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+Custom bone list not found.
+Custom name list file is not a valid name list file
+### Loaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon registered
+[Tripo3D] Log file: C:\Users\ZHUANG~1\AppData\Local\Temp\tripo3d_blender_bridge.log
+Reloading external rigs...
+Reloading external metarigs...
+信息: 已另存为 "live2d_reference_puppet_v036.blend"
+{"scene": "02\uff5c\u5f85\u673a\u547c\u5438\uff08V036\uff09", "action": "\u5f85\u673a\uff5c\u7f13\u6162\u547c\u5438\u4e0e\u4f59\u6446 \u00b7 4 \u79d2", "paths": 67, "period_frames": 96, "fps": 24, "source_action": "\u80cc\u9762\u5c04\u51fb\uff5cV034 \u8170\u7ed3\u4e0e\u53d1\u675f\u968f\u52a8"}
+18:10:52 - tripo_addon - [ws_server.py:88] - INFO - Stopping WebSocket server...
+18:10:52 - tripo_addon - [task.py:27] - INFO - WebSocket server stop requested
+18:10:52 - tripo_addon - [ws_server.py:77] - INFO - Event loop closed
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon unregistered
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v036\V035_待机制作前.blend"
+
+Blender quit

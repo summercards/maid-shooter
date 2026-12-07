@@ -1,0 +1,710 @@
+{
+  "crest_frame": 6,
+  "channels": [
+    {
+      "bone": "cloth_red_near_01_fold",
+      "path": "location",
+      "unit": [
+        -0.009926440194249153,
+        -0.0012105336645618081,
+        0.0
+      ],
+      "tag": "x",
+      "amount": 4.334889451433406
+    },
+    {
+      "bone": "cloth_red_near_01_fold",
+      "path": "location",
+      "unit": [
+        0.0012105336645618081,
+        -0.00992645975202322,
+        0.0
+      ],
+      "tag": "up",
+      "amount": 17.932888562683445
+    },
+    {
+      "bone": "cloth_red_near_01_hem",
+      "path": "rotation_euler",
+      "index": 2,
+      "unit": 0.017453292519943295,
+      "tag": "rotate",
+      "amount": 0.1352113971820257
+    },
+    {
+      "bone": "cloth_red_near_01_hem",
+      "path": "scale",
+      "index": 1,
+      "unit": 0.01,
+      "tag": "stretch",
+      "amount": -2.4869260987588215
+    },
+    {
+      "bone": "cloth_red_near_02_fold",
+      "path": "location",
+      "unit": [
+        -0.009999999776482582,
+        0.0,
+        0.0
+      ],
+      "tag": "x",
+      "amount": 2.6343823935655166
+    },
+    {
+      "bone": "cloth_red_near_02_fold",
+      "path": "location",
+      "unit": [
+        0.0,
+        -0.009999999776482582,
+        0.0
+      ],
+      "tag": "up",
+      "amount": 22.188079603871568
+    },
+    {
+      "bone": "cloth_red_near_02_hem",
+      "path": "rotation_euler",
+      "index": 2,
+      "unit": 0.017453292519943295,
+      "tag": "rotate",
+      "amount": -0.1565380507733003
+    },
+    {
+      "bone": "cloth_red_near_02_hem",
+      "path": "scale",
+      "index": 1,
+      "unit": 0.01,
+      "tag": "stretch",
+      "amount": -3.9587936056755333
+    },
+    {
+      "bone": "cloth_red_near_03_fold",
+      "path": "location",
+      "unit": [
+        -0.009999999776482582,
+        0.0,
+        0.0
+      ],
+      "tag": "x",
+      "amount": 0.8715695983759807
+    },
+    {
+      "bone": "cloth_red_near_03_fold",
+      "path": "location",
+      "unit": [
+        0.0,
+        -0.009999999776482582,
+        0.0
+      ],
+      "tag": "up",
+      "amount": 26.074793535584863
+    },
+    {
+      "bone": "cloth_red_near_03_hem",
+      "path": "rotation_euler",
+      "index": 2,
+      "unit": 0.017453292519943295,
+      "tag": "rotate",
+      "amount": -0.545299990294721
+    },
+    {
+      "bone": "cloth_red_near_03_hem",
+      "path": "scale",
+      "index": 1,
+      "unit": 0.01,
+      "tag": "stretch",
+      "amount": -8.01848272249367
+    },
+    {
+      "bone": "cloth_red_near_04_fold",
+      "path": "location",
+      "unit": [
+        -0.009999999776482582,
+        0.0,
+        0.0
+      ],
+      "tag": "x",
+      "amount": 0.8950361581280679
+    },
+    {
+      "bone": "cloth_red_near_04_fold",
+      "path": "location",
+      "unit": [
+        0.0,
+        -0.009999999776482582,
+        0.0
+      ],
+      "tag": "up",
+      "amount": 10.876229057721373
+    },
+    {
+      "bone": "cloth_red_near_04_hem",
+      "path": "rotation_euler",
+      "index": 2,
+      "unit": 0.017453292519943295,
+      "tag": "rotate",
+      "amount": -0.5556278219142012
+    },
+    {
+      "bone": "cloth_red_near_04_hem",
+      "path": "scale",
+      "index": 1,
+      "unit": 0.01,
+      "tag": "stretch",
+      "amount": -10.667993720598405
+    },
+    {
+      "bone": "cloth_red_near_05_fold",
+      "path": "location",
+      "unit": [
+        -0.001228719251230359,
+        -0.009924225509166718,
+        0.0
+      ],
+      "tag": "up",
+      "amount": 4.019374915348928
+    },
+    {
+      "bone": "cloth_red_near_05_hem",
+      "path": "rotation_euler",
+      "index": 2,
+      "unit": 0.017453292519943295,
+      "tag": "rotate",
+      "amount": -0.11167494786273119
+    },
+    {
+      "bone": "cloth_red_near_05_hem",
+      "path": "scale",
+      "index": 1,
+      "unit": 0.01,
+      "tag": "stretch",
+      "amount": -10.998753458897784
+    },
+    {
+      "bone": "cloth_lace_near_01_fold",
+      "path": "location",
+      "unit": [
+        -0.009903221391141415,
+        -0.001388177857734263,
+        0.0
+      ],
+      "tag": "x",
+      "amount": 2.7097460586980473
+    },
+    {
+      "bone": "cloth_lace_near_01_fold",
+      "path": "location",
+      "unit": [
+        0.001388177857734263,
+        -0.009903179481625557,
+        0.0
+      ],
+      "tag": "up",
+      "amount": 12.285508001881702
+    },
+    {
+      "bone": "cloth_lace_near_01_hem",
+      "path": "rotation_euler",
+      "index": 2,
+      "unit": 0.017453292519943295,
+      "tag": "rotate",
+      "amount": 6.066690925751976
+    },
+    {
+      "bone": "cloth_lace_near_01_hem",
+      "path": "scale",
+      "index": 1,
+      "unit": 0.01,
+      "tag": "stretch",
+      "amount": -10.999999999998932
+    },
+    {
+      "bone": "cloth_lace_near_02_fold",
+      "path": "location",
+      "unit": [
+        -0.009999999776482582,
+        0.0,
+        0.0
+      ],
+      "tag": "x",
+      "amount": 2.1103522163898436
+    },
+    {
+      "bone": "cloth_lace_near_02_fold",
+      "path": "location",
+      "unit": [
+        0.0,
+        -0.009999999776482582,
+        0.0
+      ],
+      "tag": "up",
+      "amount": 16.859716685062896
+    },
+    {
+      "bone": "cloth_lace_near_02_hem",
+      "path": "rotation_euler",
+      "index": 2,
+      "unit": 0.017453292519943295,
+      "tag": "rotate",
+      "amount": 3.0291452510053123
+    },
+    {
+      "bone": "cloth_lace_near_02_hem",
+      "path": "scale",
+      "index": 1,
+      "unit": 0.01,
+      "tag": "stretch",
+      "amount": -8.29034458537507
+    },
+    {
+      "bone": "cloth_lace_near_03_fold",
+      "path": "location",
+      "unit": [
+        -0.009999999776482582,
+        0.0,
+        0.0
+      ],
+      "tag": "x",
+      "amount": 0.7831128880215258
+    },
+    {
+      "bone": "cloth_lace_near_03_fold",
+      "path": "location",
+      "unit": [
+        0.0,
+        -0.009999999776482582,
+        0.0
+      ],
+      "tag": "up",
+      "amount": 24.377370559073693
+    },
+    {
+      "bone": "cloth_lace_near_03_hem",
+      "path": "rotation_euler",
+      "index": 2,
+      "unit": 0.017453292519943295,
+      "tag": "rotate",
+      "amount": 1.8688742974594388
+    },
+    {
+      "bone": "cloth_lace_near_03_hem",
+      "path": "scale",
+      "index": 1,
+      "unit": 0.01,
+      "tag": "stretch",
+      "amount": -10.999999999999991
+    },
+    {
+      "bone": "cloth_lace_near_04_fold",
+      "path": "location",
+      "unit": [
+        -0.009999999776482582,
+        0.0,
+        0.0
+      ],
+      "tag": "x",
+      "amount": -0.8668460112365125
+    },
+    {
+      "bone": "cloth_lace_near_04_fold",
+      "path": "location",
+      "unit": [
+        0.0,
+        -0.009999999776482582,
+        0.0
+      ],
+      "tag": "up",
+      "amount": 13.695519774946973
+    },
+    {
+      "bone": "cloth_lace_near_04_hem",
+      "path": "rotation_euler",
+      "index": 2,
+      "unit": 0.017453292519943295,
+      "tag": "rotate",
+      "amount": 0.7055447655989864
+    },
+    {
+      "bone": "cloth_lace_near_04_hem",
+      "path": "scale",
+      "index": 1,
+      "unit": 0.01,
+      "tag": "stretch",
+      "amount": -10.999999999999314
+    },
+    {
+      "bone": "cloth_lace_near_05_fold",
+      "path": "location",
+      "unit": [
+        -0.009948923252522945,
+        0.0010068778647109866,
+        0.0
+      ],
+      "tag": "x",
+      "amount": 0.8415953434804176
+    },
+    {
+      "bone": "cloth_lace_near_05_fold",
+      "path": "location",
+      "unit": [
+        -0.0010068778647109866,
+        -0.009949181228876114,
+        0.0
+      ],
+      "tag": "up",
+      "amount": 6.612244438226359
+    },
+    {
+      "bone": "cloth_lace_near_05_hem",
+      "path": "rotation_euler",
+      "index": 2,
+      "unit": 0.017453292519943295,
+      "tag": "rotate",
+      "amount": -4.051848130156194
+    },
+    {
+      "bone": "cloth_lace_near_05_hem",
+      "path": "scale",
+      "index": 1,
+      "unit": 0.01,
+      "tag": "stretch",
+      "amount": -10.999999999988896
+    },
+    {
+      "bone": "cloth_red_far_01_fold",
+      "path": "location",
+      "unit": [
+        -0.009959879331290722,
+        -0.0008930973708629608,
+        0.0
+      ],
+      "tag": "x",
+      "amount": 1.645900877208439
+    },
+    {
+      "bone": "cloth_red_far_01_fold",
+      "path": "location",
+      "unit": [
+        0.0008930973708629608,
+        -0.009960038587450981,
+        0.0
+      ],
+      "tag": "up",
+      "amount": 16.530682636051335
+    },
+    {
+      "bone": "cloth_red_far_01_hem",
+      "path": "rotation_euler",
+      "index": 2,
+      "unit": 0.017453292519943295,
+      "tag": "rotate",
+      "amount": 4.037311511026476
+    },
+    {
+      "bone": "cloth_red_far_01_hem",
+      "path": "scale",
+      "index": 1,
+      "unit": 0.01,
+      "tag": "stretch",
+      "amount": -10.999999999998005
+    },
+    {
+      "bone": "cloth_red_far_02_fold",
+      "path": "location",
+      "unit": [
+        -0.009999999776482582,
+        0.0,
+        0.0
+      ],
+      "tag": "x",
+      "amount": 1.4474658219675614
+    },
+    {
+      "bone": "cloth_red_far_02_fold",
+      "path": "location",
+      "unit": [
+        0.0,
+        -0.009999999776482582,
+        0.0
+      ],
+      "tag": "up",
+      "amount": 16.08179756038719
+    },
+    {
+      "bone": "cloth_red_far_02_hem",
+      "path": "rotation_euler",
+      "index": 2,
+      "unit": 0.017453292519943295,
+      "tag": "rotate",
+      "amount": 0.6293114344600759
+    },
+    {
+      "bone": "cloth_red_far_02_hem",
+      "path": "scale",
+      "index": 1,
+      "unit": 0.01,
+      "tag": "stretch",
+      "amount": -10.999999999998
+    },
+    {
+      "bone": "cloth_red_far_03_fold",
+      "path": "location",
+      "unit": [
+        -0.009999999776482582,
+        0.0,
+        0.0
+      ],
+      "tag": "x",
+      "amount": 0.15027016130443177
+    },
+    {
+      "bone": "cloth_red_far_03_fold",
+      "path": "location",
+      "unit": [
+        0.0,
+        -0.009999999776482582,
+        0.0
+      ],
+      "tag": "up",
+      "amount": 10.148112385285573
+    },
+    {
+      "bone": "cloth_red_far_03_hem",
+      "path": "rotation_euler",
+      "index": 2,
+      "unit": 0.017453292519943295,
+      "tag": "rotate",
+      "amount": -1.522957320478705
+    },
+    {
+      "bone": "cloth_red_far_03_hem",
+      "path": "scale",
+      "index": 1,
+      "unit": 0.01,
+      "tag": "stretch",
+      "amount": -10.999999999997685
+    },
+    {
+      "bone": "cloth_red_far_04_fold",
+      "path": "location",
+      "unit": [
+        -0.009977451525628567,
+        0.0006703949766233563,
+        0.0
+      ],
+      "tag": "x",
+      "amount": 0.5382611467908943
+    },
+    {
+      "bone": "cloth_red_far_04_fold",
+      "path": "location",
+      "unit": [
+        -0.0006703949766233563,
+        -0.00997750274837017,
+        0.0
+      ],
+      "tag": "up",
+      "amount": 2.8022242098890633
+    },
+    {
+      "bone": "cloth_red_far_04_hem",
+      "path": "rotation_euler",
+      "index": 2,
+      "unit": 0.017453292519943295,
+      "tag": "rotate",
+      "amount": -1.7508018378841566
+    },
+    {
+      "bone": "cloth_red_far_04_hem",
+      "path": "scale",
+      "index": 1,
+      "unit": 0.01,
+      "tag": "stretch",
+      "amount": -10.749200646402514
+    },
+    {
+      "bone": "cloth_lace_far_01_fold",
+      "path": "location",
+      "unit": [
+        -0.00962872989475727,
+        -0.0026994021609425545,
+        0.0
+      ],
+      "tag": "x",
+      "amount": 2.5354160688788734
+    },
+    {
+      "bone": "cloth_lace_far_01_fold",
+      "path": "location",
+      "unit": [
+        0.0026994021609425545,
+        -0.009628769010305405,
+        0.0
+      ],
+      "tag": "up",
+      "amount": 10.40634832141491
+    },
+    {
+      "bone": "cloth_lace_far_01_hem",
+      "path": "rotation_euler",
+      "index": 2,
+      "unit": 0.017453292519943295,
+      "tag": "rotate",
+      "amount": 5.250354631579136
+    },
+    {
+      "bone": "cloth_lace_far_01_hem",
+      "path": "scale",
+      "index": 1,
+      "unit": 0.01,
+      "tag": "stretch",
+      "amount": -8.740424594000519
+    },
+    {
+      "bone": "cloth_lace_far_02_fold",
+      "path": "location",
+      "unit": [
+        -0.009999999776482582,
+        0.0,
+        0.0
+      ],
+      "tag": "x",
+      "amount": 1.0695958318701624
+    },
+    {
+      "bone": "cloth_lace_far_02_fold",
+      "path": "location",
+      "unit": [
+        0.0,
+        -0.009999999776482582,
+        0.0
+      ],
+      "tag": "up",
+      "amount": 11.90501251337131
+    },
+    {
+      "bone": "cloth_lace_far_02_hem",
+      "path": "rotation_euler",
+      "index": 2,
+      "unit": 0.017453292519943295,
+      "tag": "rotate",
+      "amount": 4.272429819169733
+    },
+    {
+      "bone": "cloth_lace_far_02_hem",
+      "path": "scale",
+      "index": 1,
+      "unit": 0.01,
+      "tag": "stretch",
+      "amount": -10.999999999998005
+    },
+    {
+      "bone": "cloth_lace_far_03_fold",
+      "path": "location",
+      "unit": [
+        -0.009999999776482582,
+        0.0,
+        0.0
+      ],
+      "tag": "x",
+      "amount": -0.20671998496443947
+    },
+    {
+      "bone": "cloth_lace_far_03_fold",
+      "path": "location",
+      "unit": [
+        0.0,
+        -0.009999999776482582,
+        0.0
+      ],
+      "tag": "up",
+      "amount": 8.30439494079689
+    },
+    {
+      "bone": "cloth_lace_far_03_hem",
+      "path": "rotation_euler",
+      "index": 2,
+      "unit": 0.017453292519943295,
+      "tag": "rotate",
+      "amount": 2.377130661875405
+    },
+    {
+      "bone": "cloth_lace_far_03_hem",
+      "path": "scale",
+      "index": 1,
+      "unit": 0.01,
+      "tag": "stretch",
+      "amount": -10.999999999998005
+    },
+    {
+      "bone": "cloth_lace_far_04_fold",
+      "path": "location",
+      "unit": [
+        -0.009594324044883251,
+        0.0028193783946335316,
+        0.0
+      ],
+      "tag": "x",
+      "amount": -0.34840968804101385
+    },
+    {
+      "bone": "cloth_lace_far_04_fold",
+      "path": "location",
+      "unit": [
+        -0.0028193783946335316,
+        -0.009594326838850975,
+        0.0
+      ],
+      "tag": "up",
+      "amount": 4.333506400565369
+    },
+    {
+      "bone": "cloth_lace_far_04_hem",
+      "path": "rotation_euler",
+      "index": 2,
+      "unit": 0.017453292519943295,
+      "tag": "rotate",
+      "amount": 1.4676024688124272
+    },
+    {
+      "bone": "cloth_lace_far_04_hem",
+      "path": "scale",
+      "index": 1,
+      "unit": 0.01,
+      "tag": "stretch",
+      "amount": -6.6517930337384845
+    }
+  ],
+  "predicted": {
+    "skirt_front": {
+      "actual_median_extra_lift_px": 7.939,
+      "actual_max_extra_lift_px": 13.991,
+      "desired_extra_lift_peak_px": 30.117
+    },
+    "skirt_lace": {
+      "actual_median_extra_lift_px": 9.826,
+      "actual_max_extra_lift_px": 16.381,
+      "desired_extra_lift_peak_px": 28.0
+    },
+    "skirt_back": {
+      "actual_median_extra_lift_px": 10.874,
+      "actual_max_extra_lift_px": 22.133,
+      "desired_extra_lift_peak_px": 26.395
+    },
+    "skirt_lace_back": {
+      "actual_median_extra_lift_px": 6.497,
+      "actual_max_extra_lift_px": 10.234,
+      "desired_extra_lift_peak_px": 15.747
+    },
+    "skirt_edge": {
+      "actual_median_extra_lift_px": 1.107,
+      "actual_max_extra_lift_px": 2.69,
+      "desired_extra_lift_peak_px": 0.8
+    },
+    "skirt_bow": {
+      "actual_median_extra_lift_px": -0.0,
+      "actual_max_extra_lift_px": -0.0,
+      "desired_extra_lift_peak_px": -0.0
+    }
+  }
+}

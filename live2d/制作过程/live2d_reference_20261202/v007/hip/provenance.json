@@ -1,0 +1,32 @@
+{
+  "manifest_sha256": "fb50ec18f4a18fc65929c8e7334d6e80820810190d145dcd8731c703b8221f9d",
+  "fig2_reference_sha256": "965f3ade4c3a8f188f2f2753b3cc01d99611d1bfb27b9fc64c24723a04581e0a",
+  "fig3_donor_sha256": "63bfb85a59c19a7a995bb8ee6008475aefd9c8f8cbcc5eec1a06e8dc90cb5afb",
+  "layer_count": 26,
+  "rest_source_cloth_pixels": 2703,
+  "rest_original_cloth_exact": 2580,
+  "added_cloth_outside_opaque_cover": 0,
+  "added_hidden_cloth_pixels": 17012,
+  "direct_registered_donor_pixels": 12684,
+  "hip_alpha_present_px": 19452,
+  "hip_connected_alpha_regions": 1,
+  "legs": {
+    "leg_left": {
+      "trusted_source_texels": 12737,
+      "restored_original_alpha_px": 94,
+      "retired_hidden_original_underlap_px": 4314,
+      "retired_hidden_corner_px": 808
+    },
+    "leg_right": {
+      "trusted_source_texels": 12580,
+      "restored_original_alpha_px": 1153,
+      "retired_hidden_original_underlap_px": 6752,
+      "retired_hidden_corner_px": 3979
+    }
+  },
+  "legs_from_y408_byte_identical": {
+    "leg_left": true,
+    "leg_right": true
+  },
+  "silhouette_iou_with_v6_no_repaint": 1.0
+}

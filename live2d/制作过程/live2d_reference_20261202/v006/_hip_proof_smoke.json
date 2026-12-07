@@ -1,0 +1,41 @@
+{
+  "canvas": [
+    1672,
+    941
+  ],
+  "hip_layer_id": "pelvis",
+  "hip_source_bbox": [
+    683,
+    203,
+    880,
+    357
+  ],
+  "hip_draw_order": 2,
+  "neighbor_draw_order": {
+    "leg_left": 3,
+    "leg_right": 4,
+    "skirt_lace": 16,
+    "skirt_front": 17
+  },
+  "hip_above_legs_and_below_skirts": false,
+  "draw_order_changed": false,
+  "hip_alpha_connected_regions": {
+    "alpha_ge_128_px": 18718,
+    "components": 1,
+    "components_at_most_12_px": 0,
+    "largest_component_percent_of_mask": 100.0
+  },
+  "baseline_layers": 26,
+  "revised_layers": 26,
+  "added_layer_ids": [],
+  "removed_layer_ids": [],
+  "seam_crop": [
+    601,
+    146,
+    974,
+    438
+  ],
+  "seam_silhouette_iou": 1.0,
+  "seam_rgba_changed_pixels": 0,
+  "lift_frame": null
+}

@@ -1,0 +1,220 @@
+{
+  "blender": "4.5.0",
+  "scene": "Live2D｜参考图面片",
+  "parts": 30,
+  "groups": {
+    "腿部": 8,
+    "臀部": 1,
+    "裙摆": 5,
+    "身体": 2,
+    "手臂": 6,
+    "头发": 3,
+    "脸部": 4,
+    "枪械": 1
+  },
+  "packed_images": 30,
+  "bones": 27,
+  "vertices": 6074,
+  "triangles": 10090,
+  "painted_underlap_layer_pixels": 162852,
+  "rest_weight_error_bu": 1.3486991523486091e-06,
+  "return_error_bu": 0.0,
+  "pose_moved_parts_px": {
+    "calf_left": 6.537,
+    "calf_right": 5.497,
+    "sock_left": 5.429,
+    "sock_right": 4.761,
+    "shoe_left": 5.954,
+    "shoe_right": 4.746,
+    "thigh_left": 6.581,
+    "thigh_right": 5.493,
+    "skirt_back": 5.581,
+    "skirt_lace": 5.115,
+    "skirt_front": 5.117,
+    "skirt_edge": 3.365,
+    "skirt_bow": 6.777,
+    "torso": 6.231,
+    "neck": 5.713,
+    "arm_upper_far": 6.891,
+    "arm_fore_far": 11.005,
+    "arm_upper_near": 11.889,
+    "arm_fore_near": 12.368,
+    "hand_far": 11.521,
+    "hand_near": 12.349,
+    "hair_back": 13.287,
+    "hair_front": 7.133,
+    "hair_bow": 8.318,
+    "face": 6.715,
+    "eye": 5.751,
+    "brow": 5.386,
+    "mouth": 6.005,
+    "gun": 13.522
+  },
+  "isolated_bone_influence": {
+    "arm_fore_far": [
+      "arm_fore_far",
+      "arm_upper_far",
+      "hand_far"
+    ],
+    "arm_fore_near": [
+      "arm_fore_near",
+      "arm_upper_near",
+      "gun",
+      "hand_near"
+    ],
+    "arm_upper_far": [
+      "arm_fore_far",
+      "arm_upper_far",
+      "hand_far"
+    ],
+    "arm_upper_near": [
+      "arm_fore_near",
+      "arm_upper_near",
+      "gun",
+      "hand_near"
+    ],
+    "brow": [
+      "brow"
+    ],
+    "calf_left": [
+      "calf_left",
+      "shoe_left",
+      "sock_left",
+      "thigh_left"
+    ],
+    "calf_right": [
+      "calf_right",
+      "shoe_right",
+      "sock_right",
+      "thigh_right"
+    ],
+    "chest": [
+      "arm_fore_far",
+      "arm_fore_near",
+      "arm_upper_far",
+      "arm_upper_near",
+      "brow",
+      "eye",
+      "face",
+      "gun",
+      "hair_back",
+      "hair_bow",
+      "hair_front",
+      "hand_far",
+      "hand_near",
+      "mouth",
+      "neck",
+      "torso"
+    ],
+    "eye": [
+      "eye"
+    ],
+    "foot_left": [
+      "shoe_left",
+      "sock_left"
+    ],
+    "foot_right": [
+      "shoe_right",
+      "sock_right"
+    ],
+    "gun": [
+      "gun"
+    ],
+    "hair_back": [
+      "hair_back"
+    ],
+    "hair_bow": [
+      "hair_bow"
+    ],
+    "hair_front": [
+      "hair_front"
+    ],
+    "hand_far": [
+      "arm_fore_far",
+      "hand_far"
+    ],
+    "hand_near": [
+      "arm_fore_near",
+      "gun",
+      "hand_near"
+    ],
+    "head": [
+      "brow",
+      "eye",
+      "face",
+      "hair_back",
+      "hair_bow",
+      "hair_front",
+      "mouth"
+    ],
+    "mouth": [
+      "mouth"
+    ],
+    "neck": [
+      "brow",
+      "eye",
+      "face",
+      "hair_back",
+      "hair_bow",
+      "hair_front",
+      "mouth",
+      "neck"
+    ],
+    "pelvis": [
+      "arm_fore_far",
+      "arm_fore_near",
+      "arm_upper_far",
+      "arm_upper_near",
+      "brow",
+      "calf_left",
+      "calf_right",
+      "eye",
+      "face",
+      "gun",
+      "hair_back",
+      "hair_bow",
+      "hair_front",
+      "hand_far",
+      "hand_near",
+      "mouth",
+      "neck",
+      "pelvis",
+      "shoe_left",
+      "shoe_right",
+      "skirt_back",
+      "skirt_bow",
+      "skirt_edge",
+      "skirt_front",
+      "skirt_lace",
+      "sock_left",
+      "sock_right",
+      "thigh_left",
+      "thigh_right",
+      "torso"
+    ],
+    "skirt_back": [
+      "skirt_back"
+    ],
+    "skirt_bow": [
+      "skirt_bow"
+    ],
+    "skirt_front": [
+      "skirt_edge",
+      "skirt_front",
+      "skirt_lace"
+    ],
+    "thigh_left": [
+      "calf_left",
+      "shoe_left",
+      "sock_left",
+      "thigh_left"
+    ],
+    "thigh_right": [
+      "calf_right",
+      "shoe_right",
+      "sock_right",
+      "thigh_right"
+    ]
+  },
+  "render_engine": "BLENDER_EEVEE_NEXT"
+}

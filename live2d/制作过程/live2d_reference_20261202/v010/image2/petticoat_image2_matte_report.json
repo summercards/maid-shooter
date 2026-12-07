@@ -1,0 +1,21 @@
+{
+  "model": "gpt-image-2",
+  "input": "front_petticoat_image2.png",
+  "canvas_size": [
+    1024,
+    1024
+  ],
+  "crop_bbox_raw": [
+    91,
+    229,
+    941,
+    758
+  ],
+  "estimated_background_rgb": [
+    25,
+    181,
+    191
+  ],
+  "opaque_pixels": 173935,
+  "feathered_pixels": 5761
+}

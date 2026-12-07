@@ -1,0 +1,39 @@
+{
+  "replacement": {
+    "id": "skirt_lace_back",
+    "name": "裙摆｜浅色后里层",
+    "group": "裙摆",
+    "pivot": [
+      800,
+      247
+    ],
+    "order": 1,
+    "file": "skirt_lace_back_v008.png",
+    "bbox": [
+      653,
+      201,
+      941,
+      343
+    ],
+    "hidden_fill_px": 17992,
+    "guide_hidden_px": 0,
+    "visible_px": 0,
+    "patch_px": 0,
+    "substantial_alpha_components": 1
+  },
+  "same_source_rect": true,
+  "source_skirt_back_recommendation": "retain byte-exact wine rear texture",
+  "old_rear_lining": {
+    "alpha_ge_8_components": 1,
+    "main_component_px": 18258
+  },
+  "new_rear_lining": {
+    "alpha_ge_8_components": 1,
+    "main_component_px": 18554
+  },
+  "source_rgba_changed_pixels": 4793,
+  "visible_rest_rgba_changed_pixels": 0,
+  "visible_rest_max_channel_delta": 0,
+  "visible_rest_max_alpha_delta": 0,
+  "sha256": "3157aac45fcbd99335f0288aa5896b62133cda88b13e18e609ff3950321291e2"
+}

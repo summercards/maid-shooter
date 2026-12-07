@@ -1,0 +1,28 @@
+{
+  "mode": "V006 high lift",
+  "source": "rear shot visible garment design at 0–1.67s and the original still",
+  "garment": "New opaque waist belt, two panels, center fitting seam and curved leg bindings",
+  "layers": 26,
+  "old_hip_texels_reused": 0,
+  "hip": {
+    "painted_pixels": 27589,
+    "rendered_waist_panel_width": 301,
+    "analytic_seams": 11
+  },
+  "upper_legs": {
+    "left": {
+      "repainted_pixels": 7786,
+      "covered_join_alpha_filled_px": 2186,
+      "retired_old_hidden_spur_px": 2077
+    },
+    "right": {
+      "repainted_pixels": 12006,
+      "covered_join_alpha_filled_px": 800,
+      "retired_old_hidden_spur_px": 9271
+    }
+  },
+  "rest_silhouette_iou": 0.9995126225828049,
+  "rest_changed_px": 12843,
+  "manifest_sha256": "5650d752e4c1dd12c09d3aba08e909138547bb66a769af55608a0d3b15789f1f",
+  "pelvis_above_legs": true
+}

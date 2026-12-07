@@ -1,0 +1,6 @@
+{
+  "front_vertices": 64,
+  "rear_vertices": 52,
+  "actions_sha256": "7dbde1fa854bef50ec480f52247653eb4f38096284f614b8201228aeeb6f053e",
+  "texture": "live2d_reference_atlas_v023.png"
+}

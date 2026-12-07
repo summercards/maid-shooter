@@ -1,0 +1,271 @@
+{
+  "leg_right_lift": {
+    "alpha_components": [
+      28610,
+      1
+    ],
+    "holes": []
+  },
+  "leg_right": {
+    "alpha_components": [
+      28610,
+      1
+    ],
+    "holes": []
+  },
+  "leg_left_lift": {
+    "alpha_components": [
+      25905,
+      8,
+      7,
+      2,
+      2,
+      1
+    ],
+    "holes": [
+      1
+    ]
+  },
+  "leg_left": {
+    "alpha_components": [
+      25885,
+      8,
+      7,
+      2,
+      2,
+      1
+    ],
+    "holes": [
+      1
+    ]
+  },
+  "skirt_front": {
+    "alpha_components": [
+      14440
+    ],
+    "holes": []
+  },
+  "skirt_back": {
+    "alpha_components": [
+      38104
+    ],
+    "holes": []
+  },
+  "skirt_lace": {
+    "alpha_components": [
+      17421
+    ],
+    "holes": []
+  },
+  "torso": {
+    "alpha_components": [
+      17463,
+      13,
+      1,
+      1,
+      1,
+      1
+    ],
+    "holes": [
+      19,
+      2,
+      1
+    ]
+  },
+  "skirt_lace_back": {
+    "alpha_components": [
+      12131
+    ],
+    "holes": []
+  },
+  "pelvis_left": {
+    "alpha_components": [
+      3247
+    ],
+    "holes": []
+  },
+  "pelvis_right": {
+    "alpha_components": [
+      5077
+    ],
+    "holes": []
+  },
+  "gun": {
+    "alpha_components": [
+      10250,
+      11,
+      10,
+      9,
+      6,
+      2,
+      1,
+      1
+    ],
+    "holes": [
+      97,
+      61,
+      16,
+      2,
+      1,
+      1
+    ]
+  },
+  "arm_near": {
+    "alpha_components": [
+      7735,
+      3,
+      1
+    ],
+    "holes": [
+      3,
+      2,
+      1
+    ]
+  },
+  "hair_back": {
+    "alpha_components": [
+      9723,
+      103,
+      31,
+      11,
+      6,
+      2
+    ],
+    "holes": [
+      1,
+      1,
+      1
+    ]
+  },
+  "hair_front": {
+    "alpha_components": [
+      8381,
+      6,
+      1
+    ],
+    "holes": [
+      68,
+      39,
+      34,
+      18
+    ]
+  },
+  "sock_left": {
+    "alpha_components": [
+      6575
+    ],
+    "holes": []
+  },
+  "sock_right": {
+    "alpha_components": [
+      6392
+    ],
+    "holes": []
+  },
+  "skirt_bow": {
+    "alpha_components": [
+      3705,
+      2,
+      1
+    ],
+    "holes": [
+      218,
+      194,
+      4
+    ]
+  },
+  "arm_far": {
+    "alpha_components": [
+      4455
+    ],
+    "holes": []
+  },
+  "skirt_edge": {
+    "alpha_components": [
+      2232
+    ],
+    "holes": []
+  },
+  "face": {
+    "alpha_components": [
+      5603
+    ],
+    "holes": []
+  },
+  "hair_bow": {
+    "alpha_components": [
+      2764,
+      30,
+      2
+    ],
+    "holes": [
+      1
+    ]
+  },
+  "shoe_right": {
+    "alpha_components": [
+      3602
+    ],
+    "holes": []
+  },
+  "shoe_left": {
+    "alpha_components": [
+      3923
+    ],
+    "holes": []
+  },
+  "flash_impact": {
+    "alpha_components": [
+      615
+    ],
+    "holes": []
+  },
+  "flash_bloom": {
+    "alpha_components": [
+      972
+    ],
+    "holes": []
+  },
+  "neck": {
+    "alpha_components": [
+      2214
+    ],
+    "holes": [
+      10,
+      1
+    ]
+  },
+  "hand_far": {
+    "alpha_components": [
+      608,
+      3
+    ],
+    "holes": []
+  },
+  "hand_near": {
+    "alpha_components": [
+      1027,
+      1,
+      1
+    ],
+    "holes": []
+  },
+  "eye": {
+    "alpha_components": [
+      323
+    ],
+    "holes": []
+  },
+  "mouth": {
+    "alpha_components": [
+      54
+    ],
+    "holes": []
+  },
+  "brow": {
+    "alpha_components": [
+      23
+    ],
+    "holes": []
+  }
+}

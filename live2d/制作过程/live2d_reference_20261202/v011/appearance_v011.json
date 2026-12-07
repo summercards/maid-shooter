@@ -1,0 +1,48 @@
+{
+  "exact_mesh_footprints": true,
+  "retained_loop_pixel_exact": true,
+  "source_overlapping_pixels_f6": 363,
+  "left_pixels_f6": 5283,
+  "right_pixels_f6": 6189,
+  "joined_fabric_components_f6": 1,
+  "leg_edge_contact_f6": [
+    [
+      164,
+      108
+    ],
+    [
+      56,
+      56
+    ]
+  ],
+  "pixel_diffs_v010": [
+    1563,
+    1596,
+    1732,
+    2014,
+    2292,
+    2577,
+    2696,
+    2421,
+    2082,
+    1768,
+    1562,
+    1562,
+    1563
+  ],
+  "silhouette_errors": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

@@ -1,0 +1,105 @@
+02:37:10 - tripo_addon - [task.py:21] - INFO - WebSocket server started on port 60600
+02:37:10 - tripo_addon - [ws_server.py:66] - ERROR - Error in event loop: [Errno 10048] error while attempting to bind on address ('127.0.0.1', 60600): 通常每个套接字地址(协议/网络地址/端口)只允许使用一次。
+02:37:10 - tripo_addon - [ws_server.py:77] - INFO - Event loop closed
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "I:\工作项目\女仆射击\live2d\live2d_reference_puppet_v044.blend"
+帧:192 内存:107.02M (峰值 108.99M) | 时间:00:01.75 | Rendering 1 / 64 samples
+帧:192 内存:107.02M (峰值 108.99M) | 时间:00:01.75 | Rendering 25 / 64 samples
+帧:192 内存:107.02M (峰值 108.99M) | 时间:00:01.76 | Rendering 50 / 64 samples
+帧:192 内存:107.02M (峰值 108.99M) | 时间:00:01.76 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v044\遮挡检查\全部.png'
+Time: 00:01.91 (Saving: 00:00.07)
+
+帧:192 内存:106.97M (峰值 106.97M) | 时间:00:00.04 | Rendering 1 / 64 samples
+帧:192 内存:106.97M (峰值 106.97M) | 时间:00:00.04 | Rendering 25 / 64 samples
+帧:192 内存:106.97M (峰值 106.97M) | 时间:00:00.04 | Rendering 50 / 64 samples
+帧:192 内存:106.97M (峰值 106.97M) | 时间:00:00.04 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v044\遮挡检查\近臂原深度.png'
+Time: 00:00.21 (Saving: 00:00.06)
+
+帧:192 内存:103.72M (峰值 103.72M) | 时间:00:00.04 | Rendering 1 / 64 samples
+帧:192 内存:103.72M (峰值 103.72M) | 时间:00:00.04 | Rendering 25 / 64 samples
+帧:192 内存:103.72M (峰值 103.72M) | 时间:00:00.04 | Rendering 50 / 64 samples
+帧:192 内存:103.72M (峰值 103.72M) | 时间:00:00.04 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v044\遮挡检查\近臂.png'
+Time: 00:00.21 (Saving: 00:00.05)
+
+帧:192 内存:103.72M (峰值 103.72M) | 时间:00:00.09 | Rendering 1 / 64 samples
+帧:192 内存:103.72M (峰值 103.72M) | 时间:00:00.09 | Rendering 25 / 64 samples
+帧:192 内存:103.72M (峰值 103.72M) | 时间:00:00.09 | Rendering 50 / 64 samples
+帧:192 内存:103.72M (峰值 103.72M) | 时间:00:00.09 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v044\遮挡检查\躯干.png'
+Time: 00:00.20 (Saving: 00:00.06)
+
+帧:192 内存:104.02M (峰值 104.02M) | 时间:00:00.05 | Rendering 1 / 64 samples
+帧:192 内存:104.02M (峰值 104.02M) | 时间:00:00.05 | Rendering 25 / 64 samples
+帧:192 内存:104.02M (峰值 104.02M) | 时间:00:00.05 | Rendering 50 / 64 samples
+帧:192 内存:104.02M (峰值 104.02M) | 时间:00:00.05 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v044\遮挡检查\遮挡条.png'
+Time: 00:00.22 (Saving: 00:00.05)
+
+帧:192 内存:103.72M (峰值 103.72M) | 时间:00:00.08 | Rendering 1 / 64 samples
+帧:192 内存:103.72M (峰值 103.72M) | 时间:00:00.08 | Rendering 25 / 64 samples
+帧:192 内存:103.72M (峰值 103.72M) | 时间:00:00.08 | Rendering 50 / 64 samples
+帧:192 内存:103.72M (峰值 103.72M) | 时间:00:00.09 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v044\遮挡检查\腰结.png'
+Time: 00:00.19 (Saving: 00:00.05)
+
+帧:192 内存:103.91M (峰值 103.91M) | 时间:00:00.04 | Rendering 1 / 64 samples
+帧:192 内存:103.91M (峰值 103.91M) | 时间:00:00.04 | Rendering 25 / 64 samples
+帧:192 内存:103.91M (峰值 103.91M) | 时间:00:00.04 | Rendering 50 / 64 samples
+帧:192 内存:103.91M (峰值 103.91M) | 时间:00:00.04 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v044\遮挡检查\头部.png'
+Time: 00:00.14 (Saving: 00:00.05)
+
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+Custom bone list not found.
+Custom name list file is not a valid name list file
+### Loaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon registered
+[Tripo3D] Log file: C:\Users\ZHUANG~1\AppData\Local\Temp\tripo3d_blender_bridge.log
+Reloading external rigs...
+Reloading external metarigs...
+layer-depth leg_left 0.024000000208616257
+layer-depth leg_right 0.035999998450279236
+layer-depth sock_left 0.05999999865889549
+layer-depth sock_right 0.07199999690055847
+layer-depth shoe_left 0.08399999886751175
+layer-depth shoe_right 0.09600000083446503
+layer-depth pelvis 0.017999999225139618
+layer-depth skirt_back 0.0
+layer-depth skirt_lace 0.19200000166893005
+layer-depth skirt_front 0.20399999618530273
+layer-depth skirt_edge 0.2160000056028366
+layer-depth skirt_bow 0.2280000001192093
+layer-depth skirt_lace_back 0.004999999888241291
+layer-depth skirt_lace_back_join 0.006000000052154064
+layer-depth torso 0.04800000041723251
+layer-depth neck 0.11999999731779099
+layer-depth head_occlusion_collar 0.19499999284744263
+layer-depth arm_far 0.012000000104308128
+layer-depth arm_near 0.20100000500679016
+layer-depth hand_far 0.19300000369548798
+layer-depth hand_near 0.210999995470047
+layer-depth gun 0.14399999380111694
+layer-depth head_v032_back 0.14800000190734863
+layer-depth head_v032_face 0.15399999916553497
+layer-depth head_v032_fringe 0.1599999964237213
+layer-depth head_v032_side 0.16599999368190765
+layer-depth head_v032_bow 0.1720000058412552
+02:37:13 - tripo_addon - [task.py:27] - INFO - WebSocket server stop requested
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon unregistered
+
+Blender quit

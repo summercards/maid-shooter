@@ -1,0 +1,10 @@
+{
+  "only_upper_dormant_cut": true,
+  "covered_foreign_material_px": 1561,
+  "dormant_recolored_px": 1644,
+  "alpha_slot_filled_px": 7,
+  "rest_rgba_changed_px": 0,
+  "original_exposed_skin_changed_px": 0,
+  "y408_down_byte_identical": true,
+  "layer_manifest_sha256": "b3717a806b6c78ecfdc36c99b9b0d4b402a4b69ddc00f7276563589424491b20"
+}

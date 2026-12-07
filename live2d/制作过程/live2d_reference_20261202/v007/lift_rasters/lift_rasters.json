@@ -1,0 +1,40 @@
+{
+  "source": "hip_refine_source_seam",
+  "layers": {
+    "leg_left": {
+      "file": "leg_left_lift.png",
+      "bbox": [
+        553,
+        221,
+        807,
+        702
+      ],
+      "reference_sha256": "cb3fed4f75b56c79d407e7e9249fdf1a31c65831fc1d3b19ab680fac955dcde3",
+      "lift_sha256": "a9a2f59d408d9ea013bee76cae82d9583e390b6e6267dd2a369e36107e30ab97",
+      "alpha_byte_identical": true,
+      "y408_down_byte_identical": true,
+      "visible_rgb_changed_px": 2866,
+      "strong_old_pigment_px": 2442,
+      "masked_skin_area_px": 3049,
+      "skin_color_reference_px": 3206
+    },
+    "leg_right": {
+      "file": "leg_right_lift.png",
+      "bbox": [
+        780,
+        218,
+        1071,
+        708
+      ],
+      "reference_sha256": "ed1fe1ef8a63f61342b95ec3f1a44c982f501a7c21f2867eca910100e46f11db",
+      "lift_sha256": "7c4fb04984daecdedf295400a3bc411dda930aef14820d7a83d31935f568c1cb",
+      "alpha_byte_identical": true,
+      "y408_down_byte_identical": true,
+      "visible_rgb_changed_px": 6344,
+      "strong_old_pigment_px": 2865,
+      "masked_skin_area_px": 6772,
+      "skin_color_reference_px": 4772
+    }
+  },
+  "integration": "Blend RGB only when cloth is lifted. Use unaltered original alpha and original still texture at weight zero."
+}

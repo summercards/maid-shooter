@@ -1,0 +1,30 @@
+{
+  "master": "I:\\工作项目\\女仆射击\\live2d\\live2d_reference_puppet_v022.blend",
+  "frame": 6,
+  "frame_range": [
+    1,
+    12
+  ],
+  "mode": "POSE",
+  "bones": 86,
+  "action": "背面射击｜四层裙摆 12 帧循环",
+  "images": {
+    "live2d_reference_atlas_v016.png": {
+      "path": "//制作过程/live2d_reference_20261202/v016/live2d_reference_atlas_v016.png",
+      "sha256": "4670b63aa60ea35e2c70fd7911cb38c7ddf337ab850f88fa33444f1166bb6be4"
+    },
+    "live2d_reference_atlas_v018.png": {
+      "path": "//live2d_reference_atlas_v018.png",
+      "sha256": "5c88dbdd31de1b06926ed07084bff866098921e5c6f4a80a5deec0378b119d1b"
+    }
+  },
+  "weak_metadata_paths_relocated": 65,
+  "render_output": "//制作过程/渲染输出/",
+  "path_targets": [
+    "I:\\工作项目\\女仆射击\\live2d\\live2d_reference_atlas_v018.png",
+    "I:\\工作项目\\女仆射击\\live2d\\制作过程\\live2d_reference_20261202\\standalone_working.blend",
+    "I:\\工作项目\\女仆射击\\live2d\\制作过程\\live2d_reference_20261202\\v016\\live2d_reference_atlas_v016.png"
+  ],
+  "before_sha256": "68dd467d5348e5516a9495abd40f191e611d4089a57b74c4e1b13f026d510e6e",
+  "after_sha256": "d60764dc4a2183b62b62a18c0c47942ece6fd99c8cab6478fb28330b5ed1487f"
+}

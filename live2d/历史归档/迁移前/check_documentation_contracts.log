@@ -1,0 +1,12 @@
+Timeout (0:00:24)!
+Thread 0x00000e64 (most recent call first):
+  File "C:\Users\zhuangmenghong\AppData\Local\Python\pythoncore-3.14-64\Lib\glob.py", line 535 in scandir
+  File "C:\Users\zhuangmenghong\AppData\Local\Python\pythoncore-3.14-64\Lib\glob.py", line 433 in select_wildcard
+  File "C:\Users\zhuangmenghong\AppData\Local\Python\pythoncore-3.14-64\Lib\glob.py", line 503 in select_recursive_step
+  File "C:\Users\zhuangmenghong\AppData\Local\Python\pythoncore-3.14-64\Lib\glob.py", line 480 in select_recursive
+  File "scripts/check_documentation_contracts.py", line 34 in check
+  File "scripts/check_documentation_contracts.py", line 126 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 98 in _run_module_code
+  File "<frozen runpy>", line 287 in run_path
+  File "<string>", line 1 in <module>

@@ -1,0 +1,16 @@
+{
+  "layers": 2,
+  "canvas": [
+    150,
+    150
+  ],
+  "mode": "RGB",
+  "bits_per_channel": 8,
+  "icc_srgb_embedded": true,
+  "pillow_psd_reader_verified": true,
+  "exact_raster_and_alpha_round_trip": true,
+  "composite_alpha_weighted_rgb_max_error": 0.933,
+  "composite_alpha_128_rgb_max_error": 1,
+  "composite_visible_rgb_mean_error": 0.555,
+  "composite_alpha_max_error": 0
+}

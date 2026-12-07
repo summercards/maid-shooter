@@ -1,0 +1,123 @@
+23:01:07 - tripo_addon - [task.py:21] - INFO - WebSocket server started on port 60600
+23:01:07 - tripo_addon - [ws_server.py:113] - INFO - WebSocket server running on ws://127.0.0.1:60600
+23:01:07 - tripo_addon - [ws_server.py:118] - INFO - Heartbeat monitoring started (timeout: 120s)
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "I:\工作项目\女仆射击\live2d\live2d_reference_puppet_v047.blend"
+帧:1 内存:94.04M (峰值 96.04M) | 时间:00:00.81 | Rendering 1 / 64 samples
+帧:1 内存:94.04M (峰值 96.04M) | 时间:00:00.81 | Rendering 25 / 64 samples
+帧:1 内存:94.04M (峰值 96.04M) | 时间:00:00.81 | Rendering 50 / 64 samples
+帧:1 内存:94.04M (峰值 96.04M) | 时间:00:00.81 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v047\阶段检查\frame_001.png'
+Time: 00:00.87 (Saving: 00:00.02)
+
+帧:85 内存:93.98M (峰值 93.98M) | 时间:00:00.13 | Rendering 1 / 64 samples
+帧:85 内存:93.98M (峰值 93.98M) | 时间:00:00.13 | Rendering 25 / 64 samples
+帧:85 内存:93.98M (峰值 93.98M) | 时间:00:00.13 | Rendering 50 / 64 samples
+帧:85 内存:93.98M (峰值 93.98M) | 时间:00:00.13 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v047\阶段检查\frame_085.png'
+Time: 00:00.20 (Saving: 00:00.03)
+
+帧:137 内存:93.98M (峰值 93.98M) | 时间:00:00.12 | Rendering 1 / 64 samples
+帧:137 内存:93.98M (峰值 93.98M) | 时间:00:00.12 | Rendering 25 / 64 samples
+帧:137 内存:93.98M (峰值 93.98M) | 时间:00:00.12 | Rendering 50 / 64 samples
+帧:137 内存:93.98M (峰值 93.98M) | 时间:00:00.12 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v047\阶段检查\frame_137.png'
+Time: 00:00.17 (Saving: 00:00.02)
+
+帧:173 内存:93.98M (峰值 93.98M) | 时间:00:00.12 | Rendering 1 / 64 samples
+帧:173 内存:93.98M (峰值 93.98M) | 时间:00:00.12 | Rendering 25 / 64 samples
+帧:173 内存:93.98M (峰值 93.98M) | 时间:00:00.12 | Rendering 50 / 64 samples
+帧:173 内存:93.98M (峰值 93.98M) | 时间:00:00.12 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v047\阶段检查\frame_173.png'
+Time: 00:00.17 (Saving: 00:00.02)
+
+帧:191 内存:93.98M (峰值 93.98M) | 时间:00:00.06 | Rendering 1 / 64 samples
+帧:191 内存:93.98M (峰值 93.98M) | 时间:00:00.06 | Rendering 25 / 64 samples
+帧:191 内存:93.98M (峰值 93.98M) | 时间:00:00.06 | Rendering 50 / 64 samples
+帧:191 内存:93.98M (峰值 93.98M) | 时间:00:00.06 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v047\阶段检查\frame_191.png'
+Time: 00:00.12 (Saving: 00:00.03)
+
+帧:192 内存:93.98M (峰值 93.98M) | 时间:00:00.10 | Rendering 1 / 64 samples
+帧:192 内存:93.98M (峰值 93.98M) | 时间:00:00.10 | Rendering 25 / 64 samples
+帧:192 内存:93.98M (峰值 93.98M) | 时间:00:00.10 | Rendering 50 / 64 samples
+帧:192 内存:93.98M (峰值 93.98M) | 时间:00:00.10 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v047\阶段检查\frame_192.png'
+Time: 00:00.16 (Saving: 00:00.02)
+
+帧:197 内存:93.98M (峰值 93.98M) | 时间:00:00.08 | Rendering 1 / 64 samples
+帧:197 内存:93.98M (峰值 93.98M) | 时间:00:00.08 | Rendering 25 / 64 samples
+帧:197 内存:93.98M (峰值 93.98M) | 时间:00:00.08 | Rendering 50 / 64 samples
+帧:197 内存:93.98M (峰值 93.98M) | 时间:00:00.08 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v047\阶段检查\frame_197.png'
+Time: 00:00.14 (Saving: 00:00.03)
+
+帧:202 内存:93.98M (峰值 93.98M) | 时间:00:00.11 | Rendering 1 / 64 samples
+帧:202 内存:93.98M (峰值 93.98M) | 时间:00:00.11 | Rendering 25 / 64 samples
+帧:202 内存:93.98M (峰值 93.98M) | 时间:00:00.11 | Rendering 50 / 64 samples
+帧:202 内存:93.98M (峰值 93.98M) | 时间:00:00.11 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v047\阶段检查\frame_202.png'
+Time: 00:00.17 (Saving: 00:00.02)
+
+帧:210 内存:93.98M (峰值 93.98M) | 时间:00:00.13 | Rendering 1 / 64 samples
+帧:210 内存:93.98M (峰值 93.98M) | 时间:00:00.13 | Rendering 25 / 64 samples
+帧:210 内存:93.98M (峰值 93.98M) | 时间:00:00.13 | Rendering 50 / 64 samples
+帧:210 内存:93.98M (峰值 93.98M) | 时间:00:00.13 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v047\阶段检查\frame_210.png'
+Time: 00:00.20 (Saving: 00:00.02)
+
+帧:215 内存:93.98M (峰值 93.98M) | 时间:00:00.10 | Rendering 1 / 64 samples
+帧:215 内存:93.98M (峰值 93.98M) | 时间:00:00.10 | Rendering 25 / 64 samples
+帧:215 内存:93.98M (峰值 93.98M) | 时间:00:00.10 | Rendering 50 / 64 samples
+帧:215 内存:93.98M (峰值 93.98M) | 时间:00:00.10 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v047\阶段检查\frame_215.png'
+Time: 00:00.16 (Saving: 00:00.03)
+
+帧:218 内存:93.98M (峰值 93.98M) | 时间:00:00.12 | Rendering 1 / 64 samples
+帧:218 内存:93.98M (峰值 93.98M) | 时间:00:00.12 | Rendering 25 / 64 samples
+帧:218 内存:93.98M (峰值 93.98M) | 时间:00:00.12 | Rendering 50 / 64 samples
+帧:218 内存:93.98M (峰值 93.98M) | 时间:00:00.12 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v047\阶段检查\frame_218.png'
+Time: 00:00.17 (Saving: 00:00.02)
+
+帧:223 内存:93.98M (峰值 93.98M) | 时间:00:00.05 | Rendering 1 / 64 samples
+帧:223 内存:93.98M (峰值 93.98M) | 时间:00:00.05 | Rendering 25 / 64 samples
+帧:223 内存:93.98M (峰值 93.98M) | 时间:00:00.05 | Rendering 50 / 64 samples
+帧:223 内存:93.98M (峰值 93.98M) | 时间:00:00.05 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v047\阶段检查\frame_223.png'
+Time: 00:00.11 (Saving: 00:00.03)
+
+帧:228 内存:93.98M (峰值 93.98M) | 时间:00:00.11 | Rendering 1 / 64 samples
+帧:228 内存:93.98M (峰值 93.98M) | 时间:00:00.11 | Rendering 25 / 64 samples
+帧:228 内存:93.98M (峰值 93.98M) | 时间:00:00.11 | Rendering 50 / 64 samples
+帧:228 内存:93.98M (峰值 93.98M) | 时间:00:00.11 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v047\阶段检查\frame_228.png'
+Time: 00:00.16 (Saving: 00:00.02)
+
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+Custom bone list not found.
+Custom name list file is not a valid name list file
+### Loaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon registered
+[Tripo3D] Log file: C:\Users\ZHUANG~1\AppData\Local\Temp\tripo3d_blender_bridge.log
+Reloading external rigs...
+Reloading external metarigs...
+{"min_areas": {"leg_left": 0.8118200617611588, "leg_right": 0.8697536055515108, "sock_left": 0.7562279497421651, "sock_right": 0.7788131966716159, "shoe_left": 0.8084648140541405, "shoe_right": 0.7958630167775359, "pelvis": 0.9716754538704562, "skirt_back": 0.5490608012307765, "skirt_lace": 0.31090246213258677, "skirt_front": 0.2886990233958977, "skirt_edge": 0.22084107996087235, "skirt_bow": 0.5185518330074199, "skirt_lace_back": 0.5731423237096789, "skirt_lace_back_join": 0.5485158737624943, "torso": 0.09960958874597674, "neck": 0.4649080150151621, "head_occlusion_collar": 0.09960958874597674, "arm_far": 0.3168908405529543, "arm_near": -0.6631535451056225, "hand_far": 0.3080365954929878, "hand_near": 0.3999207913415447, "gun": 0.49254652894932777, "head_v032_back": 0.9054419650931217, "head_v032_face": 0.9999882893250172, "head_v032_fringe": 0.8690475780089426, "head_v032_side": 0.9618823888833973, "head_v032_bow": 0.8514904071823515}, "max_areas": {"leg_left": 1.176614636172608, "leg_right": 1.2473746333990348, "sock_left": 1.1302711140282509, "sock_right": 1.0562678322471875, "shoe_left": 1, "shoe_right": 1, "pelvis": 1.0127167776033805, "skirt_back": 1.3649168009892765, "skirt_lace": 1.438840983430622, "skirt_front": 1.2758532993621081, "skirt_edge": 1.6329920992781422, "skirt_bow": 1.1813490727674603, "skirt_lace_back": 1.289404489141833, "skirt_lace_back_join": 1.8002041551029955, "torso": 1.3633927961741807, "neck": 1.2191900033439478, "head_occlusion_collar": 1.3633927961741807, "arm_far": 1.0439342770282942, "arm_near": 1.1670232167549406, "hand_far": 1.0032363655201257, "hand_near": 1.0262559169013545, "gun": 1, "head_v032_back": 1.104650730985534, "head_v032_face": 1.0000115906302307, "head_v032_fringe": 1.1204215883912116, "head_v032_side": 1.0481481167756364, "head_v032_bow": 1.3501935853650795}, "flips": {"arm_near": [101, [129, -0.016737164791682267], -0.6631535451056225]}}
+23:01:12 - tripo_addon - [ws_server.py:88] - INFO - Stopping WebSocket server...
+23:01:12 - tripo_addon - [ws_server.py:77] - INFO - Event loop closed
+23:01:12 - tripo_addon - [task.py:27] - INFO - WebSocket server stop requested
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon unregistered
+
+Blender quit

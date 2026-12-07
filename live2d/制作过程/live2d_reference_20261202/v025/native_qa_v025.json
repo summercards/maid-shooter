@@ -1,0 +1,8 @@
+{
+  "frames": 49,
+  "front_mesh_and_motion_identical_to_v023": true,
+  "all_other_meshes_and_actions_identical_to_v024": true,
+  "rear_flipped_triangles": 0,
+  "rear_min_area_ratio": 0.6724128694635284,
+  "rear_bone_skinning": true
+}

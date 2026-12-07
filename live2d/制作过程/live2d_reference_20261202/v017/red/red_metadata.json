@@ -1,0 +1,24 @@
+{
+  "front": {
+    "opaque_components": 1,
+    "alpha_bbox": [
+      67,
+      112,
+      1427,
+      961
+    ],
+    "opaque_px": 394603
+  },
+  "back": {
+    "opaque_components": 1,
+    "alpha_bbox": [
+      20,
+      112,
+      1427,
+      1062
+    ],
+    "opaque_px": 998990,
+    "source_visible_px": 602439,
+    "hidden_fill_px": 546109
+  }
+}

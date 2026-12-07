@@ -1,0 +1,94 @@
+[
+  {
+    "label": "figure 1",
+    "file": "codex-clipboard-c9bb412f-7076-4e7b-8d1a-e05a8682e3aa.png",
+    "frame": 0,
+    "time": 0.0,
+    "score": 0.97893226146698,
+    "ratio": 1.0000000000000002,
+    "source_bbox": [
+      368,
+      25,
+      672,
+      231
+    ],
+    "top_unique_frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      5
+    ]
+  },
+  {
+    "label": "figure 2",
+    "file": "codex-clipboard-5c4984e4-131f-43ee-ae4c-4d24e81e64fc.png",
+    "frame": 15,
+    "time": 0.625,
+    "score": 0.9263967871665955,
+    "ratio": 0.3330000000000001,
+    "source_bbox": [
+      228,
+      43,
+      541,
+      288
+    ],
+    "top_unique_frames": [
+      15,
+      13,
+      14,
+      7,
+      12,
+      10,
+      11
+    ]
+  },
+  {
+    "label": "figure 3",
+    "file": "codex-clipboard-e0d81ac2-f679-4aa6-98fd-3ca3ff2e4bf6.png",
+    "frame": 39,
+    "time": 1.625,
+    "score": 0.7833295464515686,
+    "ratio": 0.3420000000000001,
+    "source_bbox": [
+      238,
+      73,
+      515,
+      293
+    ],
+    "top_unique_frames": [
+      39,
+      40,
+      41,
+      38,
+      19,
+      31,
+      29
+    ]
+  },
+  {
+    "label": "figure 4",
+    "file": "codex-clipboard-a56546c5-b01d-4890-af68-346be9a2f6a3.png",
+    "frame": 38,
+    "time": 1.5833333333333333,
+    "score": 0.7141494750976562,
+    "ratio": 0.726,
+    "source_bbox": [
+      379,
+      189,
+      417,
+      219
+    ],
+    "top_unique_frames": [
+      38,
+      37,
+      36,
+      17,
+      23,
+      28,
+      1
+    ]
+  }
+]

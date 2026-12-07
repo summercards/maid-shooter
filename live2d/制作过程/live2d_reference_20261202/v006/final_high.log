@@ -1,0 +1,101 @@
+23:56:13 - tripo_addon - [task.py:21] - INFO - WebSocket server started on port 60600
+23:56:13 - tripo_addon - [ws_server.py:66] - ERROR - Error in event loop: [Errno 10048] error while attempting to bind on address ('127.0.0.1', 60600): 通常每个套接字地址(协议/网络地址/端口)只允许使用一次。
+23:56:13 - tripo_addon - [ws_server.py:77] - INFO - Event loop closed
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v006\puppet_candidate.blend"
+帧:1 内存:90.00M (峰值 90.00M) | 时间:00:00.49 | Rendering 1 / 64 samples
+帧:1 内存:90.00M (峰值 90.00M) | 时间:00:00.49 | Rendering 25 / 64 samples
+帧:1 内存:90.00M (峰值 90.00M) | 时间:00:00.49 | Rendering 50 / 64 samples
+帧:1 内存:90.00M (峰值 90.00M) | 时间:00:00.49 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v006\high_lift_review\full_01.png'
+Time: 00:00.62 (Saving: 00:00.07)
+
+帧:11 内存:89.94M (峰值 89.94M) | 时间:00:00.12 | Rendering 1 / 64 samples
+帧:11 内存:89.94M (峰值 89.94M) | 时间:00:00.12 | Rendering 25 / 64 samples
+帧:11 内存:89.94M (峰值 89.94M) | 时间:00:00.12 | Rendering 50 / 64 samples
+帧:11 内存:89.94M (峰值 89.94M) | 时间:00:00.12 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v006\high_lift_review\full_11.png'
+Time: 00:00.23 (Saving: 00:00.07)
+
+帧:16 内存:89.94M (峰值 89.94M) | 时间:00:00.07 | Rendering 1 / 64 samples
+帧:16 内存:89.94M (峰值 89.94M) | 时间:00:00.07 | Rendering 25 / 64 samples
+帧:16 内存:89.94M (峰值 89.94M) | 时间:00:00.07 | Rendering 50 / 64 samples
+帧:16 内存:89.94M (峰值 89.94M) | 时间:00:00.08 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v006\high_lift_review\full_16.png'
+Time: 00:00.17 (Saving: 00:00.06)
+
+帧:21 内存:89.94M (峰值 89.94M) | 时间:00:00.11 | Rendering 1 / 64 samples
+帧:21 内存:89.94M (峰值 89.94M) | 时间:00:00.11 | Rendering 25 / 64 samples
+帧:21 内存:89.94M (峰值 89.94M) | 时间:00:00.11 | Rendering 50 / 64 samples
+帧:21 内存:89.94M (峰值 89.94M) | 时间:00:00.11 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v006\high_lift_review\full_21.png'
+Time: 00:00.22 (Saving: 00:00.07)
+
+帧:32 内存:89.94M (峰值 89.94M) | 时间:00:00.12 | Rendering 1 / 64 samples
+帧:32 内存:89.94M (峰值 89.94M) | 时间:00:00.12 | Rendering 25 / 64 samples
+帧:32 内存:89.94M (峰值 89.94M) | 时间:00:00.12 | Rendering 50 / 64 samples
+帧:32 内存:89.94M (峰值 89.94M) | 时间:00:00.13 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v006\high_lift_review\full_32.png'
+Time: 00:00.24 (Saving: 00:00.07)
+
+帧:39 内存:89.94M (峰值 89.94M) | 时间:00:00.11 | Rendering 1 / 64 samples
+帧:39 内存:89.94M (峰值 89.94M) | 时间:00:00.11 | Rendering 25 / 64 samples
+帧:39 内存:89.94M (峰值 89.94M) | 时间:00:00.11 | Rendering 50 / 64 samples
+帧:39 内存:89.94M (峰值 89.94M) | 时间:00:00.11 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v006\high_lift_review\full_39.png'
+Time: 00:00.22 (Saving: 00:00.07)
+
+帧:49 内存:89.94M (峰值 89.94M) | 时间:00:00.10 | Rendering 1 / 64 samples
+帧:49 内存:89.94M (峰值 89.94M) | 时间:00:00.10 | Rendering 25 / 64 samples
+帧:49 内存:89.94M (峰值 89.94M) | 时间:00:00.10 | Rendering 50 / 64 samples
+帧:49 内存:89.94M (峰值 89.94M) | 时间:00:00.10 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v006\high_lift_review\full_49.png'
+Time: 00:00.21 (Saving: 00:00.06)
+
+帧:16 内存:87.44M (峰值 87.44M) | 时间:00:00.11 | Rendering 1 / 64 samples
+帧:16 内存:87.44M (峰值 87.44M) | 时间:00:00.11 | Rendering 25 / 64 samples
+帧:16 内存:87.44M (峰值 87.44M) | 时间:00:00.11 | Rendering 50 / 64 samples
+帧:16 内存:87.44M (峰值 87.44M) | 时间:00:00.11 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v006\high_lift_review\outer_only_16.png'
+Time: 00:00.20 (Saving: 00:00.05)
+
+帧:21 内存:87.43M (峰值 87.43M) | 时间:00:00.10 | Rendering 1 / 64 samples
+帧:21 内存:87.43M (峰值 87.43M) | 时间:00:00.10 | Rendering 25 / 64 samples
+帧:21 内存:87.43M (峰值 87.43M) | 时间:00:00.10 | Rendering 50 / 64 samples
+帧:21 内存:87.43M (峰值 87.43M) | 时间:00:00.10 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v006\high_lift_review\underlayer_only_21.png'
+Time: 00:00.19 (Saving: 00:00.05)
+
+帧:21 内存:87.44M (峰值 87.44M) | 时间:00:00.03 | Rendering 1 / 64 samples
+帧:21 内存:87.44M (峰值 87.44M) | 时间:00:00.03 | Rendering 25 / 64 samples
+帧:21 内存:87.44M (峰值 87.44M) | 时间:00:00.03 | Rendering 50 / 64 samples
+帧:21 内存:87.44M (峰值 87.44M) | 时间:00:00.03 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v006\high_lift_review\inner_only_21.png'
+Time: 00:00.12 (Saving: 00:00.05)
+
+LOADED UPDATER!
+Library info is missing, deleting library folder.
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+Custom bone list not found.
+Custom name list file is not a valid name list file
+### Loaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon registered
+[Tripo3D] Log file: C:\Users\ZHUANG~1\AppData\Local\Temp\tripo3d_blender_bridge.log
+Reloading external rigs...
+Reloading external metarigs...
+LIFT_DEF {"lift_values": {"1": {"skirt_front": 0.0, "skirt_lace": 0.0}, "16": {"skirt_front": 1.0, "skirt_lace": 0.7400004267692566}, "21": {"skirt_front": 1.0, "skirt_lace": 1.0}, "39": {"skirt_front": 0.26000022888183594, "skirt_lace": 0.43999990820884705}, "49": {"skirt_front": 0.0, "skirt_lace": 0.0}}, "raised_px": {"1": {"skirt_front": 0.0, "skirt_lace": 0.0}, "16": {"skirt_front": 66.1865234375, "skirt_lace": 39.644670486450195}, "21": {"skirt_front": 66.1865234375, "skirt_lace": 53.5738468170166}, "39": {"skirt_front": 17.208528518676758, "skirt_lace": 23.572492599487305}, "49": {"skirt_front": 0.0, "skirt_lace": 0.0}}, "min_area": {"skirt_back": 0.6273926084387365, "skirt_lace": 0.18999962258593653, "skirt_front": 0.19000077892724646, "skirt_edge": 0.4358075626928443, "skirt_bow": 1}, "inversions": [], "soles": 0.0, "return": 0.0, "contact": 0.0}
+23:56:16 - tripo_addon - [task.py:27] - INFO - WebSocket server stop requested
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon unregistered
+
+Blender quit

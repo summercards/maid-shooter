@@ -1,0 +1,76 @@
+{
+  "version": "v003",
+  "raster_coordinates": "1672 x 941 rear view",
+  "changed_only_at_garment_seams": true,
+  "rear_reference_time": [
+    0.0,
+    1.67
+  ],
+  "rear_reference_only": true,
+  "cloth_layers": {
+    "skirt_back": {
+      "overlap_px": 51992,
+      "image26_px": 24848,
+      "visible_px": 4669
+    },
+    "skirt_lace": {
+      "overlap_px": 18286,
+      "image26_px": 5111,
+      "visible_px": 5865
+    },
+    "skirt_front": {
+      "overlap_px": 5687,
+      "image26_px": 2863,
+      "visible_px": 19007
+    },
+    "skirt_edge": {
+      "overlap_px": 756,
+      "image26_px": 0,
+      "visible_px": 2732
+    },
+    "skirt_bow": {
+      "overlap_px": 0,
+      "image26_px": 0,
+      "visible_px": 6083
+    }
+  },
+  "layers": 26,
+  "continuous_limbs": [
+    "leg_left",
+    "leg_right",
+    "arm_near",
+    "arm_far"
+  ],
+  "overlap_px": 162742,
+  "image26_overlap_px": 45865,
+  "v3_composite_to_v3_matte_mae_0_255": 0.0,
+  "v1_to_v3_opacity_iou": 0.9954827254713464,
+  "dominant_components": {
+    "skirt_back": 1,
+    "arm_far": 1,
+    "pelvis": 1,
+    "leg_left": 2,
+    "leg_right": 1,
+    "sock_left": 1,
+    "sock_right": 1,
+    "shoe_left": 1,
+    "shoe_right": 1,
+    "torso": 1,
+    "neck": 1,
+    "hair_back": 3,
+    "gun": 1,
+    "face": 1,
+    "hair_front": 1,
+    "hair_bow": 2,
+    "skirt_lace": 2,
+    "skirt_front": 2,
+    "skirt_edge": 1,
+    "skirt_bow": 1,
+    "arm_near": 1,
+    "hand_far": 1,
+    "hand_near": 1,
+    "eye": 1,
+    "brow": 0,
+    "mouth": 1
+  }
+}

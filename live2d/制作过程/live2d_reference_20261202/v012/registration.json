@@ -1,0 +1,20 @@
+{
+  "source_file": "C:\\Users\\ZHUANG~1\\AppData\\Local\\Temp\\codex-clipboard-4bbc172b-7b4e-472c-993f-5442fae45d50.jpg",
+  "source_sha256": "bdc7c0bdebfdb5bd2e95ba0bd041e602c4b0fffed05901a8b89c93e7638363c5",
+  "matrix": [
+    [
+      0.9973857491811388,
+      -6.860046500803159e-05,
+      3.313067049597309
+    ],
+    [
+      0.001160498590494832,
+      0.98876502444582,
+      4.376574406504896
+    ]
+  ],
+  "pairs": 97,
+  "inliers": 61,
+  "median_original_canvas_error_px": 1.1506589701006398,
+  "p90_original_canvas_error_px": 1.6356798958377035
+}

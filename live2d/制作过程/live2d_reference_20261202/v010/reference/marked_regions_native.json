@@ -1,0 +1,160 @@
+{
+  "screenshot_small": {
+    "matched_v009_frame": 10,
+    "ncc": 0.9933,
+    "native_scale": 1.212,
+    "native_image_offset": [
+      509.0,
+      146.0
+    ],
+    "boxes": [
+      {
+        "label": "left pale/scallop and upper thigh",
+        "screen_px": [
+          131,
+          85,
+          179,
+          120
+        ],
+        "native_px": [
+          667.8,
+          249.0,
+          725.9,
+          291.4
+        ]
+      },
+      {
+        "label": "center pale and face of right thigh",
+        "screen_px": [
+          251,
+          112,
+          295,
+          146
+        ],
+        "native_px": [
+          813.2,
+          281.7,
+          866.5,
+          323.0
+        ]
+      },
+      {
+        "label": "right pale/right binding join",
+        "screen_px": [
+          307,
+          137,
+          362,
+          188
+        ],
+        "native_px": [
+          881.1,
+          312.0,
+          947.7,
+          373.9
+        ]
+      },
+      {
+        "label": "right extreme wine tip",
+        "screen_px": [
+          360,
+          190,
+          386,
+          222
+        ],
+        "native_px": [
+          945.3,
+          376.3,
+          976.8,
+          415.1
+        ]
+      }
+    ]
+  },
+  "screenshot_full": {
+    "timeline_blender_frame": 6,
+    "viewport_screen_xyxy": [
+      301,
+      80,
+      1681,
+      859
+    ],
+    "marked_outline_screen_xyxy": [
+      797,
+      257,
+      1046,
+      388
+    ],
+    "marked_outline_native_xyxy": [
+      601.0,
+      213.8,
+      902.6,
+      372.1
+    ],
+    "boxes": [
+      {
+        "label": "left free end",
+        "screen_px": [
+          797,
+          337,
+          847,
+          388
+        ],
+        "native_px": [
+          601.0,
+          310.4,
+          661.5,
+          372.1
+        ]
+      },
+      {
+        "label": "left upturned path",
+        "screen_px": [
+          819,
+          266,
+          889,
+          344
+        ],
+        "native_px": [
+          627.6,
+          224.7,
+          712.4,
+          318.9
+        ]
+      },
+      {
+        "label": "center seam shelf",
+        "screen_px": [
+          857,
+          257,
+          1017,
+          301
+        ],
+        "native_px": [
+          673.6,
+          213.8,
+          867.5,
+          267.0
+        ]
+      },
+      {
+        "label": "right transition into fixed piping",
+        "screen_px": [
+          1015,
+          258,
+          1046,
+          319
+        ],
+        "native_px": [
+          865.1,
+          215.0,
+          902.6,
+          288.7
+        ]
+      }
+    ]
+  },
+  "canvas": [
+    1672,
+    941
+  ]
+}

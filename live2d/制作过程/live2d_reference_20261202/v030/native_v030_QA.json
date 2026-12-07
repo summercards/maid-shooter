@@ -1,0 +1,22 @@
+{
+  "nonhair_same": true,
+  "motion_same": true,
+  "bone_layout_same": true,
+  "hair_stats": {
+    "hair_back": {
+      "vertices": 36,
+      "min_area_ratio": 0.8845067703923378,
+      "frames": 49
+    },
+    "hair_front": {
+      "vertices": 36,
+      "min_area_ratio": 0.903253298168518,
+      "frames": 49
+    },
+    "hair_fringe": {
+      "vertices": 36,
+      "min_area_ratio": 0.9637021769736117,
+      "frames": 49
+    }
+  }
+}

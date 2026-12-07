@@ -1,0 +1,22 @@
+{
+  "frames": 13,
+  "keep_first_silhouette_exact": true,
+  "loop_rgba_equal": true,
+  "shoe_changed_pixels": 0,
+  "changed_pixels_vs_v008": {
+    "1": 3256,
+    "2": 3245,
+    "3": 3299,
+    "4": 3242,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 3362,
+    "9": 3331,
+    "10": 3316,
+    "11": 3242,
+    "12": 3256,
+    "13": 3256
+  },
+  "peak_5_6_7_rgba_exact": true
+}

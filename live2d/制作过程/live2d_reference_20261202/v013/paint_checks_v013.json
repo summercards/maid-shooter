@@ -1,0 +1,46 @@
+{
+  "skirt_back": {
+    "model": "gpt-image-2",
+    "input_reply_sha256": "ff0235cd1426dda31432eb07c923dfbf8566ba1f1d56bf033dd1a4da2c03a92b",
+    "changes_under_alpha_200": 53289,
+    "donor_support_pixel_count": 298203,
+    "stray_alpha_pixels_removed": 0
+  },
+  "skirt_lace_back": {
+    "model": "gpt-image-2",
+    "input_reply_sha256": "dac49678e0a0032f08d3e8f56852e4d9f46fbff94cbc23bfa94540992efe58e5",
+    "changes_under_alpha_200": 17631,
+    "donor_support_pixel_count": 126796,
+    "stray_alpha_pixels_removed": 36
+  },
+  "leg_right": {
+    "base": {
+      "matte_pixels_changed": 1571,
+      "notch_pixels_filled": 0
+    },
+    "lift": {
+      "matte_pixels_changed": 1571,
+      "notch_pixels_filled": 0
+    }
+  },
+  "skirt_lace": {
+    "model": "gpt-image-2",
+    "input_reply_sha256": "747c5853dc36bbd315dec36ff4fce2667334d863afd7d59d1af222d847fc9818",
+    "changes_under_alpha_200": 21797,
+    "donor_support_pixel_count": 141396,
+    "right_contour_alpha_edits": 205,
+    "stray_alpha_pixels_removed": 25
+  },
+  "skirt_front": {
+    "model": "gpt-image-2",
+    "input_reply_sha256": "4b6774374b3ec9eead485d7e39f4ef94aa3acc765b013c169d87d364dca11eda",
+    "changes_under_alpha_200": 21194,
+    "donor_support_pixel_count": 105051,
+    "right_contour_alpha_edits": 673,
+    "stray_alpha_pixels_removed": 108
+  },
+  "skirt_edge": {
+    "right_contour_alpha_edits": 251,
+    "stray_alpha_pixels_removed": 61
+  }
+}

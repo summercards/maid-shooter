@@ -1,0 +1,8 @@
+{
+  "frame": 1,
+  "mode": "POSE",
+  "version": "live2d_reference_puppet_v024.blend",
+  "atlas": "live2d_reference_atlas_v023.png",
+  "front_depth": 0.19200000166893005,
+  "rear_depth": 0.004999999888241291
+}

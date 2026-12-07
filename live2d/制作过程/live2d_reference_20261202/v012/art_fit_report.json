@@ -1,0 +1,21 @@
+{
+  "manifest_sha256": "353c4e91f431fea2db2abbf19cd40131cd6acd667fe6a80c7d5ff7ae7c8cdcd6",
+  "same_existing_layer_count": 28,
+  "source_jpeg_thigh_join": {
+    "leg_left": {
+      "base": 1761,
+      "lift": 1542
+    },
+    "leg_right": {
+      "base": 4314,
+      "lift": 4306
+    }
+  },
+  "hip_uv_bbox": [
+    676,
+    196,
+    931,
+    347
+  ],
+  "source_sha256": "bdc7c0bdebfdb5bd2e95ba0bd041e602c4b0fffed05901a8b89c93e7638363c5"
+}

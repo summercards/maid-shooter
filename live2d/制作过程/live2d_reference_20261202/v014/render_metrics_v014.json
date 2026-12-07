@@ -1,0 +1,34 @@
+{
+  "closing_render_pixel_identical": true,
+  "shoe_renders_equal_to_v013_at_each_frame": true,
+  "layer_visibility_above_delta_7": {
+    "skirt_lace_03": 8767,
+    "skirt_lace_back_03": 278,
+    "skirt_front_03": 19438,
+    "skirt_back_03": 6662,
+    "skirt_lace_04": 9196,
+    "skirt_lace_back_04": 410,
+    "skirt_front_04": 18694,
+    "skirt_back_04": 6759,
+    "skirt_lace_06": 8461,
+    "skirt_lace_back_06": 669,
+    "skirt_front_06": 17040,
+    "skirt_back_06": 6891
+  },
+  "front_white_annotated_opaque_pixels_before_after": [
+    1226,
+    1005
+  ],
+  "front_white_lowest_annotated_y_before_after": [
+    360,
+    346
+  ],
+  "isolated_leg_visible_components_before_after": [
+    [
+      17481
+    ],
+    [
+      15231
+    ]
+  ]
+}

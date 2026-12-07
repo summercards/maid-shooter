@@ -1,0 +1,58 @@
+{
+  "mesh_keyframes": 0,
+  "mesh_shape_keys": 0,
+  "rig_base_unchanged": true,
+  "action_curves_unchanged": 3,
+  "parts": {
+    "skirt_front": {
+      "count": 64,
+      "frame1_uv_rest_error_px": 0.0001856311807341986,
+      "max_skin_pixel_movement": 34.793015895120746,
+      "min_signed_area_ratio": 0.7860755920410156,
+      "max_principal_stretch": 1.42301154066678,
+      "reversed_triangles": 0
+    },
+    "skirt_back": {
+      "count": 60,
+      "frame1_uv_rest_error_px": 0.00020471813758848173,
+      "max_skin_pixel_movement": 46.50725900739431,
+      "min_signed_area_ratio": 0.7975205183029175,
+      "max_principal_stretch": 1.4331432936018336,
+      "reversed_triangles": 0
+    },
+    "skirt_lace": {
+      "count": 64,
+      "frame1_uv_rest_error_px": 0.00024604058069758756,
+      "max_skin_pixel_movement": 34.84372897981429,
+      "min_signed_area_ratio": 0.6985138654708862,
+      "max_principal_stretch": 1.373849294198345,
+      "reversed_triangles": 0
+    },
+    "skirt_lace_back": {
+      "count": 52,
+      "frame1_uv_rest_error_px": 0.00013647875839232116,
+      "max_skin_pixel_movement": 33.6173681510949,
+      "min_signed_area_ratio": 0.7681921124458313,
+      "max_principal_stretch": 1.4842980342187297,
+      "reversed_triangles": 0
+    }
+  },
+  "silhouette": {
+    "skirt_front": {
+      "rendered_alpha_iou": 0.999282,
+      "cutoff_128_difference_pixels": 18
+    },
+    "skirt_back": {
+      "rendered_alpha_iou": 0.999561,
+      "cutoff_128_difference_pixels": 25
+    },
+    "skirt_lace": {
+      "rendered_alpha_iou": 0.998913,
+      "cutoff_128_difference_pixels": 22
+    },
+    "skirt_lace_back": {
+      "rendered_alpha_iou": 0.999323,
+      "cutoff_128_difference_pixels": 13
+    }
+  }
+}

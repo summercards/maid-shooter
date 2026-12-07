@@ -1,0 +1,10 @@
+Timeout (0:00:17)!
+Thread 0x00003d44 (most recent call first):
+  File "C:\Users\zhuangmenghong\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 771 in open
+  File "C:\Users\zhuangmenghong\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 787 in read_text
+  File "scripts/check_documentation_contracts.py", line 40 in check
+  File "scripts/check_documentation_contracts.py", line 126 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 98 in _run_module_code
+  File "<frozen runpy>", line 287 in run_path
+  File "<string>", line 1 in <module>

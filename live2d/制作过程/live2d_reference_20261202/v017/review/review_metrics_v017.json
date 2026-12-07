@@ -1,0 +1,458 @@
+{
+  "thresholds": {
+    "major_pixel_delta_8bit": 7,
+    "alpha_opaque_threshold": 128,
+    "atlas_keep_other_slots_exact": true,
+    "visible_layer_minimum_px_any_review_frame": 50,
+    "anchor_mask_iou_review_threshold": 0.9,
+    "screen_solo_mask_iou_review_threshold": 0.82,
+    "minimum_tile_change_visible_fraction": 0.12
+  },
+  "atlas": {
+    "skirt_front": {
+      "alpha_iou": 0.942514,
+      "opaque_before": 14440,
+      "opaque_after": 13742,
+      "bbox_before": [
+        7,
+        7,
+        277,
+        199
+      ],
+      "bbox_after": [
+        7,
+        7,
+        277,
+        199
+      ],
+      "disconnected_opaque_islands": [
+        1
+      ],
+      "gutter_alpha_zero": true,
+      "detached_translucent_texels": 0,
+      "interior_transparent_pixels": 1,
+      "visible_changed_fraction": 0.9662
+    },
+    "skirt_back": {
+      "alpha_iou": 0.999239,
+      "opaque_before": 38104,
+      "opaque_after": 38083,
+      "bbox_before": [
+        6,
+        7,
+        277,
+        190
+      ],
+      "bbox_after": [
+        6,
+        7,
+        277,
+        190
+      ],
+      "disconnected_opaque_islands": [],
+      "gutter_alpha_zero": true,
+      "detached_translucent_texels": 0,
+      "interior_transparent_pixels": 0,
+      "visible_changed_fraction": 0.8093
+    },
+    "skirt_lace": {
+      "alpha_iou": 0.930418,
+      "opaque_before": 17421,
+      "opaque_after": 16398,
+      "bbox_before": [
+        9,
+        7,
+        268,
+        168
+      ],
+      "bbox_after": [
+        9,
+        7,
+        268,
+        168
+      ],
+      "disconnected_opaque_islands": [],
+      "gutter_alpha_zero": true,
+      "detached_translucent_texels": 0,
+      "interior_transparent_pixels": 0,
+      "visible_changed_fraction": 0.9829
+    },
+    "skirt_lace_back": {
+      "alpha_iou": 0.998434,
+      "opaque_before": 12131,
+      "opaque_after": 12116,
+      "bbox_before": [
+        7,
+        8,
+        239,
+        120
+      ],
+      "bbox_after": [
+        7,
+        8,
+        239,
+        120
+      ],
+      "disconnected_opaque_islands": [],
+      "gutter_alpha_zero": true,
+      "detached_translucent_texels": 0,
+      "interior_transparent_pixels": 0,
+      "visible_changed_fraction": 0.9997
+    },
+    "non_skirt_changed_texels": 0
+  },
+  "renders": {
+    "01": {
+      "skirt_front": {
+        "alpha_iou": 0.942585,
+        "opaque_before": 21402,
+        "opaque_after": 20383,
+        "bbox_before": [
+          628,
+          183,
+          958,
+          418
+        ],
+        "bbox_after": [
+          628,
+          183,
+          958,
+          418
+        ],
+        "waist_anchor_alpha_iou": 0.995086,
+        "composite_contribution_px": 18798,
+        "right_trim_region_contribution_px": 3827
+      },
+      "skirt_back": {
+        "alpha_iou": 1.0,
+        "opaque_before": 56630,
+        "opaque_after": 56630,
+        "bbox_before": [
+          625,
+          191,
+          956,
+          414
+        ],
+        "bbox_after": [
+          625,
+          191,
+          956,
+          414
+        ],
+        "waist_anchor_alpha_iou": 1.0,
+        "composite_contribution_px": 7199,
+        "right_trim_region_contribution_px": 95
+      },
+      "skirt_lace": {
+        "alpha_iou": 0.933264,
+        "opaque_before": 25835,
+        "opaque_after": 24368,
+        "bbox_before": [
+          637,
+          187,
+          953,
+          384
+        ],
+        "bbox_after": [
+          637,
+          187,
+          953,
+          383
+        ],
+        "waist_anchor_alpha_iou": 1.0,
+        "composite_contribution_px": 7736,
+        "right_trim_region_contribution_px": 1103
+      },
+      "skirt_lace_back": {
+        "alpha_iou": 0.999944,
+        "opaque_before": 17997,
+        "opaque_after": 17996,
+        "bbox_before": [
+          656,
+          204,
+          938,
+          340
+        ],
+        "bbox_after": [
+          656,
+          204,
+          938,
+          340
+        ],
+        "waist_anchor_alpha_iou": 1.0,
+        "composite_contribution_px": 276,
+        "right_trim_region_contribution_px": 0
+      },
+      "outside_four_skirts_pixel_changes": 0,
+      "other_solo_changes": {
+        "skirt_edge": 0,
+        "leg_right": 0
+      }
+    },
+    "04": {
+      "skirt_front": {
+        "alpha_iou": 0.942913,
+        "opaque_before": 20901,
+        "opaque_after": 19906,
+        "bbox_before": [
+          597,
+          197,
+          935,
+          438
+        ],
+        "bbox_after": [
+          597,
+          197,
+          935,
+          437
+        ],
+        "waist_anchor_alpha_iou": 0.991582,
+        "composite_contribution_px": 17735,
+        "right_trim_region_contribution_px": 3384
+      },
+      "skirt_back": {
+        "alpha_iou": 0.999419,
+        "opaque_before": 56819,
+        "opaque_after": 56790,
+        "bbox_before": [
+          591,
+          209,
+          933,
+          432
+        ],
+        "bbox_after": [
+          591,
+          210,
+          933,
+          432
+        ],
+        "waist_anchor_alpha_iou": 0.998839,
+        "composite_contribution_px": 6739,
+        "right_trim_region_contribution_px": 132
+      },
+      "skirt_lace": {
+        "alpha_iou": 0.933578,
+        "opaque_before": 25237,
+        "opaque_after": 23814,
+        "bbox_before": [
+          612,
+          204,
+          930,
+          404
+        ],
+        "bbox_after": [
+          612,
+          204,
+          930,
+          404
+        ],
+        "waist_anchor_alpha_iou": 0.998278,
+        "composite_contribution_px": 8552,
+        "right_trim_region_contribution_px": 641
+      },
+      "skirt_lace_back": {
+        "alpha_iou": 0.998642,
+        "opaque_before": 17672,
+        "opaque_after": 17654,
+        "bbox_before": [
+          630,
+          223,
+          915,
+          361
+        ],
+        "bbox_after": [
+          630,
+          223,
+          915,
+          361
+        ],
+        "waist_anchor_alpha_iou": 0.998216,
+        "composite_contribution_px": 484,
+        "right_trim_region_contribution_px": 0
+      },
+      "outside_four_skirts_pixel_changes": 0,
+      "other_solo_changes": {
+        "skirt_edge": 0,
+        "leg_right": 0
+      }
+    },
+    "06": {
+      "skirt_front": {
+        "alpha_iou": 0.944037,
+        "opaque_before": 20486,
+        "opaque_after": 19532,
+        "bbox_before": [
+          607,
+          172,
+          952,
+          414
+        ],
+        "bbox_after": [
+          607,
+          173,
+          952,
+          413
+        ],
+        "waist_anchor_alpha_iou": 0.993714,
+        "composite_contribution_px": 16203,
+        "right_trim_region_contribution_px": 3578
+      },
+      "skirt_back": {
+        "alpha_iou": 0.999541,
+        "opaque_before": 56650,
+        "opaque_after": 56626,
+        "bbox_before": [
+          603,
+          191,
+          949,
+          409
+        ],
+        "bbox_after": [
+          603,
+          191,
+          949,
+          409
+        ],
+        "waist_anchor_alpha_iou": 0.998964,
+        "composite_contribution_px": 6930,
+        "right_trim_region_contribution_px": 264
+      },
+      "skirt_lace": {
+        "alpha_iou": 0.933979,
+        "opaque_before": 24169,
+        "opaque_after": 22788,
+        "bbox_before": [
+          623,
+          178,
+          945,
+          387
+        ],
+        "bbox_after": [
+          623,
+          178,
+          945,
+          387
+        ],
+        "waist_anchor_alpha_iou": 0.999051,
+        "composite_contribution_px": 7882,
+        "right_trim_region_contribution_px": 924
+      },
+      "skirt_lace_back": {
+        "alpha_iou": 0.998054,
+        "opaque_before": 16954,
+        "opaque_after": 16923,
+        "bbox_before": [
+          639,
+          204,
+          929,
+          335
+        ],
+        "bbox_after": [
+          639,
+          204,
+          929,
+          334
+        ],
+        "waist_anchor_alpha_iou": 0.996692,
+        "composite_contribution_px": 725,
+        "right_trim_region_contribution_px": 0
+      },
+      "outside_four_skirts_pixel_changes": 0,
+      "other_solo_changes": {
+        "skirt_edge": 0,
+        "leg_right": 0
+      }
+    },
+    "09": {
+      "skirt_front": {
+        "alpha_iou": 0.942498,
+        "opaque_before": 21210,
+        "opaque_after": 20206,
+        "bbox_before": [
+          630,
+          180,
+          962,
+          414
+        ],
+        "bbox_after": [
+          630,
+          180,
+          962,
+          414
+        ],
+        "waist_anchor_alpha_iou": 0.995399,
+        "composite_contribution_px": 18051,
+        "right_trim_region_contribution_px": 3805
+      },
+      "skirt_back": {
+        "alpha_iou": 0.999473,
+        "opaque_before": 56970,
+        "opaque_after": 56942,
+        "bbox_before": [
+          627,
+          191,
+          961,
+          417
+        ],
+        "bbox_after": [
+          627,
+          191,
+          961,
+          417
+        ],
+        "waist_anchor_alpha_iou": 0.99904,
+        "composite_contribution_px": 7484,
+        "right_trim_region_contribution_px": 161
+      },
+      "skirt_lace": {
+        "alpha_iou": 0.933088,
+        "opaque_before": 25184,
+        "opaque_after": 23756,
+        "bbox_before": [
+          640,
+          182,
+          958,
+          383
+        ],
+        "bbox_after": [
+          640,
+          182,
+          958,
+          383
+        ],
+        "waist_anchor_alpha_iou": 0.998102,
+        "composite_contribution_px": 7002,
+        "right_trim_region_contribution_px": 1167
+      },
+      "skirt_lace_back": {
+        "alpha_iou": 0.999032,
+        "opaque_before": 17571,
+        "opaque_after": 17554,
+        "bbox_before": [
+          657,
+          203,
+          943,
+          334
+        ],
+        "bbox_after": [
+          657,
+          203,
+          942,
+          334
+        ],
+        "waist_anchor_alpha_iou": 0.999297,
+        "composite_contribution_px": 452,
+        "right_trim_region_contribution_px": 0
+      },
+      "outside_four_skirts_pixel_changes": 0,
+      "other_solo_changes": {
+        "skirt_edge": 0,
+        "leg_right": 0
+      }
+    }
+  },
+  "warnings": [],
+  "errors": [],
+  "cycle_endpoint_rgba_exact": true,
+  "cycle_endpoint_material_changes": 0
+}

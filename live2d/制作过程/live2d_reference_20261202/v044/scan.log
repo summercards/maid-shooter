@@ -1,0 +1,32 @@
+02:38:19 - tripo_addon - [task.py:21] - INFO - WebSocket server started on port 60600
+02:38:19 - tripo_addon - [ws_server.py:113] - INFO - WebSocket server running on ws://127.0.0.1:60600
+02:38:19 - tripo_addon - [ws_server.py:118] - INFO - Heartbeat monitoring started (timeout: 120s)
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+Custom bone list not found.
+Custom name list file is not a valid name list file
+### Loaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon registered
+[Tripo3D] Log file: C:\Users\ZHUANG~1\AppData\Local\Temp\tripo3d_blender_bridge.log
+Reloading external rigs...
+Reloading external metarigs...
+{"min_areas": {"leg_left": 0.8118200617611588, "leg_right": 0.8697536055515108, "sock_left": 0.7562279497421651, "sock_right": 0.7788131966716159, "shoe_left": 0.8084648140541405, "shoe_right": 0.7958630167775359, "pelvis": 0.9716754538704562, "skirt_back": 0.846962801199012, "skirt_lace": 0.7458317880349203, "skirt_front": 0.8427869810077478, "skirt_edge": 0.8308049820628369, "skirt_bow": 0.5185518330074199, "skirt_lace_back": 0.7263511628054161, "skirt_lace_back_join": 0.6374426807188017, "torso": 0.28643172268025235, "neck": 0.6633231474208591, "head_occlusion_collar": 0.28643172268025235, "arm_far": 0.31688823671918054, "arm_near": 0.42536207561487843, "hand_far": 0.3080478848403458, "hand_near": 0.3999207913415447, "gun": 0.49254652894932777, "head_v032_back": 0.6823366405614749, "head_v032_face": 0.7288520686605842, "head_v032_fringe": 0.6564537324052421, "head_v032_side": 0.7316663761659522, "head_v032_bow": 0.8109425125936308}, "max_areas": {"leg_left": 1.176614636172608, "leg_right": 1.2473746333990348, "sock_left": 1.1302711140282509, "sock_right": 1.0562678322471875, "shoe_left": 1, "shoe_right": 1, "pelvis": 1.0127167776033805, "skirt_back": 1.1993903574497933, "skirt_lace": 1.4419824460713635, "skirt_front": 1.2628295015667883, "skirt_edge": 1.6301117137230847, "skirt_bow": 1.1813490727674603, "skirt_lace_back": 1.1727593550747362, "skirt_lace_back_join": 1.38538931223921, "torso": 1.3644419822842757, "neck": 1.2180919422134229, "head_occlusion_collar": 1.3644419822842757, "arm_far": 1.0439350162044205, "arm_near": 1.0265383378155415, "hand_far": 1.0032322339558648, "hand_near": 1.0262570283609287, "gun": 1, "head_v032_back": 1.0986573033215434, "head_v032_face": 1.0000057051684261, "head_v032_fringe": 1.1149148626129854, "head_v032_side": 1.0446609393281947, "head_v032_bow": 1.3582535672794622}, "flips": {}}
+02:38:20 - tripo_addon - [ws_server.py:88] - INFO - Stopping WebSocket server...
+02:38:20 - tripo_addon - [task.py:27] - INFO - WebSocket server stop requested
+02:38:20 - tripo_addon - [ws_server.py:77] - INFO - Event loop closed
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon unregistered
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "I:\工作项目\女仆射击\live2d\live2d_reference_puppet_v044.blend"
+
+Blender quit

@@ -1,0 +1,1980 @@
+{
+  "before": "I:\\工作项目\\shellstrom2\\ShellStorm2-work\\live2d_reference_20261202\\v009\\live2d_reference_puppet_v009.blend",
+  "after": "I:\\工作项目\\shellstrom2\\ShellStorm2-work\\live2d_reference_20261202\\v010\\draft_v010.blend",
+  "layers": {
+    "skirt_back": {
+      "vertex_count": {
+        "before": 63,
+        "after": 209,
+        "delta": 146
+      },
+      "triangle_count": {
+        "before": 84,
+        "after": 336,
+        "delta": 252
+      },
+      "regions": {
+        "marked_region": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 46512.641531,
+            "after": 44378.833203,
+            "delta": -2133.808328
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.338323,
+              "after": 1.209059,
+              "delta": -0.129264
+            },
+            "sigma_min_p05": {
+              "before": 0.620726,
+              "after": 0.867037,
+              "delta": 0.246311
+            },
+            "edge_stretch_p95": {
+              "before": 1.242063,
+              "after": 1.201676,
+              "delta": -0.040387
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.612611,
+              "after": 0.907316,
+              "delta": 0.294705
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.39143,
+              "after": 1.21981,
+              "delta": -0.17162
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.575227,
+              "after": 0.862983,
+              "delta": 0.287756
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.287411,
+              "after": 1.208495,
+              "delta": -0.078916
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "upper_scallops": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 13961.85622,
+            "after": 13106.291118,
+            "delta": -855.565102
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.103665,
+              "after": 1.06195,
+              "delta": -0.041715
+            },
+            "sigma_min_p05": {
+              "before": 0.697398,
+              "after": 0.90428,
+              "delta": 0.206882
+            },
+            "edge_stretch_p95": {
+              "before": 1.020016,
+              "after": 1.060253,
+              "delta": 0.040237
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.684176,
+              "after": 0.948387,
+              "delta": 0.264211
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.120953,
+              "after": 1.069438,
+              "delta": -0.051515
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.660816,
+              "after": 0.89809,
+              "delta": 0.237274
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.022249,
+              "after": 1.065779,
+              "delta": 0.04353
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "left_falling_return": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 10629.870004,
+            "after": 10237.311311,
+            "delta": -392.558693
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.062407,
+              "after": 1.171476,
+              "delta": 0.109069
+            },
+            "sigma_min_p05": {
+              "before": 0.609797,
+              "after": 0.866301,
+              "delta": 0.256504
+            },
+            "edge_stretch_p95": {
+              "before": 1.035071,
+              "after": 1.161054,
+              "delta": 0.125983
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.597532,
+              "after": 0.887184,
+              "delta": 0.289652
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.071323,
+              "after": 1.198006,
+              "delta": 0.126683
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.55801,
+              "after": 0.859032,
+              "delta": 0.301022
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.040841,
+              "after": 1.181105,
+              "delta": 0.140264
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "right_join": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 3650.477982,
+            "after": 3857.767182,
+            "delta": 207.2892
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.031864,
+              "after": 1.051653,
+              "delta": 0.019789
+            },
+            "sigma_min_p05": {
+              "before": 0.932065,
+              "after": 0.940989,
+              "delta": 0.008924
+            },
+            "edge_stretch_p95": {
+              "before": 1.0202,
+              "after": 1.036048,
+              "delta": 0.015848
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.933249,
+              "after": 0.957132,
+              "delta": 0.023883
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.035118,
+              "after": 1.052579,
+              "delta": 0.017461
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.925241,
+              "after": 0.93784,
+              "delta": 0.012599
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.022345,
+              "after": 1.036048,
+              "delta": 0.013703
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "f10_left_scallop": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 2533.415941,
+            "after": 2538.047939,
+            "delta": 4.631998
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.015063,
+              "after": 1.00523,
+              "delta": -0.009833
+            },
+            "sigma_min_p05": {
+              "before": 0.99272,
+              "after": 0.991659,
+              "delta": -0.001061
+            },
+            "edge_stretch_p95": {
+              "before": 1.009424,
+              "after": 1.004961,
+              "delta": -0.004463
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.989392,
+              "after": 0.995857,
+              "delta": 0.006465
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.072925,
+              "after": 1.098534,
+              "delta": 0.025609
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.644566,
+              "after": 0.876708,
+              "delta": 0.232142
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.024066,
+              "after": 1.064546,
+              "delta": 0.04048
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "f10_right_thigh": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 2269.093829,
+            "after": 2265.191694,
+            "delta": -3.902135
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.009126,
+              "after": 1.003367,
+              "delta": -0.005759
+            },
+            "sigma_min_p05": {
+              "before": 0.997111,
+              "after": 0.998184,
+              "delta": 0.001073
+            },
+            "edge_stretch_p95": {
+              "before": 1.0091,
+              "after": 1.003137,
+              "delta": -0.005963
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.996797,
+              "after": 0.998814,
+              "delta": 0.002017
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.034324,
+              "after": 1.086927,
+              "delta": 0.052603
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.906938,
+              "after": 0.896573,
+              "delta": -0.010365
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.031713,
+              "after": 1.086523,
+              "delta": 0.05481
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "f10_right_piping_join": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 4069.179519,
+            "after": 4105.212995,
+            "delta": 36.033476
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.004418,
+              "after": 1.01269,
+              "delta": 0.008272
+            },
+            "sigma_min_p05": {
+              "before": 0.994183,
+              "after": 0.983264,
+              "delta": -0.010919
+            },
+            "edge_stretch_p95": {
+              "before": 1.004107,
+              "after": 1.010982,
+              "delta": 0.006875
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.99473,
+              "after": 0.987488,
+              "delta": -0.007242
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.087076,
+              "after": 1.179396,
+              "delta": 0.09232
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.87796,
+              "after": 0.782033,
+              "delta": -0.095927
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.062948,
+              "after": 1.157301,
+              "delta": 0.094353
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "f10_right_wine_tip": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 304.059635,
+            "after": 225.681878,
+            "delta": -78.377757
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.004819,
+              "after": 1.049504,
+              "delta": 0.044685
+            },
+            "sigma_min_p05": {
+              "before": 0.993488,
+              "after": 0.955706,
+              "delta": -0.037782
+            },
+            "edge_stretch_p95": {
+              "before": 1.004814,
+              "after": 1.045394,
+              "delta": 0.04058
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.997711,
+              "after": 0.94143,
+              "delta": -0.056281
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.147158,
+              "after": 1.580835,
+              "delta": 0.433677
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.876676,
+              "after": 0.608877,
+              "delta": -0.267799
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.120944,
+              "after": 1.552695,
+              "delta": 0.431751
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        }
+      }
+    },
+    "skirt_edge": {
+      "vertex_count": {
+        "before": 24,
+        "after": 72,
+        "delta": 48
+      },
+      "triangle_count": {
+        "before": 25,
+        "after": 100,
+        "delta": 75
+      },
+      "regions": {
+        "marked_region": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 2046.545657,
+            "after": 1745.276258,
+            "delta": -301.269399
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.306606,
+              "after": 1.079244,
+              "delta": -0.227362
+            },
+            "sigma_min_p05": {
+              "before": 0.458847,
+              "after": 0.893775,
+              "delta": 0.434928
+            },
+            "edge_stretch_p95": {
+              "before": 1.196766,
+              "after": 1.076983,
+              "delta": -0.119783
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.509257,
+              "after": 0.952158,
+              "delta": 0.442901
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.339046,
+              "after": 1.079244,
+              "delta": -0.259802
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.406757,
+              "after": 0.893775,
+              "delta": 0.487018
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.226624,
+              "after": 1.076983,
+              "delta": -0.149641
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "upper_scallops": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 35.213724,
+            "after": 13.091525,
+            "delta": -22.122199
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.013593,
+              "after": 1.040464,
+              "delta": 0.026871
+            },
+            "sigma_min_p05": {
+              "before": 0.49871,
+              "after": 0.96701,
+              "delta": 0.4683
+            },
+            "edge_stretch_p95": {
+              "before": 1.057386,
+              "after": 1.024975,
+              "delta": -0.032411
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.527945,
+              "after": 1.006139,
+              "delta": 0.478194
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.022438,
+              "after": 1.040464,
+              "delta": 0.018026
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.451425,
+              "after": 0.96701,
+              "delta": 0.515585
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.066053,
+              "after": 1.024975,
+              "delta": -0.041078
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "left_falling_return": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 0.0,
+            "after": 0.0,
+            "delta": 0.0
+          }
+        },
+        "right_join": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 1665.307254,
+            "after": 1431.010811,
+            "delta": -234.296443
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.304583,
+              "after": 1.078892,
+              "delta": -0.225691
+            },
+            "sigma_min_p05": {
+              "before": 0.458847,
+              "after": 0.889692,
+              "delta": 0.430845
+            },
+            "edge_stretch_p95": {
+              "before": 1.184269,
+              "after": 1.076983,
+              "delta": -0.107286
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.506578,
+              "after": 0.951505,
+              "delta": 0.444927
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.336934,
+              "after": 1.078892,
+              "delta": -0.258042
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.406757,
+              "after": 0.889692,
+              "delta": 0.482935
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.213787,
+              "after": 1.076983,
+              "delta": -0.136804
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "f10_left_scallop": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 0.0,
+            "after": 0.0,
+            "delta": 0.0
+          }
+        },
+        "f10_right_thigh": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 0.0,
+            "after": 0.0,
+            "delta": 0.0
+          }
+        },
+        "f10_right_piping_join": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 505.513719,
+            "after": 476.06341,
+            "delta": -29.450309
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.016245,
+              "after": 1.032793,
+              "delta": 0.016548
+            },
+            "sigma_min_p05": {
+              "before": 0.996453,
+              "after": 0.986996,
+              "delta": -0.009457
+            },
+            "edge_stretch_p95": {
+              "before": 1.012345,
+              "after": 1.033472,
+              "delta": 0.021127
+            },
+            "triangle_area_ratio_p05": {
+              "before": 1.00032,
+              "after": 1.000266,
+              "delta": -5.4e-05
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.193018,
+              "after": 1.356526,
+              "delta": 0.163508
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.848459,
+              "after": 0.867148,
+              "delta": 0.018689
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.170247,
+              "after": 1.312901,
+              "delta": 0.142654
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "f10_right_wine_tip": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 3.338759,
+            "after": 12.541161,
+            "delta": 9.202402
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.018411,
+              "after": 1.060698,
+              "delta": 0.042287
+            },
+            "sigma_min_p05": {
+              "before": 0.995443,
+              "after": 0.981319,
+              "delta": -0.014124
+            },
+            "edge_stretch_p95": {
+              "before": 1.01656,
+              "after": 1.052444,
+              "delta": 0.035884
+            },
+            "triangle_area_ratio_p05": {
+              "before": 1.013771,
+              "after": 0.999945,
+              "delta": -0.013826
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.220354,
+              "after": 1.4913,
+              "delta": 0.270946
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.832571,
+              "after": 0.822159,
+              "delta": -0.010412
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.198117,
+              "after": 1.416413,
+              "delta": 0.218296
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        }
+      }
+    },
+    "skirt_front": {
+      "vertex_count": {
+        "before": 69,
+        "after": 221,
+        "delta": 152
+      },
+      "triangle_count": {
+        "before": 84,
+        "after": 336,
+        "delta": 252
+      },
+      "regions": {
+        "marked_region": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 15077.383797,
+            "after": 13670.818901,
+            "delta": -1406.564896
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.464357,
+              "after": 1.10643,
+              "delta": -0.357927
+            },
+            "sigma_min_p05": {
+              "before": 0.29743,
+              "after": 0.804932,
+              "delta": 0.507502
+            },
+            "edge_stretch_p95": {
+              "before": 1.391193,
+              "after": 1.079693,
+              "delta": -0.3115
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.356349,
+              "after": 0.857692,
+              "delta": 0.501343
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.524107,
+              "after": 1.10643,
+              "delta": -0.417677
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.236451,
+              "after": 0.804932,
+              "delta": 0.568481
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.432991,
+              "after": 1.079693,
+              "delta": -0.353298
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "upper_scallops": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 8570.399449,
+            "after": 7265.711442,
+            "delta": -1304.688007
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.133334,
+              "after": 1.092613,
+              "delta": -0.040721
+            },
+            "sigma_min_p05": {
+              "before": 0.380869,
+              "after": 0.822506,
+              "delta": 0.441637
+            },
+            "edge_stretch_p95": {
+              "before": 1.095717,
+              "after": 1.074772,
+              "delta": -0.020945
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.384871,
+              "after": 0.868309,
+              "delta": 0.483438
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.150351,
+              "after": 1.092613,
+              "delta": -0.057738
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.307617,
+              "after": 0.822506,
+              "delta": 0.514889
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.11292,
+              "after": 1.075355,
+              "delta": -0.037565
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "left_falling_return": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 1807.107293,
+            "after": 1684.187999,
+            "delta": -122.919294
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.983338,
+              "after": 1.049405,
+              "delta": -0.933933
+            },
+            "sigma_min_p05": {
+              "before": 0.297367,
+              "after": 0.810742,
+              "delta": 0.513375
+            },
+            "edge_stretch_p95": {
+              "before": 1.883712,
+              "after": 1.046081,
+              "delta": -0.837631
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.297573,
+              "after": 0.84574,
+              "delta": 0.548167
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 2.095792,
+              "after": 1.049405,
+              "delta": -1.046387
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.236392,
+              "after": 0.803605,
+              "delta": 0.567213
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.99145,
+              "after": 1.046228,
+              "delta": -0.945222
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "right_join": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 4149.699723,
+            "after": 3939.417057,
+            "delta": -210.282666
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.517124,
+              "after": 1.119442,
+              "delta": -0.397682
+            },
+            "sigma_min_p05": {
+              "before": 0.359032,
+              "after": 0.778398,
+              "delta": 0.419366
+            },
+            "edge_stretch_p95": {
+              "before": 1.457726,
+              "after": 1.082051,
+              "delta": -0.375675
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.424935,
+              "after": 0.866155,
+              "delta": 0.44122
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.586221,
+              "after": 1.119442,
+              "delta": -0.466779
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.328636,
+              "after": 0.778398,
+              "delta": 0.449762
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.534657,
+              "after": 1.082051,
+              "delta": -0.452606
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "f10_left_scallop": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 341.12709,
+            "after": 308.182123,
+            "delta": -32.944967
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.006471,
+              "after": 1.002624,
+              "delta": -0.003847
+            },
+            "sigma_min_p05": {
+              "before": 0.970633,
+              "after": 0.997903,
+              "delta": 0.02727
+            },
+            "edge_stretch_p95": {
+              "before": 1.005509,
+              "after": 1.002481,
+              "delta": -0.003028
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.964488,
+              "after": 0.999397,
+              "delta": 0.034909
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.247696,
+              "after": 1.061846,
+              "delta": -0.18585
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.396829,
+              "after": 0.760058,
+              "delta": 0.363229
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.128863,
+              "after": 1.056571,
+              "delta": -0.072292
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "f10_right_thigh": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 144.337287,
+            "after": 134.83863,
+            "delta": -9.498657
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.006173,
+              "after": 1.007349,
+              "delta": 0.001176
+            },
+            "sigma_min_p05": {
+              "before": 0.970001,
+              "after": 0.979548,
+              "delta": 0.009547
+            },
+            "edge_stretch_p95": {
+              "before": 1.001373,
+              "after": 1.005257,
+              "delta": 0.003884
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.975191,
+              "after": 0.985295,
+              "delta": 0.010104
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.224975,
+              "after": 1.112711,
+              "delta": -0.112264
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.328979,
+              "after": 0.751548,
+              "delta": 0.422569
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.209826,
+              "after": 1.081506,
+              "delta": -0.12832
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "f10_right_piping_join": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 1689.399382,
+            "after": 1533.453882,
+            "delta": -155.9455
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.021033,
+              "after": 1.043658,
+              "delta": 0.022625
+            },
+            "sigma_min_p05": {
+              "before": 0.984417,
+              "after": 0.986229,
+              "delta": 0.001812
+            },
+            "edge_stretch_p95": {
+              "before": 1.016926,
+              "after": 1.043636,
+              "delta": 0.02671
+            },
+            "triangle_area_ratio_p05": {
+              "before": 1.000094,
+              "after": 0.99571,
+              "delta": -0.004384
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.616269,
+              "after": 1.361028,
+              "delta": -0.255241
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.698719,
+              "after": 0.875048,
+              "delta": 0.176329
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.449662,
+              "after": 1.360941,
+              "delta": -0.088721
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "f10_right_wine_tip": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 887.650891,
+            "after": 821.966317,
+            "delta": -65.684574
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.017034,
+              "after": 1.066544,
+              "delta": 0.04951
+            },
+            "sigma_min_p05": {
+              "before": 0.986472,
+              "after": 0.952538,
+              "delta": -0.033934
+            },
+            "edge_stretch_p95": {
+              "before": 1.013971,
+              "after": 1.056976,
+              "delta": 0.043005
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.994196,
+              "after": 0.974902,
+              "delta": -0.019294
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.195047,
+              "after": 1.533324,
+              "delta": 0.338277
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.791556,
+              "after": 0.686691,
+              "delta": -0.104865
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.193264,
+              "after": 1.483532,
+              "delta": 0.290268
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        }
+      }
+    },
+    "skirt_lace": {
+      "vertex_count": {
+        "before": 72,
+        "after": 235,
+        "delta": 163
+      },
+      "triangle_count": {
+        "before": 92,
+        "after": 368,
+        "delta": 276
+      },
+      "regions": {
+        "marked_region": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 20607.090956,
+            "after": 19618.914562,
+            "delta": -988.176394
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.526862,
+              "after": 1.134784,
+              "delta": -0.392078
+            },
+            "sigma_min_p05": {
+              "before": 0.348316,
+              "after": 0.773077,
+              "delta": 0.424761
+            },
+            "edge_stretch_p95": {
+              "before": 1.40038,
+              "after": 1.101171,
+              "delta": -0.299209
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.393781,
+              "after": 0.838573,
+              "delta": 0.444792
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.526862,
+              "after": 1.137453,
+              "delta": -0.389409
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.348316,
+              "after": 0.763087,
+              "delta": 0.414771
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.40038,
+              "after": 1.101392,
+              "delta": -0.298988
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "upper_scallops": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 14236.680936,
+            "after": 11755.865483,
+            "delta": -2480.815453
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.259292,
+              "after": 1.097753,
+              "delta": -0.161539
+            },
+            "sigma_min_p05": {
+              "before": 0.329671,
+              "after": 0.803267,
+              "delta": 0.473596
+            },
+            "edge_stretch_p95": {
+              "before": 1.250709,
+              "after": 1.086284,
+              "delta": -0.164425
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.248028,
+              "after": 0.850435,
+              "delta": 0.602407
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.259292,
+              "after": 1.097753,
+              "delta": -0.161539
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.329671,
+              "after": 0.803267,
+              "delta": 0.473596
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.250709,
+              "after": 1.086284,
+              "delta": -0.164425
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "left_falling_return": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 2138.288284,
+            "after": 2858.233261,
+            "delta": 719.944977
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.742602,
+              "after": 1.063005,
+              "delta": -0.679597
+            },
+            "sigma_min_p05": {
+              "before": 0.267493,
+              "after": 0.797814,
+              "delta": 0.530321
+            },
+            "edge_stretch_p95": {
+              "before": 1.642734,
+              "after": 1.044151,
+              "delta": -0.598583
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.393078,
+              "after": 0.827537,
+              "delta": 0.434459
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.742602,
+              "after": 1.063005,
+              "delta": -0.679597
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.267493,
+              "after": 0.797814,
+              "delta": 0.530321
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.642734,
+              "after": 1.053813,
+              "delta": -0.588921
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "right_join": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 4646.956551,
+            "after": 4102.747003,
+            "delta": -544.209548
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.537958,
+              "after": 1.140654,
+              "delta": -0.397304
+            },
+            "sigma_min_p05": {
+              "before": 0.381153,
+              "after": 0.76521,
+              "delta": 0.384057
+            },
+            "edge_stretch_p95": {
+              "before": 1.399168,
+              "after": 1.105525,
+              "delta": -0.293643
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.51319,
+              "after": 0.870679,
+              "delta": 0.357489
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.537958,
+              "after": 1.14639,
+              "delta": -0.391568
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.381153,
+              "after": 0.758136,
+              "delta": 0.376983
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.399168,
+              "after": 1.106709,
+              "delta": -0.292459
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "f10_left_scallop": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 1474.443443,
+            "after": 1274.430898,
+            "delta": -200.012545
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.000469,
+              "after": 1.012857,
+              "delta": 0.012388
+            },
+            "sigma_min_p05": {
+              "before": 0.900668,
+              "after": 0.968181,
+              "delta": 0.067513
+            },
+            "edge_stretch_p95": {
+              "before": 0.992895,
+              "after": 1.006843,
+              "delta": 0.013948
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.88773,
+              "after": 0.97935,
+              "delta": 0.09162
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.189342,
+              "after": 1.06404,
+              "delta": -0.125302
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.206836,
+              "after": 0.774556,
+              "delta": 0.56772
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.172834,
+              "after": 1.031923,
+              "delta": -0.140911
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "f10_right_thigh": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 578.424127,
+            "after": 536.273117,
+            "delta": -42.15101
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.011097,
+              "after": 1.037407,
+              "delta": 0.02631
+            },
+            "sigma_min_p05": {
+              "before": 0.932811,
+              "after": 0.919293,
+              "delta": -0.013518
+            },
+            "edge_stretch_p95": {
+              "before": 1.005311,
+              "after": 1.019756,
+              "delta": 0.014445
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.940435,
+              "after": 0.952608,
+              "delta": 0.012173
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.174203,
+              "after": 1.154585,
+              "delta": -0.019618
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.371253,
+              "after": 0.681087,
+              "delta": 0.309834
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.152601,
+              "after": 1.106567,
+              "delta": -0.046034
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "f10_right_piping_join": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 1976.016844,
+            "after": 1935.248098,
+            "delta": -40.768746
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.045038,
+              "after": 1.108999,
+              "delta": 0.063961
+            },
+            "sigma_min_p05": {
+              "before": 0.920482,
+              "after": 0.8305,
+              "delta": -0.089982
+            },
+            "edge_stretch_p95": {
+              "before": 1.038008,
+              "after": 1.092533,
+              "delta": 0.054525
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.97072,
+              "after": 0.8697,
+              "delta": -0.10102
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.632652,
+              "after": 1.44083,
+              "delta": -0.191822
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.39346,
+              "after": 0.476723,
+              "delta": 0.083263
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.914555,
+              "after": 1.346098,
+              "delta": -0.568457
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "f10_right_wine_tip": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 78.369606,
+            "after": 60.239932,
+            "delta": -18.129674
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.017765,
+              "after": 1.15362,
+              "delta": 0.135855
+            },
+            "sigma_min_p05": {
+              "before": 0.997633,
+              "after": 0.984219,
+              "delta": -0.013414
+            },
+            "edge_stretch_p95": {
+              "before": 1.015599,
+              "after": 1.144614,
+              "delta": 0.129015
+            },
+            "triangle_area_ratio_p05": {
+              "before": 1.007543,
+              "after": 1.050452,
+              "delta": 0.042909
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.114815,
+              "after": 1.50098,
+              "delta": 0.386165
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.735492,
+              "after": 0.712638,
+              "delta": -0.022854
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.10836,
+              "after": 1.480871,
+              "delta": 0.372511
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        }
+      }
+    },
+    "skirt_lace_back": {
+      "vertex_count": {
+        "before": 43,
+        "after": 132,
+        "delta": 89
+      },
+      "triangle_count": {
+        "before": 47,
+        "after": 188,
+        "delta": 141
+      },
+      "regions": {
+        "marked_region": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 18396.42407,
+            "after": 16927.759935,
+            "delta": -1468.664135
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.176214,
+              "after": 1.07456,
+              "delta": -0.101654
+            },
+            "sigma_min_p05": {
+              "before": 0.561911,
+              "after": 0.855084,
+              "delta": 0.293173
+            },
+            "edge_stretch_p95": {
+              "before": 1.137401,
+              "after": 1.056387,
+              "delta": -0.081014
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.618051,
+              "after": 0.891876,
+              "delta": 0.273825
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.176214,
+              "after": 1.074885,
+              "delta": -0.101329
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.561911,
+              "after": 0.855084,
+              "delta": 0.293173
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.137401,
+              "after": 1.057436,
+              "delta": -0.079965
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "upper_scallops": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 12528.675386,
+            "after": 11509.090247,
+            "delta": -1019.585139
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.14885,
+              "after": 1.073514,
+              "delta": -0.075336
+            },
+            "sigma_min_p05": {
+              "before": 0.57958,
+              "after": 0.871787,
+              "delta": 0.292207
+            },
+            "edge_stretch_p95": {
+              "before": 1.124808,
+              "after": 1.048535,
+              "delta": -0.076273
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.663788,
+              "after": 0.89927,
+              "delta": 0.235482
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.14885,
+              "after": 1.074145,
+              "delta": -0.074705
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.57958,
+              "after": 0.871787,
+              "delta": 0.292207
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.124808,
+              "after": 1.049968,
+              "delta": -0.07484
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "left_falling_return": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 3716.25218,
+            "after": 3302.570182,
+            "delta": -413.681998
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.238533,
+              "after": 1.07937,
+              "delta": -0.159163
+            },
+            "sigma_min_p05": {
+              "before": 0.450968,
+              "after": 0.831284,
+              "delta": 0.380316
+            },
+            "edge_stretch_p95": {
+              "before": 1.161882,
+              "after": 1.073776,
+              "delta": -0.088106
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.536842,
+              "after": 0.881297,
+              "delta": 0.344455
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.238533,
+              "after": 1.07937,
+              "delta": -0.159163
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.450968,
+              "after": 0.831284,
+              "delta": 0.380316
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.161882,
+              "after": 1.073776,
+              "delta": -0.088106
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "right_join": {
+          "selection_frame": 6,
+          "weighted_rest_area_px2": {
+            "before": 2316.111013,
+            "after": 2189.880014,
+            "delta": -126.230999
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.114734,
+              "after": 1.029496,
+              "delta": -0.085238
+            },
+            "sigma_min_p05": {
+              "before": 0.822192,
+              "after": 0.93886,
+              "delta": 0.116668
+            },
+            "edge_stretch_p95": {
+              "before": 1.060684,
+              "after": 1.016365,
+              "delta": -0.044319
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.827538,
+              "after": 0.93583,
+              "delta": 0.108292
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.114734,
+              "after": 1.029853,
+              "delta": -0.084881
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.822192,
+              "after": 0.933571,
+              "delta": 0.111379
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.060684,
+              "after": 1.016367,
+              "delta": -0.044317
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "f10_left_scallop": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 2300.832848,
+            "after": 2360.450471,
+            "delta": 59.617623
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.023171,
+              "after": 1.007058,
+              "delta": -0.016113
+            },
+            "sigma_min_p05": {
+              "before": 0.952827,
+              "after": 0.976173,
+              "delta": 0.023346
+            },
+            "edge_stretch_p95": {
+              "before": 1.011619,
+              "after": 1.003906,
+              "delta": -0.007713
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.966499,
+              "after": 0.982438,
+              "delta": 0.015939
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.238533,
+              "after": 1.057478,
+              "delta": -0.181055
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.579095,
+              "after": 0.83136,
+              "delta": 0.252265
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.155335,
+              "after": 1.036095,
+              "delta": -0.11924
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "f10_right_thigh": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 188.839799,
+            "after": 148.078939,
+            "delta": -40.76086
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.004542,
+              "after": 1.014541,
+              "delta": 0.009999
+            },
+            "sigma_min_p05": {
+              "before": 0.987372,
+              "after": 0.984317,
+              "delta": -0.003055
+            },
+            "edge_stretch_p95": {
+              "before": 1.003474,
+              "after": 1.009986,
+              "delta": 0.006512
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.987919,
+              "after": 0.992973,
+              "delta": 0.005054
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.03624,
+              "after": 1.067942,
+              "delta": 0.031702
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.882109,
+              "after": 0.909899,
+              "delta": 0.02779
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.028816,
+              "after": 1.051935,
+              "delta": 0.023119
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "f10_right_piping_join": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 523.298103,
+            "after": 349.912935,
+            "delta": -173.385168
+          },
+          "at_annotation": {
+            "sigma_max_p95": {
+              "before": 1.010667,
+              "after": 1.003016,
+              "delta": -0.007651
+            },
+            "sigma_min_p05": {
+              "before": 0.978234,
+              "after": 0.956783,
+              "delta": -0.021451
+            },
+            "edge_stretch_p95": {
+              "before": 1.007382,
+              "after": 1.000303,
+              "delta": -0.007079
+            },
+            "triangle_area_ratio_p05": {
+              "before": 0.98653,
+              "after": 0.959966,
+              "delta": -0.026564
+            }
+          },
+          "whole_loop": {
+            "peak_sigma_max_p95": {
+              "before": 1.109772,
+              "after": 1.009208,
+              "delta": -0.100564
+            },
+            "lowest_sigma_min_p05": {
+              "before": 0.799429,
+              "after": 0.84796,
+              "delta": 0.048531
+            },
+            "peak_edge_stretch_p95": {
+              "before": 1.081109,
+              "after": 1.002082,
+              "delta": -0.079027
+            },
+            "max_flipped_area_share": {
+              "before": 0.0,
+              "after": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "f10_right_wine_tip": {
+          "selection_frame": 10,
+          "weighted_rest_area_px2": {
+            "before": 0.0,
+            "after": 0.0,
+            "delta": 0.0
+          }
+        }
+      }
+    }
+  }
+}

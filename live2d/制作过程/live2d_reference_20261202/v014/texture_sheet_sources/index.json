@@ -1,0 +1,258 @@
+{
+  "leg_left": {
+    "from": "leg_left｜附件直拆",
+    "sha256": "f8f323bb1a223cbd26ab3651cff9c19037093ee08f6f837c62a0b46d2a6f2a0c",
+    "size": [
+      254,
+      481
+    ]
+  },
+  "leg_left_lift": {
+    "from": "leg_left｜接边遮罩",
+    "sha256": "6c767ae559edc4c8bf407084189161764156bc3dd2e83a2d55f90dad8c4abc65",
+    "size": [
+      254,
+      481
+    ]
+  },
+  "leg_right": {
+    "from": "leg_right_v014_base.png",
+    "sha256": "9c83272d9c4120ebbe462593ef9041ea87656db95bb661a8e256c12eb8156e79",
+    "size": [
+      291,
+      490
+    ]
+  },
+  "leg_right_lift": {
+    "from": "leg_right_v014_lift.png",
+    "sha256": "6b2fef4c9c168bab5aa6f33201052fee35465ed420f5a2934fb796b49a6ec2e9",
+    "size": [
+      291,
+      490
+    ]
+  },
+  "sock_left": {
+    "from": "sock_left.png",
+    "sha256": "e3e292c2bb3987ba4e17e6864d2a2cef43a2637c97318a51787862afde13b5a1",
+    "size": [
+      122,
+      202
+    ]
+  },
+  "sock_right": {
+    "from": "sock_right.png",
+    "sha256": "a877e71b6209967658229c54250c539b549305484618e28dd0c05493c7f465cc",
+    "size": [
+      141,
+      200
+    ]
+  },
+  "shoe_left": {
+    "from": "shoe_left.png",
+    "sha256": "b2614e63c5a339f9f3ac5a37ce86822a8bac65cb298efcc326db87e0619234e7",
+    "size": [
+      108,
+      93
+    ]
+  },
+  "shoe_right": {
+    "from": "shoe_right.png",
+    "sha256": "a3324b85f14acba9b51bcb123e7d698e7a71068920c036cf66125b42651263f2",
+    "size": [
+      94,
+      100
+    ]
+  },
+  "pelvis_left": {
+    "from": "pelvis_left｜附件直拆",
+    "sha256": "8ca0c565dc8effc823e1ee5549f2e056714f85a9e584582b21611335eb9e19e4",
+    "size": [
+      255,
+      151
+    ]
+  },
+  "pelvis_right": {
+    "from": "pelvis_right｜附件直拆",
+    "sha256": "ea3410ade6923c6bf87d3fa87571fb9a7721febf48d11880136540483c3589a6",
+    "size": [
+      255,
+      151
+    ]
+  },
+  "skirt_back": {
+    "from": "skirt_back_v014.png",
+    "sha256": "4a8960b7b4ab8a3c1965770626fab5839a890e156979e2e27acee20c7209e797",
+    "size": [
+      340,
+      233
+    ]
+  },
+  "skirt_lace": {
+    "from": "skirt_lace_v014.png",
+    "sha256": "a194379291ca3599f23a7715d85d7ce84bed6e9504df417eab74dfcd7b3c8dd6",
+    "size": [
+      329,
+      206
+    ]
+  },
+  "skirt_front": {
+    "from": "skirt_front_v014.png",
+    "sha256": "507456d0d2909ae1db83ad3342dd0bc9ff2402deab25a1c81a6cf42182f98bf1",
+    "size": [
+      351,
+      250
+    ]
+  },
+  "skirt_edge": {
+    "from": "skirt_binding_v014.png",
+    "sha256": "28eacf63eefb0cd421133436ee8be26919d0c7c2d65c46990139e05999f73e64",
+    "size": [
+      109,
+      192
+    ]
+  },
+  "skirt_bow": {
+    "from": "skirt_bow.png",
+    "sha256": "ca489d3c5c25276f3104a9f9112b3ff435cf61369c88d0c5c3259525eb2372be",
+    "size": [
+      211,
+      102
+    ]
+  },
+  "skirt_lace_back": {
+    "from": "skirt_lace_back_v014.png",
+    "sha256": "c21225342e2cd724ed500d4a10027d5370d292f393c801d4a4c5e876c9a3e0cf",
+    "size": [
+      288,
+      142
+    ]
+  },
+  "torso": {
+    "from": "torso.png",
+    "sha256": "984e861ac416dad837339c3c08885cd1440e020c64cdc2264bd4a74e9a089f02",
+    "size": [
+      222,
+      188
+    ]
+  },
+  "neck": {
+    "from": "neck.png",
+    "sha256": "948ac6a8960e22bb1a7584af7cc1f531b796f08a330d6ccb68fa5a7b79710e98",
+    "size": [
+      85,
+      79
+    ]
+  },
+  "arm_far": {
+    "from": "arm_far.png",
+    "sha256": "fb59d91047df39d975fb005ee2d63c42e6cff89b671c84ea86c32a7604992135",
+    "size": [
+      262,
+      80
+    ]
+  },
+  "arm_near": {
+    "from": "arm_near.png",
+    "sha256": "562081abdb22465c16175a8f793497cd6661ab966018c23f4b831b22b2d9d781",
+    "size": [
+      196,
+      161
+    ]
+  },
+  "hand_far": {
+    "from": "hand_far.png",
+    "sha256": "b4b2e163c2f5d1f43ef123ae67c11f491f08446a14ca7f73f2f9097e1fcdd674",
+    "size": [
+      59,
+      61
+    ]
+  },
+  "hand_near": {
+    "from": "hand_near.png",
+    "sha256": "3c0d09d4fd58352e6712f0197b5586d7637006b18f89f9ca7e3e67dc31d70ee0",
+    "size": [
+      60,
+      55
+    ]
+  },
+  "hair_back": {
+    "from": "hair_back.png",
+    "sha256": "7cc57f6f85b3f71a22755fd8795a0b4eb20aecf426f6d4d68bfe7041891551a5",
+    "size": [
+      195,
+      150
+    ]
+  },
+  "hair_front": {
+    "from": "hair_front.png",
+    "sha256": "160f70f8ad27005783d11848cd7b9f57a95400d24cd0e0e5a6c9d8c3a81171c9",
+    "size": [
+      165,
+      162
+    ]
+  },
+  "hair_bow": {
+    "from": "hair_bow.png",
+    "sha256": "5b6816cbfb61ae9e189e1e2d8a90aa3a181ab79b4a934b0f435fac12f1ceed16",
+    "size": [
+      98,
+      102
+    ]
+  },
+  "face": {
+    "from": "face.png",
+    "sha256": "f1630e19f30d67fe980689a33a92b50f7db209c164648c9d7f2fff7209486201",
+    "size": [
+      112,
+      135
+    ]
+  },
+  "eye": {
+    "from": "eye.png",
+    "sha256": "c75f61e487186470944c249a3ffcbe6ce0ec29335039130f2745ffed12f57b20",
+    "size": [
+      31,
+      30
+    ]
+  },
+  "brow": {
+    "from": "brow.png",
+    "sha256": "4afa921271be9d0e076b1a60124c94913920ed058f7dea6302420e469d04b8b0",
+    "size": [
+      15,
+      14
+    ]
+  },
+  "mouth": {
+    "from": "mouth.png",
+    "sha256": "c1a830926ed64aedd7b8bbffdff9ed319af748f2aca2dcc4ffc7e995783b528d",
+    "size": [
+      18,
+      16
+    ]
+  },
+  "gun": {
+    "from": "gun.png",
+    "sha256": "ee6d85fac136a47575fc961d34607ab9439824d5c30658d4ac8a302bef480f0f",
+    "size": [
+      239,
+      176
+    ]
+  },
+  "flash_impact": {
+    "from": "flash_impact.png",
+    "sha256": "6ee3f866a01e703a00c5a26cd76f6a31e146d60148d8b18824df7d43c944e0d1",
+    "size": [
+      75,
+      104
+    ]
+  },
+  "flash_bloom": {
+    "from": "flash_bloom.png",
+    "sha256": "2e0c732c6fa57f6e615ad99ba4fefd5e874a3cd41c7d6422baf25699a0a00ebb",
+    "size": [
+      75,
+      104
+    ]
+  }
+}

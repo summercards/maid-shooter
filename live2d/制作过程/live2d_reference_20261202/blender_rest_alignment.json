@@ -1,0 +1,6 @@
+{
+  "alpha_mask_iou": 0.9992104592086938,
+  "opaque_rgb_mae_255": 2.7899136543273926,
+  "opaque_rgb_p95_abs_error_255": 14.0,
+  "mean_alpha_abs_error_255": 0.15334013104438782
+}

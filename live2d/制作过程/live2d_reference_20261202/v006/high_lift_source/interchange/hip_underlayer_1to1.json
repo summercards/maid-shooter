@@ -1,0 +1,41 @@
+{
+  "canvas": [
+    1672,
+    941
+  ],
+  "hip_layer_id": "pelvis",
+  "hip_source_bbox": [
+    655,
+    185,
+    940,
+    353
+  ],
+  "hip_draw_order": 4,
+  "neighbor_draw_order": {
+    "leg_left": 2,
+    "leg_right": 3,
+    "skirt_lace": 16,
+    "skirt_front": 17
+  },
+  "hip_above_legs_and_below_skirts": true,
+  "draw_order_changed": true,
+  "hip_alpha_connected_regions": {
+    "alpha_ge_128_px": 27589,
+    "components": 1,
+    "components_at_most_12_px": 0,
+    "largest_component_percent_of_mask": 100.0
+  },
+  "baseline_layers": 26,
+  "revised_layers": 26,
+  "added_layer_ids": [],
+  "removed_layer_ids": [],
+  "seam_crop": [
+    601,
+    146,
+    974,
+    438
+  ],
+  "seam_silhouette_iou": 0.998774,
+  "seam_rgba_changed_pixels": 12843,
+  "lift_frame": "I:\\工作项目\\shellstrom2\\ShellStorm2-work\\live2d_reference_20261202\\v006\\high_lift_review\\full_21.png"
+}

@@ -1,0 +1,31 @@
+17:47:04 - tripo_addon - [task.py:21] - INFO - WebSocket server started on port 60600
+17:47:04 - tripo_addon - [ws_server.py:66] - ERROR - Error in event loop: [Errno 10048] error while attempting to bind on address ('127.0.0.1', 60600): 通常每个套接字地址(协议/网络地址/端口)只允许使用一次。
+17:47:04 - tripo_addon - [ws_server.py:77] - INFO - Event loop closed
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+Custom bone list not found.
+Custom name list file is not a valid name list file
+### Loaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon registered
+[Tripo3D] Log file: C:\Users\ZHUANG~1\AppData\Local\Temp\tripo3d_blender_bridge.log
+Reloading external rigs...
+Reloading external metarigs...
+信息: 已另存为 "live2d_reference_puppet_v015.blend"
+{"objects": 29, "bound_texture_samplers": 32, "file": "I:\\\u5de5\u4f5c\u9879\u76ee\\shellstrom2\\ShellStorm2-work\\live2d_reference_20261202\\v015\\live2d_reference_puppet_v015.blend"}
+17:47:04 - tripo_addon - [task.py:27] - INFO - WebSocket server stop requested
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon unregistered
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "I:\工作项目\shellstrom2\ShellStorm2-backup\2026-12-03_live2d_reference_v015\before_edits\review_v014_at_start.blend"
+
+Blender quit

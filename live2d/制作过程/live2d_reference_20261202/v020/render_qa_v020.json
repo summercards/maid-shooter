@@ -1,0 +1,11 @@
+{
+  "opening_rgb_max_step_vs_depth_baseline": 1,
+  "opening_alpha_exact_vs_depth_baseline": true,
+  "freeze_f1_and_f13_exact": true,
+  "visible_pixels_contributed_by_each_layer_f06": {
+    "skirt_front": 20962,
+    "skirt_lace": 5776,
+    "skirt_back": 7652,
+    "skirt_lace_back": 2244
+  }
+}

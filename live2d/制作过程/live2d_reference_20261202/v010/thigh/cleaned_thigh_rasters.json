@@ -1,0 +1,62 @@
+{
+  "source": "v009/source",
+  "lift_source": "v008/hip/lift_rasters",
+  "parts": {
+    "leg_left": {
+      "bbox": [
+        553,
+        221,
+        807,
+        702
+      ],
+      "base_file": "leg_left_cleaned_base.png",
+      "lift_file": "leg_left_cleaned_lift.png",
+      "base_sha": "eb8fb7937b15b099491dcc6da7a8f6095ff4712ee5b38eab71661ceacf9f0939",
+      "lift_sha": "4bf85fd82cdd5350aabfe3428cb4325954c34ca8ffc0d00607e7bad7b7b4b5ad",
+      "base_alpha_equal": true,
+      "lift_alpha_equal": true,
+      "base_y408_down_equal": true,
+      "lift_y408_down_equal": true,
+      "shared_rgb_difference_on_active_alpha_px": 0,
+      "painted_base_rgb_px": 3955,
+      "net_smoothing_mask_px": 4330,
+      "old_hem_ink_candidate_px": 3118,
+      "annotated_native_roi": {
+        "1": {
+          "visible_base_recolored_px": 1457
+        }
+      }
+    },
+    "leg_right": {
+      "bbox": [
+        780,
+        218,
+        1071,
+        708
+      ],
+      "base_file": "leg_right_cleaned_base.png",
+      "lift_file": "leg_right_cleaned_lift.png",
+      "base_sha": "df3724d4e609fdc37cc4d300eacb5af0e72c485a8a163a342d2ac9bc9cd2c881",
+      "lift_sha": "291f3ce94b1111d786fc4a09b441a956aff837da0b3d16619de61505619cdb0d",
+      "base_alpha_equal": true,
+      "lift_alpha_equal": true,
+      "base_y408_down_equal": true,
+      "lift_y408_down_equal": true,
+      "shared_rgb_difference_on_active_alpha_px": 0,
+      "painted_base_rgb_px": 9152,
+      "net_smoothing_mask_px": 10116,
+      "old_hem_ink_candidate_px": 4924,
+      "annotated_native_roi": {
+        "2": {
+          "visible_base_recolored_px": 1852
+        },
+        "3": {
+          "visible_base_recolored_px": 3216
+        },
+        "4": {
+          "visible_base_recolored_px": 348
+        }
+      }
+    }
+  }
+}

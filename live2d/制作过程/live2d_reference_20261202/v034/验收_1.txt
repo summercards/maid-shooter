@@ -1,0 +1,227 @@
+17:57:39 - tripo_addon - [task.py:21] - INFO - WebSocket server started on port 60600
+17:57:39 - tripo_addon - [ws_server.py:113] - INFO - WebSocket server running on ws://127.0.0.1:60600
+17:57:39 - tripo_addon - [ws_server.py:118] - INFO - Heartbeat monitoring started (timeout: 120s)
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "I:\工作项目\女仆射击\live2d\live2d_reference_puppet_v034.blend"
+帧:1 内存:103.26M (峰值 105.26M) | 时间:00:00.75 | Rendering 1 / 64 samples
+帧:1 内存:103.26M (峰值 105.26M) | 时间:00:00.75 | Rendering 25 / 64 samples
+帧:1 内存:103.26M (峰值 105.26M) | 时间:00:00.75 | Rendering 50 / 64 samples
+帧:1 内存:103.26M (峰值 105.26M) | 时间:00:00.75 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\whole_01.png'
+Time: 00:00.88 (Saving: 00:00.06)
+
+帧:2 内存:103.21M (峰值 103.21M) | 时间:00:00.04 | Rendering 1 / 64 samples
+帧:2 内存:103.21M (峰值 103.21M) | 时间:00:00.04 | Rendering 25 / 64 samples
+帧:2 内存:103.21M (峰值 103.21M) | 时间:00:00.04 | Rendering 50 / 64 samples
+帧:2 内存:103.21M (峰值 103.21M) | 时间:00:00.04 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\whole_02.png'
+Time: 00:00.15 (Saving: 00:00.06)
+
+帧:3 内存:103.21M (峰值 103.21M) | 时间:00:00.12 | Rendering 1 / 64 samples
+帧:3 内存:103.21M (峰值 103.21M) | 时间:00:00.13 | Rendering 25 / 64 samples
+帧:3 内存:103.21M (峰值 103.21M) | 时间:00:00.13 | Rendering 50 / 64 samples
+帧:3 内存:103.21M (峰值 103.21M) | 时间:00:00.13 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\whole_03.png'
+Time: 00:00.24 (Saving: 00:00.06)
+
+帧:4 内存:103.21M (峰值 103.21M) | 时间:00:00.12 | Rendering 1 / 64 samples
+帧:4 内存:103.21M (峰值 103.21M) | 时间:00:00.12 | Rendering 25 / 64 samples
+帧:4 内存:103.21M (峰值 103.21M) | 时间:00:00.12 | Rendering 50 / 64 samples
+帧:4 内存:103.21M (峰值 103.21M) | 时间:00:00.12 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\whole_04.png'
+Time: 00:00.23 (Saving: 00:00.06)
+
+帧:5 内存:103.21M (峰值 103.21M) | 时间:00:00.11 | Rendering 1 / 64 samples
+帧:5 内存:103.21M (峰值 103.21M) | 时间:00:00.11 | Rendering 25 / 64 samples
+帧:5 内存:103.21M (峰值 103.21M) | 时间:00:00.11 | Rendering 50 / 64 samples
+帧:5 内存:103.21M (峰值 103.21M) | 时间:00:00.11 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\whole_05.png'
+Time: 00:00.23 (Saving: 00:00.07)
+
+帧:6 内存:103.21M (峰值 103.21M) | 时间:00:00.11 | Rendering 1 / 64 samples
+帧:6 内存:103.21M (峰值 103.21M) | 时间:00:00.11 | Rendering 25 / 64 samples
+帧:6 内存:103.21M (峰值 103.21M) | 时间:00:00.11 | Rendering 50 / 64 samples
+帧:6 内存:103.21M (峰值 103.21M) | 时间:00:00.11 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\whole_06.png'
+Time: 00:00.22 (Saving: 00:00.06)
+
+帧:7 内存:103.21M (峰值 103.21M) | 时间:00:00.11 | Rendering 1 / 64 samples
+帧:7 内存:103.21M (峰值 103.21M) | 时间:00:00.11 | Rendering 25 / 64 samples
+帧:7 内存:103.21M (峰值 103.21M) | 时间:00:00.11 | Rendering 50 / 64 samples
+帧:7 内存:103.21M (峰值 103.21M) | 时间:00:00.11 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\whole_07.png'
+Time: 00:00.21 (Saving: 00:00.06)
+
+帧:8 内存:103.21M (峰值 103.21M) | 时间:00:00.12 | Rendering 1 / 64 samples
+帧:8 内存:103.21M (峰值 103.21M) | 时间:00:00.12 | Rendering 25 / 64 samples
+帧:8 内存:103.21M (峰值 103.21M) | 时间:00:00.12 | Rendering 50 / 64 samples
+帧:8 内存:103.21M (峰值 103.21M) | 时间:00:00.12 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\whole_08.png'
+Time: 00:00.22 (Saving: 00:00.06)
+
+帧:9 内存:103.21M (峰值 103.21M) | 时间:00:00.11 | Rendering 1 / 64 samples
+帧:9 内存:103.21M (峰值 103.21M) | 时间:00:00.11 | Rendering 25 / 64 samples
+帧:9 内存:103.21M (峰值 103.21M) | 时间:00:00.11 | Rendering 50 / 64 samples
+帧:9 内存:103.21M (峰值 103.21M) | 时间:00:00.11 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\whole_09.png'
+Time: 00:00.21 (Saving: 00:00.06)
+
+帧:10 内存:103.21M (峰值 103.21M) | 时间:00:00.04 | Rendering 1 / 64 samples
+帧:10 内存:103.21M (峰值 103.21M) | 时间:00:00.04 | Rendering 25 / 64 samples
+帧:10 内存:103.21M (峰值 103.21M) | 时间:00:00.04 | Rendering 50 / 64 samples
+帧:10 内存:103.21M (峰值 103.21M) | 时间:00:00.04 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\whole_10.png'
+Time: 00:00.16 (Saving: 00:00.06)
+
+帧:11 内存:103.21M (峰值 103.21M) | 时间:00:00.06 | Rendering 1 / 64 samples
+帧:11 内存:103.21M (峰值 103.21M) | 时间:00:00.06 | Rendering 25 / 64 samples
+帧:11 内存:103.21M (峰值 103.21M) | 时间:00:00.06 | Rendering 50 / 64 samples
+帧:11 内存:103.21M (峰值 103.21M) | 时间:00:00.06 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\whole_11.png'
+Time: 00:00.17 (Saving: 00:00.06)
+
+帧:12 内存:103.21M (峰值 103.21M) | 时间:00:00.10 | Rendering 1 / 64 samples
+帧:12 内存:103.21M (峰值 103.21M) | 时间:00:00.10 | Rendering 25 / 64 samples
+帧:12 内存:103.21M (峰值 103.21M) | 时间:00:00.10 | Rendering 50 / 64 samples
+帧:12 内存:103.21M (峰值 103.21M) | 时间:00:00.10 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\whole_12.png'
+Time: 00:00.21 (Saving: 00:00.07)
+
+帧:13 内存:103.21M (峰值 103.21M) | 时间:00:00.05 | Rendering 1 / 64 samples
+帧:13 内存:103.21M (峰值 103.21M) | 时间:00:00.05 | Rendering 25 / 64 samples
+帧:13 内存:103.21M (峰值 103.21M) | 时间:00:00.05 | Rendering 50 / 64 samples
+帧:13 内存:103.21M (峰值 103.21M) | 时间:00:00.05 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\whole_13.png'
+Time: 00:00.16 (Saving: 00:00.06)
+
+帧:1 内存:100.50M (峰值 100.50M) | 时间:00:00.10 | Rendering 1 / 64 samples
+帧:1 内存:100.50M (峰值 100.50M) | 时间:00:00.11 | Rendering 25 / 64 samples
+帧:1 内存:100.50M (峰值 100.50M) | 时间:00:00.11 | Rendering 50 / 64 samples
+帧:1 内存:100.50M (峰值 100.50M) | 时间:00:00.11 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\arm_near_01.png'
+Time: 00:00.19 (Saving: 00:00.04)
+
+帧:3 内存:100.50M (峰值 100.50M) | 时间:00:00.12 | Rendering 1 / 64 samples
+帧:3 内存:100.50M (峰值 100.50M) | 时间:00:00.12 | Rendering 25 / 64 samples
+帧:3 内存:100.50M (峰值 100.50M) | 时间:00:00.12 | Rendering 50 / 64 samples
+帧:3 内存:100.50M (峰值 100.50M) | 时间:00:00.12 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\arm_near_03.png'
+Time: 00:00.21 (Saving: 00:00.04)
+
+帧:6 内存:100.50M (峰值 100.50M) | 时间:00:00.06 | Rendering 1 / 64 samples
+帧:6 内存:100.50M (峰值 100.50M) | 时间:00:00.06 | Rendering 25 / 64 samples
+帧:6 内存:100.50M (峰值 100.50M) | 时间:00:00.06 | Rendering 50 / 64 samples
+帧:6 内存:100.50M (峰值 100.50M) | 时间:00:00.06 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\arm_near_06.png'
+Time: 00:00.16 (Saving: 00:00.05)
+
+帧:9 内存:100.50M (峰值 100.50M) | 时间:00:00.09 | Rendering 1 / 64 samples
+帧:9 内存:100.50M (峰值 100.50M) | 时间:00:00.09 | Rendering 25 / 64 samples
+帧:9 内存:100.50M (峰值 100.50M) | 时间:00:00.09 | Rendering 50 / 64 samples
+帧:9 内存:100.50M (峰值 100.50M) | 时间:00:00.09 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\arm_near_09.png'
+Time: 00:00.18 (Saving: 00:00.04)
+
+帧:13 内存:100.50M (峰值 100.50M) | 时间:00:00.10 | Rendering 1 / 64 samples
+帧:13 内存:100.50M (峰值 100.50M) | 时间:00:00.10 | Rendering 25 / 64 samples
+帧:13 内存:100.50M (峰值 100.50M) | 时间:00:00.10 | Rendering 50 / 64 samples
+帧:13 内存:100.50M (峰值 100.50M) | 时间:00:00.10 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\arm_near_13.png'
+Time: 00:00.19 (Saving: 00:00.04)
+
+帧:1 内存:100.51M (峰值 100.51M) | 时间:00:00.11 | Rendering 1 / 64 samples
+帧:1 内存:100.51M (峰值 100.51M) | 时间:00:00.11 | Rendering 25 / 64 samples
+帧:1 内存:100.51M (峰值 100.51M) | 时间:00:00.11 | Rendering 50 / 64 samples
+帧:1 内存:100.51M (峰值 100.51M) | 时间:00:00.11 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\skirt_bow_01.png'
+Time: 00:00.20 (Saving: 00:00.04)
+
+帧:3 内存:100.51M (峰值 100.51M) | 时间:00:00.08 | Rendering 1 / 64 samples
+帧:3 内存:100.51M (峰值 100.51M) | 时间:00:00.08 | Rendering 25 / 64 samples
+帧:3 内存:100.51M (峰值 100.51M) | 时间:00:00.08 | Rendering 50 / 64 samples
+帧:3 内存:100.51M (峰值 100.51M) | 时间:00:00.08 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\skirt_bow_03.png'
+Time: 00:00.17 (Saving: 00:00.05)
+
+帧:6 内存:100.51M (峰值 100.51M) | 时间:00:00.12 | Rendering 1 / 64 samples
+帧:6 内存:100.51M (峰值 100.51M) | 时间:00:00.12 | Rendering 25 / 64 samples
+帧:6 内存:100.51M (峰值 100.51M) | 时间:00:00.12 | Rendering 50 / 64 samples
+帧:6 内存:100.51M (峰值 100.51M) | 时间:00:00.12 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\skirt_bow_06.png'
+Time: 00:00.21 (Saving: 00:00.04)
+
+帧:9 内存:100.51M (峰值 100.51M) | 时间:00:00.12 | Rendering 1 / 64 samples
+帧:9 内存:100.51M (峰值 100.51M) | 时间:00:00.12 | Rendering 25 / 64 samples
+帧:9 内存:100.51M (峰值 100.51M) | 时间:00:00.12 | Rendering 50 / 64 samples
+帧:9 内存:100.51M (峰值 100.51M) | 时间:00:00.12 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\skirt_bow_09.png'
+Time: 00:00.20 (Saving: 00:00.04)
+
+帧:13 内存:100.51M (峰值 100.51M) | 时间:00:00.11 | Rendering 1 / 64 samples
+帧:13 内存:100.51M (峰值 100.51M) | 时间:00:00.11 | Rendering 25 / 64 samples
+帧:13 内存:100.51M (峰值 100.51M) | 时间:00:00.11 | Rendering 50 / 64 samples
+帧:13 内存:100.51M (峰值 100.51M) | 时间:00:00.11 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\skirt_bow_13.png'
+Time: 00:00.20 (Saving: 00:00.04)
+
+帧:1 内存:100.49M (峰值 100.49M) | 时间:00:00.07 | Rendering 1 / 64 samples
+帧:1 内存:100.49M (峰值 100.49M) | 时间:00:00.07 | Rendering 25 / 64 samples
+帧:1 内存:100.49M (峰值 100.49M) | 时间:00:00.08 | Rendering 50 / 64 samples
+帧:1 内存:100.49M (峰值 100.49M) | 时间:00:00.08 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\gun_01.png'
+Time: 00:00.17 (Saving: 00:00.04)
+
+帧:3 内存:100.49M (峰值 100.49M) | 时间:00:00.11 | Rendering 1 / 64 samples
+帧:3 内存:100.49M (峰值 100.49M) | 时间:00:00.11 | Rendering 25 / 64 samples
+帧:3 内存:100.49M (峰值 100.49M) | 时间:00:00.11 | Rendering 50 / 64 samples
+帧:3 内存:100.49M (峰值 100.49M) | 时间:00:00.11 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\gun_03.png'
+Time: 00:00.22 (Saving: 00:00.05)
+
+帧:6 内存:100.49M (峰值 100.49M) | 时间:00:00.12 | Rendering 1 / 64 samples
+帧:6 内存:100.49M (峰值 100.49M) | 时间:00:00.12 | Rendering 25 / 64 samples
+帧:6 内存:100.49M (峰值 100.49M) | 时间:00:00.12 | Rendering 50 / 64 samples
+帧:6 内存:100.49M (峰值 100.49M) | 时间:00:00.12 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\gun_06.png'
+Time: 00:00.21 (Saving: 00:00.05)
+
+帧:9 内存:100.49M (峰值 100.49M) | 时间:00:00.10 | Rendering 1 / 64 samples
+帧:9 内存:100.49M (峰值 100.49M) | 时间:00:00.10 | Rendering 25 / 64 samples
+帧:9 内存:100.49M (峰值 100.49M) | 时间:00:00.10 | Rendering 50 / 64 samples
+帧:9 内存:100.49M (峰值 100.49M) | 时间:00:00.10 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\gun_09.png'
+Time: 00:00.20 (Saving: 00:00.05)
+
+帧:13 内存:100.49M (峰值 100.49M) | 时间:00:00.11 | Rendering 1 / 64 samples
+帧:13 内存:100.49M (峰值 100.49M) | 时间:00:00.11 | Rendering 25 / 64 samples
+帧:13 内存:100.49M (峰值 100.49M) | 时间:00:00.11 | Rendering 50 / 64 samples
+帧:13 内存:100.49M (峰值 100.49M) | 时间:00:00.11 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\女仆射击\live2d\制作过程\live2d_reference_20261202\v034\验收实渲\gun_13.png'
+Time: 00:00.26 (Saving: 00:00.10)
+
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+Custom bone list not found.
+Custom name list file is not a valid name list file
+### Loaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon registered
+[Tripo3D] Log file: C:\Users\ZHUANG~1\AppData\Local\Temp\tripo3d_blender_bridge.log
+Reloading external rigs...
+Reloading external metarigs...
+17:57:46 - tripo_addon - [ws_server.py:88] - INFO - Stopping WebSocket server...
+17:57:46 - tripo_addon - [task.py:27] - INFO - WebSocket server stop requested
+17:57:46 - tripo_addon - [ws_server.py:77] - INFO - Event loop closed
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon unregistered
+
+Blender quit

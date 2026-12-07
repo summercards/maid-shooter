@@ -1,0 +1,92 @@
+{
+  "changes_by_frame": [
+    [
+      1,
+      0,
+      []
+    ],
+    [
+      2,
+      0,
+      []
+    ],
+    [
+      3,
+      0,
+      []
+    ],
+    [
+      4,
+      0,
+      []
+    ],
+    [
+      5,
+      329,
+      [
+        650,
+        279,
+        727,
+        309
+      ]
+    ],
+    [
+      6,
+      1106,
+      [
+        635,
+        252,
+        736,
+        307
+      ]
+    ],
+    [
+      7,
+      537,
+      [
+        658,
+        229,
+        738,
+        303
+      ]
+    ],
+    [
+      8,
+      7,
+      [
+        740,
+        276,
+        745,
+        282
+      ]
+    ],
+    [
+      9,
+      0,
+      []
+    ],
+    [
+      10,
+      0,
+      []
+    ],
+    [
+      11,
+      0,
+      []
+    ],
+    [
+      12,
+      0,
+      []
+    ]
+  ],
+  "frame6_new_rear_under_mark_fraction": 0.6046511627906976,
+  "frame6_visible_rear_handoff_pixels": 700,
+  "loop_identical": true,
+  "aligned_mark_frame": 6,
+  "old_gap_samples": 151,
+  "remaining_gap_samples": 0,
+  "original_render_at_frame1": true,
+  "render_changes_only_near_rear_join": true
+}

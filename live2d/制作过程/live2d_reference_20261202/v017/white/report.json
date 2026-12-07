@@ -1,0 +1,27 @@
+{
+  "canvas": [
+    1447,
+    1087
+  ],
+  "clean_source_bbox": [
+    36,
+    129,
+    1413,
+    1029
+  ],
+  "front_alpha_bbox": [
+    36,
+    129,
+    1413,
+    915
+  ],
+  "rear_alpha_bbox": [
+    36,
+    129,
+    1413,
+    1029
+  ],
+  "original_rgba_fully_removed_weak_specks": 84369,
+  "front_exact_foreground_rgb_count": 423158,
+  "rear_direct_visible_rgb_count": 389630
+}

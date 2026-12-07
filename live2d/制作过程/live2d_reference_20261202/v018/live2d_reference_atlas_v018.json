@@ -1,0 +1,1294 @@
+{
+  "size": [
+    1024,
+    1024
+  ],
+  "guard_each_px": 5,
+  "minimum_between_contents_px": 10,
+  "larger_source_linear_scale": 0.82,
+  "atlas_sha256": "5c88dbdd31de1b06926ed07084bff866098921e5c6f4a80a5deec0378b119d1b",
+  "rectangles": {
+    "leg_right_lift": {
+      "id": "leg_right_lift",
+      "objects": "leg_right",
+      "original_wh": [
+        291,
+        490
+      ],
+      "expanded_box": [
+        -9,
+        0,
+        294,
+        493
+      ],
+      "source_sha256": "6b2fef4c9c168bab5aa6f33201052fee35465ed420f5a2934fb796b49a6ec2e9",
+      "rect": [
+        5,
+        5,
+        253,
+        409
+      ],
+      "resampled_native_wh": [
+        248,
+        404
+      ],
+      "allocation": [
+        0,
+        0,
+        258,
+        414
+      ],
+      "clockwise": false
+    },
+    "leg_right": {
+      "id": "leg_right",
+      "objects": "leg_right",
+      "original_wh": [
+        291,
+        490
+      ],
+      "expanded_box": [
+        -9,
+        0,
+        294,
+        493
+      ],
+      "source_sha256": "9c83272d9c4120ebbe462593ef9041ea87656db95bb661a8e256c12eb8156e79",
+      "rect": [
+        5,
+        419,
+        253,
+        823
+      ],
+      "resampled_native_wh": [
+        248,
+        404
+      ],
+      "allocation": [
+        0,
+        414,
+        258,
+        828
+      ],
+      "clockwise": false
+    },
+    "leg_left_lift": {
+      "id": "leg_left_lift",
+      "objects": "leg_left",
+      "original_wh": [
+        254,
+        481
+      ],
+      "expanded_box": [
+        -3,
+        -11,
+        254,
+        485
+      ],
+      "source_sha256": "6c767ae559edc4c8bf407084189161764156bc3dd2e83a2d55f90dad8c4abc65",
+      "rect": [
+        263,
+        5,
+        474,
+        412
+      ],
+      "resampled_native_wh": [
+        211,
+        407
+      ],
+      "allocation": [
+        258,
+        0,
+        479,
+        417
+      ],
+      "clockwise": false
+    },
+    "leg_left": {
+      "id": "leg_left",
+      "objects": "leg_left",
+      "original_wh": [
+        254,
+        481
+      ],
+      "expanded_box": [
+        -3,
+        -11,
+        254,
+        485
+      ],
+      "source_sha256": "f8f323bb1a223cbd26ab3651cff9c19037093ee08f6f837c62a0b46d2a6f2a0c",
+      "rect": [
+        263,
+        422,
+        474,
+        829
+      ],
+      "resampled_native_wh": [
+        211,
+        407
+      ],
+      "allocation": [
+        258,
+        417,
+        479,
+        834
+      ],
+      "clockwise": false
+    },
+    "skirt_front": {
+      "id": "skirt_front",
+      "objects": "skirt_front",
+      "original_wh": [
+        1447,
+        1087
+      ],
+      "expanded_box": [
+        61.0,
+        105.7013651877133,
+        1433.0,
+        967.2986348122868
+      ],
+      "source_sha256": "d8432123632c7f09c0738ae21b48c13b7069a0c70423bd1dd85c04eda6e0f68c",
+      "rect": [
+        484,
+        18,
+        777,
+        202
+      ],
+      "resampled_native_wh": [
+        293,
+        184
+      ],
+      "allocation": [
+        479,
+        0,
+        782,
+        221
+      ],
+      "clockwise": false,
+      "v017_rect": [
+        484,
+        5,
+        777,
+        216
+      ],
+      "source_file": "skirt_parts_v017/red_front.png",
+      "source_bbox": [
+        61,
+        106,
+        1433,
+        967
+      ],
+      "source_alpha_bbox": [
+        67,
+        112,
+        1427,
+        961
+      ],
+      "source_sample_box": [
+        61.0,
+        105.7013651877133,
+        1433.0,
+        967.2986348122868
+      ],
+      "uniform_scale": 0.21355685131195334,
+      "replacement": "direct_rgba_uniform_scale"
+    },
+    "skirt_back": {
+      "id": "skirt_back",
+      "objects": "skirt_back",
+      "original_wh": [
+        1447,
+        1087
+      ],
+      "expanded_box": [
+        14.0,
+        103.93617021276594,
+        1433.0,
+        1070.063829787234
+      ],
+      "source_sha256": "b9838477b3078603b59098dcf4097782804a563c7e12573f61cdb4a37be03ef2",
+      "rect": [
+        484,
+        228,
+        766,
+        420
+      ],
+      "resampled_native_wh": [
+        282,
+        192
+      ],
+      "allocation": [
+        479,
+        221,
+        771,
+        428
+      ],
+      "clockwise": false,
+      "v017_rect": [
+        484,
+        226,
+        766,
+        423
+      ],
+      "source_file": "skirt_parts_v017/red_back.png",
+      "source_bbox": [
+        14,
+        106,
+        1433,
+        1068
+      ],
+      "source_alpha_bbox": [
+        20,
+        112,
+        1427,
+        1062
+      ],
+      "source_sample_box": [
+        14.0,
+        103.93617021276594,
+        1433.0,
+        1070.063829787234
+      ],
+      "uniform_scale": 0.19873150105708245,
+      "replacement": "direct_rgba_uniform_scale"
+    },
+    "skirt_lace": {
+      "id": "skirt_lace",
+      "objects": "skirt_lace",
+      "original_wh": [
+        1447,
+        1087
+      ],
+      "expanded_box": [
+        30.0,
+        121.97818181818184,
+        1419.0,
+        920.0218181818182
+      ],
+      "source_sha256": "1b05cc0b4e094826d2e290404fe53496af096a6db441711a20eb5f5c12e862b1",
+      "rect": [
+        5,
+        846,
+        280,
+        1004
+      ],
+      "resampled_native_wh": [
+        275,
+        158
+      ],
+      "allocation": [
+        0,
+        834,
+        285,
+        1017
+      ],
+      "clockwise": false,
+      "v017_rect": [
+        5,
+        839,
+        280,
+        1012
+      ],
+      "source_file": "skirt_parts_v017/white_front.png",
+      "source_bbox": [
+        30,
+        123,
+        1419,
+        919
+      ],
+      "source_alpha_bbox": [
+        36,
+        129,
+        1413,
+        913
+      ],
+      "source_sample_box": [
+        30.0,
+        121.97818181818184,
+        1419.0,
+        920.0218181818182
+      ],
+      "uniform_scale": 0.19798416126709864,
+      "replacement": "direct_rgba_uniform_scale"
+    },
+    "torso": {
+      "id": "torso",
+      "objects": "torso",
+      "original_wh": [
+        222,
+        188
+      ],
+      "expanded_box": [
+        -1,
+        -3,
+        226,
+        190
+      ],
+      "source_sha256": "984e861ac416dad837339c3c08885cd1440e020c64cdc2264bd4a74e9a089f02",
+      "rect": [
+        290,
+        839,
+        476,
+        997
+      ],
+      "resampled_native_wh": [
+        186,
+        158
+      ],
+      "allocation": [
+        285,
+        834,
+        481,
+        1002
+      ],
+      "clockwise": false
+    },
+    "skirt_lace_back": {
+      "id": "skirt_lace_back",
+      "objects": "skirt_lace_back",
+      "original_wh": [
+        1447,
+        1087
+      ],
+      "expanded_box": [
+        29.8125,
+        123.0,
+        1419.1875,
+        1035.0
+      ],
+      "source_sha256": "088a85a3bfff5f34237e98d178654a4d91a1a86685fe66dde66639c10859bc38",
+      "rect": [
+        510,
+        433,
+        705,
+        561
+      ],
+      "resampled_native_wh": [
+        195,
+        128
+      ],
+      "allocation": [
+        479,
+        428,
+        737,
+        566
+      ],
+      "clockwise": false,
+      "v017_rect": [
+        484,
+        433,
+        732,
+        561
+      ],
+      "source_file": "skirt_parts_v017/white_back.png",
+      "source_bbox": [
+        30,
+        123,
+        1419,
+        1035
+      ],
+      "source_alpha_bbox": [
+        36,
+        129,
+        1413,
+        1029
+      ],
+      "source_sample_box": [
+        29.8125,
+        123.0,
+        1419.1875,
+        1035.0
+      ],
+      "uniform_scale": 0.14035087719298245,
+      "replacement": "direct_rgba_uniform_scale"
+    },
+    "pelvis_left": {
+      "id": "pelvis_left",
+      "objects": "pelvis",
+      "original_wh": [
+        255,
+        151
+      ],
+      "expanded_box": [
+        -6,
+        -6,
+        261,
+        155
+      ],
+      "source_sha256": "8ca0c565dc8effc823e1ee5549f2e056714f85a9e584582b21611335eb9e19e4",
+      "rect": [
+        787,
+        5,
+        1006,
+        137
+      ],
+      "resampled_native_wh": [
+        219,
+        132
+      ],
+      "allocation": [
+        782,
+        0,
+        1011,
+        142
+      ],
+      "clockwise": false
+    },
+    "pelvis_right": {
+      "id": "pelvis_right",
+      "objects": "pelvis",
+      "original_wh": [
+        255,
+        151
+      ],
+      "expanded_box": [
+        -6,
+        -6,
+        261,
+        155
+      ],
+      "source_sha256": "ea3410ade6923c6bf87d3fa87571fb9a7721febf48d11880136540483c3589a6",
+      "rect": [
+        787,
+        147,
+        1006,
+        279
+      ],
+      "resampled_native_wh": [
+        219,
+        132
+      ],
+      "allocation": [
+        782,
+        142,
+        1011,
+        284
+      ],
+      "clockwise": false
+    },
+    "gun": {
+      "id": "gun",
+      "objects": "gun",
+      "original_wh": [
+        239,
+        176
+      ],
+      "expanded_box": [
+        -4,
+        -2,
+        242,
+        179
+      ],
+      "source_sha256": "ee6d85fac136a47575fc961d34607ab9439824d5c30658d4ac8a302bef480f0f",
+      "rect": [
+        776,
+        289,
+        978,
+        437
+      ],
+      "resampled_native_wh": [
+        202,
+        148
+      ],
+      "allocation": [
+        771,
+        284,
+        983,
+        442
+      ],
+      "clockwise": false
+    },
+    "arm_near": {
+      "id": "arm_near",
+      "objects": "arm_near",
+      "original_wh": [
+        196,
+        161
+      ],
+      "expanded_box": [
+        -4,
+        -3,
+        200,
+        165
+      ],
+      "source_sha256": "562081abdb22465c16175a8f793497cd6661ab966018c23f4b831b22b2d9d781",
+      "rect": [
+        742,
+        447,
+        909,
+        585
+      ],
+      "resampled_native_wh": [
+        167,
+        138
+      ],
+      "allocation": [
+        737,
+        442,
+        914,
+        590
+      ],
+      "clockwise": false
+    },
+    "hair_back": {
+      "id": "hair_back",
+      "objects": "hair_back",
+      "original_wh": [
+        195,
+        150
+      ],
+      "expanded_box": [
+        -4,
+        -2,
+        199,
+        153
+      ],
+      "source_sha256": "7cc57f6f85b3f71a22755fd8795a0b4eb20aecf426f6d4d68bfe7041891551a5",
+      "rect": [
+        486,
+        571,
+        652,
+        698
+      ],
+      "resampled_native_wh": [
+        166,
+        127
+      ],
+      "allocation": [
+        481,
+        566,
+        657,
+        703
+      ],
+      "clockwise": false
+    },
+    "hair_front": {
+      "id": "hair_front",
+      "objects": "hair_front",
+      "original_wh": [
+        165,
+        162
+      ],
+      "expanded_box": [
+        -3,
+        -3,
+        168,
+        166
+      ],
+      "source_sha256": "160f70f8ad27005783d11848cd7b9f57a95400d24cd0e0e5a6c9d8c3a81171c9",
+      "rect": [
+        486,
+        708,
+        626,
+        847
+      ],
+      "resampled_native_wh": [
+        140,
+        139
+      ],
+      "allocation": [
+        481,
+        703,
+        631,
+        852
+      ],
+      "clockwise": false
+    },
+    "sock_left": {
+      "id": "sock_left",
+      "objects": "sock_left",
+      "original_wh": [
+        122,
+        202
+      ],
+      "expanded_box": [
+        -4,
+        -4,
+        126,
+        206
+      ],
+      "source_sha256": "e3e292c2bb3987ba4e17e6864d2a2cef43a2637c97318a51787862afde13b5a1",
+      "rect": [
+        636,
+        708,
+        743,
+        880
+      ],
+      "resampled_native_wh": [
+        107,
+        172
+      ],
+      "allocation": [
+        631,
+        703,
+        748,
+        885
+      ],
+      "clockwise": false
+    },
+    "sock_right": {
+      "id": "sock_right",
+      "objects": "sock_right",
+      "original_wh": [
+        141,
+        200
+      ],
+      "expanded_box": [
+        -3,
+        -4,
+        145,
+        202
+      ],
+      "source_sha256": "a877e71b6209967658229c54250c539b549305484618e28dd0c05493c7f465cc",
+      "rect": [
+        753,
+        595,
+        874,
+        764
+      ],
+      "resampled_native_wh": [
+        121,
+        169
+      ],
+      "allocation": [
+        748,
+        590,
+        879,
+        769
+      ],
+      "clockwise": false
+    },
+    "skirt_bow": {
+      "id": "skirt_bow",
+      "objects": "skirt_bow",
+      "original_wh": [
+        211,
+        102
+      ],
+      "expanded_box": [
+        -3,
+        -4,
+        215,
+        106
+      ],
+      "source_sha256": "ca489d3c5c25276f3104a9f9112b3ff435cf61369c88d0c5c3259525eb2372be",
+      "rect": [
+        486,
+        890,
+        665,
+        980
+      ],
+      "resampled_native_wh": [
+        179,
+        90
+      ],
+      "allocation": [
+        481,
+        885,
+        670,
+        985
+      ],
+      "clockwise": false
+    },
+    "arm_far": {
+      "id": "arm_far",
+      "objects": "arm_far",
+      "original_wh": [
+        262,
+        80
+      ],
+      "expanded_box": [
+        -3,
+        -3,
+        265,
+        83
+      ],
+      "source_sha256": "fb59d91047df39d975fb005ee2d63c42e6cff89b671c84ea86c32a7604992135",
+      "rect": [
+        753,
+        774,
+        973,
+        845
+      ],
+      "resampled_native_wh": [
+        220,
+        71
+      ],
+      "allocation": [
+        748,
+        769,
+        978,
+        850
+      ],
+      "clockwise": false
+    },
+    "skirt_edge": {
+      "id": "skirt_edge",
+      "objects": "skirt_edge",
+      "original_wh": [
+        109,
+        192
+      ],
+      "expanded_box": [
+        -4,
+        -2,
+        112,
+        194
+      ],
+      "source_sha256": "28eacf63eefb0cd421133436ee8be26919d0c7c2d65c46990139e05999f73e64",
+      "rect": [
+        753,
+        855,
+        848,
+        1016
+      ],
+      "resampled_native_wh": [
+        95,
+        161
+      ],
+      "allocation": [
+        748,
+        850,
+        853,
+        1021
+      ],
+      "clockwise": false
+    },
+    "face": {
+      "id": "face",
+      "objects": "face",
+      "original_wh": [
+        112,
+        135
+      ],
+      "expanded_box": [
+        -4,
+        -4,
+        115,
+        139
+      ],
+      "source_sha256": "f1630e19f30d67fe980689a33a92b50f7db209c164648c9d7f2fff7209486201",
+      "rect": [
+        919,
+        447,
+        1017,
+        564
+      ],
+      "resampled_native_wh": [
+        98,
+        117
+      ],
+      "allocation": [
+        914,
+        442,
+        1022,
+        569
+      ],
+      "clockwise": false
+    },
+    "hair_bow": {
+      "id": "hair_bow",
+      "objects": "hair_bow",
+      "original_wh": [
+        98,
+        102
+      ],
+      "expanded_box": [
+        -4,
+        -4,
+        101,
+        106
+      ],
+      "source_sha256": "5b6816cbfb61ae9e189e1e2d8a90aa3a181ab79b4a934b0f435fac12f1ceed16",
+      "rect": [
+        919,
+        574,
+        1005,
+        664
+      ],
+      "resampled_native_wh": [
+        86,
+        90
+      ],
+      "allocation": [
+        914,
+        569,
+        1010,
+        669
+      ],
+      "clockwise": false
+    },
+    "shoe_right": {
+      "id": "shoe_right",
+      "objects": "shoe_right",
+      "original_wh": [
+        94,
+        100
+      ],
+      "expanded_box": [
+        -2,
+        -2,
+        96,
+        102
+      ],
+      "source_sha256": "a3324b85f14acba9b51bcb123e7d698e7a71068920c036cf66125b42651263f2",
+      "rect": [
+        662,
+        595,
+        742,
+        680
+      ],
+      "resampled_native_wh": [
+        80,
+        85
+      ],
+      "allocation": [
+        657,
+        590,
+        747,
+        685
+      ],
+      "clockwise": false
+    },
+    "shoe_left": {
+      "id": "shoe_left",
+      "objects": "shoe_left",
+      "original_wh": [
+        108,
+        93
+      ],
+      "expanded_box": [
+        -3,
+        -2,
+        110,
+        95
+      ],
+      "source_sha256": "b2614e63c5a339f9f3ac5a37ce86822a8bac65cb298efcc326db87e0619234e7",
+      "rect": [
+        884,
+        674,
+        977,
+        754
+      ],
+      "resampled_native_wh": [
+        93,
+        80
+      ],
+      "allocation": [
+        879,
+        669,
+        982,
+        759
+      ],
+      "clockwise": false
+    },
+    "flash_impact": {
+      "id": "flash_impact",
+      "objects": "flash_impact",
+      "original_wh": [
+        75,
+        104
+      ],
+      "expanded_box": [
+        -2,
+        -2,
+        77,
+        106
+      ],
+      "source_sha256": "6ee3f866a01e703a00c5a26cd76f6a31e146d60148d8b18824df7d43c944e0d1",
+      "rect": [
+        675,
+        890,
+        740,
+        979
+      ],
+      "resampled_native_wh": [
+        65,
+        89
+      ],
+      "allocation": [
+        670,
+        885,
+        745,
+        984
+      ],
+      "clockwise": false
+    },
+    "flash_bloom": {
+      "id": "flash_bloom",
+      "objects": "flash_bloom",
+      "original_wh": [
+        75,
+        104
+      ],
+      "expanded_box": [
+        -2,
+        -2,
+        77,
+        106
+      ],
+      "source_sha256": "2e0c732c6fa57f6e615ad99ba4fefd5e874a3cd41c7d6422baf25699a0a00ebb",
+      "rect": [
+        858,
+        855,
+        923,
+        944
+      ],
+      "resampled_native_wh": [
+        65,
+        89
+      ],
+      "allocation": [
+        853,
+        850,
+        928,
+        949
+      ],
+      "clockwise": false
+    },
+    "neck": {
+      "id": "neck",
+      "objects": "neck",
+      "original_wh": [
+        85,
+        79
+      ],
+      "expanded_box": [
+        -3,
+        -2,
+        88,
+        82
+      ],
+      "source_sha256": "948ac6a8960e22bb1a7584af7cc1f531b796f08a330d6ccb68fa5a7b79710e98",
+      "rect": [
+        933,
+        855,
+        1008,
+        924
+      ],
+      "resampled_native_wh": [
+        75,
+        69
+      ],
+      "allocation": [
+        928,
+        850,
+        1013,
+        929
+      ],
+      "clockwise": false
+    },
+    "hand_far": {
+      "id": "hand_far",
+      "objects": "hand_far",
+      "original_wh": [
+        59,
+        61
+      ],
+      "expanded_box": [
+        -1,
+        -2,
+        60,
+        63
+      ],
+      "source_sha256": "b4b2e163c2f5d1f43ef123ae67c11f491f08446a14ca7f73f2f9097e1fcdd674",
+      "rect": [
+        858,
+        954,
+        908,
+        1007
+      ],
+      "resampled_native_wh": [
+        50,
+        53
+      ],
+      "allocation": [
+        853,
+        949,
+        913,
+        1012
+      ],
+      "clockwise": false
+    },
+    "hand_near": {
+      "id": "hand_near",
+      "objects": "hand_near",
+      "original_wh": [
+        60,
+        55
+      ],
+      "expanded_box": [
+        -1,
+        -2,
+        62,
+        57
+      ],
+      "source_sha256": "3c0d09d4fd58352e6712f0197b5586d7637006b18f89f9ca7e3e67dc31d70ee0",
+      "rect": [
+        918,
+        954,
+        970,
+        1002
+      ],
+      "resampled_native_wh": [
+        52,
+        48
+      ],
+      "allocation": [
+        913,
+        949,
+        975,
+        1007
+      ],
+      "clockwise": false
+    },
+    "eye": {
+      "id": "eye",
+      "objects": "eye",
+      "original_wh": [
+        31,
+        30
+      ],
+      "expanded_box": [
+        -2,
+        -2,
+        33,
+        33
+      ],
+      "source_sha256": "c75f61e487186470944c249a3ffcbe6ce0ec29335039130f2745ffed12f57b20",
+      "rect": [
+        983,
+        764,
+        1018,
+        799
+      ],
+      "resampled_native_wh": [
+        35,
+        35
+      ],
+      "allocation": [
+        978,
+        759,
+        1023,
+        804
+      ],
+      "clockwise": false
+    },
+    "mouth": {
+      "id": "mouth",
+      "objects": "mouth",
+      "original_wh": [
+        18,
+        16
+      ],
+      "expanded_box": [
+        0,
+        -1,
+        19,
+        17
+      ],
+      "source_sha256": "c1a830926ed64aedd7b8bbffdff9ed319af748f2aca2dcc4ffc7e995783b528d",
+      "rect": [
+        486,
+        857,
+        505,
+        875
+      ],
+      "resampled_native_wh": [
+        19,
+        18
+      ],
+      "allocation": [
+        481,
+        852,
+        510,
+        880
+      ],
+      "clockwise": false
+    },
+    "brow": {
+      "id": "brow",
+      "objects": "brow",
+      "original_wh": [
+        15,
+        14
+      ],
+      "expanded_box": [
+        0,
+        -2,
+        16,
+        15
+      ],
+      "source_sha256": "4afa921271be9d0e076b1a60124c94913920ed058f7dea6302420e469d04b8b0",
+      "rect": [
+        515,
+        857,
+        531,
+        874
+      ],
+      "resampled_native_wh": [
+        16,
+        17
+      ],
+      "allocation": [
+        510,
+        852,
+        536,
+        879
+      ],
+      "clockwise": false
+    }
+  },
+  "paint_revision": {
+    "model": "gpt-image-2",
+    "old_sha256": "61947e64fe32aec49d8701ab3f5a570afb1882d43a4099cf70e0398c974f6105"
+  },
+  "skirt_source_attachments": [
+    "aad2ea3a8b5f4e6ddbcf7e329724113e148a3eecf7f8cb745959db139cf48028",
+    "1a1367a1951fe56de9cf0254112e620602c06b81a95f6e687d12d808bb020a8a"
+  ],
+  "updated_rectangles": [
+    "skirt_front",
+    "skirt_back",
+    "skirt_lace",
+    "skirt_lace_back"
+  ],
+  "base_atlas_sha256": "f6d8ce33de13cc6b02c87501cb683acf942c6d89c5e7353ede2e7cc2718fcb44",
+  "direct_replacements": [
+    "skirt_front",
+    "skirt_back",
+    "skirt_lace",
+    "skirt_lace_back"
+  ],
+  "art_method": "Uniform contain-resize of independently split attachment RGBA, original atlas allocations maintained.",
+  "replacement_projection": "[x_atlas,y_atlas] = rect[:2] + ([x_native,y_native] - source_sample_box[:2]) * uniform_scale",
+  "version": "v018",
+  "replacement_checks": {
+    "unchanged_pixels_outside_4_allocations": 833410,
+    "guard_verified": true,
+    "tiles": {
+      "skirt_front": {
+        "source_bbox": [
+          61,
+          106,
+          1433,
+          967
+        ],
+        "source_sample_box": [
+          61.0,
+          105.7013651877133,
+          1433.0,
+          967.2986348122868
+        ],
+        "rect": [
+          484,
+          18,
+          777,
+          202
+        ],
+        "allocation": [
+          479,
+          0,
+          782,
+          221
+        ],
+        "uniform_scale": 0.21355685131195334,
+        "alpha_pixels_at_least_128": 17975,
+        "alpha_components_at_least_128": 1,
+        "alpha_diff_pixels_from_v017": 12571
+      },
+      "skirt_back": {
+        "source_bbox": [
+          14,
+          106,
+          1433,
+          1068
+        ],
+        "source_sample_box": [
+          14.0,
+          103.93617021276594,
+          1433.0,
+          1070.063829787234
+        ],
+        "rect": [
+          484,
+          228,
+          766,
+          420
+        ],
+        "allocation": [
+          479,
+          221,
+          771,
+          428
+        ],
+        "uniform_scale": 0.19873150105708245,
+        "alpha_pixels_at_least_128": 39448,
+        "alpha_components_at_least_128": 1,
+        "alpha_diff_pixels_from_v017": 7369
+      },
+      "skirt_lace": {
+        "source_bbox": [
+          30,
+          123,
+          1419,
+          919
+        ],
+        "source_sample_box": [
+          30.0,
+          121.97818181818184,
+          1419.0,
+          920.0218181818182
+        ],
+        "rect": [
+          5,
+          846,
+          280,
+          1004
+        ],
+        "allocation": [
+          0,
+          834,
+          285,
+          1017
+        ],
+        "uniform_scale": 0.19798416126709864,
+        "alpha_pixels_at_least_128": 16721,
+        "alpha_components_at_least_128": 1,
+        "alpha_diff_pixels_from_v017": 8124
+      },
+      "skirt_lace_back": {
+        "source_bbox": [
+          30,
+          123,
+          1419,
+          1035
+        ],
+        "source_sample_box": [
+          29.8125,
+          123.0,
+          1419.1875,
+          1035.0
+        ],
+        "rect": [
+          510,
+          433,
+          705,
+          561
+        ],
+        "allocation": [
+          479,
+          428,
+          737,
+          566
+        ],
+        "uniform_scale": 0.14035087719298245,
+        "alpha_pixels_at_least_128": 17352,
+        "alpha_components_at_least_128": 1,
+        "alpha_diff_pixels_from_v017": 14096
+      }
+    }
+  }
+}

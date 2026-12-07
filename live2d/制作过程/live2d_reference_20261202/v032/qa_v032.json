@@ -1,0 +1,2150 @@
+{
+  "body_static": {
+    "leg_left": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          7.210000038146973
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          6.510000228881836
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.024000000208616257
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "leg_left｜RGBA"
+      ],
+      "uvs": "ea9dc023fae4c1d54f80b1dd15c8a424898e59423d77711a361c0d2a560ca4b8",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ],
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "leg_right": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          8.420000076293945
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          6.199999809265137
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.035999998450279236
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "leg_right｜RGBA"
+      ],
+      "uvs": "83408d2f14a2662dd2b2052c5dd889b589ae316d66ca2ac1f94fc0a5c5ea3d14",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ],
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "sock_left": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          5.389999866485596
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.2400000095367432
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.05999999865889549
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "sock_left｜RGBA"
+      ],
+      "uvs": "da7f051cd16c176e530707e008a0a02bcbac0876f72eb82abd48d9ed9ab4f530",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "sock_right": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          11.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.149999976158142
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.07199999690055847
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "sock_right｜RGBA"
+      ],
+      "uvs": "acbde75a1e06990a869691c87bb9f1219324c1194baa35d5ee12745ceaf040dd",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "shoe_left": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          5.389999866485596
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.2400000095367432
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.08399999886751175
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "shoe_left｜RGBA"
+      ],
+      "uvs": "f507e7bed4da724f7a81e9f8a572c291454ca4a31a138a32ebf1e620f973f3e7",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "shoe_right": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          11.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.149999976158142
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.09600000083446503
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "shoe_right｜RGBA"
+      ],
+      "uvs": "d9b71f6d426231beae9b48e65fa9d36bb41a580b458995bbff60df9cf8a05879",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "pelvis": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          8.029999732971191
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          6.519999980926514
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.017999999225139618
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "pelvis｜RGBA.001"
+      ],
+      "uvs": "90df6026ded5f55124afb0467ca192b96146682a2586840cb6d449d2411396d3",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ],
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "skirt_back": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          8.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          6.909999847412109
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "skirt_back｜RGBA"
+      ],
+      "uvs": "c27fe1c280a8dad71901c4ad3596ac4d19b5124516a1da52f9c8bbfd8128d5a7",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "skirt_lace": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          8.020000457763672
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          6.960000038146973
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.19200000166893005
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "skirt_lace｜RGBA"
+      ],
+      "uvs": "029acdfe8529de92db1ffdb09d4754fc18cf37e8e20d217cf3637c7cbaeaf3e8",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "skirt_front": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          8.020000457763672
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          7.150000095367432
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.20399999618530273
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "skirt_front｜RGBA"
+      ],
+      "uvs": "317aac06c5d72704ff5d2ce9abee14a50ec6ae38cd80dc6e892afdf4e73619fd",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "skirt_edge": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          8.890000343322754
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          7.230000019073486
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.2160000056028366
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "skirt_edge｜RGBA"
+      ],
+      "uvs": "dbfab26ef658321d2e32ad1a7be9da96e25448c744e5c482400548865c1af95c",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "skirt_bow": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          8.449999809265137
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          7.489999771118164
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.2280000001192093
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "skirt_bow｜RGBA"
+      ],
+      "uvs": "8fc7ee0a9bf7c89789b63594016d7edbd41e4cc2e053c22f87397a7feffa0ca5",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "skirt_lace_back": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          8.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          6.940000057220459
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.004999999888241291
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "skirt_lace_back｜RGBA.001"
+      ],
+      "uvs": "be06d70189a1734df0039c86a3e25fb2bef92807952f3024c9da75a65e63ab91",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "skirt_lace_back_join": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.006000000052154064
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "skirt_lace_back｜RGBA.001"
+      ],
+      "uvs": "adea112d667b48deef9b37af9b7ba5c916e02ccd3df9810adf5f38c4a4446111",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "torso": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          9.75
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          6.760000228881836
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.04800000041723251
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "torso｜RGBA"
+      ],
+      "uvs": "08acb667826345f8cfec2792f5f2d763b6d469fdfbe7f32b4da1ece2ccd19a20",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "neck": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          10.470000267028809
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          7.300000190734863
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.11999999731779099
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "neck｜RGBA"
+      ],
+      "uvs": "bdcd2587e1d5282df4003d286af2ea5e7a6cebb70fcefd57316dd9afed536bcc",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "arm_far": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          10.050000190734863
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          7.03000020980835
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.012000000104308128
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "arm_far｜RGBA"
+      ],
+      "uvs": "e44d3aeac24662fc73fb55441ba88d347dac629f8e14e8be136dfc759756a1ba",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "arm_near": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          10.4399995803833
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          7.070000171661377
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.23999999463558197
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "arm_near｜RGBA"
+      ],
+      "uvs": "3bc97d8be3bb7f87ebfd5fd25ce54ac443d7db9d92e16cec1d41c3a2e39b8e4f",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "hand_far": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          12.369999885559082
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          6.710000038146973
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.25200000405311584
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "hand_far｜RGBA"
+      ],
+      "uvs": "4afaa5bbfd206a86b45e1c2ba51aaa512e986241c1914ab05e04f66d6f32e8fa",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "hand_near": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          11.75
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          6.53000020980835
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.2639999985694885
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "hand_near｜RGBA"
+      ],
+      "uvs": "712ed9a31ca32f0dd7f829af292c86bee20c49e77a263120e3b76a2b5c984dbc",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "gun": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          11.829999923706055
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          6.679999828338623
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.14399999380111694
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "gun｜RGBA"
+      ],
+      "uvs": "8f6380f41a568ce4c84c31b75b562a2cf3effc4504f8a451a2a3c93e357abc45",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "flash_impact": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          12.869999885559082
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          7.050000190734863
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.800000011920929
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "flash_impact｜RGBA"
+      ],
+      "uvs": "6133570275e4ad52c09bcd7bda475006e4ea07eec56cc739ad225f1c52b0f174",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    },
+    "flash_bloom": {
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          12.869999885559082
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          7.050000190734863
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.8100000023841858
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "slots": [
+        "flash_bloom｜RGBA"
+      ],
+      "uvs": "ae6c11bb263df30d8abda1ab5df5b87bf5870d71655e6742aedff79c4cb76161",
+      "materials": [
+        [
+          "live2d_reference_atlas_v023.png",
+          "//live2d_reference_atlas_v023.png"
+        ]
+      ]
+    }
+  },
+  "body_pose_hashes": {
+    "0": {
+      "leg_left": "c4e6078542260de2d00e26600b223cdbf06f4f291b3a8b3a99e2b07c6c1ec33e",
+      "leg_right": "d60f56ab0ca79b27f8a4b581931aad80523d50193abf7f3d8a62aa466c23ada6",
+      "sock_left": "f4fb7988b39e5f942787313bbb11c07231e610e99831236df69a3c38725e7f87",
+      "sock_right": "3a6a8c19a82ff8298a8e0a97fd64bb629ec87d362714a1e4b4083c0f48007674",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "2d0b8082d6e2ec0dbffb80bb5d28b8b691fc7e1baac9072ce1d78db44cdbfb29",
+      "skirt_back": "4abf6f00af923b18d22fc9e3d309029359fb5737638656ea99bd5fec77a1599f",
+      "skirt_lace": "413fa6960df50c5f16f6d778913fc2332c666e7201de752c740028c40905ec8e",
+      "skirt_front": "6b1e91ab59b8a3c4000d95281f6d27f6a770d4b9fca617d95d6522904d763eec",
+      "skirt_edge": "733a97acbe856f5b34f7676cdbda4bdb158a2e9adb29976c677911330317ad1e",
+      "skirt_bow": "c11b115ec6a8e2f91d3b688fc1b81456a28b6915bb63ba42610f90f9649faab8",
+      "skirt_lace_back": "01a44fd56d775196eadc88095d4c08cdfae88f57111a7116b3b7143c904cd6fe",
+      "skirt_lace_back_join": "e407d085fc0b5a7f1006a014949d57c13d7c7162417b88e0b32d3d9b471ea114",
+      "torso": "179c654b0e1d9d97ff67407c73bb4be3e75def00933e2ff7b014135300cac95a",
+      "neck": "bfc900e9a7be084b0c4772340188296f9c8fe425373c5a90e461374c94a5c705",
+      "arm_far": "da92a2d2167e21b59f23b9014b028ae4a221243fd04333ab5f37063fc69a8db2",
+      "arm_near": "287088adb4e16396417fcd9b7f38747a81f3df9344bdcb7009ff1c3a9b6c89fd",
+      "hand_far": "7454d1c0171e2e06ce64f36a45ea3ec20ffa5544b721e75f5c2383fc2b0b6b28",
+      "hand_near": "374fa5993c83f0c8c2ac552cd767ee74c0a05c78bcea4a4edd79dfc5d74c8cc3",
+      "gun": "34656e99c312c3c9fe3d04f4364b295cafff8298ed2bfa62ea3ff978e9653416",
+      "flash_impact": "972094515b6a6cc0c1fcbb710b8586e507320c20efb5749a7df3fe63d0b7d9bc",
+      "flash_bloom": "e0048bf12c29db066dfdbdfedeb1cc2177a8eefeb5b5d0ee4d254d0b06848790"
+    },
+    "1": {
+      "leg_left": "00649f5e5c317f298f860c1a6eeb9af3bc81295e3853d179dc166cc6f933aad6",
+      "leg_right": "25618ee4f272b8e47043b1a069139b2034b2e2ec726990618d92fd42471ddd0d",
+      "sock_left": "04f73f4ca95a6a2fd0c33dc7418361a9b21412a90ebf3cb81a363787b6c94b3b",
+      "sock_right": "30219a7531b3a1f9e38d6ce7494300b584bba81163b59c172ef70579a485e05c",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "46fb93ab158e64f846e472b86d088f70fbe29edef7f580e52f9f9724155fe72a",
+      "skirt_back": "b84264a5ae76811299bd0d8f4a7e24a5c7cc117f4273f0f0ddbdd50e7152d5bc",
+      "skirt_lace": "2d2ffc54c9beaf286e3f72ac1cb7aa504950f2c0a50b6cdef4cf582767ff7371",
+      "skirt_front": "525c4e9f0cdd4b5bb4a099c13d29fbc073138d9a874767fdf339de160ff44d61",
+      "skirt_edge": "a200fa457fc890b04c0bd942bfce94d024fd407f55d148871f8ef2102c4db15b",
+      "skirt_bow": "59601ff8b12a62da35ed29e439c73b4fd2b22085458fe141f542ab9028513301",
+      "skirt_lace_back": "21b77e1e684e1dab9dfd531189832c91da984233533885f789ca13b6d2481c5d",
+      "skirt_lace_back_join": "7c69c3503c2dd515811f5d4a7d8c33a4a43d4e136eee33f6d2a3a21de8f5b962",
+      "torso": "57cfe84bbbac36390b25e04a9cef8840cfbe0699ea4426266996236f52c28a95",
+      "neck": "7998633d2a2400f5ad0d17ded15eb2d66ea5256f7a059919044b91303eb6efb1",
+      "arm_far": "5da233ad53609f33e89ee7b7548a77cd2316b812e52ac703af8971bbeccecf22",
+      "arm_near": "c1a2240cc030a7c1f2aafa6a7c17230d0615de78aa790d91c56a4afe36185906",
+      "hand_far": "5c472ea3900d2c48af6f0390257ff8a67295d8dfac5b5c201ada137f4496c5a0",
+      "hand_near": "15ae729d1c016c96dc50e5e902e89841f3c91ab324772b121a9aad751fc4330d",
+      "gun": "0f21a4f62a8710bb32e87f7b2e5e779e5b399e5d42023776e9f4889a0a60359b",
+      "flash_impact": "f9755b9deb4cd1915774618b7a85e90f99ba652ab9d20f6d9e1003327fc764cd",
+      "flash_bloom": "f18d4379443cabdb2d31cf11f167a32376b4484103d6ef76f84df3c64e1fe378"
+    },
+    "2": {
+      "leg_left": "9d70ba6bf5cb3d20ba81b742b6db2b70865bb20c65a4e330af09b8b38473ee9c",
+      "leg_right": "b21cbbcd66f69336a483249bc5f05c626720902c0a2a599e9daa3d3d848290c4",
+      "sock_left": "4ea237abaea1f735280d2672c527f49134e700659de14c9a64a68659e4440a53",
+      "sock_right": "9a40c429cc0ddf3387c14ed3fb0191a348036a4f4d52f8e4bca45a60a9fcaf5a",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "7f237ce622f1b541d59b3b9bcb248883a76d6d80f79aa73084b1f4380e4deb92",
+      "skirt_back": "8ccc4f28a12ca4b932d8dd2f61c2cc023379d972cb3a57ffca894b534e871bc7",
+      "skirt_lace": "8be0ff26474518c66c53c7919199bb1ea538f0c35b0a9d476709da9c285c65c3",
+      "skirt_front": "16bbd062bbc03b8fb09b25b540135dbc08c7c2498575a13bc4168d068b9effe8",
+      "skirt_edge": "13c293325321e50f195e82a81a681532663fb587bed19b3ef81000843ca65ae7",
+      "skirt_bow": "3cd6296246e47a4105e94072895716598811d95dbc7aacde0c40dfb30d1d5501",
+      "skirt_lace_back": "a1677cb1cc10f12c2f75e5de1c789b0f72b6916a022db86409c07de051505593",
+      "skirt_lace_back_join": "9c4c7e8f2268bdc30ced0963667badfa03fea64dd0067ff83374f31916b21312",
+      "torso": "f3d3f401434aa5b24f694786dc561c9a69fd858c750da262b2d8ad8817da7d3a",
+      "neck": "5e9804c930c6b0245e35aa699bc5e055435ac7cc8b5cba14d889eabf102c6f97",
+      "arm_far": "bd31803f109254ea4ae60c1f10a856a0adaa1be29bd97365e0f6289b97a3a07c",
+      "arm_near": "7051d4db6f9ebf78e3b4b0eebcb8d631ed589f81cbd10235e870f02d04cb24f8",
+      "hand_far": "b57faa8b2a724a1cc2d624b1ddcdf54b9b88b4140c95dfb2245563c7e7440a5e",
+      "hand_near": "ef3624b60ec6755391144e0e721cf18142dcc4498ec9c1a4c113f1d447950611",
+      "gun": "232e0bc67329277da4075616220cc766918e8aa6c9c0f934516fed688c6e20f1",
+      "flash_impact": "984d1e525327c6a9d3807dc8967c9672cc63a6ab156a4a04a27407f9913d3078",
+      "flash_bloom": "3a1f22c6287d30d98fc3cd4e2800d1927f37d3f53f6ea962e91fcac70a14cafa"
+    },
+    "3": {
+      "leg_left": "ffb687dae58d0a1d8b91af55e25110e20a6cb59f72fa8453a0d38857bd95d5b1",
+      "leg_right": "9823affaf8fdff97390193276ac5f92f4149a1a7e6ea8ac8c3a7c9e4e0022a55",
+      "sock_left": "2ccbf5b918776c797cdecbaf0c618abed8757a0d0d512f5983d6a0dea9f74eb0",
+      "sock_right": "7b630434b3710be4eccaf7a77fd8f74e8a5cf07f8da0f9a833b91d20ad3f968e",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "c82d8c6e6adff4c2fac2d488b441a1827ed88355a377357cfe0b851f74a3fbb4",
+      "skirt_back": "2f873ae2f5929d498ced39378ee5bc884ae9eadbe57e1ef8b18d661c43bb43dc",
+      "skirt_lace": "d6812105e22d3877e2070d22e02b54940ac811750e02c1218b7b21b698294082",
+      "skirt_front": "c2145b1cb7561167844900511acb5a1c69da6d61327070d1ccbb2de22ef0cc9f",
+      "skirt_edge": "d781ceca5108debe5d4e26a53ee8d7194d5713ddb9631218b32e728198701cb6",
+      "skirt_bow": "d835800b28c061adb97067378216dddf62dcf68b86f372d94f764052f4c666e4",
+      "skirt_lace_back": "1b7a18da44b3aeaedb37bcc4cd3f34f5288823035ef55fd7bbb8491a554e69e3",
+      "skirt_lace_back_join": "7f792d795daa8256e582331161efc68f6455e28e605c162036018da0f01104da",
+      "torso": "89b5f07b75527dafb75245be707efa083b1d160205496b67535c5db373fda636",
+      "neck": "46c084d5fbefb6c53068277f7e213f0860ead6eb47f34fb8fa1152aa56aaa772",
+      "arm_far": "6e87717d834e7534e71ac7955b4131bf094ed5c261b860096447943fe8bc3346",
+      "arm_near": "67d2373a119352184359f2bce8b1bc4ed715310cff135133f6ac566b055975ca",
+      "hand_far": "c7f3338a51508bcef61f651f5822d333c78e82fbd1aaa298e8b0f90e1af82137",
+      "hand_near": "5697cc9e2ff6a1572bf29d0f89ca8717c08f4cbd4c0a54fdc52f04d36a7a53ef",
+      "gun": "4b09c03ae52f2880840c75d1cfbeee475635d075b5ec0f69ed155f9bf09b67e9",
+      "flash_impact": "1470b94ce1ea3d43289001e99ea92c147f6baf285736fd290e8e11ba84864c65",
+      "flash_bloom": "32228ad63352e0fdce865c44a1ecaa5554ce6fe87530eb09d39019806f1d7f49"
+    },
+    "4": {
+      "leg_left": "78ac856edbe267782d184e0871400bd1b422a6c55f5c440ded77724a95fb6f92",
+      "leg_right": "ec001cac519ca1b35c65b85f5ee7982c99927e4b81069eab557dbd6377d30d2d",
+      "sock_left": "c9a83650773efadd537dfa01d6c77b226ceeff041622e7d4e25d6650bb220cc3",
+      "sock_right": "181400be317e1579cc7f26fcf686948b2d0efea96c48c5badc7255a7b43eb989",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "161b483326a3d427be01627ca9f076830555a5d2e738e1536c53997d07c4cbee",
+      "skirt_back": "d1c5097ddf02bc1414d334db6f1ee776b948bb54fa2d81a6cdcf948efee9ad1d",
+      "skirt_lace": "88b31b46a8a70c3ae25b3dfab9d1a219771f95d03d1e6a2323c32077edd3cecf",
+      "skirt_front": "8a2f07b81d090fb2b8a1d0621db0744da842e0eefd4c6f31d6eed654f3e41147",
+      "skirt_edge": "12a5218997a89506fa9568a89d1ba185e67387ed6501d64229398932ff6959f1",
+      "skirt_bow": "6afb0777bfb38438f3713d3a24c9912fa02e8d84bb41834d2a0ed28be4852e00",
+      "skirt_lace_back": "84e8e9fb48e2be45cc351d84d6e7ea8e71b7932cbd0562852c9a94765fda877e",
+      "skirt_lace_back_join": "30a0563d329078e5e8c81f45623d735e6b7610140a6a73c8f34b1cbb3e90c46c",
+      "torso": "5de9e27b7ca7f031736b67d786b2712f387f996587491d0f01245cc7964fd988",
+      "neck": "f65339bf2d272f178594bbdb9d76f8dae1d496ac26e71d796098161fd01e7599",
+      "arm_far": "fe34b8fd2b1e2fc9da69925c321a42104462954416bd0641b06b97069768b421",
+      "arm_near": "ca08e1a0677eb7a55c6f6e67076afeaf34ba0165c4c75805ed61299d7dc773d4",
+      "hand_far": "dad019964608e61d4a50ed259f98a66af9d7b2793762a2019bfe0b0928fdadcf",
+      "hand_near": "550df3e9810ed6c79a6e37c266bb5c7b18ab3179d6b37ef00ed6db6a071390ea",
+      "gun": "3cb28c5aae9fb6c7620a721585d880f8efc56bb49a9af5d83c8b0dab249ec562",
+      "flash_impact": "9136e7506c6f83394f0b9585a7e2a04dfed11b6f530018adb354b7c913b1b0c3",
+      "flash_bloom": "2ab842317739cd852edffc0dd0c4d9cde011f38ba6153a75df33321284e7b92b"
+    },
+    "5": {
+      "leg_left": "55e91f223222ecc9cf3fce0d76231d55aadf477f466a46aa229b39599ae3e2ba",
+      "leg_right": "5ab49a8b0d1f5d0ac40389ee6df6ff8a4af25835561c2347bfa51ee71d163102",
+      "sock_left": "6eef15a64f58c847b102107ac5842363225d2b449998cd956c2c93dc1749dadc",
+      "sock_right": "e922ea9bdb93591e4dd5cba23f9155ca2c6ae4d7afcc35e66d01b5d195f94bc7",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "9dc5de42abd5e8e1596f17ea890704ab9d7f43fafc2554b50a69b3f39593cd2c",
+      "skirt_back": "13218f983cd05897c2724794c3226b4c9ce911a76a535650a5145a7bf8d3cc30",
+      "skirt_lace": "b804a077a08e4441390285d4a52b80d58cfbc4cbd0c94daaa3420f262eeffbee",
+      "skirt_front": "6f1f4112de010c414cc6b022edd3a5db0e9b980cfe53817c4a9aa1763822f45d",
+      "skirt_edge": "220a7de8095b6538e613d56c8581f86a3d248bac1679391a50c32dbe6b8f20f1",
+      "skirt_bow": "da877a2535ce0241004d348df5c56703cbc1c70c82152cc935c2bad5ac16f2a7",
+      "skirt_lace_back": "104dac3428020125e5c074d7e1277d358123398ed8336442057b52ae759098db",
+      "skirt_lace_back_join": "bb964800c664e9ea999746fdbc196fe13269f453e7853f1fb3b708068065a9cf",
+      "torso": "4fbbfe0bfb9077691871ff606bfe5da97e54c853464a5b19f2cbfa0c4b2e53ea",
+      "neck": "595602976687061515380f8f96493df936a173464a3889e92e8d81e849c2de68",
+      "arm_far": "c44591efdace4ad715bf06aa6e13266c35fb814bafcdf6fd2e844aeb8fbfb37a",
+      "arm_near": "488fc095d996387132e593c4a26a7f01c253a9010650a26582337ca3cb89f797",
+      "hand_far": "5b33efa7e3ce680a3311cfad848c669ba45de1c4eeee42def00c49d4c61eb9b1",
+      "hand_near": "e7d36ed80c0cc72fe22eb97fc5fa04b71f2b95b5a27ea1cd0320c10c003418f0",
+      "gun": "9a2bd0e243b3f32b1f667dfacba870022d5b1d2eadad10952f6db2645271ebc9",
+      "flash_impact": "dbf43b12160a5686cada2c48a8145b143004e07999e07855f2df488d1369a4b1",
+      "flash_bloom": "8f067c37086cc733408271478592ed524e01bee404d95affa07ca3d01849f87b"
+    },
+    "6": {
+      "leg_left": "ed8dfb99568c6c1d7cf2446b8c7d7ea976b15e9b583eb00f58a01745de77395c",
+      "leg_right": "67e667efa1c4fba287af223d831fcea4521059063d3892817ffc1a77efa0078e",
+      "sock_left": "194b6d00e53d77e4f4d23412de5d72128f00ae3168c74146971c49de8b73a1c9",
+      "sock_right": "0758107955f56ba001bd56140d035279e7ef50d167a9eb1623fbe4492407cd3c",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "10aa6e61571ef7e61f06e4b94f000651634b81c3f7716102a6fd5e5d8fe7cba2",
+      "skirt_back": "e03e33083f0e3f367569a3454dfbda39c4bdba6ce5b1d919257518ff9ccccc35",
+      "skirt_lace": "f1bf8477d0d90636d0cb5e0ba253e33629b83cc082ba5ed5ff6a13545ff68c1b",
+      "skirt_front": "34d0e1dfb06fe6690c2cefaf9a71af207a03741667570bd412ae13fe5657959c",
+      "skirt_edge": "0085a5ef75615083c452344e15df08ca74840860b66f64ffc8141bbcad7df520",
+      "skirt_bow": "ba891e5b64fd59b25da6475f0946e977af304fc218bd6599ee5fc720b88954d8",
+      "skirt_lace_back": "3d9a5f8160927b632de3f1cfb8de309461e053588367a50a2528673537258275",
+      "skirt_lace_back_join": "44ef5ddddb2925f1fb10adba2c5d5e712b3d40ca85c56257f1c1bfcb82afaa3f",
+      "torso": "5271e71896e394e4394a15823641d1153804f093d9af13b218aca27a26d1d8bc",
+      "neck": "80afecf729924eca5540f558ec6628160f77cb00475544cba20ef6d86350e9c3",
+      "arm_far": "cc66686874df12e1cb41088269616ffd1db522e6dd0c950c1c5695623a88c034",
+      "arm_near": "d41f43f0ef29b50cdfd764c210d54583170353efdd53ab08ef237e61b84acb53",
+      "hand_far": "de4db6b088b3a0fa54f7b0ddfae7336ab67ce64fc2b817e629127a3a12341186",
+      "hand_near": "4b2c4fc13d4a207dde8de74aebd5586db87caaa0462309b344c7b4ed9d3a9629",
+      "gun": "67b48adcf01fc4b455706365dcd17f4a0641d9684f4b7df7af503f7e8012948b",
+      "flash_impact": "7e42d7c73fb10a034709e54de9df72effbf95ab3ea5ef1df2e1cf209dc871137",
+      "flash_bloom": "3cc2321d5b8f6106aa33f0c319af3ee5d41f6369201de2046f9854e590ab4de1"
+    },
+    "7": {
+      "leg_left": "5661044d20f9802ab09b245d1c76ad529eb4a3b475811aa463c2d8f1db1f6ad2",
+      "leg_right": "b7657092abef03d0ec3b8cacef3a8eab68901f437caffa58a349c38d1f7d11ae",
+      "sock_left": "135e2b418b7b157b2e882e36c9be57a9aac6918b409cba62e4fed659b93b0022",
+      "sock_right": "42585aee576ed676bd790797380bbfb809fd75952106f4c156e0fd3f9dd6f1dd",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "5059eb014edfa28cba154aebfdb7208907e8c90ee6465c59133829fb9c8bb0ed",
+      "skirt_back": "5bac38a2cf8b56695214d2552730ccb4baff6e5410664b6020c5a884f5ff3fec",
+      "skirt_lace": "f098b402c37e28ad1b9dad82a38afddeac93e1ddcc423b01861259ad30b1f028",
+      "skirt_front": "6645e4704239ee58e46421570b6f7a81e9928bb6efea5c1473399c0acdbb0e5e",
+      "skirt_edge": "cfe10cfb047f52eed86a11320887445b3567051c943eedaeaceda7e6a6d63f02",
+      "skirt_bow": "68b02661ec379399194b8f842bc945615bb8bb849e5c26424ba02845e54ec6e2",
+      "skirt_lace_back": "3b5bc91894327de1582ac6c42f79d6806fe6399859548785ded69b80bf016cf0",
+      "skirt_lace_back_join": "d5b227f27729d54acafcc27342ca7005b7f4742a82290f461807265392904042",
+      "torso": "3f5ebbf80b00b5910ad62920142f1806f98d35c56b0b4611e634217c18041d12",
+      "neck": "3870003de75a96dd18d3d31e4f0d2996ae007019fdd3568a7ca78aa103c29e05",
+      "arm_far": "93610f57635664944dc479fe2083204b3b773c224048542e089cca85a44f3d5f",
+      "arm_near": "a90c828312276f492ea440904a88e0e531f5c912e0c1e5e1846c1e710cd35278",
+      "hand_far": "125447d5ce02a584d55759880429e49996d39cb3ae2ea18f082fbdab2e0d02d8",
+      "hand_near": "2dc20c8837dcab8c64e5d8632b139d9f451259e4e4f7e5f03e177015b6b0d282",
+      "gun": "e46ea3ced4bd910fb6031e0882f10e5defae5756ea178c6e8d056f92bced968c",
+      "flash_impact": "c3bb77f629fd2d9bc766bc537d24ebf9df29596f36d38c889100e58fea64c234",
+      "flash_bloom": "a9541e9df5dba1d71ca825e3c0f5021fc1ab407301b419862e7f702eca5b6c96"
+    },
+    "8": {
+      "leg_left": "6b0c6b06bc885a001282394e02c223e05321f7b7be5b867f2ec9ca7519caf7ef",
+      "leg_right": "616711e606e752b7a51d606d7ae5e0980fb1a72d274f25933f4b19d885934a0b",
+      "sock_left": "013373c216b35b79fb4e8f63d7dfca02907ff81185813fa763b2f237641ffa55",
+      "sock_right": "b91c10fd4671a985281645f8054243914da828bb536a7809ca0eb0bb05fb4268",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "5a40b58a99697ddc200493cc291f679251a529a8a2842fc854244644fc6defe0",
+      "skirt_back": "099a5f9855d8b1b36e268f2bac23d446b00eda4f4b645e6eca4f152fa7f98e7a",
+      "skirt_lace": "9ab43f9298ed51e6835d0fd49b066007fe405ffc570bd320350e3eca62ae15f0",
+      "skirt_front": "8dedfe1318a37d48a7768dc374087fb032cfdd60e5aa292deb5e7a85775efb57",
+      "skirt_edge": "5aed84e9ced30547697c62eaaa69113f0a843f1c490910e201a0ce4a856f6e0e",
+      "skirt_bow": "509af50b90bb26226b32ba745e3bed5374bda89921a267a346a231139b6cd2e3",
+      "skirt_lace_back": "4632e4a5da053983014fa6c852b70d9d3ef00e36a317d824b699a11293abcd41",
+      "skirt_lace_back_join": "4e71f0ffbf1f2225290f8b5d41ed1c99ae9634ddf0ff350828637f0823db2ddf",
+      "torso": "b6ce70127abfb2ef30722e1a6181161fca00d71a83a78a8c2a66efc197c6079e",
+      "neck": "9381a912c94918ad1e6eb25f81bf1fd950cb3e1cfc4b8d78548d19d7bb08f172",
+      "arm_far": "09f12efaa9f90bc4a3780d13f9a478fa39882f2544cef88284af1528a36b1687",
+      "arm_near": "df86fccd406bfc83f961cfa76c48e59f06a0dfbbcb226070e17921c0c48e5a05",
+      "hand_far": "6eca7ec69d091f6c8ae3604076bb18b76d63bb6452b03b8770b46b12d24b928c",
+      "hand_near": "9e108552678e261eada596127d330c89fd4b7da871c68cf261eb02261b28a294",
+      "gun": "828a8c2a7b09d43a6feef4ddd5b71489e4ef533e27570c2479153d6659503a31",
+      "flash_impact": "73cca4aad2355940c1ae89811364e35a0e25f298da4c64133ef736ef2ae56c6e",
+      "flash_bloom": "d1e98ff80c890b6aaa5210a877ccc631cb6d53a20260a378ea671e2ebbae5181"
+    },
+    "9": {
+      "leg_left": "64b580e8f3f692210db8497c29d0426d1a3793257265d36eda09405a7427f463",
+      "leg_right": "6907ef5154df44cda753da4e14a830aca33a3fa7124e43437618c2e5613578aa",
+      "sock_left": "8c00fdb9756c12b437d06d4cddb5e7a9d3ef6fa2565529d7585a9bfcbb90dff3",
+      "sock_right": "de09e7a573c3f03479a3ee8750f0c0e9ef58ba8b332d52d51169fff020fb86c9",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "ffbc2cc538b42585c658a89ab7badfcb3d9a64b4adac2873e4cb6bb30782252e",
+      "skirt_back": "1ea3477c39343223474664fa99fb3aab58af051033fdccef82b3551b80d144d2",
+      "skirt_lace": "8ae2fc06fbd54a41be02e12a567a1bbd96acc2ed2943c38cbe8aae8a334b5115",
+      "skirt_front": "bcd61805c8717b77f0f196ac2b624fd29da712f5ec3b1bb07733492cf0b2fa4b",
+      "skirt_edge": "39f607ec609bf46f179470a3cb8d52aaecf14ffc8461f0e1ad76324e322f8c09",
+      "skirt_bow": "5723c23ec5fb5bfbb08a487f6c35193c8e27f41994c87063c057ee173b1d378b",
+      "skirt_lace_back": "42842290e0593486c8dc93e87635294c5774455e82b8437a175730e4f378844b",
+      "skirt_lace_back_join": "8a66842dc74642a5e46cf30a3a23b4c5ced04a7f03264f540c1b67bed088cafd",
+      "torso": "3ed881ce310215d87b83fd4f76768db79db19d3bc990a5efa6c7fbbe02457398",
+      "neck": "0918289dd1c09e1063afd95993c96858f17db5d3cf7f58d66d581b52339e5f6d",
+      "arm_far": "be13d192cb8f9682973f0f77e30edfa9e74580978f3b5004398c93b7b3f3d01c",
+      "arm_near": "15703bcc4b092aff7f8a077239b8ce645135434042df96e979eb28767344feb1",
+      "hand_far": "4930c65a0cd06bf8951bd1711c3d73ffebccd6765cb841a4252ba750900e1258",
+      "hand_near": "ed565a19de368a6f5dcea99e613300895f38ce29af439816812e99e750a01671",
+      "gun": "76235d5810af9a5d51882a9bd943644c8a534db46d84edc1910e33f5e57ea927",
+      "flash_impact": "b1560dfa86e7e466a417cff1aea5ee3beef5f2cf92799cf992eee46789fe80c6",
+      "flash_bloom": "50df585a1bf50424397a31f9d2f59660414d213b54db2b1d769a4bf563bd5f55"
+    },
+    "10": {
+      "leg_left": "c3023c50e0cb98c6cc7566dadc591a4e0e12cd8fcb410fe89cc0c3c2f9d12ed6",
+      "leg_right": "3ebdc71bc8e7fadf6806414834f0688edcc6d8e5007c24a4b339964863a582dc",
+      "sock_left": "d36621e68eb969a86dce8bd9a995373c279b2dcd3da1d42348f225b0f65bb082",
+      "sock_right": "bab274a5aa08dc041ad56e73a0970d7db4cf1e2d34ffd735677c20363acc1baa",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "b116c5f70620c93757fb7d4c1fefcfcb3e17d7b73634daa8d0ec655c98bbb780",
+      "skirt_back": "4d8bd691b7fe10f6ae3b9ee890dce5a0c8d44d93156f069bd2d36138dc3b7a52",
+      "skirt_lace": "359c683907f1b1356437f894ae562be4ce678a403cd0ef9a40b17784115590b3",
+      "skirt_front": "b41ee323b3a966e8401b1fa1d51421ea8e2ec6c173cdd7b65132ccedb96e4703",
+      "skirt_edge": "4dc296fd6f2784800083debf3c755613f49b92897a18306e16f55d2336d10248",
+      "skirt_bow": "e3742e9ae7c22ba3f691e17fddd8e3a8f5b18cf7f00d7328473cd4855e46ae62",
+      "skirt_lace_back": "7805c8e4a9f5f08281c4ed37adbe744c9c560b3d127d3a1a9a115f220ed87cd2",
+      "skirt_lace_back_join": "c17b5b039fa1d8244a828a1a5c3d7c70fafd3783ab380520b21df22de53ea45e",
+      "torso": "4d3a14e935971fb94b45cc6aaaf0a6de00b7817d5aba2c38dcf51033f2ceaf32",
+      "neck": "08b603b0c8d18bdedf05269ca74d2a098b863654d2361d2482aa70298845b0b0",
+      "arm_far": "ca52c6fa9ae775eaf5e8b1497a005c7b9e2757477e5867b024709fe57e210cb8",
+      "arm_near": "c0b201232e03bab6435c762d4e20782113ee16c2b07d90ec3b4b9f3599f3b273",
+      "hand_far": "8cea08d47f8d90aa90fddb5e8b06db0f3d5d0a76befcd2edb0ce3e430dbd8b70",
+      "hand_near": "d15aaa8261609ea27ee9f3ac357b8838acaa5f39b2a41f38f59d2016e02bfd8e",
+      "gun": "7f62b3179561e71a77387a8569559526f3b87c4bbd5af3e2b6ee7f43e470df32",
+      "flash_impact": "365e79e089b24dca04edae5547251b5da4b4421938fb08ed0331d9cd5b41999f",
+      "flash_bloom": "daf2aad06ba3fbdbaa3e149c942d43ad1b621727bb19fca841a9efd626b2741a"
+    },
+    "11": {
+      "leg_left": "7721f1e3b6f500528bead4ee66f7a24c343c15573fa3d157eb1930df463bf7e2",
+      "leg_right": "9188e378158f7c696351fda622f4053825758e6f7c4ca70416d4c64a94e27032",
+      "sock_left": "04c7a067b70cd6317c6d824b1e9d4376101d53f5235604f13c6c88a986deba4e",
+      "sock_right": "e1586f5baae00fec98d0fa5908e8b987b19975c66dfe13cca928c116a4fb3f72",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "e075ab550d29b7da2b85eaa297eb35295c582736aa554d2dfe8babd57c654ed6",
+      "skirt_back": "ca114177d297d98463944675b5dbc359333fdfc4d3e5c73aebbd423bbb5ef8fc",
+      "skirt_lace": "ddfd26c33f6703f19f39d8f809576983946869d37eb2ea0553d89858a0ed4b28",
+      "skirt_front": "67c0c30fc56e9f7ff7fe00dae24064e3eb3bcdd9120122c7a7efbe86fccf219e",
+      "skirt_edge": "75f844bea3321a912bb4801cc64b7190c4e2de1dad269b263276f309f14927b3",
+      "skirt_bow": "731cde578acf8cb9ebb3b30d4336ae2842fb4fb91ec9415a48932098a3a2451b",
+      "skirt_lace_back": "cb8a955aa66df25e13bb6e9af23501c9706d251077c6c6a83091aee0d09a087f",
+      "skirt_lace_back_join": "3bfa5bf5d5f233939961af820332634c7467d1f8502cfa3ed7b07067e1609b58",
+      "torso": "4495e8fd92ced52985281ce33f4a0ccafb1fc4cfd3338655fe56be0926a9ed79",
+      "neck": "f4ced4b32d8ac47b5623b6e1455b2aacfa34aaba6ec074429cde46bea6d23766",
+      "arm_far": "bd35cf86e20457fbc5a5d12e138b17cfd080ba7bb7a47c69098925136e0f195c",
+      "arm_near": "2779ba0bdff2de5103e1942dd537b183dd32b2577f8b4928976775dc1199a81c",
+      "hand_far": "0afe4f7fe9cbae5ebc377fb4add5c4778d260847703c76a2092144d91f76c2f1",
+      "hand_near": "07f55ac754fa3783a67936f338a1230237c413e590afe93d6bdfa0f25a4e7a7f",
+      "gun": "82f324b4b8976385453656812e0f6d709b16216033ba43404dd9802cb100d954",
+      "flash_impact": "400618d1cce0c7504f902cf75501e606d3be6a78a1e8233d6b008b0e35b060cc",
+      "flash_bloom": "ebf44753d1bf613930c77913686a27b88e577dc2246edebbc696ea00b4dbf348"
+    },
+    "12": {
+      "leg_left": "840a3f132b1ea47a2d79512e0de42ce34d084424e91769585bac1e5aec92fadb",
+      "leg_right": "4eea5887b9333a4ff330b352a011e0f5773d0a3220bb27614c732e5689d1bf2d",
+      "sock_left": "d19858965bf22b6c57fd5997afb7a69606236eff6cf1ee7a16d831c5f393849d",
+      "sock_right": "4248ae470678476358380bf1bd0cf911510e4d6621247389ec59a08529c304ab",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "5c93734d1de0bea4301236a0d87db84b0d01180b68afb5da9e7eb88176412dd4",
+      "skirt_back": "c4406ae925653b10d7a221d2224f8f19a65c782615dfa1bccc6e6eb3df0b02b1",
+      "skirt_lace": "4b1367d42b64f541cc14004a48ef92881022e08a02b3aaeef9c40373fd83ae3c",
+      "skirt_front": "dea3a286661612a6140f7b03f6108de5df59097b2b06d8f2da80fcd731848f63",
+      "skirt_edge": "6e546de081e9dc5793f60a2d737aa17c0012c3add94c9e513d604ee2e2899962",
+      "skirt_bow": "34221afb5c35843ee0b6c0c85df2c3e3c371f626ee72adc537294e23b78e9cdb",
+      "skirt_lace_back": "b9b30d4250103ffed8ff23115ab7e3d230cfaa67b5ab113bf8c376c064d43b4a",
+      "skirt_lace_back_join": "8c26a9d557e40d7cf9dec71b138a11b03c7e9ee2be322b1548071f2f3e1201e1",
+      "torso": "b860baa120924b62e99aee4a81db02adf149b4c8492ef99cb54005d780e66843",
+      "neck": "8efe2cdb4937ddf38d2f28ce8a89d79456a6e8f4ee8a31bb83e5cbd18903281b",
+      "arm_far": "6f32d6f4ed5c03df98aa824d88d7a09737bc3c9bcbde973ec8e711e31128fccf",
+      "arm_near": "a9b03cc8822a6b55dcd099f4b5e15c1a32708041da5bc354400fa428f1996e85",
+      "hand_far": "4eef07ff5cfc4758142054522041e2f518403fb9f5e5a71ad32f53e0d4a3e43c",
+      "hand_near": "22e1beb5af24de158aec99f705bc0ffab8b4bcf2e7398bdc1934e56ebe60dfee",
+      "gun": "d885e5925e8797742640c54ff3fb8ce49b2b2a39d7569280d425f684c344a8a4",
+      "flash_impact": "eccc8277f1832a9b6faf491f19cfdf847994ac8f4f70327f7d576b1425de9934",
+      "flash_bloom": "e2fae62a36614a4b3b01c8a58beaf928d98728933a2d7b229b3911d93bc7b28c"
+    },
+    "13": {
+      "leg_left": "a43a38487996a2a0b8fd846e89801e2e8036d24b0723205964e2819598dc6086",
+      "leg_right": "1d11eb6d129438440dade5a6105f2bf0767ccf47fa4a0b9cf80bb2ce2b8280c9",
+      "sock_left": "c3dc20ca328ff39454d85109e4e7a6427e5df04ff820884a99402c59cc2abc8e",
+      "sock_right": "202aad1ec1b4e4c32c509586e068b8eb18a559d84833a8efef6570b53c566c5f",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "03b2b4bc89a21592ae00ce303d037c86b73968c32536ed74f1e60c6343883453",
+      "skirt_back": "63725d7bf2b6351f77c827220ced2bb369f6532d2a156ad6228cbace66ea428b",
+      "skirt_lace": "2b1cd8907abc30b366336de4d35079c9b841e446233f09a5e5c32788f0a6788f",
+      "skirt_front": "b88b242d06fa2fa59191c715b0963ef60bafdedf9555cfa25f49318b5b656ee6",
+      "skirt_edge": "dfbf3f355ff9f737fcccbfe6d9e247e5b6cfae26d462ba4c0673e25ada1954c1",
+      "skirt_bow": "f1fadf366b43d0610d339da2f8c7ff018dc2816eddec1860d54f24e01c6bc6b5",
+      "skirt_lace_back": "26381c20e4fb6aa0c92c6992294e56a3814b153dd0dfa5de0567c59c3e197538",
+      "skirt_lace_back_join": "c191e87ce60791294558fa96dc36ba05bdc70bd59bb12c688be2e8ab099f982e",
+      "torso": "4065934cbbf597a0bc8f26f19c5283007c64496c8468418f47e12571322cd54e",
+      "neck": "bc37fd38ef8e9783a3b4819225848cd14baab695066ba80f5991931dd690d16a",
+      "arm_far": "ca90ab19a5aafd776d00847dba172230070456f293e60f5a4e5b66855bd6884e",
+      "arm_near": "d21da0196df3945321b1e27008ee07ab0098fceda0164b82771efb063622ed67",
+      "hand_far": "63c44aa383f0d458fe4bebfcb5698a44d14920b6df2325bcad9f85d1cf821733",
+      "hand_near": "1d9a80b7d8c2c223bdb4598084258526a612cc5bfed22f291664aee44e7f0b67",
+      "gun": "6dd3910651615bd083891a4c7a69a3006487afdcc798cd9756ec288aae02419e",
+      "flash_impact": "b27c6d2ac69034a9a38d501215f5a3f53a3ca1250112ab55ab14b4194337ff57",
+      "flash_bloom": "be788f5c6f84ad69934ca025deebd092a0f5067117b201feefa290f0758426c4"
+    },
+    "14": {
+      "leg_left": "154daa9bc3d6b8dad7c9068bf7f4a29e701f507061eb9fba1c476f346ab3ed26",
+      "leg_right": "0c8c81cb14ba5c4007c9dada3da8541176d7f20740c193cb96ac323d3168e5d7",
+      "sock_left": "27e7f7830a7bb622537874224e0b90205d6246b46ea1e92eee31681962143c08",
+      "sock_right": "8f61e88f97d709dc260fa6e9ec02d0a5357b6169eef327e20a937684b6e18c4d",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "6f7e174d09450594de28e35c5e1ad63356bd2a6eb39c6a079f7c774f4d2c0692",
+      "skirt_back": "cd15257308510f5a3d143ba4f9dfebf6d2bf10105ce95f441d59d1db473f925e",
+      "skirt_lace": "9327d5f18ceed3c7581846f181a40a1847a580ad16c1450297b8a4372d1d24df",
+      "skirt_front": "7b2a484697a241d0490f747c188de458cd4b18d5783db8b2a25c30b9df9e484c",
+      "skirt_edge": "97081423eb085e2ac0c0c2d8bd67353b34128829f8838583e563e59e155694af",
+      "skirt_bow": "16693fcc83a866ddbaf9543c45c5bebd587d7564fb1819f3898c6816bfeb346a",
+      "skirt_lace_back": "154bae794fc2815b21bb5f56bcdfa7d9b344bdfff485ea1c8e72e23e0a52d2fd",
+      "skirt_lace_back_join": "846c73780a737a8901aabfd6131c200759079442a84db19a8caaeb7311d412c9",
+      "torso": "36690a6f942e7b4d775cbc7041507ebbac1961cb509992fb6b7641ad231a6f8f",
+      "neck": "6b1ddcfcc6257498acc51a2b0f9cea7684d6b27563145cc0d0341bff5db0b759",
+      "arm_far": "786b64e76337caa8e079ed8dc34d1c682136b33cba6a0bc2da6b1ae92964709a",
+      "arm_near": "1792996dd451926a220ac4ac6f21d589187c7f24f08dfd202cbc9dde0f6ec228",
+      "hand_far": "5d0235b29e327816fb8f0e1a56a5cfebd74bcf16ac9536f3ecbcf1cf912a9b26",
+      "hand_near": "9fd013c35dfc96477fe62427e17c1c97ef3543d2fcbd3108e37902e947159bfd",
+      "gun": "9404f8c9bad5a14cbba45f2cfaa663c8cabe632c2cccfc1d7ca4721b751fee36",
+      "flash_impact": "79da7172385ac0a3a6c665e396f9b4f329605fc3b74e57b89ad2a265a2e31f34",
+      "flash_bloom": "e8151f0631a34b311b1947a94039f6359ef418d4729aa76f418ac2b955f10fc0"
+    },
+    "15": {
+      "leg_left": "c721a759cafbf978c2618732d5604c8917419b169688262152426d21affc3e59",
+      "leg_right": "807afa56131f402fc0b6ae730ad7173a984fe70e3517f4615d4ba3c28e718e25",
+      "sock_left": "ba0e1068d7c6e6e46fe84a05a69e0b650982cd40f1db67f36cd19b5ec6a22df3",
+      "sock_right": "970ce04940cc96613c5557d7a65470d3895cf9b3d3b982c37994ba9ddd66e92e",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "2245492828ba963dea51ee0990b8ca2697bd79a9f1abadc279a11bc45a27b247",
+      "skirt_back": "edf1be9c55f5b29a4995be668b9b67a09f6fbaa8bb47a2db2d3c2e27c5ab7874",
+      "skirt_lace": "cec28662fb1f7249cb782021fa8303903c24e4aa92e5cccf3b97348ef632ace0",
+      "skirt_front": "bfaaedd72d905fc183423d65dfac3bf60fb66a0d42f208f87833651a2c2d7bad",
+      "skirt_edge": "4a4c17b0b9ebe0b261daf3b1b16fecb11e00b3e230fd6bc2587cd94892f960ea",
+      "skirt_bow": "f41d3cd156990286eb939f60b93a9f90cbc749a62418acbd1cba973d73d2afa3",
+      "skirt_lace_back": "bfd8265a39efb288d76ac51ae4912892e35c6039e830fbbde63a7e753e2db5e7",
+      "skirt_lace_back_join": "3a608a32454548e497488aef5944793aa670dfceae019e1c690b5e29d05b0dd5",
+      "torso": "7d583eafa3b1ac282818f7b29a0cdf7c4c6c748160867151c8e8ba2da0f24b91",
+      "neck": "4fb911859ecef23125b5b8b0fbffcc7146522a8e15bc81f41fb31e0eff9790c4",
+      "arm_far": "dfba887da64474ed7ab2c2cf992b5f63fd9ad6382799b7e6f6a3592c54835347",
+      "arm_near": "35ab6dc23b75e50c7d2beddf1e6a61881ef340f41afc43ec2f3b52e367eb60ae",
+      "hand_far": "bf16a0a8a3d4401a9b70e801fb59d721e123198660c4aaa5679a4b5c7b5ae0b8",
+      "hand_near": "ac17c104ac96c527e6a4abbf87de363b3f8b7a4b04ec368869d29c0010baa1c5",
+      "gun": "6115ed5be1d0e5aabc0fa204ab0ea6c74f598b19913e108785d11875d0ecf388",
+      "flash_impact": "e6cd94e944c987400901902ba13494db557db0c3cfad9f73933eab80fad91c40",
+      "flash_bloom": "ee381719d2044c7d5ef5c285978a86fcbca539e6d7cd08a4327b37b5701482a1"
+    },
+    "16": {
+      "leg_left": "d42b4ccde7d3822b594d64865d3d6b9f5d8b154ac8f5ce0191c2a634b76c55e2",
+      "leg_right": "913440d3cf61bc918b01f23a21c2a923e710b4dd44c51784faa875f7c6257bfb",
+      "sock_left": "2fc964402e0291ca7b973bbd4ea573e15dbbd0a75bcc840a56cda4098d550626",
+      "sock_right": "6539b1dc53547f3ec07839c08bf621d32d8d2aff6ea77619e2fb4c352d9251df",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "7ffee64e1d578dbfd2e5af86e9af70bae7cb4e41034de7b7d693c66d58aa0382",
+      "skirt_back": "2df271fe893c18f61254c12675ab600bbf73464ca8b3898b606e284382dc78dc",
+      "skirt_lace": "38fe980b3a84b2d20c7a9b7f6b9b9acfcde76ab50a6b35387d97416c86e6ab19",
+      "skirt_front": "1373f30fc3dd84694a2a44b8c7d081f26331bb821693844364c8f68167e39be9",
+      "skirt_edge": "c58c4f8c2c5d021ada920dcd678c8a34ca4337544092cca57a873592cf16fba3",
+      "skirt_bow": "662411441c84fcc668ca2a7992a5f21013ef0a5150eab7bb7d03011e151bd514",
+      "skirt_lace_back": "e26b226439e9acde952a5b5e7d51c6e73cfbfa7f2274efabc4f7cb1a5397a347",
+      "skirt_lace_back_join": "047dc77e75f3ccf37526a452c0850eb824932b4a6f8bd80d7819708eb623233f",
+      "torso": "6a7084fe46e804e9888658ad7eac51689c9cc69dfc81234ff030b19458fb7662",
+      "neck": "fe9913ae56daafb1dd1720317edc27365d60d46c83aa892caf41e776a55c8d8b",
+      "arm_far": "e2eac5dd2be1a25f9c0393cb2e1f5148b147dc1fc94d884cd7ba0f819958496a",
+      "arm_near": "51ba70ee640e2cd64576eed9077475158c3d990b92df6b350f228424a6e07ae6",
+      "hand_far": "8dabdba45818eb2e3b8800ca0173996b24c00426849448bc8c3b44c184d49588",
+      "hand_near": "85e515154125658001defe4d0d2bb95b0ae59ab90d5e23ed7479e19aeecf4957",
+      "gun": "295833547ba4eaf76d153d933dc976a7a5dc2661f73ebfb00f57b2918a325ad6",
+      "flash_impact": "d75d493174962756905100b97e9763e1fe5dc23291bf8f35d41f41d9c4bbca5c",
+      "flash_bloom": "b6489e5e289ac64054cfa942c664165d82e88c1642afcd6d29a5c7a50669ffde"
+    },
+    "17": {
+      "leg_left": "01caab7cd3af642777019e89e812fa77175bbcc960530b0906817e62e342873f",
+      "leg_right": "6384b2354aed33ca18cf31e87eaa9214e3493fde8bc530a5a735ed99de95a6a4",
+      "sock_left": "1975ff04473d976880be5d18605df1275ad8c09fa1d96432f823065a07389941",
+      "sock_right": "136812a730bfd14221f80a250a42e25e09b171c0bbbf8260ea0fdf113d00e3f4",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "eac1adca64ccb8de76ecd9fb82d06aad52e5bf827ec07b6a54baf767d14d3c99",
+      "skirt_back": "65325118eb9fc67e929f71ab07afec7eb093c6c4538efee648b80ca304d35336",
+      "skirt_lace": "f6bd21588ff5da292bd2d795e09e160cf4ad1762f53d80103660dbfcd84d2afc",
+      "skirt_front": "e2f86766b82e35392ab26e0b52720db42d0ce479cd2895535c5e9e588e761470",
+      "skirt_edge": "3a18fdef5ed9a4c8ab8c9b1e855d124ce61fd6390f8c1896c4186d7515cbc2fd",
+      "skirt_bow": "95ca0609b4767bcc801fc43cb4cdadf19ce225c85727a986f8a9253f1d1cf9c8",
+      "skirt_lace_back": "ca6b4a3f4686d4c4bf9ac917c8d1ddb7394bd2fc47b82b7c49ada9abd5acda32",
+      "skirt_lace_back_join": "0c5d19dd11d56c3fce02e817d85fbff24622cd304b7f3a02a944e1c5b350b0d7",
+      "torso": "eaaa833bbb1b658b0dd151da4d496a71c6286746e2b0bac62b0b3e6d51a2b61a",
+      "neck": "fd530f7ca8d3b7f9f38b1a14e1f18f921c0fdc2b08ecf2eaad8c02cf9787af3e",
+      "arm_far": "62ebf9df91f7bbe514563aa313b92eddbf3259d8e148a07170808567a44295bf",
+      "arm_near": "4e04b091824278e470895f6904a6085c5f61180234dad666a9ed0f61db124773",
+      "hand_far": "91f1bf4fbf70f957f0776bab8a20fcdc6106a2279520de213425903c43cdf0fc",
+      "hand_near": "0ecfafe0d2d4bbf391e4bdc914b78babe37fc9ec251de4c569b243cd81e9d3fd",
+      "gun": "5813b3d540118506c222fa74a4feaaa394862efd57330c34ccfa3aacb6cf6dd8",
+      "flash_impact": "ad762d636b47919f00dd8c035219ab11e6735db4e504d6bf0783a6e3bd80c4d9",
+      "flash_bloom": "aa3e9a746c32ccf18c2e307e02a7334203498c2ed69cc1b832abf5885a82c563"
+    },
+    "18": {
+      "leg_left": "cfd505cc5a806590ff4c316eb1af76beaecdad18bfba9a8d88d155b38382b69e",
+      "leg_right": "48e4f16866c67baffa96dfa6e39bcfcfd5ffd8b11d6944658b53aa23951b45dc",
+      "sock_left": "1f8a90a8b3506a052ef5360d87f339a0b3c7d511dcb28086685281f6b432bf14",
+      "sock_right": "c7c550b17cf132a0ad51f8ae39599353fbed9e583d97185cace117164d6a38f6",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "4c6d37aafdab595a8b48a5b838ff932c2185bf03a82222c406cec4042339e8cd",
+      "skirt_back": "79789ea0c791eb6156f3d3f142d0da5407b60abea455d7670598844c22fe17cd",
+      "skirt_lace": "f4344386478b7c2ebbb8c12c8685c2dbb9fb0fae53349b28c1effec683809dde",
+      "skirt_front": "a7b756bbc630c831700373fa2a0c545e77fba1184c8c7464d7dcda791a049319",
+      "skirt_edge": "f17709f1d9c152117011f17aa359f2f4f5233060e82fdd94b33e5782478cf139",
+      "skirt_bow": "105d7a87fb7e4319a171198494c40defff48edaab5f586a4487a654af3a1b026",
+      "skirt_lace_back": "b0ceed4213c0121e40cbd1dd56b349e92b667182c72a0d35523c9c3a7d0bb865",
+      "skirt_lace_back_join": "4e96989aac2a2f85f90d00c8773f3ba04aff248353b14984272d3b3b1b478b4c",
+      "torso": "eda88e54fc79357f5196895fff755a741b2269102fa4c917d9dd6395f262960c",
+      "neck": "499b7dc1f2db400cadd71cbdbae206ea018b4c22baa60e640b6c1abc68bdf1a8",
+      "arm_far": "3e47f2a5a8eda2791be5266a306500547d123c94a2ac02df4a6646ff3ece8ea6",
+      "arm_near": "549b09d18227ccc1dbf38e650c666a118cbd5511b60c246065ae1e76fafe59f3",
+      "hand_far": "8bd1fdb088763e73893ab026680d202bcc6067d08e8b07a721993fc3ba1fa6d4",
+      "hand_near": "29ba42585d0cd72d30ef13df28119fc5bd12792eb01b8d694e9b9ffbd5fe1250",
+      "gun": "3c8a74f08bed5cf1691529d9f56ea352ae5db1b4d3d50e641965146df3d56266",
+      "flash_impact": "e8db93e289c58bf5ae2823b43fca2cbddac2383ee4e9e7eefa735ddf44ac77b5",
+      "flash_bloom": "3968686a7830feaee0515221ad334996672bc8d6392b5e6682c0da050fc05bf8"
+    },
+    "19": {
+      "leg_left": "c85440548fcdca9647ab87bb06f9a3a8628875787f5a4d5b5f0d0fc5296c14d8",
+      "leg_right": "eb85de3b2da38040da9f201e4ad2547b30cbe6bbdba50c468f7ce9fb4d7fdeaf",
+      "sock_left": "87acd4c07ca796dc688fec604f228a1b6c355eb2a29e883e1c824823d7564e3f",
+      "sock_right": "b9ee1cb6854c4d68b1bbb50b14aeee8425cd26910ff25431457494b5c9f3b31e",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "277dcc70bc2ff50fd906345926ceccaa341adbd1615ce8ce60edeeefa14e4b2f",
+      "skirt_back": "2c16b4e8e06126b194253a6bb5fd146f17f26abedeb4d16dd14715cca5b1eb62",
+      "skirt_lace": "8e0a1a0cebdb3f688d20758f74810e99405d67eac83cb391ff9574bf5d2d996a",
+      "skirt_front": "10af8d5e3efdfd8b93e3897bdbe6bed300e6f1e4cea8d866ac40466b2e9178de",
+      "skirt_edge": "fd5f05d739acdb4d0f3de6f34d2fa4ed3a12486a293205dfaeb311380f172175",
+      "skirt_bow": "5d2641c0cb41b3e4f3996236e98c860279626c23b3d38f00ef6c1a3c95c11f93",
+      "skirt_lace_back": "ef31c3c39aa102125b90e1258e8ba99ab0eea25db1261797c97765834bab9400",
+      "skirt_lace_back_join": "144afb0870d477fc7cf9ee89da7be24d07f7cf1af5b921b74c87d39cf13cb9db",
+      "torso": "dfd4dd287d56d12c032f8e82d3dfbe1989e84431386d5090c20c5f2ee90a4461",
+      "neck": "5aeaac02c666b0959a98fba9d220c99d63f1c665c73d1345bf835079a51905a5",
+      "arm_far": "3d5cced15abe3e080ff97d3db4d8683f2e3399b5f82150d6ae9910e5153fd19d",
+      "arm_near": "747322af5c08ef3dbd0825a5e645e292881c6b4c6ef54febb874f055394b73c3",
+      "hand_far": "0f1d068a1d6d39d214873d2a768606b3c1c93f1257aa960b5cda52321f60ed09",
+      "hand_near": "a306b8ed873837b047180dfe39c18c1531b057fcdd1789320d760ed5fb0bc303",
+      "gun": "198c5d6ea386d81105d1b1b63bf41579b3aa3215e274597d206441b769717926",
+      "flash_impact": "b281b7e1edf680bbf782593143c8563f9f9731bfb28b617c64fe04eb02009958",
+      "flash_bloom": "5d24a18a63fa935405207b14f5158be6315007ec1f4c05a66e1646fd8634f861"
+    },
+    "20": {
+      "leg_left": "e1071b1f709143f7af896fb9a7b59c0909192ab2f68229c431e040912698da09",
+      "leg_right": "1d1bb699edbdb9a23d0d59e1861ffdda1381499cd4574999738148643033ac24",
+      "sock_left": "fa5dc23864d3ad447e074339ce50c68ce1edd2545d5265a0ea5b1cfb71f5ec62",
+      "sock_right": "c4db7c9bf3f723ee1f61cd51dd01a2b1afb4f544c891b199bc39d13009204a00",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "73a6122c4fde152c2036ca5fea27f668fb12b2e32a0493d7aab40ebeabc95c13",
+      "skirt_back": "0935e8e7625b3c0f19261cfa28e17ab22eac45240f2cbf79c1859c6c362a47ee",
+      "skirt_lace": "c1cc0d525d54895d9993e7b1a2a45b10415bdde73bc8b2463d8f56d5dcc49a4c",
+      "skirt_front": "1e68a274eaa0cc7dc38553b6d474737f8e2c9856b330bfb71142fd1f94dd5b09",
+      "skirt_edge": "6495b32aebfb01c0690abfdf6023e9cc4ea6c4503d078320e0722003c82f1603",
+      "skirt_bow": "b1d7263ce724beb0e9bb0e3a901b586f5f275129bda2ed2eaf1ed73c52625aa7",
+      "skirt_lace_back": "e9e90d6eccc96a91de44c0b1f83176eede4a76495fdd56f1a7259f17cc2ffbb5",
+      "skirt_lace_back_join": "ea1cfdd1cfdb658771c781b1e5e0be1c92393fd7e6dbc35e9aeb4925eda99111",
+      "torso": "be7e6320705d899393031d44fc58db008e6988c82532a35a04eb6f7b9bef36e5",
+      "neck": "0a39ceece2d5c48a35ea629b1ff1d655861559ef8b56bb16633261e06e699d4c",
+      "arm_far": "5a97e0d68efc5fa3ab093f3fe3d7cc082c5df887da97a4ca6067274db6636c7f",
+      "arm_near": "b5dcc2bd566ac9d6d23ea27e44b51ed4a12ee90ce5c15ad11f1c527bfc823903",
+      "hand_far": "00a1943bc234b009df29a8e175d9211c84d205dd92d764d58a161c60714ad5a9",
+      "hand_near": "e329e1709f5647373ea3323d5a4f6609e6db72c97f1df12740146621d148e841",
+      "gun": "e26dfb2ebc5fe8fc63a593ad4f6db4bc83c2cc7f90a731341954499a27a2f6f8",
+      "flash_impact": "b851cbee1b3b635684b9ca656cad50932a5d26799c374325497c97ae884ed3ce",
+      "flash_bloom": "8929cb3d8cb6f135b9227ffeb3cc466d54459ab7edb8d6665fcce7e8fd8eeab0"
+    },
+    "21": {
+      "leg_left": "e261d4607faac7600bb2a499e454fd09b2d6b3ffbceca20a041189ffe644f442",
+      "leg_right": "fcce476742a9133ff7296a1d23f6ff6eaec1f61aba5eaefde5fac56629ce3b91",
+      "sock_left": "627ce0af94647b3bc0b566b42227c6ab2d102444019c641f6b17770138899aaf",
+      "sock_right": "a3f192141b9751130270c468f6b78768fdc06749da6144305d6e56ce6b61073a",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "1e939d715db4245012a98d16761b5759c942b1b03c29cf01fa5cb935d4eacf28",
+      "skirt_back": "b24db5a5f140cd22e1be3494da274d5e2d82d88a60a2f84a316beeeccd348a7a",
+      "skirt_lace": "2501720ee85988297bd97fb4cb75046601fc01c4a56296ba9594deefe7601c63",
+      "skirt_front": "177e4bc4b682b90b5346c0d8277a2be5a3f7c159e371322b15fe2e2e153506ee",
+      "skirt_edge": "684e1fdabef64681dc737406c3b3e555d44ca21aa2273fc866b02b946d715e6b",
+      "skirt_bow": "9cb6917f15c50a601c99f2fc963b59026919021ff037c6a887fe520319aad360",
+      "skirt_lace_back": "d05c5c98a50dc155b6d390d1f2f97dbc29878d20832784f6965494cc0ce23c02",
+      "skirt_lace_back_join": "d278eaddc2a057aa138085d0e33cfe5e52479fd95c2e5050dd5fa87162ff95c6",
+      "torso": "5115b3bf9ab5053aeec02c64f47aef71d5af19de09fa06f77008c048d753fc81",
+      "neck": "c35c151272c1d14a670c663f28acfb4b3900eb4c47fb6786604f5882981ee3b2",
+      "arm_far": "f7093a61f68be6c55996ba9841c0a646010ef2563b396f669a34293e631dc3d4",
+      "arm_near": "110ca5dd6e8eef5a59c57c299a4cdc41a8a83225acf2101a6ea16d720f0d91d7",
+      "hand_far": "6c6a743da17330c137dadf2b4d8fc98878099d2192aee4472eaa77ca5bdbdcd6",
+      "hand_near": "bb261d95b45bc1b2d3e91477912f054689ddcdb946ab50468953c4bc4acc4922",
+      "gun": "b6547caa913a055d86877e6faabf069a0d9c0ab9ea6c9d5a0c8456b391d3a92e",
+      "flash_impact": "4d1b62743f0589f8f36b16fe62a34b48092b985368bfaa857e21266a3a444c1a",
+      "flash_bloom": "31437bda62b6ae7c4bcf948f4722a11fb7aa44bffcca0958007823d68f20e30d"
+    },
+    "22": {
+      "leg_left": "4557a915d41f185470dfbbffe8a30cc3732940fbf1e12ab040210e2975aa52f6",
+      "leg_right": "451f1ea01ddef46bdf06223d88597b570f85c3f23da40bd82ef96ebfe6662bb6",
+      "sock_left": "e740fa5a5d86ce774bae54a35ba9d651fe7365ddcd3c91dbd2047ffedcdb6259",
+      "sock_right": "7d1dda93e09bbd31ef277fdc8c4556b94f81f4cd24d47211b05904cd5273953a",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "3719370b35cc39bc140c2a4f878311c7fdf3f06ca19569f41bb564b58f098fd9",
+      "skirt_back": "e6c10032b780f6be7e344fb7a4d7c1d421f5a00eeb17a71a379316f0689114ad",
+      "skirt_lace": "9dcc85d9e31709b669d20cee71505703abda74d466809c66f1fc211a7fa0e161",
+      "skirt_front": "768f715a3f5d5e34f66836aa1818ec7a3abbc2fa69eaf637556bf68b6a289f36",
+      "skirt_edge": "87933d88c95baf1744f8c9e91f4b1d029a702a179dda90c061fb1c8eefc0dbcb",
+      "skirt_bow": "e28df0723bd7751b26912cd1543fc941f191aeefcf29da4f41cc93d93f222c11",
+      "skirt_lace_back": "c71bcc71a0cfd0b285913a92d4cddb6a79a12801430d1cdfd616e3895294695d",
+      "skirt_lace_back_join": "a78f444fe1167bb372c9bc0ae7eb8b48d0552bbfd928265992ef1ae6cce0cc9c",
+      "torso": "4b055409b3e15ab0806c89f852a5474ef9ffb5a59a7e34637e8e006661911fb7",
+      "neck": "5a282bf97c9da8be849ae7110f93e9ea3ca5377647337782c8bb6d20ae989642",
+      "arm_far": "a4ac1f3b2968a77ebc987ace4153602f2e7c2239b8c1597d1f7832a56f8d0064",
+      "arm_near": "dfa53083e18c64de78502f470855fc7ae131a598bb25ec7258b419c860cb4726",
+      "hand_far": "a8c98a522625140bc19107d85162ac5ed57d46e1ec66e8409a7170606eb112f4",
+      "hand_near": "a3b72e5858ed4e9105ed80c29c890e2cd0dbece4d0e80d5b60301036d8a4c3dc",
+      "gun": "fd77e47b066326e29a761fe7d2367cf81471b524e98dce7c07c5d8bed5cedfd3",
+      "flash_impact": "9a054a673f2f3f38b053d87fe735bc37cefe6b50fda2672ff220e60403324acc",
+      "flash_bloom": "a3c0eedb34490e75449829a67eaa223a41af404fc0e68746249c572e5582bfeb"
+    },
+    "23": {
+      "leg_left": "ea40c694fa8c4bd2b0a0dba0ec35cb7e712ff3189f8722a38de83e2e493d7e02",
+      "leg_right": "ee670720bcc3ed704125396dd88e1157cb5d164257b1e0f4892858cbc49b5c27",
+      "sock_left": "0e65a8d7d2db7e0552de07ad6508c8dc8dbc01ef0223168b2e503d1b3b7511c0",
+      "sock_right": "596b0cc5427108f7da024bbf725bf0b1e79e52b0c8802d99312516c9c9a23fe8",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "f4ff1803ae3d66d096707d9bb3e4005ce44edd410fe857e12f5bb84d718e6c5e",
+      "skirt_back": "97d2970509df6279870a9c29da395f451997aaaf0c25f5ee875126c626e94612",
+      "skirt_lace": "ba8237fb52e4b412cbdce7c93e2a1cec691d8e81ad2d070bd672f26392dfc9f9",
+      "skirt_front": "96f2060f3e10e23db84f14937df02ae408a34fb5ad798fcd4348969b2bcd3546",
+      "skirt_edge": "1f6833b3bb3239aea41e4101f3f7585340fb31728629628fae42bc7bd12ace1b",
+      "skirt_bow": "c5a33aa4387186e402f6fb28c6a63dcc486569867f4cd8e8402a1bc6c414244c",
+      "skirt_lace_back": "ffb2771377c3899c6a49e5449d17aa5c90c540659c1194dff27853677a086da4",
+      "skirt_lace_back_join": "0d02a9f64749f4e8d8715b73dacfd3e83ed3fc0e77c4fb4cfe5cdb15a618bd9c",
+      "torso": "aa1fa0b710f033fc5ac55ec8c8b362c543b5a42a9b372345ca6197a6cbe16a98",
+      "neck": "2046775a0f0a1266bc08257167667ad3554c1884c7a84743ff0c8238ea317b80",
+      "arm_far": "9260a20a0deee312c14a225318927aef2e5756e185d259af05413c1d3c1e6d8e",
+      "arm_near": "0aa962f3ef6425ca33307598999fe0a483ed0f88012114be86d56c7aa7a0a822",
+      "hand_far": "9ed1a1d90ecb040b9146103740ecbded3a8a04364535b04ed858b37bc450c0ec",
+      "hand_near": "66ded1fcadc00a58eecb286702942f54b7a71dcf3827c12ed42eacc8cff1fec6",
+      "gun": "63d390364387712c6a72c547a8a15d229427b4f299bf36b9dfbef438ce3374c6",
+      "flash_impact": "53877b59bc85e64be226cc6fcf8a84300fc89ac9c549ad0ab6e0f09e7dc04986",
+      "flash_bloom": "0341687a2f79b8f030e63951582ed53538b5e87758f4d412c97cae455f5d51be"
+    },
+    "24": {
+      "leg_left": "33bd9d1f4ca5469269eddbcac9deb118e3cfb031ec101136d151d9d8b52f3957",
+      "leg_right": "f656bc09c60fcdb86dcd554bf7b2e253c36d9a1fab98b357c19e28f4766d23b3",
+      "sock_left": "c8dd15d3437884e8459d1712cca40504ea1ea51fe0496825a4af0438e90de8bb",
+      "sock_right": "a5cf0902418978123b15adc7c0ef583f8ac794f9f8800d05c828a3cd44a9a4d1",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "c9708265c1c2d41af7700d40c4775279d45655fcb0c93d3bb080a2294de7ed5e",
+      "skirt_back": "ffc8d7c6e9a0b409e16ba54732402d1ba32cbdba6880267e17181187181bf4d4",
+      "skirt_lace": "9c09af9ab208ccd8a0a1fbc79b6c61387309609be06e324e6d7e4eee32cb7bc4",
+      "skirt_front": "bb16c0cee7e0caa4b26f38c8ea58767e9375d6d63fc37be42ccb1a8bb7830fbb",
+      "skirt_edge": "b838ba10ebf1a3d72a570561df7166e2da4f45bef5bc42e85a930c5d2e96ec29",
+      "skirt_bow": "cb5f42cbbeebf1e11b7941335d94cce16750558b8d3cb2c5424c6c1ab371e46f",
+      "skirt_lace_back": "d29c3cf5ad39707579715222411e62ce8a9845dba908beaa4d0cfadacc8c3196",
+      "skirt_lace_back_join": "70fa28a5b6c545524a650e1d2849a8b2519e78de84db5e64d28b626166f055c7",
+      "torso": "3017afc0533646a4e3b0b6906772afaca830e7a0f0f4eaaebd26a1e1553fa507",
+      "neck": "3f09218798bc5c4ec48faeca0ae3e04232189d054951ba2f308157bf0d1c8fb4",
+      "arm_far": "3565b048d1d2909694eba03bb0faf7db1b5ab991a3de686bb655e81871af55ae",
+      "arm_near": "20a2be4bf2b0748cc870ba5aa3fe99611bda226956ececbc1647bda3ce6660e7",
+      "hand_far": "7f9dca56e47c6abd12ddeab5f6e878b05e5f470c9d261e98e0a886cf9252902b",
+      "hand_near": "95abb5e565682d07cb10304aa7f2e87d743608961b9d03bed0961533e11f6636",
+      "gun": "09eefa1a9ea995a0ccaf2e543b996ace9d9bceabc4150d745c3339c79c87dd1c",
+      "flash_impact": "7f06e7f5800d53886cd81c4ab3667354b4cab6040c28c974f291615ebf2a0913",
+      "flash_bloom": "8b7f90fdc09dadece8906ff687e252cab3026fabc341020d8dfc8eb9750066c4"
+    },
+    "25": {
+      "leg_left": "bcf5f9b239743c9d913e38394f545dcf5195450814deed7681abbc6d593e9347",
+      "leg_right": "466ab8c9d213d977e1192f485551494c9ff86583ffc2509d6be7f25599c01ecf",
+      "sock_left": "fd97ad46929a86eb3409cbd608c3e2252e1534b34404be1f99d2e891b6cddec0",
+      "sock_right": "7dfecf768e232a5a08f7266bdf2e1c06bece3abdd1f883256597bc315fe75350",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "d53abec41bfc07835a6819eb90cab3a69d2f54bd04e299e11486742306a0a14d",
+      "skirt_back": "86076c073de1dc4e106f540e433bffc8d69199b47105b6abf789c7d0b163f318",
+      "skirt_lace": "25ae66014d2d335da55909c9283cf69cd2568329145a325517e6b52a26d60058",
+      "skirt_front": "f5fec7cb6cb39ec6f677a7ebf9987a8b5c0f7ce79bd6c5d22f17dfc3515ad5a2",
+      "skirt_edge": "ca842ed1c6e4029620b3d81f9b3016181d6840fb3a4cc99774d59306da212fa2",
+      "skirt_bow": "a8f9da123e5dff31cd5eabd8c5b96d4acda4e5d5ae1e343f82728adc6eef8e8a",
+      "skirt_lace_back": "d9e81c0403905f062a6db037aaa62d9bd39981a6b56cac9adfc1f3990207f359",
+      "skirt_lace_back_join": "adce80686a817c01416eae36384ffb8ab06da0da2535fa6dddf9a0ba861e08d6",
+      "torso": "9d7e361e3af6d62b2d0d001e89b335fa201ec7bd368f66d8add437e679a4ac05",
+      "neck": "e90718f63eb128905bb5310ef0c556d0a455449d65969ed08b1b8de1ca962fbc",
+      "arm_far": "6a1ae6ad9aa500356464bf980802f3d2687a781bdec4de677c9f2685769e5e83",
+      "arm_near": "e472642235afceba2abdadd7fea439663e44a86ba7b33b05cb85bdc598004d76",
+      "hand_far": "4ec496bc7ad20042c21a9440df14e5b23aa8527061c8080437c9ea81d4c8beee",
+      "hand_near": "20f553ac9606055ed35e9957fb4dd523def6c830a460a4b4ed59a4b0dcd8b2c6",
+      "gun": "3dd5b615b4f0c9bd3ffabcff04426b8cb573569b6fe769922b24acb1ebed006f",
+      "flash_impact": "56ba39e2c0be005ec5695bb5423296e578bf0509102ef2b31b9106b46212f012",
+      "flash_bloom": "4322343c54ddfa730a01b4c70245ac904e8b394919e1df87b96f6036d5454bbf"
+    },
+    "26": {
+      "leg_left": "5805d5909fc5f6c175c879e75f510d632943d4c44eaf199ca2e5432af84f6483",
+      "leg_right": "21d6bdcb3f5e8db932fa9b8d2b79630a3893270fdea59dabef6ebdc81d5e4c1e",
+      "sock_left": "0847b5c267785f90e558b5e1eaf6afeec4fd21cbd868fb7e92cc4adc3c455c2c",
+      "sock_right": "b2af7b0e1a7508cd692bc186db6b3efebbc39bf9fc51351a97eb24a519eeadee",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "dd193e962a5c983b60a6004ef1b8554210c5c8e051cc7441cb81d516c8bebb57",
+      "skirt_back": "68f8ea11ce14208c5f9bdb4b9938e0cf1575e539795128bd06714585c6ea6338",
+      "skirt_lace": "42bf0a97e4b5b4672577294b93599d189a7c6a8d47e162cdc3c23134e99300c8",
+      "skirt_front": "f463a1115c7794713b7bc32545987f2fa12d29a68a2f109c95ae08a4fa6a6a11",
+      "skirt_edge": "f352f4a157c9296947ec72fa44a063d2e49c8a9fc86d8bc17631cb14f22caf5e",
+      "skirt_bow": "844db56b59b9924ec881b9e5847cf35188b50e6217b82559edcabe64ab424989",
+      "skirt_lace_back": "422239ebc6474bda9a813384b4db8d163ecd70584950612a8f3a7c27c71695e8",
+      "skirt_lace_back_join": "e7b1a0eca0c4bd2293172752ee178d06eb6c6cb1e549347eb54eb6ddf68e4778",
+      "torso": "5e76aad8b74f6a1f6926f9335f8864a8d44e970ba3763ec822871dcfbf702fcb",
+      "neck": "d25be21f8743e5b523bb34746fac2eaf5c9c884fd54cb55a9d641fc6c6919486",
+      "arm_far": "639d4c880d9253f9a4c44a34f2f2bd6cf0311b8248d8b5ae2fac77cf8f26f181",
+      "arm_near": "5e525d47e3da6166f02c5fec9206819d92056dd6c72b53770df0376c8a4f0fbf",
+      "hand_far": "5d58f97549a74f2ac55d7f579bc65210de9d53f5327882e478015221b7d652eb",
+      "hand_near": "31767ff90377ab97269373c0bc29e14b8ac3d0f157b54b59ac6e9dbd6cce0b7f",
+      "gun": "e6c7967b0ceba8dadbc95119cb638d45b174b41446b4922ec5d920360007cec6",
+      "flash_impact": "2eb2d188baeae1f1e60f8d301df9818a0af53b68d085774e03b9176ffc1421d2",
+      "flash_bloom": "1b3af4b274c31888a7ef2662503ec340a6260ce7078b868642ceff704713ba1f"
+    },
+    "27": {
+      "leg_left": "e14d1f7c2c522754cbf5961cd40e728c83343783bb4271e74aa4b576ef3a5c72",
+      "leg_right": "5ace8b1d947d7b75916aae6d503e113052a659e66bb4f9b1eecc1c207856f637",
+      "sock_left": "a5f04c9f07c5a6f530fc54ae549d7cba3d4024d424c22250bbd05ee88e5b9dfa",
+      "sock_right": "bdb7c75327add9410cc912065d73ae6b0c197de0b22d1216b5ab50eb5dfd468e",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "4a379df2a719eb303e92398be60461c002010d5ac631a862f658042491a738ad",
+      "skirt_back": "110a67d7f17ce654b937e74d7524dce9a8defccd6b8095bf29e581138e4e5995",
+      "skirt_lace": "45423c9881a1aa21ace10e33486b9efafb26a05b31e4a3a17baa95e29f4822f0",
+      "skirt_front": "10fed3d6e6528640053d61d1ad8c565a918f148b88a167f1bd319088d9ccc987",
+      "skirt_edge": "bd9509fc6165b3dde898843a801f77b42a630c0d2968c00c640abe5e08bedfe9",
+      "skirt_bow": "5f6fb7dadf519b61f76259b5c0745a816fc98a36469459dbe9decf8bee36a114",
+      "skirt_lace_back": "acc5940265f887a57b17157066f2dde23fb19a3bae69465375fcde717defddb1",
+      "skirt_lace_back_join": "4f3927f3b13ce220192c067fbe4a777c4c3df481dd5eed0995522163f252d2bb",
+      "torso": "2f35ae06958dd30aa07076148b60fa68d89cdd2ea16addc5d153dfea552d3ffd",
+      "neck": "54794a1cd71ec992131c024e2a1e4f2d8ae6c32df55237d3a28cd3e46a41c847",
+      "arm_far": "8c2558c9f86e2327f9b48470660c15927f18aca9e65ff872d6680e7c5d8f4e03",
+      "arm_near": "6247c6816d29eee085d0449d4b559655857ac0627662f6c8ba2b9c810e153cf7",
+      "hand_far": "d0b74592fc146c85712b50adbbacd38c51d756635fcb5086f22ca9fb163eea16",
+      "hand_near": "869c9e65542e04bf4f402e60c0e8eabb2d13a3b2cbc9e5d801613a8a347a1cb5",
+      "gun": "4661199c0393bee245f04096c21fba796d7f8d2fccb4c26ada8721cd563be88e",
+      "flash_impact": "3a3fe456eb13525ad8f70d712f700b8aedd248f3a76f6c154e3c19f9722b78b3",
+      "flash_bloom": "bc1e136939aaaafbc2ccf3e23adc3def58026126b12925ab52103a05766d4650"
+    },
+    "28": {
+      "leg_left": "6f54a43dfc2cbdb9d8e23e2129d90b9e46b45733938df1f3f219236b44c95c8d",
+      "leg_right": "668e3eec88c99fba43f6409a649275cd9f4ff331592dd6b6f473676f092adad1",
+      "sock_left": "fd8fe48f6312f98da59f0200c94651b3d160c6eb2afd53ffd61aefc26bb8c8cd",
+      "sock_right": "de6c5fe4d312d7e35347e6b8e48cb5edb6394ef196c2ee51f01a44c3ecde3370",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "3522bab73cb2e93e3c2b64cdad42556beb06fcd488673a68104f0856a5e0cca9",
+      "skirt_back": "1727d51f0d476d04fb378e46182913081e02d49ca241cfb5682631290b581104",
+      "skirt_lace": "3ca02af668e8f6962d7f0d7e815a7511aa87f8e24429774d78cb5c9be0f43a75",
+      "skirt_front": "051a9a70aaf5553b858d94b4770645babedea53ec75aecbb9e74129af24b1dc1",
+      "skirt_edge": "c3667ca906631352a26af9b43ed7aad4798b13bcff3c3a6343b0fe3de7ae7efe",
+      "skirt_bow": "a2b14721c8be77ed5386e99c8b40e6732643e5a1088e18b61baf616fd7fcba80",
+      "skirt_lace_back": "468ff73010db2bd753433450dc41b0f89b35c826d04c6139ee87ccafbd9f0ed7",
+      "skirt_lace_back_join": "e91e53c3e1bfb87cf3a9b05d3caccd935e63a5148687a54a1f8a0ba91951e930",
+      "torso": "d8badb55959bc316637018ee33ff32b573e19a25ce0f99cf69357339b3566cd1",
+      "neck": "46d01246ea1a844dd8270d7464b65b3dc0e2519c35ec9afe125748e96084d5aa",
+      "arm_far": "6c8380420875da4625bcbcefe6d72ea6d1748a8330d481a9c48f9d5ab5539bb7",
+      "arm_near": "ea91a957da50ddcf35385a18a49f8aa0713f5f272c132c6e078af205cde523b9",
+      "hand_far": "d6eed2a77938a4af8c56ece821a4a8559b91c52cd53012a206ebcc97bcbebbf1",
+      "hand_near": "396c805fe73f182543dbf16f6874d7f33f402538ff97d6b49a0039c3554019d9",
+      "gun": "b8cc08cab5a1f1b3fccf49f2d9098bd3ed87a3011d660f67099a8648fdece1fe",
+      "flash_impact": "7c86e01e8b647a5e60fc214b52dd81e1b347d7cade81aff5780e319472ff67b5",
+      "flash_bloom": "8f39b909a08806de80d0421e705462cae32b69a8dcdb967409c34f900fc50df2"
+    },
+    "29": {
+      "leg_left": "7d985631fff65c5270d07f9423e35a7012255bc2c22ccca24cf8192efb2f7669",
+      "leg_right": "075b1d4ca0c42721217f114cce29b2f0f4763334974de1d0a65fd7aed6a78830",
+      "sock_left": "4eb94c51afecfa15875230d0248c027b01f9e699beb1e4b0d3c25953227f2fb8",
+      "sock_right": "b49a16bec177242d4f0589d7ee4040ae14215073a74ae2dc0b4ce504a8f05325",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "08966265e1b92841b3ea9a49dae82388c5e10e45b288a9ea5d45c883f962bc6e",
+      "skirt_back": "68e3b0dd28ea20a1eac2ed9b0381a289741148ffa285ef289142ebf11a4f21be",
+      "skirt_lace": "4dc6937b4ece1b5fb30c45f6b24751ced1b3d94850bdc0c34d608e45c67bdc3f",
+      "skirt_front": "ec773e61736a7cebf00f8602007bdf9944475f41c284299e37baaec7187688d3",
+      "skirt_edge": "916bfd2a388f03d53735427e423a92be40825e440744dd9aa5879874a74922c4",
+      "skirt_bow": "05d39c9dfbefc3acd5a35cd05c7cd2405c10774433acd1a160518d389e5f05a4",
+      "skirt_lace_back": "2fec448a3fe4a4aba0d74a270064ef5628fdc0e1de21319aecf769f99ba105b8",
+      "skirt_lace_back_join": "97b5bd589f3f3f9f5e66cc2a37858e3615b7f1b796e39dda11ae4630c0251f95",
+      "torso": "0d5c48fb69d27cb718700ff42ed0b4dd0645b00e65036e44f2d6eecf18f1ec4a",
+      "neck": "91ed802196a13787f2164bdcf89515e6d098384c5ef7e91873486d57f110c5f4",
+      "arm_far": "470a70a275d759eae0f6af70cd489544e5035db74dee10a876a4e9445307b4e7",
+      "arm_near": "f63bcb919bcea1cc6504d42502309f888476e050a0f497ecd54ee8d5a7a377a7",
+      "hand_far": "85fd75ef5fef6442194670937997545ca75a3c0e3b2415e4a8f099af83628c32",
+      "hand_near": "e0e40b291b47a03ca633c7a26b317d84420fff4e76181a704766592b1dcc00f3",
+      "gun": "e6242eafb9528fce4d983a25ebae594cc7ba4b750182681b68d5f03bf0cc8bdb",
+      "flash_impact": "401efbe69e02b47df917f587ad9eab4fbbe5033fe72a9d76100580a1efcc015b",
+      "flash_bloom": "074a2ab97eedd2d8e8693eab667cbf41edc89f0e978d575606b765fca6a9fbc9"
+    },
+    "30": {
+      "leg_left": "ba1017e334bc5cec61803ae5afc409f59d355f3b1ba4f7420e94423d7247546f",
+      "leg_right": "172da2fa2302dd01ab7bbe6061a6cedc995858561d2003e77ddb600f11e2606d",
+      "sock_left": "7abd54b697da4bd3b41641455d796026958e0ef32db269d61b641e5bfbd28c5b",
+      "sock_right": "47adcaf05e6fcee050ab1bb31062fafff5149bc5c5d9f09ab95f4b3ecc815a02",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "72b44cf3eaa72525dfdd50ed25462fe0e1403e8f8969000040110deae551e859",
+      "skirt_back": "343e23dc1c71063d5470c8e3e7a99c2b1528e6dbb98a37e7be305cc29e814bd3",
+      "skirt_lace": "d1180a70169cdff169b7b9dcb6b014acf778ac4f5bffac36719e42db2b5ec076",
+      "skirt_front": "13c235daee033ce0439cce2c65901aef3565e9ac8ca1e2f4a6db81827e143cce",
+      "skirt_edge": "2dfeca46bd58d626f99072e07a69a6bfffcb280774d5518e48b4b6a88a98a537",
+      "skirt_bow": "d9cdb533ea135cd432dce0a49cc1164ed0cd96a96167b2da475ad32b3925d7b0",
+      "skirt_lace_back": "10f8bc70659f97a8c4259101495df21ffbd11433dfcededa9d34e1ca1539ad18",
+      "skirt_lace_back_join": "3eb41d12dfbfe2ac3d661fc0b8d500b1f369ff9a7e9a32d3a66b6251888081cc",
+      "torso": "75b9636f01d3311bfdf88aac82d31d677c711d89e358093d7cae57fc6fabab7d",
+      "neck": "cedef0be0b4461ab855ca1510bfd35d7d76c7475cf3dda22599fb3a8eeaaa17c",
+      "arm_far": "98039ad24b6fe26c96b6ab6f679b4fe211d0765030fbf2b9781d4027814f8b4e",
+      "arm_near": "88730f978762c1c72bb01eb1d9f323158b214cd122d52d7273bf740b62707c0e",
+      "hand_far": "c34b312a622e807bc5ffe507eb346b7cee3e36a31be3410eb2fc85cf0bbf602c",
+      "hand_near": "4938cc4ee152f53067909798833f72f9275d9912a75150b2f1597025e5a8f4d6",
+      "gun": "1c06234d62f5b2b11ca6b570073f5e387776d77e14a9fa6af4630bd2fbec0a4a",
+      "flash_impact": "965908b8b9880389f9fa4584cf46dbe678b3a6eacbaace2e8d6bc9616a248734",
+      "flash_bloom": "2ccdf129fd1f2cab446a79c108016b51e607ad0f50ff5c72cdb27f2204875225"
+    },
+    "31": {
+      "leg_left": "41778d33d6c373e1560427ab368b22add3e988b6860063de35ce8bde89379218",
+      "leg_right": "e72806a438f1921c97b9b624300d0f1b934d301dbc037692345d67151a5862ee",
+      "sock_left": "dcc1813acf83df0c734f4b7026e0056963c37b168378941685372daa5e612cb9",
+      "sock_right": "7d368812fbae70116f1e6b2cd429a1ea9082d0cd4b0ccf4469b1da714b4a04fa",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "bb6b476d947ab0de6caec0f97379a058d7a4185a784a6c81a292ede68bc537d7",
+      "skirt_back": "897c13893138f8174d8cad7f2a549152c0fbde738933dbe9067c356c0e4ce22c",
+      "skirt_lace": "69a938b4cc56e25dd7128d5ea085a379a416cc3eb03066dd4e9cbb27a68e2278",
+      "skirt_front": "928b1dbba68ad102d867290d978f544d41e96dda072ad9464f1486d01eacf1b1",
+      "skirt_edge": "b27a9066c4e3a952e67ed07badd5501d0ddf04823df94dfd2ce8c55b16919896",
+      "skirt_bow": "5b7c51a2fbb4a4e439060e24a74cdd88a30bfdcd17a62402f2b221ccbe8563fc",
+      "skirt_lace_back": "5ad9044485e4850f92a81faaf0ab16cff2c68ffb065aa0cd7d0a1997ba1243d7",
+      "skirt_lace_back_join": "5fe4552f054fda6f5fa205b390cfddabc723477b4de7b4c52c6efd1f4a6d950b",
+      "torso": "1a3747383e863d8c349f712e7690d2a8eab2c15b5dd7e3418ced0b0d6c3aa1ce",
+      "neck": "8c4a00e09f205a3d5fb1b9c32d1b4725f697472a6e85e1911659eed1b7c323a8",
+      "arm_far": "dea80e248b71570c7a0787493a5ff3153bf1a6202ccc946258bc87cca328a257",
+      "arm_near": "5433aef0034ff75972cab394468431a69f64af2f9292daad8b8b62fcc64aa633",
+      "hand_far": "ada0c389166dc00b7489be9c164cea7378b7f69f39c50f00b5698165baa7cd55",
+      "hand_near": "ebb21bebc5471c9cc00540cac1c3ced056ac4b94a3455b7a188382e3b3f350ad",
+      "gun": "8e21b0d1d6022fae871bd8c6f7bb8cb2ea8131be2499e90695a269211eb122fb",
+      "flash_impact": "370ce24d3269845d0ecfdeaa00d23029d53051d8f6c306faecd626c3570396ae",
+      "flash_bloom": "fcbe6f63b47046bfd0aba7f53688f8bc7b4d2a2a560c5c9e43d15e435576a5d7"
+    },
+    "32": {
+      "leg_left": "9c64445dcb30d80274d31aaa225f88914c4b66746c790e330ec181fe98d1c46f",
+      "leg_right": "ecfdec12b4d22c2cdb61315f86fd1b386a9131be85dd9c96f9e29b9bcb63dfe1",
+      "sock_left": "f6e13e8486a74ef38f4ae0fd25e1cc586ae3826d2d6afe08427634d28c263e30",
+      "sock_right": "e4bf15000d9093bc6be4a8c8417788e9231a8e6ab09c5e212fef1fe2153016b6",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "2769beacbba1e7f81e4b00aa4537bde71995f3b03fa849e564d107c146c5cf1a",
+      "skirt_back": "deb20b895631149fdc508a2603983419e59e5a04744b92f156a81f8f9aeba074",
+      "skirt_lace": "5b609c37331ee716fdcb89d389bd00d26274cfd98ff86dbad87bb48e219b9236",
+      "skirt_front": "80d7fd921bccd81ff95bf3a0ffe361b568606d3080b6cf3de35e82e771c605af",
+      "skirt_edge": "39a07cb3c323c92557a8b7236b607eac042470cc2cd4b9dfce766c606bb6fa5b",
+      "skirt_bow": "9537801c0e25fca2d349e144da5a319fab8d64e7ea087c7f71039c4b25424bf5",
+      "skirt_lace_back": "ba7e4b413eb8f9614afc19a6f3de319bc420da10f97e60f4de0a2b5aec068844",
+      "skirt_lace_back_join": "dcb65f3e2bd19869f3c9b734005004720c88009056b9ca21ef8c755f0c5d710c",
+      "torso": "cf3089cf3b5887970112e52e18658442eb155a2ad5d82a5a9c9cf1a328780e68",
+      "neck": "cf8fcebe65533b36550c3b77a4608348444fddd89cf308139466aa19ee337e77",
+      "arm_far": "b83d9444f8a47dbab89fb90823269f57650ddb36d8c8c14ed122a96112f249c9",
+      "arm_near": "aeacb9262fdd42bd39577a1596d91fe5be6e7df381611508c7071826eec08430",
+      "hand_far": "4c6f5b5cb0d04a4d15d0712a27b7774871eaa1e691455982e0c69251a8589ee2",
+      "hand_near": "5f8e705806b669aba3d31a7e1abca9a35fc6dbefa8eaddb52b21755f5a3e985f",
+      "gun": "aa35d820ae2ccf0e13724e74bf8727dfb4a59188399aca2ac00c66669a6bafe6",
+      "flash_impact": "6379005183709fe370a89b057226fd2ff55fe217fe5eb0278e79ce3aaff62170",
+      "flash_bloom": "5ac30e76f82db0d4f6fe40815f37a4ef02c3a478e7b8b3ba1195de70e838ac48"
+    },
+    "33": {
+      "leg_left": "2f796cf2fbef46020029c824701215f9ecee85e128b71615d7c58ddc7cd05cd0",
+      "leg_right": "f0b317c1ef2224da57ea4a81402e7c02282596fcf97933d1a0e7b32bae618cc6",
+      "sock_left": "adb616d438454c218373def221071a765fd8396042178681be05ed7837571ddc",
+      "sock_right": "052782f5f93fbbc1dff4ea955d5ea358c0805e5f69033f6b7b5a08737777581a",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "150eb73d311dcac34f760740bc76cc1917c1bac6d8bb1b939591b365a5fc7823",
+      "skirt_back": "cffce5d9192f38b48bf88201131f3ac2209d4c31ee0e114ac4bc67ebc9929ec1",
+      "skirt_lace": "c21c692dee9c1e892c8484b78bea79a05512ee39f8b5ad86bd150d81a6e7c435",
+      "skirt_front": "abdcd1ea8e92e29c863a324e15ce0df007fc1f45ff1aa5a8da88a2b217e1cc46",
+      "skirt_edge": "9ce50b9c1d32f3579528249028c1fc2616ced045d40035fe4cc9cc3b029a29c9",
+      "skirt_bow": "4cbe896fac3d6381ad263d2011810db318f29ae4b4e25b68556bd4c3f59fc157",
+      "skirt_lace_back": "78e452c95af02bc650d777423535233e69c2528096e2d8ca1a556252764ded31",
+      "skirt_lace_back_join": "5ae570ecc1c34d244d23bfffe77c9b0e757a993bca02bea4b42f71096b551265",
+      "torso": "364fe9459b14addf0bd73022226b3489982702370311d71173e1f5f4f86b314e",
+      "neck": "fe19fe6ee2a4d4229adbbff2e5f64dd9943b592627b0cea3e0f68ec72d9975a9",
+      "arm_far": "e4983e9f3cd6656447e43a4a813be66ae78e58ab3c76ea514d158aeb7ccd84e8",
+      "arm_near": "33ca3a2d5c9ddc698c420d571ba2cbc7638327b5c5c1ee284de5b952965e4463",
+      "hand_far": "9018f53ad4ddd7a8bd3f44fd38b516f68f418309a26a2f9f88f0ea4594163e48",
+      "hand_near": "c895314bb7c60d1db9dcb3f6e834ed33c52319ec438645076c269d058c8ecb0d",
+      "gun": "b8ef6424e2c56a203ac65e006d4d0365125475623594c5ea7230b3f43f94a6e2",
+      "flash_impact": "f2353d625ad8742c925b038edd15eda4d659cfbdcb8cd3e5b7c4657ed46acbbd",
+      "flash_bloom": "7a95f32c452f2e7291a5cceaae65e8ecf98a7e586fb588b827b3f6421aa93514"
+    },
+    "34": {
+      "leg_left": "adaea23256544473f6eecdeb7f939706bc6bd4ce08e884ddce29603c55656c5f",
+      "leg_right": "a5f110ecd8a1c665a16d67d94d4a9b4000ad182b59637bb115823c3bdc2f78d9",
+      "sock_left": "f61213382d7f3c7538592a62b6bbe04fe79405c3533348e2cbc18147a33ff724",
+      "sock_right": "64603efecb6c4c53acdf01d24c588a069dd09c01068bf3f207e252711401969f",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "ee25ea0a3d25623538702ec164896a85d7432f0764da2ef47370b46a4ac42b54",
+      "skirt_back": "27020e4c1db6a3ebee1ddcca1adce8f3ee83518d5b692eb5ebc1761506e2c924",
+      "skirt_lace": "3ab5dde5f581ee4065ca9fc26a1d358b80be99c40c00a1bed7a91c4007a5542e",
+      "skirt_front": "d5ccac4c1a8eac117a40a88f001f80f861bfe12a00205ce3b1dc20340aa8a5b8",
+      "skirt_edge": "72c4b30b13d303eaf1ea98677a664e38d786ce348df8cd5054bee5e17e50a594",
+      "skirt_bow": "63da08bc3e997d0e5841db01a73813bddd610fe5e1f15dfb23900da6ee3f29eb",
+      "skirt_lace_back": "66ae1749249f055a8dc2eebebd9ae764e4b4a1b7986ec8241f9952a3ef20fb16",
+      "skirt_lace_back_join": "e73b884c01053e521e9e71667a26862340ed6d5b56e7b883f0bad9f715612265",
+      "torso": "afb72d83c44ff1118c2f8fb04bc666dec4ac47276c06e423480b5faf5c6e0277",
+      "neck": "8e60949b1e7925314fb2b135869f6cb4f9a66693f70eecf2cbf420f5b9b72ef2",
+      "arm_far": "e89602c7dd7b49d738045bba34ecbe3f8acba8b2f935b0a8e5f541314cb79cd0",
+      "arm_near": "7e4316f7a33d41f741b53e73e730bc28c9ca3bf68ed91a97411e23cb0726b7d8",
+      "hand_far": "09d71fc247ae47addc5d9d3857a8ecf2c0c7f66028f85e085280d0684b7704cb",
+      "hand_near": "4ac92093145e23c50a36f2019519e94fa2de086259eea3dd0d9a9672b5a74407",
+      "gun": "0d118fc8377bc60fa8d2d2b546af025c87d13c784997c4dbe96c71115fda02b4",
+      "flash_impact": "d9a43610ba909637030294cb12694b6c673b4cd2909e93b8a8267fdaead42caf",
+      "flash_bloom": "67856899043ca34f77b62bdcdf6221c8e499e77de878511f59dc061124731e21"
+    },
+    "35": {
+      "leg_left": "00c05fe128bd3c820fec0762147a5983e8595a084925d6e2769eed549e2d10ba",
+      "leg_right": "6385e5685f277fef46cfe6b5a0c49e7314682c375e9af35874ce9738ed43c4bd",
+      "sock_left": "cfee210976d5b89e49d9451b0cb9f151fc918f99713ff1eeb4389b05381374a9",
+      "sock_right": "6ab6732b7c678adb4f7408b9506306f16d383c59eea8ff8dbb9293b37800c87c",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "c06edacbf6d3dd7fe8f14845e159d616257453f407c5c7e05b7bd0f36731101d",
+      "skirt_back": "622467a0cd3c991e1289149ccd18b48866379760c8271679303b84213de7e989",
+      "skirt_lace": "af3e7e475b01b5f4d5e791ec0e52024b748f3059583b5c8ec23433f5b5acf594",
+      "skirt_front": "088f04bb8b35582842f7bbb63a2751236617cea260c6543e66b19dfa060ea253",
+      "skirt_edge": "7d6de4a6483c975bac93c7abe7d4fab728833b795466e930ed38c6f47d8e246b",
+      "skirt_bow": "bf5ccf56ec76d0f0a698ade0924d39fe5d0659d00c6767e82e6276ec20271042",
+      "skirt_lace_back": "e0b93f0bb9b3e963bfe8ce5f465e378b7c5f18b724b7165a1a771293ae9b8ae1",
+      "skirt_lace_back_join": "5f0dfc3c1c01a58be020653beb039f7f006cc79c17086e0c9bc8394a6975b7a2",
+      "torso": "9dd4c91d7ce627e3c000235c01185bd56ee5dcfc0c816672e6df43c675d9cd35",
+      "neck": "7d05844ceef3e12cf73c7db0250d634df7ed27879381df75f5bca7d0adf915c0",
+      "arm_far": "db39686ec5cf2ef6189183b351b715f3b97ff22727f94a5c8e27aab6ff2bbd69",
+      "arm_near": "d389e86a784c225a1e0df1fe3ea405751a8fc8f44991afe6f9843fbd1709a788",
+      "hand_far": "826f0dcd7d7b1fe1b4d80ddb5724bcdc77fe51f92e2eb814ac90940475ce14de",
+      "hand_near": "7c45c18aaed51bbf295d1d4bd025b9cca8a9f76311adfd3f6df0921aa67d4114",
+      "gun": "bf42f140fb5f7664b80412535ac5de0eb547f024d777e2b5d1ffa182357500da",
+      "flash_impact": "321f5f79b94f144fe3427acb3099ee7d1ca62948e05461d1dedb100ad94c17e2",
+      "flash_bloom": "90829de61dd340d35f7f6415304228d4281380bd596ac3ec955e1ae3427e4dc6"
+    },
+    "36": {
+      "leg_left": "5a1021510045013352c4d84a481f5a917ea9005e5054c4638971a84894edd37b",
+      "leg_right": "5bd1991e1553c5aefbf2f653eaf29651d69c277c7bf818ec32e2deb52d30466f",
+      "sock_left": "0f455e33a3b1966e38aa224b5eed5467d4668f1da0fe1cb1ebd7feeee76d9abf",
+      "sock_right": "0ea6ab019147e6a1d179dc7e8028d6bc0bc1f12142962a49c6d7233241d56aae",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "3341753bc16a5726d0c233094a9b987b03ce232fea37a33a233e6186a3a30d7d",
+      "skirt_back": "433866d9fd723ad31df1e48954e1f3466ef643252cccb4ff29c0c7caa5ff694d",
+      "skirt_lace": "f3434964b184c5191c4bfd1b098c6349d5eaee3fa551ee373a7f16d9b904989e",
+      "skirt_front": "3fc005d078c7c1fb8ea1dc4157955e3d4cd621167fc692def2a583c9c02741f2",
+      "skirt_edge": "7bbb4d148d8d1b0e1c133d5879130ce0e4d4dfbaade13a5ff855204e0945b96e",
+      "skirt_bow": "bf856fc4dc75b0d2d764c8cb4224b54d3abff848da3d35ce2baaabd15a9d4aae",
+      "skirt_lace_back": "0d2de1cb6fea597612728c58ba79728e6d18605c06392c2b5de3694227d0c18f",
+      "skirt_lace_back_join": "23284fdb55975ecd2af5baafde4b5871815d0866c880e9ecb4215033d177ee8a",
+      "torso": "4a7c711801403d6029d7a485edb42e87dd5b2aec8a426fdf1d4673a0f985a72c",
+      "neck": "51380d817eb56d0571951b8bd6f4a8e76b1bcf600a93fd090506d0b36f019814",
+      "arm_far": "d5367af1db824ca8ceae36486ca9fc84fdfe676b43ac80d178f195c71e26dbff",
+      "arm_near": "2b7fad3d34087eb016f5442d323e60a65be140c14be8319c4c13e12c759d1b95",
+      "hand_far": "848c8b06a68c72ebc76df49107f6ffded0ab916ff2b557310d4a9b13a82df63e",
+      "hand_near": "ee60fabbecbd99c882b643b08acf6b8531b8fcdf1400229172c32f2f0e8ce9dd",
+      "gun": "bc631332944c2dec73d56ec365b78cb67b472e86b03f0fb5691d14fc19f49cc0",
+      "flash_impact": "2744989be5d6f8933667f1c349564c147237a6ec9129f8358eb1061c3a3b02f3",
+      "flash_bloom": "b3b2d8207dd1550d6602e750946e4820b534c796dbfe05e5514979e50dfb96e8"
+    },
+    "37": {
+      "leg_left": "da96d9948911f5494e74eff8279577363e647401cab95f655a797e9c883ce8d7",
+      "leg_right": "f9af11e788ee1d1f0a85a6e1856a6cb1234992c47a694016c3e636e639e8a96c",
+      "sock_left": "eef815a70fd8be1bebacd3798fe928d1d112b040577cf71b62d12d29e3ea113d",
+      "sock_right": "fe9b05495d1986cc254e05dc27a5bd813045ea786db5accccad04b7397f17bc6",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "bf33b60b7af04308bc99281a9cd8911a443f3165cb1c8ad7679723042e26e672",
+      "skirt_back": "1d674c2ee2d078cb7884bfc978046b9349745d62928c7c387d516eb6c766c68b",
+      "skirt_lace": "16577431098e0b0041d35a3c6bf96eec30f85a5174308acb0a03587870e342c6",
+      "skirt_front": "9b30b228a2df18970b80480bf56da513318f766b2c601da44e89725abc3152cc",
+      "skirt_edge": "453ede600a982b3b6bc3c4b4cf22768e460f6a61120e9baea58e290d111ff4af",
+      "skirt_bow": "833b83c970451d0bd040cae1bfd363b3af7357d136e8eda27cd48709d406e16f",
+      "skirt_lace_back": "51d250f1c13c0e76073e10f4fc6e628b48095e287a7e14651eea73496a155e3a",
+      "skirt_lace_back_join": "ba4c354006ee32701c53e580ac053c5da0fa09d42e81b6815a611e90c3317ed4",
+      "torso": "7f768dd90b7d63106777d0309b8f1efcf8953b2d79f66adebb72794296c849f7",
+      "neck": "d3668a385ae60969c9fc480da30c58fe1a7edc7dcab71aaedf06abfb4b10153d",
+      "arm_far": "d2ef36aaa344c5a4b7a6d1fa8a1c6304f51368701fb51a460b73baa1972c98ef",
+      "arm_near": "8aee4e425fd4fa397e04b0d7ad194887efd719c1a1f071536e7f4f48ef49d132",
+      "hand_far": "e5a3718da1b60253c7e096f6dbc0527b8b88f8ee0bb91a7cc831bf7bfc59d9c9",
+      "hand_near": "882742e33cca80dc0e70f1f44b2ca892edb1d83e7e82c718594df9eb1a97cc44",
+      "gun": "6fbb925d674b9267d57cd5024d736e8a30528b6161cc9e795c204afccbb992ed",
+      "flash_impact": "ab727e065565bc4762c26c458a58c1f607cea79b65a59c34dbd95e9abf7eff2a",
+      "flash_bloom": "796da14e0a4bcc38e4398397afecee56a67323444ba7cff599635978aae480bd"
+    },
+    "38": {
+      "leg_left": "523d9db64e70f6c10e6b44ec51db69e53b0378a8e713957ba91201903f6c5a66",
+      "leg_right": "49ff2c97acc63d7a78bb14a5161018701ee6e708c7f1827c06ef6e817aa83e5c",
+      "sock_left": "636682def310794f1e4f694efcc587f86b24c48571ebd676766b92db8da0b39e",
+      "sock_right": "d91fc31426b0877c23fd51b699bd6f5eecd231e64486e869884d896701b77271",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "20906878847e7544df5388bf0a177026585b9c4d2bff08e26f8f69bce69e1aa5",
+      "skirt_back": "ae7a2e75de2150a069a3fb6cf988a367597210f815c3441ad2d25037b5b36d06",
+      "skirt_lace": "b1266c5159b434bd50a52c07dd8e2cf3ad8ec3c220852e756265522b7ed281c0",
+      "skirt_front": "2b0ffc9f73ebcd94cb4b4655c7c0b1a9d405f39e20554285f873e11fe10bcf2c",
+      "skirt_edge": "910616aadbce9d40cd2dfdf9b4c313d4a2d7d4234508dd1c0498a558f616701e",
+      "skirt_bow": "57c991c4bd7a4ab265e3c4f94586dae70b053077a2cb8ba37862119f5cdcf547",
+      "skirt_lace_back": "226a83b6a0698eeb8c0fc9957aa2d362750e5c140775b8eb40a5b6579087e8c3",
+      "skirt_lace_back_join": "8c0f1324667ea2c5e6f41a9346dea8d596528b0108747480f977a2a0c4d713fe",
+      "torso": "5e5898023ba63365428ff91936c5f4e9e386e29f49a165405196ca4e51e09e71",
+      "neck": "6397d9bd85648eba2b2445fefcb88f8931c4430b03b997e73b6e156844386504",
+      "arm_far": "4dd2bdb18d348d1ccce4d3d510080579146850db3e0842b11e5dc696f6ea502f",
+      "arm_near": "65c2b1a5136abd62920d48e963810e8ec78e190fad8bc0f53dd655950de0fdd4",
+      "hand_far": "03fe41641b31e53c052d6fe0ad3b96afc8ed168fd4e8e52c4827155bc927f5e1",
+      "hand_near": "70312f55ce98246a6057ccc43778ecaef2d163ae91c79d8abd55a993bb22d778",
+      "gun": "12732b9801887b311dacc7edcc23f0bbf3095cfd0125c4e0548bd5d054c07034",
+      "flash_impact": "a1e16369c83fc2b2344dfd8927ee31749812ec1734cf74390383a4fb5ae3530e",
+      "flash_bloom": "c70732d100e77aca993a98f5f0faba3bfca9be1d2112738b7db58ce5b7e1367a"
+    },
+    "39": {
+      "leg_left": "5bedd9565b34df6d9bf9f4c90458b882907aa4cadceb9333ddada9b044ef55ef",
+      "leg_right": "54eb3ee04abe9c5b5093554626fb27c23bb78cce6ce2dfaddddb526d4e1358f2",
+      "sock_left": "05299118faf7a1b8103e60ff74cbb94767dd97b929c3b4c1f6c079454b859bcf",
+      "sock_right": "089bed86f9be1cfe3d0bf246edf1f01b09476f07d4b3f2bac3af74c7b674f8cf",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "8378ae5e4c9218066cdc383f0a040a670a65e8f9c99333d0626892a6e12bbee0",
+      "skirt_back": "3ce8a3c58b1addaa73bfa0d48780b04e4540a54d06f0d975c144a93141fb4dc3",
+      "skirt_lace": "604f6272793e64d7ffe6430e6440b42d9a4b636363ceff4bf504962e4897ffa8",
+      "skirt_front": "fb2229061c29b8e632532a9989261fb7e952e7f42f762a81bc60683b53c2c812",
+      "skirt_edge": "39cbfd8472a79f5900c29385d0f07ed44c96a80b3283cdf6eaddf7d271e62fda",
+      "skirt_bow": "7aa299d6600312524865e3b43906f4e15599d9393a388de26037672f63d55dd2",
+      "skirt_lace_back": "caa8ac5bf34d2e6e53352dbc91043266c8641412805636a0ae36a93897fd4576",
+      "skirt_lace_back_join": "87c376d7f9f14499231ab5a9805f62c3a3b6b7df2542bd48c320847947590ac8",
+      "torso": "86c0c435363c0567a19f51580b3e22d0bb707a152f4f40bdb9f8cfd92b05cbd2",
+      "neck": "5d7bfa033b58439bad83b6578db3d2824b18735a0701f55bd661fe4b865ca1b7",
+      "arm_far": "80d439769061522f3304a32c5acf8f88e8675f5f609a59bcf6776c586557e5a6",
+      "arm_near": "0d668489c90534e1346ffb25708e03f6dc78dc5a8a68aa7c2304609bedca72da",
+      "hand_far": "dfdf250ac256efcc73da4d92777bbdcb0b1ac83c1abadfe55ebdf788da41f045",
+      "hand_near": "906aa49deb6cbedab2932984c950ba7ff5310049b4575fb8c393d03cdc0faf6e",
+      "gun": "5f56b0c774c0d0005b2f52ed709bbaf1f95d0f1eedea3a038d1ec7e4890307a3",
+      "flash_impact": "1efadfd9b0050fb875c070f910ea0ab7bc773324f7999f24386b7517cb64c288",
+      "flash_bloom": "cacdbb3d1fc6676a1c7dda45d5c10af1674450965519fc42b8fee4b3ae435954"
+    },
+    "40": {
+      "leg_left": "7f42bf00e02182a225b400568abf4bc12120f524f2eaeb7869ba3abcfb327bbd",
+      "leg_right": "4ae19038f75a252126e23e3473bbf3fbba0c1be38393be8f86610227b29729ce",
+      "sock_left": "957ca89a6c6df6448eab67c6bc1031d24a43a9aec3ff522ed8722ae6f6108a03",
+      "sock_right": "ddba6322ca8470f8ff1b791740f8f7ebd8fcb89973d42a99f6a0c1c769821938",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "9c963b0e62cdc3ba228cd73bdd562d6603c1b94e73d84775349fbc3470e3a2bb",
+      "skirt_back": "2d987cce25dbc46e891cb296d1f0382796088d3a2c70198dcf84d370c0e0819d",
+      "skirt_lace": "e62b95d03987c63eab56607d2adf7bca1e654e9b9573e48483126ec66479e3a5",
+      "skirt_front": "2061f0ce4f9434a6f481327cdc065dc80c5b9aba08ceca0af443f081a554e737",
+      "skirt_edge": "754b009c54a69e8d4e29853dbc1b1ad73fe6e2ebe63676f173a2cfdae79ddc88",
+      "skirt_bow": "7c3c15f329e5fc29b94e1b424a4f501e8ac6685a96d11d7ac139ee6293b79616",
+      "skirt_lace_back": "71e4ddefc4d5e6ef155df9b21b74f4e2cedfb53ad9454d35d159889bf6ee778f",
+      "skirt_lace_back_join": "52d0c67fcb41d24572b95196652400e928b62a2deda6e2b38fcfb84b44e0945d",
+      "torso": "329944941ade86ac6cdbbd6b3cb7e3fc90565b95960e36ab3377eed8ea7dd049",
+      "neck": "68c6e2483ee80fc3fee36a84e6657e619e4b1fb7f1d231c3f2f8ba26c751b0a4",
+      "arm_far": "25a0624d7564cf22534315bbddb4f2e4f6ffac1dd1824027febc75da30d6d614",
+      "arm_near": "ac5b576e374082194b5f774eb799611219e426535cfa8e74625f8eb30818da40",
+      "hand_far": "c42d4bccfa1b699d691471578e9bb7c36d212c0de56a6c424c7209b55960696a",
+      "hand_near": "ebe1b81ed76c1504e2827de986779c947036ef2b97bb2873b3bcfc060a815188",
+      "gun": "96042bf1c231f7501fd13b4ccdab5516e1f6eb8a79af299b21f0c0d683b734f5",
+      "flash_impact": "81381691fae924b58a62c6a260e037f4a9757c9b5c8267573b3673f09c4be801",
+      "flash_bloom": "32302199fd9deca1f97db95f3441109fc05a045d9409df2e6e4f00d17f4d0756"
+    },
+    "41": {
+      "leg_left": "a9e7f0a1985ef88b95bf46d8e02615afb98423e6a6a54ad9ded405108d5c8a76",
+      "leg_right": "b795875a55e7b688803b82016b5bc2138627198115749a3135ba40994746b8ce",
+      "sock_left": "61dfe992a9ccc72413239f0739662ebbc9e2fb8fa291506d2874b9bbce81efbb",
+      "sock_right": "36a194971705ed739abda34a69d9005a76c9139c3eb250c46d38719806034f56",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "fa1e4f04eb0eb7746e50e02272376d2fa63481a0890e0f3e47803511da483706",
+      "skirt_back": "7b1ce04b5fa17b9489cb0b11a2a7660c113dd8a12ae78cd0277af318b2a69df6",
+      "skirt_lace": "520de43eb51e314f7b52371dccad153da975a71dae291c0efebfc980947c5f4c",
+      "skirt_front": "1351615367861a8ac299811a67df40d305840482b494fa65c74496f139ecf63c",
+      "skirt_edge": "033ca6dc9e2712e7bb606898ab7ef58ea9817bd99e622dec1a8d694dc2503407",
+      "skirt_bow": "3344bff816525e6becc47441b23dfe4fb0c91f0fd68261119f8bc7000f1397a3",
+      "skirt_lace_back": "03f64934067215edf0398b9ff11a4fa5cc2932fc150eb69a5a0270b16b27557d",
+      "skirt_lace_back_join": "c5bf5e7fb0d065170fb57b10dce69bae93ad8d4f26ad9f553e8f84d6f86f9fbf",
+      "torso": "d231d64ec3c5baa5b0b68517c882dfb4478b2e966758714e3c3bfce405d29dcd",
+      "neck": "95cf0047b4d20378ae752212ede68ad9a96aec41b319d979ed58da01b9575ced",
+      "arm_far": "e597b082616051f7d5fe8e19a0453a3870e7df0f3b7059692324ff7b6a67edef",
+      "arm_near": "baeb403b4c62dd5900d07fe356e4d9bcf33c0220205f4eb7dec5e30ea146d341",
+      "hand_far": "812bf07042f2a1ff56cc63f3b32d19d0c27a67b1a9dc8a8fb1cbe0ede31f2963",
+      "hand_near": "c3d3a6dd000a0b660834a5e1040570713ed7939973497f2868e6342a31ee0d3c",
+      "gun": "e7b592cb3db6be6dcd8588ef4120680f6feb3210078b11393ccfa973768827d9",
+      "flash_impact": "349b9c422641e86e3e365faebcae3cd795e72f5af5d4be023bc3de7176f73b28",
+      "flash_bloom": "d360792b8c846481e7096a0b5fbaf372186051846bdb8c3d688f43aac266311e"
+    },
+    "42": {
+      "leg_left": "07823262b904e20a8349b84b949cf0962aa5e52cc2f9ea1c63967399ba1afe9b",
+      "leg_right": "56298e1f6c9ae35018cf3542174b72a371fb26db10b49abe9398caf478a13419",
+      "sock_left": "dce10592d82d0e408c1eddfedd78e1d5ce563246f59036b77f1a2efe667a6e4e",
+      "sock_right": "a092b25721dff315fd6e017d0cdd07e35d022c4e599f84c27b607774de08f772",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "b6b27e5d5d1e1bd5a899f4892b848637594de429346b25348927d9d535eb6894",
+      "skirt_back": "87e30193fb270aeb7d0bdd0d711906af71506147010a9a8333ee738aff2afc04",
+      "skirt_lace": "492b60c66782cfcd94edd20852c9bfa80ceef5af77536223b0218ec8aa44b5f2",
+      "skirt_front": "1e312c54b2dcaa2382b9bc5ae12e990638380d3e1e4a028af6bebccea47d5fbf",
+      "skirt_edge": "8295b7811907bd5947f7c813ba995d78e09a7d128c2d38054f280b6a3eb4e4a6",
+      "skirt_bow": "f1d5b3abc21d4a205340f6fe1cc673f0a13cf1a82f26f56988933841e97e2d22",
+      "skirt_lace_back": "20ae35ead2605d028e7fdba1f9e2b741ea5b64cba53add819fd0842d26dd266b",
+      "skirt_lace_back_join": "9e282e9ac4d370fc3c7f7a55348b80952ff973258d6643d0719674129bfa4784",
+      "torso": "f0cda1a27ee2366960cc407a327abaa355edcfd4eaa6207029a352e7d19d1b3b",
+      "neck": "1d80bb1466a7a2c3d5666a6737a16fa4da71b59b72bda28cdb7439c672a6af92",
+      "arm_far": "8a5886fd583ffa4cdf8eb86c246cd3d3dff2f04666e9a3a52e2cda36630f5214",
+      "arm_near": "d519e6d254d167d3ab4601dc20346a8058923f4c0d0dd675dba5849e6e849656",
+      "hand_far": "4cf981ad4ce0b3fe057318ff43a68c1a7395a0c2712a2b6c38283cff70e2ef91",
+      "hand_near": "d05b16b189cce87529aee34752bac0586be80f97772baf500508c4025adce0b3",
+      "gun": "6ef10dcc36e2595840620591d79fe0ee5d3a8c00cdbefdafd2ce32379e1f9085",
+      "flash_impact": "2f846e978be538ace265fe4d20dd08f66c6355e3653663edaf07f7ba8e68ee9a",
+      "flash_bloom": "09cc96e2ead8948f971c1a5eb90b4aa236beb73bbc92652f5b4d53785a867d31"
+    },
+    "43": {
+      "leg_left": "3bb3922cae4931d00bac465c907c60791ece81dc97c6b82581b265d3c8088304",
+      "leg_right": "1df5c5718cbff83e348105c7f83d2e7aad5a28ce750db93db4ee36bf72263e65",
+      "sock_left": "1c29b9d34e58c0d57dcd7de15b1d0d660131fa24a20d4593a0b433c8aceb2b36",
+      "sock_right": "27305482e1e3efa8c5cc7472cdce2fc227e0bc35f167d496f85983fcf7cd07c6",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "d8153d85dc5ddd808cdb1e2882b17aea5979a3f8b9229e188bb9ca71576e8d62",
+      "skirt_back": "d02c993b77da358df174c29bbfb27082a5b5cc1b4abd0ae0d39c9edb41e12089",
+      "skirt_lace": "00f29e90a414e14efdbbf5046e05f60f3cd2af9f8401310ad89747c3f9d126a8",
+      "skirt_front": "d6a05a847da55c355fc1edb95741a4ad3804be890497185d257a47ae7118eba1",
+      "skirt_edge": "cc662edef4311aa1b852d3d522a2c4b5bc6eddc4d2fdc15f36a8ddc727b88472",
+      "skirt_bow": "9beeac5bace9e0477772ee05493d636befd307ed7e1c3b0070582991d7f99a7f",
+      "skirt_lace_back": "2920887e2a61ae517bc33a643e114cc6346f07691df7584cac3e78e7dd5e58ce",
+      "skirt_lace_back_join": "3287ba4147beef5d802fc21ab29b57856e9e7660d2af446e7edcdb654e1ac180",
+      "torso": "37c0994e67730b39d5b8fe721de729f5454f78081fc4f040dcf1d7ebc40e6687",
+      "neck": "ea0eaa3e2474377459dc96d1822256b18b8a9d86e5046d9376241d8ef8f3f688",
+      "arm_far": "124a8ca35f1c7ee7aaef818bab374c4ff97930e9099adb30a382226f36c1437b",
+      "arm_near": "4181750a8f94a3b623767ffe9ccdec4951375e397edd26d83d3ef99816450115",
+      "hand_far": "7492d0846a7dc6b9d2ecb5865a8af2b6cb333d37f837e83d04043e3972509ddc",
+      "hand_near": "d6a698b979da9d0a6061a71a1f45752d1b74058129a292791b27bebe89d5938c",
+      "gun": "40b0ff327a17a6b6b98eb324c37129309ead77d8c39d7f36a52df849488f5755",
+      "flash_impact": "c832a6c619f22508e9ccb6517779b1389d09d9e874846e63955686cb59e29ffe",
+      "flash_bloom": "f8ee037e7dfaf6d44bb56d7b4de3cdb1b3beda7f7e055f99eaff22d9b22db455"
+    },
+    "44": {
+      "leg_left": "eccae13152cc2258e59d60e40a2394fd9561b419069d21156b00b32f43b32154",
+      "leg_right": "d60f56ab0ca79b27f8a4b581931aad80523d50193abf7f3d8a62aa466c23ada6",
+      "sock_left": "cbaa178352d5145a073cfe535432fdee1ceb190dd18c467074b2ed9a070f2919",
+      "sock_right": "3a6a8c19a82ff8298a8e0a97fd64bb629ec87d362714a1e4b4083c0f48007674",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "2d0b8082d6e2ec0dbffb80bb5d28b8b691fc7e1baac9072ce1d78db44cdbfb29",
+      "skirt_back": "4abf6f00af923b18d22fc9e3d309029359fb5737638656ea99bd5fec77a1599f",
+      "skirt_lace": "413fa6960df50c5f16f6d778913fc2332c666e7201de752c740028c40905ec8e",
+      "skirt_front": "6b1e91ab59b8a3c4000d95281f6d27f6a770d4b9fca617d95d6522904d763eec",
+      "skirt_edge": "733a97acbe856f5b34f7676cdbda4bdb158a2e9adb29976c677911330317ad1e",
+      "skirt_bow": "c11b115ec6a8e2f91d3b688fc1b81456a28b6915bb63ba42610f90f9649faab8",
+      "skirt_lace_back": "01a44fd56d775196eadc88095d4c08cdfae88f57111a7116b3b7143c904cd6fe",
+      "skirt_lace_back_join": "4973fd7aa012699868a804e06d44a7868a562747835f9b641ae2f4719e44bc23",
+      "torso": "42248786444990ccb7a7288ed30f58fd08b36b1f459006acbdbe717380d88f96",
+      "neck": "bfc900e9a7be084b0c4772340188296f9c8fe425373c5a90e461374c94a5c705",
+      "arm_far": "da92a2d2167e21b59f23b9014b028ae4a221243fd04333ab5f37063fc69a8db2",
+      "arm_near": "287088adb4e16396417fcd9b7f38747a81f3df9344bdcb7009ff1c3a9b6c89fd",
+      "hand_far": "7454d1c0171e2e06ce64f36a45ea3ec20ffa5544b721e75f5c2383fc2b0b6b28",
+      "hand_near": "374fa5993c83f0c8c2ac552cd767ee74c0a05c78bcea4a4edd79dfc5d74c8cc3",
+      "gun": "34656e99c312c3c9fe3d04f4364b295cafff8298ed2bfa62ea3ff978e9653416",
+      "flash_impact": "972094515b6a6cc0c1fcbb710b8586e507320c20efb5749a7df3fe63d0b7d9bc",
+      "flash_bloom": "e0048bf12c29db066dfdbdfedeb1cc2177a8eefeb5b5d0ee4d254d0b06848790"
+    },
+    "45": {
+      "leg_left": "29e1f7b26b0c59c92bec128407fe5d058edc8a5df72f377665fdefc7acb3dff5",
+      "leg_right": "d60f56ab0ca79b27f8a4b581931aad80523d50193abf7f3d8a62aa466c23ada6",
+      "sock_left": "1d286f96adebf23fe5622cd73e9f58611d9db642609ac652aec369209f96af96",
+      "sock_right": "3a6a8c19a82ff8298a8e0a97fd64bb629ec87d362714a1e4b4083c0f48007674",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "2d0b8082d6e2ec0dbffb80bb5d28b8b691fc7e1baac9072ce1d78db44cdbfb29",
+      "skirt_back": "4abf6f00af923b18d22fc9e3d309029359fb5737638656ea99bd5fec77a1599f",
+      "skirt_lace": "413fa6960df50c5f16f6d778913fc2332c666e7201de752c740028c40905ec8e",
+      "skirt_front": "6b1e91ab59b8a3c4000d95281f6d27f6a770d4b9fca617d95d6522904d763eec",
+      "skirt_edge": "733a97acbe856f5b34f7676cdbda4bdb158a2e9adb29976c677911330317ad1e",
+      "skirt_bow": "c11b115ec6a8e2f91d3b688fc1b81456a28b6915bb63ba42610f90f9649faab8",
+      "skirt_lace_back": "01a44fd56d775196eadc88095d4c08cdfae88f57111a7116b3b7143c904cd6fe",
+      "skirt_lace_back_join": "8138580c3e13a91079a410c430de6c580290ad7a85015cbcf5fc32e48324055b",
+      "torso": "489ce84ca61332044f83f309d521fe2938399deb2aa6d11fe6c0c7475e8ab445",
+      "neck": "bfc900e9a7be084b0c4772340188296f9c8fe425373c5a90e461374c94a5c705",
+      "arm_far": "da92a2d2167e21b59f23b9014b028ae4a221243fd04333ab5f37063fc69a8db2",
+      "arm_near": "287088adb4e16396417fcd9b7f38747a81f3df9344bdcb7009ff1c3a9b6c89fd",
+      "hand_far": "7454d1c0171e2e06ce64f36a45ea3ec20ffa5544b721e75f5c2383fc2b0b6b28",
+      "hand_near": "374fa5993c83f0c8c2ac552cd767ee74c0a05c78bcea4a4edd79dfc5d74c8cc3",
+      "gun": "34656e99c312c3c9fe3d04f4364b295cafff8298ed2bfa62ea3ff978e9653416",
+      "flash_impact": "972094515b6a6cc0c1fcbb710b8586e507320c20efb5749a7df3fe63d0b7d9bc",
+      "flash_bloom": "e0048bf12c29db066dfdbdfedeb1cc2177a8eefeb5b5d0ee4d254d0b06848790"
+    },
+    "46": {
+      "leg_left": "4c613b05042516fb86ab5c8855604a9d3df87978853c65199725ff1ed9bfe82a",
+      "leg_right": "d60f56ab0ca79b27f8a4b581931aad80523d50193abf7f3d8a62aa466c23ada6",
+      "sock_left": "66214d285a86dfe97a1fe3271173705764a53d552eb9c051a24b60e5c3e39804",
+      "sock_right": "3a6a8c19a82ff8298a8e0a97fd64bb629ec87d362714a1e4b4083c0f48007674",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "2d0b8082d6e2ec0dbffb80bb5d28b8b691fc7e1baac9072ce1d78db44cdbfb29",
+      "skirt_back": "4abf6f00af923b18d22fc9e3d309029359fb5737638656ea99bd5fec77a1599f",
+      "skirt_lace": "413fa6960df50c5f16f6d778913fc2332c666e7201de752c740028c40905ec8e",
+      "skirt_front": "6b1e91ab59b8a3c4000d95281f6d27f6a770d4b9fca617d95d6522904d763eec",
+      "skirt_edge": "733a97acbe856f5b34f7676cdbda4bdb158a2e9adb29976c677911330317ad1e",
+      "skirt_bow": "c11b115ec6a8e2f91d3b688fc1b81456a28b6915bb63ba42610f90f9649faab8",
+      "skirt_lace_back": "01a44fd56d775196eadc88095d4c08cdfae88f57111a7116b3b7143c904cd6fe",
+      "skirt_lace_back_join": "e10af63d5c955a0b3b3385a8ad86c1bf35b71cc1b7b8957758de12447f23a5bd",
+      "torso": "179c654b0e1d9d97ff67407c73bb4be3e75def00933e2ff7b014135300cac95a",
+      "neck": "bfc900e9a7be084b0c4772340188296f9c8fe425373c5a90e461374c94a5c705",
+      "arm_far": "da92a2d2167e21b59f23b9014b028ae4a221243fd04333ab5f37063fc69a8db2",
+      "arm_near": "287088adb4e16396417fcd9b7f38747a81f3df9344bdcb7009ff1c3a9b6c89fd",
+      "hand_far": "7454d1c0171e2e06ce64f36a45ea3ec20ffa5544b721e75f5c2383fc2b0b6b28",
+      "hand_near": "374fa5993c83f0c8c2ac552cd767ee74c0a05c78bcea4a4edd79dfc5d74c8cc3",
+      "gun": "34656e99c312c3c9fe3d04f4364b295cafff8298ed2bfa62ea3ff978e9653416",
+      "flash_impact": "972094515b6a6cc0c1fcbb710b8586e507320c20efb5749a7df3fe63d0b7d9bc",
+      "flash_bloom": "e0048bf12c29db066dfdbdfedeb1cc2177a8eefeb5b5d0ee4d254d0b06848790"
+    },
+    "47": {
+      "leg_left": "aeab9df833fa00554c4ed601aa020c2f5c8a453e081979e3d2eb4c4120d7d9b4",
+      "leg_right": "d60f56ab0ca79b27f8a4b581931aad80523d50193abf7f3d8a62aa466c23ada6",
+      "sock_left": "feaac18f487e2e13c5062bb61631cfca0c864f124b623ac0c5d0eba10408b6e7",
+      "sock_right": "3a6a8c19a82ff8298a8e0a97fd64bb629ec87d362714a1e4b4083c0f48007674",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "2d0b8082d6e2ec0dbffb80bb5d28b8b691fc7e1baac9072ce1d78db44cdbfb29",
+      "skirt_back": "4abf6f00af923b18d22fc9e3d309029359fb5737638656ea99bd5fec77a1599f",
+      "skirt_lace": "413fa6960df50c5f16f6d778913fc2332c666e7201de752c740028c40905ec8e",
+      "skirt_front": "6b1e91ab59b8a3c4000d95281f6d27f6a770d4b9fca617d95d6522904d763eec",
+      "skirt_edge": "733a97acbe856f5b34f7676cdbda4bdb158a2e9adb29976c677911330317ad1e",
+      "skirt_bow": "c11b115ec6a8e2f91d3b688fc1b81456a28b6915bb63ba42610f90f9649faab8",
+      "skirt_lace_back": "01a44fd56d775196eadc88095d4c08cdfae88f57111a7116b3b7143c904cd6fe",
+      "skirt_lace_back_join": "792d5b9b07e31840065339bf80851eddfe024cc5dc671b89d64e2c9819802034",
+      "torso": "179c654b0e1d9d97ff67407c73bb4be3e75def00933e2ff7b014135300cac95a",
+      "neck": "bfc900e9a7be084b0c4772340188296f9c8fe425373c5a90e461374c94a5c705",
+      "arm_far": "da92a2d2167e21b59f23b9014b028ae4a221243fd04333ab5f37063fc69a8db2",
+      "arm_near": "287088adb4e16396417fcd9b7f38747a81f3df9344bdcb7009ff1c3a9b6c89fd",
+      "hand_far": "7454d1c0171e2e06ce64f36a45ea3ec20ffa5544b721e75f5c2383fc2b0b6b28",
+      "hand_near": "374fa5993c83f0c8c2ac552cd767ee74c0a05c78bcea4a4edd79dfc5d74c8cc3",
+      "gun": "34656e99c312c3c9fe3d04f4364b295cafff8298ed2bfa62ea3ff978e9653416",
+      "flash_impact": "972094515b6a6cc0c1fcbb710b8586e507320c20efb5749a7df3fe63d0b7d9bc",
+      "flash_bloom": "e0048bf12c29db066dfdbdfedeb1cc2177a8eefeb5b5d0ee4d254d0b06848790"
+    },
+    "48": {
+      "leg_left": "c4e6078542260de2d00e26600b223cdbf06f4f291b3a8b3a99e2b07c6c1ec33e",
+      "leg_right": "d60f56ab0ca79b27f8a4b581931aad80523d50193abf7f3d8a62aa466c23ada6",
+      "sock_left": "f4fb7988b39e5f942787313bbb11c07231e610e99831236df69a3c38725e7f87",
+      "sock_right": "3a6a8c19a82ff8298a8e0a97fd64bb629ec87d362714a1e4b4083c0f48007674",
+      "shoe_left": "5b3222e63fc3699e719fedf00f302475d618d252bcc4351a78ffbe9b97100dac",
+      "shoe_right": "1f846509d25dd9f1a8e8464146ea83d38e14c81192f39d1586304b00988553ff",
+      "pelvis": "2d0b8082d6e2ec0dbffb80bb5d28b8b691fc7e1baac9072ce1d78db44cdbfb29",
+      "skirt_back": "4abf6f00af923b18d22fc9e3d309029359fb5737638656ea99bd5fec77a1599f",
+      "skirt_lace": "413fa6960df50c5f16f6d778913fc2332c666e7201de752c740028c40905ec8e",
+      "skirt_front": "6b1e91ab59b8a3c4000d95281f6d27f6a770d4b9fca617d95d6522904d763eec",
+      "skirt_edge": "733a97acbe856f5b34f7676cdbda4bdb158a2e9adb29976c677911330317ad1e",
+      "skirt_bow": "c11b115ec6a8e2f91d3b688fc1b81456a28b6915bb63ba42610f90f9649faab8",
+      "skirt_lace_back": "01a44fd56d775196eadc88095d4c08cdfae88f57111a7116b3b7143c904cd6fe",
+      "skirt_lace_back_join": "e407d085fc0b5a7f1006a014949d57c13d7c7162417b88e0b32d3d9b471ea114",
+      "torso": "179c654b0e1d9d97ff67407c73bb4be3e75def00933e2ff7b014135300cac95a",
+      "neck": "bfc900e9a7be084b0c4772340188296f9c8fe425373c5a90e461374c94a5c705",
+      "arm_far": "da92a2d2167e21b59f23b9014b028ae4a221243fd04333ab5f37063fc69a8db2",
+      "arm_near": "287088adb4e16396417fcd9b7f38747a81f3df9344bdcb7009ff1c3a9b6c89fd",
+      "hand_far": "7454d1c0171e2e06ce64f36a45ea3ec20ffa5544b721e75f5c2383fc2b0b6b28",
+      "hand_near": "374fa5993c83f0c8c2ac552cd767ee74c0a05c78bcea4a4edd79dfc5d74c8cc3",
+      "gun": "34656e99c312c3c9fe3d04f4364b295cafff8298ed2bfa62ea3ff978e9653416",
+      "flash_impact": "972094515b6a6cc0c1fcbb710b8586e507320c20efb5749a7df3fe63d0b7d9bc",
+      "flash_bloom": "e0048bf12c29db066dfdbdfedeb1cc2177a8eefeb5b5d0ee4d254d0b06848790"
+    }
+  },
+  "atlas_sha256": "6f938f8557f94862faaf721fe95fbb2761789a2f942cff0f87abc17172245d76",
+  "sampled_poses": 49,
+  "depth_margin": 0.022999972105026245,
+  "area_ranges": {
+    "head_v032_back": [
+      0.9229668140148813,
+      1.0744379122518846
+    ],
+    "head_v032_face": [
+      0.999990191275862,
+      1.0000131629856142
+    ],
+    "head_v032_fringe": [
+      0.9569326943078379,
+      1.0248433244199393
+    ],
+    "head_v032_side": [
+      0.9791234678396984,
+      1.0369208831908037
+    ],
+    "head_v032_bow": [
+      0.9658892797218177,
+      1.0373261038195103
+    ]
+  },
+  "max_motion": {
+    "head_v032_back": 0.3520087324154523,
+    "head_v032_face": 0.3169933453043385,
+    "head_v032_fringe": 0.3094044825595451,
+    "head_v032_side": 0.29137945154218897,
+    "head_v032_bow": 0.31954748396917804
+  },
+  "head_part_count": 5
+}

@@ -1,0 +1,16 @@
+{
+  "quarter_frame_samples": 909,
+  "min_projected_area_ratio": 0.0996,
+  "same_camera_and_feet": true,
+  "first_pose_same": true,
+  "loop_closes": true,
+  "same_view_bone_for_face_and_hair": true,
+  "torso_behind_thighs_from": 96,
+  "extra_red_upper_lift_px": 8.76,
+  "extra_red_right_lift_px": 9.47,
+  "same_existing_scenes": [
+    "01｜射击循环（V035）",
+    "02｜待机摆动（V043）"
+  ],
+  "packed_textures_unchanged": 4
+}

@@ -1,0 +1,106 @@
+{
+  "canvas": [
+    1672,
+    941
+  ],
+  "insert_after_id": "skirt_back",
+  "existing_order_rule": "increment unrelated initial orders >=1 by one",
+  "layers": [
+    {
+      "id": "skirt_back",
+      "name": "裙摆｜酒红后摆",
+      "group": "裙摆",
+      "pivot": [
+        800,
+        250
+      ],
+      "order": 0,
+      "file": "skirt_back.png",
+      "bbox": [
+        621,
+        186,
+        961,
+        419
+      ],
+      "hidden_fill_px": 51701,
+      "guide_hidden_px": 1714,
+      "visible_px": 4914,
+      "patch_px": 0,
+      "substantial_alpha_components": 1
+    },
+    {
+      "id": "skirt_lace_back",
+      "name": "裙摆｜浅色后里层",
+      "group": "裙摆",
+      "pivot": [
+        800,
+        247
+      ],
+      "order": 1,
+      "file": "skirt_lace_back.png",
+      "bbox": [
+        653,
+        201,
+        941,
+        343
+      ],
+      "hidden_fill_px": 17630,
+      "guide_hidden_px": 0,
+      "visible_px": 0,
+      "patch_px": 0,
+      "substantial_alpha_components": 1
+    }
+  ],
+  "audit": {
+    "red_rear_png_byte_exact": true,
+    "rear_lining_sha256": "799dd2f4c6f5ceae58e2f3f177603d5e3e98922319b9b74c762524e1d6b0e945",
+    "original_red_rear_sha256": "e08e7c86944261b3455f580e2cd0bd6f5968216298707d84371a47b290cc8e69",
+    "changed_rest_pixels": 1,
+    "rest_max_rgba_difference": 1,
+    "rest_max_alpha_difference": 0,
+    "rest_silhouette_exact_alpha_128": true
+  },
+  "red_central_hem_rig_guide": {
+    "visible_bbox": [
+      754,
+      330,
+      835,
+      414
+    ],
+    "visible_opaque_px": 3005,
+    "suggested_root_pivot": [
+      792,
+      332
+    ],
+    "deform_region_polygon": [
+      [
+        772,
+        321
+      ],
+      [
+        803,
+        321
+      ],
+      [
+        811,
+        349
+      ],
+      [
+        832,
+        397
+      ],
+      [
+        839,
+        415
+      ],
+      [
+        746,
+        415
+      ],
+      [
+        756,
+        383
+      ]
+    ]
+  }
+}

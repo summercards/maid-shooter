@@ -1,0 +1,11 @@
+{
+  "samples": 339,
+  "single_image": "pelvis\uff5cv008 lift",
+  "no_material_drivers": true,
+  "packed_sha256": "d03d7992c747f53523b12e808998d63f22443d828c684d7a306fe14457ea688c",
+  "curve_digests": [
+    "ed3c31d1d602bba430397b57f983da9fec6fa4041078acae24bb1b943e2d033b",
+    "d66f84ab272b137bcbebc2e11cfadf12a94608c64a23c6f5f25f36cc2b0eb1af",
+    "be120647de322082014858b5c58b05619877a5e4a84f6550454e5ec361f70347"
+  ]
+}

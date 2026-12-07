@@ -1,0 +1,9 @@
+{
+  "samples": 49,
+  "existing_action_unchanged": true,
+  "front_other_layers_match_v026": true,
+  "join_bone_tracking_max_px": 0.00018222375393861512,
+  "min_tri_area_ratio": 0.3826472984316964,
+  "join_flips": 0,
+  "geometry_driven_by_skin": true
+}

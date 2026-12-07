@@ -1,0 +1,19 @@
+{
+  "direct_source_pixel_count": 1188,
+  "exact_direct_rgb": true,
+  "hidden_fill_pixels": 10591,
+  "hidden_fill_outside_static_cover": 0,
+  "source_sha256": "0d0450e789c0d7fb73f22eaf01b6010b47ce9a78afb4be65b5354d274a1f4939",
+  "source_layers": 28,
+  "leg_alpha_edits": {
+    "leg_left": {
+      "base": 99,
+      "lift": 32
+    },
+    "leg_right": {
+      "base": 0,
+      "lift": 0
+    }
+  },
+  "manifest_sha256": "ae713aeefde5e32062a49213d5ef21eb087d56ef8876dbb71b2df5dd5e4d7591"
+}

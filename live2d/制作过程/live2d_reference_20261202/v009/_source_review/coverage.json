@@ -1,0 +1,46 @@
+{
+  "pelvis_bbox": [
+    676,
+    196,
+    931,
+    347
+  ],
+  "alpha_static_px": 19452,
+  "alpha_fixed_generated_px": 19353,
+  "generated_coverage_vs_static": {
+    "0": {
+      "pixels": 42,
+      "bbox": [
+        731,
+        251,
+        812,
+        335
+      ]
+    },
+    "1": {
+      "pixels": 41,
+      "bbox": [
+        731,
+        251,
+        812,
+        335
+      ]
+    },
+    "2": {
+      "pixels": 141,
+      "bbox": [
+        762,
+        317,
+        781,
+        336
+      ]
+    }
+  },
+  "static_full_RGBA_changed_px_fixed": 2745,
+  "static_full_RGBA_changed_px_fixed_RGB_static_alpha": 2703,
+  "static_changed_alpha_px_fixed": 0,
+  "static_V008_fixed_generation_q90_rgb_delta": 141.5999999999999,
+  "uncovered_at_peak_if_static_alpha_px": 41,
+  "largest_peak_missing_component_px": 8,
+  "rest_matched_peak_pose_material_px_changed": 400
+}

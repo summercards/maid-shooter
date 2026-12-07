@@ -1,0 +1,166 @@
+{
+  "canvas": [
+    1672,
+    941
+  ],
+  "unchanged_part_ids": [
+    "arm_far",
+    "sock_left",
+    "sock_right",
+    "shoe_left",
+    "shoe_right",
+    "neck",
+    "gun",
+    "face",
+    "hair_front",
+    "hair_bow",
+    "arm_near",
+    "hand_far",
+    "hand_near",
+    "eye",
+    "brow",
+    "mouth"
+  ],
+  "changed_non_skirt_ids": [
+    "pelvis",
+    "leg_left",
+    "leg_right",
+    "torso",
+    "hair_back"
+  ],
+  "draw_order_unchanged": true,
+  "garment_masks": {
+    "skirt_front": {
+      "label": "外层褶裙",
+      "opaque_silhouette_iou": 0.7622,
+      "alpha_changed_px": 7691,
+      "opaque_added_px": 1752,
+      "opaque_removed_px": 5321,
+      "v2": {
+        "alpha_ge_128_px": 27989,
+        "components": 23,
+        "components_at_most_12_px": 17,
+        "largest_component_percent_of_mask": 98.01
+      },
+      "v3": {
+        "alpha_ge_128_px": 24420,
+        "components": 6,
+        "components_at_most_12_px": 1,
+        "largest_component_percent_of_mask": 99.652
+      }
+    },
+    "skirt_back": {
+      "label": "后片内衬",
+      "opaque_silhouette_iou": 0.8693,
+      "alpha_changed_px": 8225,
+      "opaque_added_px": 7300,
+      "opaque_removed_px": 102,
+      "v2": {
+        "alpha_ge_128_px": 49321,
+        "components": 1,
+        "components_at_most_12_px": 0,
+        "largest_component_percent_of_mask": 100.0
+      },
+      "v3": {
+        "alpha_ge_128_px": 56519,
+        "components": 1,
+        "components_at_most_12_px": 0,
+        "largest_component_percent_of_mask": 100.0
+      }
+    },
+    "skirt_lace": {
+      "label": "内层荷叶边",
+      "opaque_silhouette_iou": 0.2777,
+      "alpha_changed_px": 20333,
+      "opaque_added_px": 16529,
+      "opaque_removed_px": 3273,
+      "v2": {
+        "alpha_ge_128_px": 10887,
+        "components": 4,
+        "components_at_most_12_px": 2,
+        "largest_component_percent_of_mask": 99.789
+      },
+      "v3": {
+        "alpha_ge_128_px": 24143,
+        "components": 3,
+        "components_at_most_12_px": 0,
+        "largest_component_percent_of_mask": 99.776
+      }
+    },
+    "skirt_edge": {
+      "label": "右侧包边",
+      "opaque_silhouette_iou": 0.6244,
+      "alpha_changed_px": 1789,
+      "opaque_added_px": 732,
+      "opaque_removed_px": 926,
+      "v2": {
+        "alpha_ge_128_px": 3682,
+        "components": 5,
+        "components_at_most_12_px": 2,
+        "largest_component_percent_of_mask": 98.207
+      },
+      "v3": {
+        "alpha_ge_128_px": 3488,
+        "components": 1,
+        "components_at_most_12_px": 0,
+        "largest_component_percent_of_mask": 100.0
+      }
+    },
+    "skirt_bow": {
+      "label": "腰后蝴蝶结",
+      "opaque_silhouette_iou": 0.9274,
+      "alpha_changed_px": 495,
+      "opaque_added_px": 357,
+      "opaque_removed_px": 46,
+      "v2": {
+        "alpha_ge_128_px": 5195,
+        "components": 1,
+        "components_at_most_12_px": 0,
+        "largest_component_percent_of_mask": 100.0
+      },
+      "v3": {
+        "alpha_ge_128_px": 5506,
+        "components": 1,
+        "components_at_most_12_px": 0,
+        "largest_component_percent_of_mask": 100.0
+      }
+    },
+    "combined_skirt": {
+      "label": "裙摆五层合成",
+      "opaque_silhouette_iou": 0.9417,
+      "alpha_changed_px": 4123,
+      "opaque_added_px": 2917,
+      "opaque_removed_px": 898,
+      "v2": {
+        "alpha_ge_128_px": 62542,
+        "components": 2,
+        "components_at_most_12_px": 1,
+        "largest_component_percent_of_mask": 99.986
+      },
+      "v3": {
+        "alpha_ge_128_px": 64561,
+        "components": 1,
+        "components_at_most_12_px": 0,
+        "largest_component_percent_of_mask": 100.0
+      }
+    }
+  },
+  "aligned_reference_composite": {
+    "v2": {
+      "definite_source_foreground_px": 200619,
+      "alpha_ge_128_on_definite_source_foreground_px": 200458,
+      "definite_source_bg_alpha_ge_128_px": 0,
+      "definite_source_bg_alpha_ge_8_px": 3004,
+      "translucent_green_tint_gt_8_px": 2,
+      "alpha_ge_250_foreground_mean_abs_rgb_error": 0.0019
+    },
+    "v3": {
+      "definite_source_foreground_px": 200619,
+      "alpha_ge_128_on_definite_source_foreground_px": 200458,
+      "definite_source_bg_alpha_ge_128_px": 0,
+      "definite_source_bg_alpha_ge_8_px": 3004,
+      "translucent_green_tint_gt_8_px": 2,
+      "alpha_ge_250_foreground_mean_abs_rgb_error": 0.0019
+    }
+  }
+}

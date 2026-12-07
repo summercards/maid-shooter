@@ -1,0 +1,41 @@
+{
+  "layers": 26,
+  "continuous_limbs": [
+    "leg_left",
+    "leg_right",
+    "arm_near",
+    "arm_far"
+  ],
+  "overlap_px": 126819,
+  "image26_overlap_px": 38285,
+  "v2_composite_to_v2_matte_mae_0_255": 0.0,
+  "v1_to_v2_opacity_iou": 0.9954827254713464,
+  "dominant_components": {
+    "skirt_back": 1,
+    "arm_far": 1,
+    "pelvis": 1,
+    "leg_left": 1,
+    "leg_right": 1,
+    "sock_left": 1,
+    "sock_right": 1,
+    "shoe_left": 1,
+    "shoe_right": 1,
+    "torso": 1,
+    "neck": 1,
+    "hair_back": 3,
+    "gun": 1,
+    "face": 1,
+    "hair_front": 1,
+    "hair_bow": 2,
+    "skirt_lace": 1,
+    "skirt_front": 4,
+    "skirt_edge": 3,
+    "skirt_bow": 1,
+    "arm_near": 1,
+    "hand_far": 1,
+    "hand_near": 1,
+    "eye": 1,
+    "brow": 0,
+    "mouth": 1
+  }
+}

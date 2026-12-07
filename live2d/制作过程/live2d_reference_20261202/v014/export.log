@@ -1,0 +1,11 @@
+{"layers": 28, "canvas": [1672, 941], "mode": "RGB", "bits_per_channel": 8, "icc_srgb_embedded": true, "pillow_psd_merged_image_verified": true, "exact_raster_and_alpha_round_trip": true, "composite_alpha_weighted_rgb_max_error": 1.984, "composite_alpha_128_rgb_max_error": 2, "composite_visible_rgb_mean_error": 0.048, "composite_alpha_max_error": 1, "reference_alignment": {"source_foreground_criterion": "green_minus_max_red_blue <= 30", "source_background_criterion": "green >= 170 and green_minus_max_red_blue >= 160", "source_definite_foreground_px": 200619, "coverage_alpha_at_least_128_percent": 99.611, "definite_background_alpha_at_least_128_px": 59, "opaque_foreground_rgb_mean_absolute_error": 8.073, "opaque_foreground_rgb_exact_percent": 73.271}}
+
+Name                              Length
+----                              ------
+live2d_reference_import_v014.psd 2583941
+layer_breakdown.png               736456
+psd_validation.json                 1794
+b43a0459c272ea5afa58c222c03a752b29bd2b5d8102179b4f7d261eba1eb77e
+e0cca6dbfd834bd3ce240c55124b5a8a33ab6db1ae07dd8416e77f65da4f40a4
+{"skirt_front":"507456d0d2909ae1db83ad3342dd0bc9ff2402deab25a1c81a6cf42182f98bf1","skirt_back":"4a8960b7b4ab8a3c1965770626fab5839a890e156979e2e27acee20c7209e797","skirt_lace_back":"c21225342e2cd724ed500d4a10027d5370d292f393c801d4a4c5e876c9a3e0cf","skirt_lace":"a194379291ca3599f23a7715d85d7ce84bed6e9504df417eab74dfcd7b3c8dd6"}
+

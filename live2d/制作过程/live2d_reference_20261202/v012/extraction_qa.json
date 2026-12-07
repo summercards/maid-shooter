@@ -1,0 +1,36 @@
+{
+  "source_crop_bbox": [
+    704,
+    195,
+    932,
+    340
+  ],
+  "tight_boxes": {
+    "left": [
+      710,
+      203,
+      801,
+      335
+    ],
+    "right": [
+      770,
+      204,
+      928,
+      334
+    ],
+    "joined": [
+      710,
+      203,
+      928,
+      335
+    ]
+  },
+  "alpha_components_per_side": [
+    1,
+    1
+  ],
+  "color_exact_on_uncontaminated_cloth": true,
+  "color_fringe_despill_pixels": 314,
+  "alpha_composite_rejoin_max_error_255": 0.27450980392157476,
+  "pixels_of_safety_overlap": 218
+}

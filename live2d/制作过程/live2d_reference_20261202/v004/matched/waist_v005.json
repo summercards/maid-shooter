@@ -1,0 +1,152 @@
+{
+  "description": "Visual bow-knot proxy only; changing folds and view affect correlation.",
+  "source": {
+    "17": {
+      "dx_px": 0.0,
+      "dy_px": 0.0,
+      "correlation": 1.0
+    },
+    "18": {
+      "dx_px": -1.0,
+      "dy_px": 6.0,
+      "correlation": 0.766
+    },
+    "19": {
+      "dx_px": -4.0,
+      "dy_px": 11.0,
+      "correlation": 0.684
+    },
+    "20": {
+      "dx_px": -14.0,
+      "dy_px": 14.0,
+      "correlation": 0.634
+    },
+    "21": {
+      "dx_px": -20.0,
+      "dy_px": 14.0,
+      "correlation": 0.622
+    },
+    "22": {
+      "dx_px": -20.0,
+      "dy_px": 7.0,
+      "correlation": 0.597
+    },
+    "23": {
+      "dx_px": -20.0,
+      "dy_px": 2.0,
+      "correlation": 0.618
+    },
+    "24": {
+      "dx_px": -17.0,
+      "dy_px": -3.0,
+      "correlation": 0.649
+    },
+    "25": {
+      "dx_px": -11.0,
+      "dy_px": -4.0,
+      "correlation": 0.642
+    },
+    "26": {
+      "dx_px": -14.0,
+      "dy_px": -4.0,
+      "correlation": 0.603
+    },
+    "27": {
+      "dx_px": -4.0,
+      "dy_px": 2.0,
+      "correlation": 0.615
+    },
+    "28": {
+      "dx_px": -6.0,
+      "dy_px": 10.0,
+      "correlation": 0.654
+    },
+    "29": {
+      "dx_px": -10.0,
+      "dy_px": 14.0,
+      "correlation": 0.578
+    },
+    "30": {
+      "dx_px": 13.0,
+      "dy_px": 12.0,
+      "correlation": 0.478
+    },
+    "31": {
+      "dx_px": -19.0,
+      "dy_px": 11.0,
+      "correlation": 0.436
+    },
+    "32": {
+      "dx_px": 1.0,
+      "dy_px": 12.0,
+      "correlation": 0.624
+    }
+  },
+  "candidate": {
+    "1": {
+      "dx_px": 0.0,
+      "dy_px": 0.0,
+      "correlation": 1.0
+    },
+    "2": {
+      "dx_px": -6.0,
+      "dy_px": 15.0,
+      "correlation": 0.981
+    },
+    "3": {
+      "dx_px": -20.0,
+      "dy_px": 25.0,
+      "correlation": 0.939
+    },
+    "4": {
+      "dx_px": -22.0,
+      "dy_px": 24.0,
+      "correlation": 0.93
+    },
+    "5": {
+      "dx_px": -17.0,
+      "dy_px": 14.0,
+      "correlation": 0.98
+    },
+    "6": {
+      "dx_px": -13.0,
+      "dy_px": 6.0,
+      "correlation": 0.955
+    },
+    "7": {
+      "dx_px": -8.0,
+      "dy_px": 2.0,
+      "correlation": 0.95
+    },
+    "8": {
+      "dx_px": 0.0,
+      "dy_px": 0.0,
+      "correlation": 0.964
+    },
+    "9": {
+      "dx_px": 2.0,
+      "dy_px": 0.0,
+      "correlation": 0.97
+    },
+    "10": {
+      "dx_px": 1.0,
+      "dy_px": 0.0,
+      "correlation": 0.978
+    },
+    "11": {
+      "dx_px": 1.0,
+      "dy_px": 0.0,
+      "correlation": 0.979
+    },
+    "12": {
+      "dx_px": 0.0,
+      "dy_px": 0.0,
+      "correlation": 1.0
+    },
+    "13": {
+      "dx_px": 0.0,
+      "dy_px": 0.0,
+      "correlation": 1.0
+    }
+  }
+}

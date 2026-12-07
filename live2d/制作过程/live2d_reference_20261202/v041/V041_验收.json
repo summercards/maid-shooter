@@ -1,0 +1,27 @@
+{
+  "frames_changed": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "shoulder_low_frame": 28.0,
+  "hem_from_peak_during_frames_30_to_34_px": {
+    "red_near": 1.9923686981201172,
+    "lace_near": 0.9378433227539062
+  },
+  "non_skirt_pose_samples": 149,
+  "loop_render_pixel_equal": true,
+  "changed_curves": 90
+}

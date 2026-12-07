@@ -1,0 +1,61 @@
+{
+  "actual_blender_renders": 25,
+  "integer_frames_checked": 12,
+  "seam_quarter_frame_checks": 49,
+  "seam_band_pixels_checked": 6555,
+  "seam_hole_pixels": 0,
+  "front_overlap_px_min": 212,
+  "rear_overlap_px_min": 417,
+  "first_return_identical": true,
+  "localized_render_only": true,
+  "per_frame_pixels": [
+    [
+      1,
+      168
+    ],
+    [
+      2,
+      192
+    ],
+    [
+      3,
+      237
+    ],
+    [
+      4,
+      385
+    ],
+    [
+      5,
+      657
+    ],
+    [
+      6,
+      839
+    ],
+    [
+      7,
+      722
+    ],
+    [
+      8,
+      498
+    ],
+    [
+      9,
+      314
+    ],
+    [
+      10,
+      208
+    ],
+    [
+      11,
+      155
+    ],
+    [
+      12,
+      172
+    ]
+  ]
+}

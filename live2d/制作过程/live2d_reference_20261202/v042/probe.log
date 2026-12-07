@@ -1,0 +1,32 @@
+23:41:21 - tripo_addon - [task.py:21] - INFO - WebSocket server started on port 60600
+23:41:21 - tripo_addon - [ws_server.py:113] - INFO - WebSocket server running on ws://127.0.0.1:60600
+23:41:21 - tripo_addon - [ws_server.py:118] - INFO - Heartbeat monitoring started (timeout: 120s)
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+Custom bone list not found.
+Custom name list file is not a valid name list file
+### Loaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon registered
+[Tripo3D] Log file: C:\Users\ZHUANG~1\AppData\Local\Temp\tripo3d_blender_bridge.log
+Reloading external rigs...
+Reloading external metarigs...
+[('pelvis', [(1.0, 0.0, 0.0), (0.0, 1.0, 0.0), (0.0, 0.0, 1.0)], [], [0, 1]), ('thigh_left', [(-0.9762808084487915, -0.21649782359600067, 0.0), (0.21649782359600067, -0.976283073425293, 0.0), (0.0, 0.0, 1.0)], [('STRETCH_TO', 'knee_guide_left')], []), ('calf_left', [(-0.9039331674575806, -0.42766839265823364, 0.0), (0.42766886949539185, -0.9039353728294373, 0.0), (0.0, 0.0, 1.0)], [('STRETCH_TO', 'foot_left')], []), ('knee_guide_left', [(0.9647637009620667, 0.2631179094314575, 0.0), (-0.2631179094314575, 0.9647637605667114, 0.0), (0.0, 0.0, 1.0)], [], [0, 1]), ('knee_guide_right', [(0.9103658199310303, -0.4138043522834778, 0.0), (0.4138043522834778, 0.910365879535675, 0.0), (0.0, 0.0, 1.0)], [], [0, 1]), ('foot_left', [(-0.765362024307251, 0.643600344657898, 0.0), (-0.643600344657898, -0.7653617858886719, 0.0), (0.0, 0.0, 1.0)], [], [])]
+23:41:21 - tripo_addon - [ws_server.py:88] - INFO - Stopping WebSocket server...
+23:41:21 - tripo_addon - [task.py:27] - INFO - WebSocket server stop requested
+23:41:21 - tripo_addon - [ws_server.py:77] - INFO - Event loop closed
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon unregistered
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "I:\工作项目\女仆射击\live2d\live2d_reference_puppet_v041.blend"
+
+Blender quit

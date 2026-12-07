@@ -1,0 +1,64 @@
+23:54:29 - tripo_addon - [task.py:21] - INFO - WebSocket server started on port 60600
+23:54:29 - tripo_addon - [ws_server.py:66] - ERROR - Error in event loop: [Errno 10048] error while attempting to bind on address ('127.0.0.1', 60600): 通常每个套接字地址(协议/网络地址/端口)只允许使用一次。
+23:54:29 - tripo_addon - [ws_server.py:77] - INFO - Event loop closed
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v006\puppet_candidate.blend"
+帧:21 内存:84.01M (峰值 84.01M) | 时间:00:00.46 | Rendering 1 / 64 samples
+帧:21 内存:84.01M (峰值 84.01M) | 时间:00:00.46 | Rendering 25 / 64 samples
+帧:21 内存:84.01M (峰值 84.01M) | 时间:00:00.46 | Rendering 50 / 64 samples
+帧:21 内存:84.01M (峰值 84.01M) | 时间:00:00.46 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v006\high_lift_review\skirt_back_only_21.png'
+Time: 00:00.56 (Saving: 00:00.04)
+
+帧:21 内存:84.35M (峰值 84.35M) | 时间:00:00.14 | Rendering 1 / 64 samples
+帧:21 内存:84.35M (峰值 84.35M) | 时间:00:00.14 | Rendering 25 / 64 samples
+帧:21 内存:84.35M (峰值 84.35M) | 时间:00:00.14 | Rendering 50 / 64 samples
+帧:21 内存:84.35M (峰值 84.35M) | 时间:00:00.15 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v006\high_lift_review\skirt_front_only_21.png'
+Time: 00:00.24 (Saving: 00:00.05)
+
+帧:21 内存:84.43M (峰值 84.43M) | 时间:00:00.12 | Rendering 1 / 64 samples
+帧:21 内存:84.43M (峰值 84.43M) | 时间:00:00.12 | Rendering 25 / 64 samples
+帧:21 内存:84.43M (峰值 84.43M) | 时间:00:00.12 | Rendering 50 / 64 samples
+帧:21 内存:84.43M (峰值 84.43M) | 时间:00:00.12 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v006\high_lift_review\skirt_edge_only_21.png'
+Time: 00:00.21 (Saving: 00:00.05)
+
+帧:21 内存:84.52M (峰值 84.52M) | 时间:00:00.12 | Rendering 1 / 64 samples
+帧:21 内存:84.52M (峰值 84.52M) | 时间:00:00.12 | Rendering 25 / 64 samples
+帧:21 内存:84.52M (峰值 84.52M) | 时间:00:00.12 | Rendering 50 / 64 samples
+帧:21 内存:84.52M (峰值 84.52M) | 时间:00:00.12 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v006\high_lift_review\skirt_bow_only_21.png'
+Time: 00:00.24 (Saving: 00:00.08)
+
+帧:21 内存:84.69M (峰值 84.69M) | 时间:00:00.12 | Rendering 1 / 64 samples
+帧:21 内存:84.69M (峰值 84.69M) | 时间:00:00.12 | Rendering 25 / 64 samples
+帧:21 内存:84.69M (峰值 84.69M) | 时间:00:00.12 | Rendering 50 / 64 samples
+帧:21 内存:84.69M (峰值 84.69M) | 时间:00:00.12 | Rendering 64 / 64 samples
+Saved: 'I:\工作项目\shellstrom2\ShellStorm2-work\live2d_reference_20261202\v006\high_lift_review\torso_only_21.png'
+Time: 00:00.20 (Saving: 00:00.05)
+
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+Custom bone list not found.
+Custom name list file is not a valid name list file
+### Loaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon registered
+[Tripo3D] Log file: C:\Users\ZHUANG~1\AppData\Local\Temp\tripo3d_blender_bridge.log
+Reloading external rigs...
+Reloading external metarigs...
+23:54:33 - tripo_addon - [task.py:27] - INFO - WebSocket server stop requested
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon unregistered
+
+Blender quit

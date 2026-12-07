@@ -1,0 +1,22 @@
+[
+  {
+    "frame_zero_based": 20,
+    "key": "flash_impact",
+    "file": "flash_impact.png",
+    "pivot": [
+      9,
+      60
+    ],
+    "px_scale": 1.75
+  },
+  {
+    "frame_zero_based": 21,
+    "key": "flash_bloom",
+    "file": "flash_bloom.png",
+    "pivot": [
+      9,
+      60
+    ],
+    "px_scale": 1.75
+  }
+]

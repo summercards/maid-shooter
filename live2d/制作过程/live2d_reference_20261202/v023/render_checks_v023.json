@@ -1,0 +1,20 @@
+{
+  "loop_boundary": "pixel identical",
+  "fore_lining_first_frame_skin_pixels_before": 29,
+  "fore_lining_first_frame_skin_pixels_after": 0,
+  "changed_pixels_in_skirt_roi_by_frame": [
+    6834,
+    6849,
+    7161,
+    8093,
+    9280,
+    9488,
+    9370,
+    8611,
+    7599,
+    6993,
+    6743,
+    6832
+  ],
+  "pixels_changed_outside_skirt_roi": 0
+}

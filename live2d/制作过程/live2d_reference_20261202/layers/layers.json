@@ -1,0 +1,640 @@
+{
+  "canvas": [
+    1672,
+    941
+  ],
+  "order": "back-to-front",
+  "source_sha256": "0d0450e789c0d7fb73f22eaf01b6010b47ce9a78afb4be65b5354d274a1f4939",
+  "layers": [
+    {
+      "id": "skirt_back",
+      "name": "裙摆｜后侧内衬",
+      "group": "裙摆",
+      "pivot": [
+        800,
+        250
+      ],
+      "file": "01_skirt_back.png",
+      "bbox": [
+        622,
+        213,
+        973,
+        442
+      ],
+      "order": 0,
+      "hidden_fill_px": 51987,
+      "guide_hidden_px": 22372,
+      "visible_px": 4000,
+      "patch_px": 0
+    },
+    {
+      "id": "arm_upper_far",
+      "name": "手臂｜远侧上臂",
+      "group": "手臂",
+      "pivot": [
+        1005,
+        238
+      ],
+      "file": "02_arm_upper_far.png",
+      "bbox": [
+        991,
+        218,
+        1128,
+        323
+      ],
+      "order": 1,
+      "hidden_fill_px": 6302,
+      "guide_hidden_px": 0,
+      "visible_px": 1,
+      "patch_px": 0
+    },
+    {
+      "id": "arm_fore_far",
+      "name": "手臂｜远侧前臂",
+      "group": "手臂",
+      "pivot": [
+        1116,
+        302
+      ],
+      "file": "03_arm_fore_far.png",
+      "bbox": [
+        1088,
+        253,
+        1252,
+        323
+      ],
+      "order": 2,
+      "hidden_fill_px": 4337,
+      "guide_hidden_px": 0,
+      "visible_px": 0,
+      "patch_px": 0
+    },
+    {
+      "id": "calf_left",
+      "name": "腿部｜画面左小腿",
+      "group": "腿部",
+      "pivot": [
+        665,
+        539
+      ],
+      "file": "04_calf_left.png",
+      "bbox": [
+        555,
+        501,
+        707,
+        700
+      ],
+      "order": 3,
+      "hidden_fill_px": 3791,
+      "guide_hidden_px": 0,
+      "visible_px": 10264,
+      "patch_px": 0
+    },
+    {
+      "id": "calf_right",
+      "name": "腿部｜画面右小腿",
+      "group": "腿部",
+      "pivot": [
+        956,
+        540
+      ],
+      "file": "05_calf_right.png",
+      "bbox": [
+        902,
+        493,
+        1069,
+        706
+      ],
+      "order": 4,
+      "hidden_fill_px": 4851,
+      "guide_hidden_px": 0,
+      "visible_px": 10456,
+      "patch_px": 0
+    },
+    {
+      "id": "sock_left",
+      "name": "腿部｜画面左短袜",
+      "group": "腿部",
+      "pivot": [
+        539,
+        817
+      ],
+      "file": "06_sock_left.png",
+      "bbox": [
+        505,
+        652,
+        622,
+        856
+      ],
+      "order": 5,
+      "hidden_fill_px": 2199,
+      "guide_hidden_px": 0,
+      "visible_px": 8563,
+      "patch_px": 0
+    },
+    {
+      "id": "sock_right",
+      "name": "腿部｜画面右短袜",
+      "group": "腿部",
+      "pivot": [
+        1100,
+        826
+      ],
+      "file": "07_sock_right.png",
+      "bbox": [
+        1001,
+        658,
+        1143,
+        863
+      ],
+      "order": 6,
+      "hidden_fill_px": 2069,
+      "guide_hidden_px": 0,
+      "visible_px": 8462,
+      "patch_px": 0
+    },
+    {
+      "id": "shoe_left",
+      "name": "腿部｜画面左鞋",
+      "group": "腿部",
+      "pivot": [
+        539,
+        817
+      ],
+      "file": "08_shoe_left.png",
+      "bbox": [
+        492,
+        804,
+        596,
+        893
+      ],
+      "order": 7,
+      "hidden_fill_px": 0,
+      "guide_hidden_px": 0,
+      "visible_px": 5955,
+      "patch_px": 0
+    },
+    {
+      "id": "shoe_right",
+      "name": "腿部｜画面右鞋",
+      "group": "腿部",
+      "pivot": [
+        1100,
+        826
+      ],
+      "file": "09_shoe_right.png",
+      "bbox": [
+        1071,
+        805,
+        1161,
+        901
+      ],
+      "order": 8,
+      "hidden_fill_px": 0,
+      "guide_hidden_px": 0,
+      "visible_px": 5568,
+      "patch_px": 0
+    },
+    {
+      "id": "thigh_left",
+      "name": "腿部｜画面左大腿",
+      "group": "腿部",
+      "pivot": [
+        721,
+        290
+      ],
+      "file": "10_thigh_left.png",
+      "bbox": [
+        618,
+        229,
+        803,
+        551
+      ],
+      "order": 9,
+      "hidden_fill_px": 8598,
+      "guide_hidden_px": 0,
+      "visible_px": 25266,
+      "patch_px": 0
+    },
+    {
+      "id": "thigh_right",
+      "name": "腿部｜画面右大腿",
+      "group": "腿部",
+      "pivot": [
+        842,
+        321
+      ],
+      "file": "11_thigh_right.png",
+      "bbox": [
+        763,
+        256,
+        1000,
+        561
+      ],
+      "order": 10,
+      "hidden_fill_px": 9125,
+      "guide_hidden_px": 0,
+      "visible_px": 26204,
+      "patch_px": 0
+    },
+    {
+      "id": "pelvis",
+      "name": "臀部｜衣物和连接底片",
+      "group": "臀部",
+      "pivot": [
+        803,
+        289
+      ],
+      "file": "12_pelvis.png",
+      "bbox": [
+        707,
+        209,
+        876,
+        338
+      ],
+      "order": 11,
+      "hidden_fill_px": 8306,
+      "guide_hidden_px": 0,
+      "visible_px": 2315,
+      "patch_px": 0
+    },
+    {
+      "id": "torso",
+      "name": "身体｜躯干与上衣",
+      "group": "身体",
+      "pivot": [
+        975,
+        265
+      ],
+      "file": "13_torso.png",
+      "bbox": [
+        885,
+        183,
+        1094,
+        366
+      ],
+      "order": 12,
+      "hidden_fill_px": 12309,
+      "guide_hidden_px": 0,
+      "visible_px": 13533,
+      "patch_px": 0
+    },
+    {
+      "id": "neck",
+      "name": "身体｜颈部",
+      "group": "身体",
+      "pivot": [
+        1047,
+        211
+      ],
+      "file": "14_neck.png",
+      "bbox": [
+        1011,
+        164,
+        1094,
+        236
+      ],
+      "order": 13,
+      "hidden_fill_px": 3556,
+      "guide_hidden_px": 0,
+      "visible_px": 121,
+      "patch_px": 0
+    },
+    {
+      "id": "hair_back",
+      "name": "头发｜后发与外轮廓",
+      "group": "头发",
+      "pivot": [
+        1032,
+        148
+      ],
+      "file": "15_hair_back.png",
+      "bbox": [
+        932,
+        73,
+        1173,
+        227
+      ],
+      "order": 14,
+      "hidden_fill_px": 16667,
+      "guide_hidden_px": 0,
+      "visible_px": 5389,
+      "patch_px": 0
+    },
+    {
+      "id": "gun",
+      "name": "枪械｜整体枪体与背带",
+      "group": "枪械",
+      "pivot": [
+        1183,
+        273
+      ],
+      "file": "16_gun.png",
+      "bbox": [
+        1038,
+        174,
+        1297,
+        351
+      ],
+      "order": 15,
+      "hidden_fill_px": 6860,
+      "guide_hidden_px": 0,
+      "visible_px": 12976,
+      "patch_px": 0
+    },
+    {
+      "id": "face",
+      "name": "脸部｜侧脸与耳朵底片",
+      "group": "脸部",
+      "pivot": [
+        1085,
+        193
+      ],
+      "file": "17_face.png",
+      "bbox": [
+        1048,
+        132,
+        1147,
+        256
+      ],
+      "order": 16,
+      "hidden_fill_px": 4721,
+      "guide_hidden_px": 2673,
+      "visible_px": 2312,
+      "patch_px": 400
+    },
+    {
+      "id": "hair_front",
+      "name": "头发｜刘海与侧发束",
+      "group": "头发",
+      "pivot": [
+        1098,
+        120
+      ],
+      "file": "18_hair_front.png",
+      "bbox": [
+        995,
+        72,
+        1162,
+        236
+      ],
+      "order": 17,
+      "hidden_fill_px": 1285,
+      "guide_hidden_px": 0,
+      "visible_px": 12273,
+      "patch_px": 0
+    },
+    {
+      "id": "hair_bow",
+      "name": "头发｜发饰蝴蝶结",
+      "group": "头发",
+      "pivot": [
+        1008,
+        131
+      ],
+      "file": "19_hair_bow.png",
+      "bbox": [
+        959,
+        108,
+        1053,
+        209
+      ],
+      "order": 18,
+      "hidden_fill_px": 0,
+      "guide_hidden_px": 0,
+      "visible_px": 4543,
+      "patch_px": 0
+    },
+    {
+      "id": "skirt_lace",
+      "name": "裙摆｜内层荷叶边和包边",
+      "group": "裙摆",
+      "pivot": [
+        802,
+        245
+      ],
+      "file": "21_skirt_lace.png",
+      "bbox": [
+        638,
+        214,
+        955,
+        399
+      ],
+      "order": 19,
+      "hidden_fill_px": 6724,
+      "guide_hidden_px": 0,
+      "visible_px": 5389,
+      "patch_px": 0
+    },
+    {
+      "id": "skirt_front",
+      "name": "裙摆｜外层褶裙",
+      "group": "裙摆",
+      "pivot": [
+        802,
+        226
+      ],
+      "file": "20_skirt_front.png",
+      "bbox": [
+        624,
+        164,
+        972,
+        424
+      ],
+      "order": 20,
+      "hidden_fill_px": 5909,
+      "guide_hidden_px": 0,
+      "visible_px": 22420,
+      "patch_px": 0
+    },
+    {
+      "id": "skirt_edge",
+      "name": "裙摆｜右侧白色滚边",
+      "group": "裙摆",
+      "pivot": [
+        889,
+        218
+      ],
+      "file": "22_skirt_edge.png",
+      "bbox": [
+        860,
+        193,
+        967,
+        384
+      ],
+      "order": 21,
+      "hidden_fill_px": 573,
+      "guide_hidden_px": 0,
+      "visible_px": 3392,
+      "patch_px": 0
+    },
+    {
+      "id": "skirt_bow",
+      "name": "裙摆｜腰后大蝴蝶结",
+      "group": "裙摆",
+      "pivot": [
+        845,
+        192
+      ],
+      "file": "23_skirt_bow.png",
+      "bbox": [
+        726,
+        140,
+        933,
+        240
+      ],
+      "order": 22,
+      "hidden_fill_px": 0,
+      "guide_hidden_px": 0,
+      "visible_px": 5776,
+      "patch_px": 0
+    },
+    {
+      "id": "arm_upper_near",
+      "name": "手臂｜近侧上臂",
+      "group": "手臂",
+      "pivot": [
+        1044,
+        234
+      ],
+      "file": "24_arm_upper_near.png",
+      "bbox": [
+        1003,
+        205,
+        1177,
+        355
+      ],
+      "order": 23,
+      "hidden_fill_px": 1801,
+      "guide_hidden_px": 0,
+      "visible_px": 9253,
+      "patch_px": 0
+    },
+    {
+      "id": "arm_fore_near",
+      "name": "手臂｜近侧前臂",
+      "group": "手臂",
+      "pivot": [
+        1147,
+        338
+      ],
+      "file": "25_arm_fore_near.png",
+      "bbox": [
+        1116,
+        264,
+        1207,
+        362
+      ],
+      "order": 24,
+      "hidden_fill_px": 882,
+      "guide_hidden_px": 0,
+      "visible_px": 2806,
+      "patch_px": 0
+    },
+    {
+      "id": "hand_far",
+      "name": "手臂｜远侧握持手",
+      "group": "手臂",
+      "pivot": [
+        1237,
+        270
+      ],
+      "file": "26_hand_far.png",
+      "bbox": [
+        1211,
+        240,
+        1267,
+        297
+      ],
+      "order": 25,
+      "hidden_fill_px": 0,
+      "guide_hidden_px": 0,
+      "visible_px": 1105,
+      "patch_px": 0
+    },
+    {
+      "id": "hand_near",
+      "name": "手臂｜近侧握持手和腕带",
+      "group": "手臂",
+      "pivot": [
+        1175,
+        288
+      ],
+      "file": "27_hand_near.png",
+      "bbox": [
+        1157,
+        258,
+        1213,
+        309
+      ],
+      "order": 26,
+      "hidden_fill_px": 0,
+      "guide_hidden_px": 0,
+      "visible_px": 1578,
+      "patch_px": 0
+    },
+    {
+      "id": "eye",
+      "name": "脸部｜眼睛",
+      "group": "脸部",
+      "pivot": [
+        1107,
+        185
+      ],
+      "file": "28_eye.png",
+      "bbox": [
+        1095,
+        175,
+        1122,
+        201
+      ],
+      "order": 27,
+      "hidden_fill_px": 0,
+      "guide_hidden_px": 0,
+      "visible_px": 323,
+      "patch_px": 0
+    },
+    {
+      "id": "brow",
+      "name": "脸部｜眉毛",
+      "group": "脸部",
+      "pivot": [
+        1110,
+        172
+      ],
+      "file": "29_brow.png",
+      "bbox": [
+        1110,
+        168,
+        1121,
+        178
+      ],
+      "order": 28,
+      "hidden_fill_px": 0,
+      "guide_hidden_px": 0,
+      "visible_px": 23,
+      "patch_px": 0
+    },
+    {
+      "id": "mouth",
+      "name": "脸部｜嘴线",
+      "group": "脸部",
+      "pivot": [
+        1107,
+        230
+      ],
+      "file": "30_mouth.png",
+      "bbox": [
+        1100,
+        225,
+        1114,
+        237
+      ],
+      "order": 29,
+      "hidden_fill_px": 0,
+      "guide_hidden_px": 0,
+      "visible_px": 54,
+      "patch_px": 0
+    }
+  ]
+}

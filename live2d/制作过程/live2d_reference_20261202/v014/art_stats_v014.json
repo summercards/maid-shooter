@@ -1,0 +1,42 @@
+{
+  "skirt_back": {
+    "model": "gpt-image-2",
+    "donor_sha256": "85beab41d3cdab81fd80966ff0a015e6e903ca1fb5cb7ac3615f6c79d2901b5a",
+    "alpha_pixels_changed": 1750,
+    "opaque_sheet_count": 1,
+    "raw_art_pixels": 294009
+  },
+  "skirt_lace_back": {
+    "model": "gpt-image-2",
+    "donor_sha256": "82817d839f052044ba423f90dcf1e2ad6bda3dc1db78f5893450ddab5b35ff8f",
+    "alpha_pixels_changed": 2041,
+    "opaque_sheet_count": 1,
+    "raw_art_pixels": 145895
+  },
+  "leg_right": {
+    "base": {
+      "removed_root_texels": 5109,
+      "restored_skin_texels": 2226,
+      "detached_texels_removed": 94
+    },
+    "lift": {
+      "removed_root_texels": 5136,
+      "restored_skin_texels": 2220,
+      "detached_texels_removed": 93
+    }
+  },
+  "skirt_lace": {
+    "model": "gpt-image-2",
+    "donor_sha256": "1e0ff3fb09b91fddc3cc59e44527cf0525289d25cf13c4ec5bda1f261fb5e4f7",
+    "alpha_pixels_changed": 2837,
+    "opaque_sheet_count": 1,
+    "raw_art_pixels": 154741
+  },
+  "skirt_front": {
+    "model": "gpt-image-2",
+    "donor_sha256": "89941a9144b210c0f800795bb1f0fd5f1c6177e576c8660896b476c66d3bced6",
+    "alpha_pixels_changed": 2720,
+    "opaque_sheet_count": 1,
+    "raw_art_pixels": 112402
+  }
+}

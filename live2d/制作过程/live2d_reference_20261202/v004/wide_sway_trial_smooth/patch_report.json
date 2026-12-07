@@ -1,0 +1,14 @@
+{
+  "skirt_back": 2,
+  "leg_left": 3123,
+  "torso": 1,
+  "detached_wrong_leg": 334,
+  "removed_left_transparent_spikes": 2702,
+  "formerly_visible_shards": 156,
+  "filled_skin_slivers": 0,
+  "old_right_roll_contamination_patched": 1,
+  "rest_changed_px": 156,
+  "rest_changed_gt_16_px": 116,
+  "rest_alpha_iou": 1.0,
+  "manifest_sha256": "1f6e7faef453f7a11829c2de01799a69c3ba46e0dc8c85ed585ca7749c6f0a61"
+}

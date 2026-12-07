@@ -1,0 +1,309 @@
+{
+  "target": "I:\\工作项目\\女仆射击\\live2d",
+  "current_assets": {
+    "live2d_reference_atlas_v018.png": {
+      "bytes": 819109,
+      "sha256": "5c88dbdd31de1b06926ed07084bff866098921e5c6f4a80a5deec0378b119d1b"
+    },
+    "live2d_reference_import_v003.psd": {
+      "bytes": 2020780,
+      "sha256": "4134427e5f5795a255b7564f86fc17e97a55457cb20c6a0169507424549f2cbf"
+    },
+    "live2d_reference_import_v014.psd": {
+      "bytes": 2582705,
+      "sha256": "27a234115f38d3111c103183b9a609d49d76cbfd22cfe0a2cf34b170b39dc5c0"
+    },
+    "live2d_reference_puppet_v003.blend": {
+      "bytes": 941482,
+      "sha256": "a9287accfe16cb0536b52b8c405199f60c29453de2ad0b16cd8b908f59e74990"
+    },
+    "live2d_reference_puppet_v022.blend": {
+      "bytes": 1946094,
+      "sha256": "68dd467d5348e5516a9495abd40f191e611d4089a57b74c4e1b13f026d510e6e"
+    },
+    "skirt_parts_v017\\red_back.png": {
+      "bytes": 908717,
+      "sha256": "b9838477b3078603b59098dcf4097782804a563c7e12573f61cdb4a37be03ef2"
+    },
+    "skirt_parts_v017\\red_front.png": {
+      "bytes": 618072,
+      "sha256": "d8432123632c7f09c0738ae21b48c13b7069a0c70423bd1dd85c04eda6e0f68c"
+    },
+    "skirt_parts_v017\\white_back.png": {
+      "bytes": 800809,
+      "sha256": "088a85a3bfff5f34237e98d178654a4d91a1a86685fe66dde66639c10859bc38"
+    },
+    "skirt_parts_v017\\white_front.png": {
+      "bytes": 654902,
+      "sha256": "1b05cc0b4e094826d2e290404fe53496af096a6db441711a20eb5f5c12e862b1"
+    }
+  },
+  "reference_copies": {
+    "角色原画.png": {
+      "sha256": "0d0450e789c0d7fb73f22eaf01b6010b47ce9a78afb4be65b5354d274a1f4939",
+      "bytes": 1721922
+    },
+    "腰臀拆分原画.jpg": {
+      "sha256": "bdc7c0bdebfdb5bd2e95ba0bd041e602c4b0fffed05901a8b89c93e7638363c5",
+      "bytes": 252177
+    },
+    "酒红外裙原画.png": {
+      "sha256": "aad2ea3a8b5f4e6ddbcf7e329724113e148a3eecf7f8cb745959db139cf48028",
+      "bytes": 1761057
+    },
+    "白色衬裙原画.png": {
+      "sha256": "1a1367a1951fe56de9cf0254112e620602c06b81a95f6e687d12d808bb020a8a",
+      "bytes": 1670779
+    },
+    "抬裙峰值参考.png": {
+      "sha256": "63bfb85a59c19a7a995bb8ee6008475aefd9c8f8cbcc5eec1a06e8dc90cb5afb",
+      "bytes": 430658
+    },
+    "exp_4v10a_00273-audio.mp4": {
+      "sha256": "e9125de8694007bd054c21cab30dd18b5de3bc5d66393fb4233034d1f2101050",
+      "bytes": 2478253
+    }
+  },
+  "moves": [
+    {
+      "class": "制作源",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\art_source\\characters\\live2d_reference_study\\live2d_reference_atlas_v018.png",
+      "to": "live2d_reference_atlas_v018.png"
+    },
+    {
+      "class": "制作源",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\art_source\\characters\\live2d_reference_study\\live2d_reference_import_v003.psd",
+      "to": "live2d_reference_import_v003.psd"
+    },
+    {
+      "class": "制作源",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\art_source\\characters\\live2d_reference_study\\live2d_reference_import_v014.psd",
+      "to": "live2d_reference_import_v014.psd"
+    },
+    {
+      "class": "制作源",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\art_source\\characters\\live2d_reference_study\\live2d_reference_puppet_v003.blend",
+      "to": "live2d_reference_puppet_v003.blend"
+    },
+    {
+      "class": "制作源",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\art_source\\characters\\live2d_reference_study\\live2d_reference_puppet_v022.blend",
+      "to": "live2d_reference_puppet_v022.blend"
+    },
+    {
+      "class": "制作源",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\art_source\\characters\\live2d_reference_study\\skirt_parts_v017",
+      "to": "skirt_parts_v017"
+    },
+    {
+      "class": "制作过程",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-work\\live2d_reference_20261202",
+      "to": "制作过程\\live2d_reference_20261202"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-02_live2d_reference",
+      "to": "历史归档\\2026-12-02_live2d_reference"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-02_live2d_reference_v002",
+      "to": "历史归档\\2026-12-02_live2d_reference_v002"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-02_live2d_reference_v003",
+      "to": "历史归档\\2026-12-02_live2d_reference_v003"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-02_live2d_reference_v004",
+      "to": "历史归档\\2026-12-02_live2d_reference_v004"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-02_live2d_reference_v005",
+      "to": "历史归档\\2026-12-02_live2d_reference_v005"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-02_live2d_reference_v006",
+      "to": "历史归档\\2026-12-02_live2d_reference_v006"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-03_live2d_reference_v007",
+      "to": "历史归档\\2026-12-03_live2d_reference_v007"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-03_live2d_reference_v008",
+      "to": "历史归档\\2026-12-03_live2d_reference_v008"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-03_live2d_reference_v009",
+      "to": "历史归档\\2026-12-03_live2d_reference_v009"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-03_live2d_reference_v010",
+      "to": "历史归档\\2026-12-03_live2d_reference_v010"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-03_live2d_reference_v011",
+      "to": "历史归档\\2026-12-03_live2d_reference_v011"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-03_live2d_reference_v012",
+      "to": "历史归档\\2026-12-03_live2d_reference_v012"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-03_live2d_reference_v013",
+      "to": "历史归档\\2026-12-03_live2d_reference_v013"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-03_live2d_reference_v014",
+      "to": "历史归档\\2026-12-03_live2d_reference_v014"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-03_live2d_reference_v015",
+      "to": "历史归档\\2026-12-03_live2d_reference_v015"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-03_live2d_reference_v016",
+      "to": "历史归档\\2026-12-03_live2d_reference_v016"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-03_live2d_reference_v017",
+      "to": "历史归档\\2026-12-03_live2d_reference_v017"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-03_live2d_reference_v018",
+      "to": "历史归档\\2026-12-03_live2d_reference_v018"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-03_live2d_reference_v019",
+      "to": "历史归档\\2026-12-03_live2d_reference_v019"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-04_live2d_reference_v020",
+      "to": "历史归档\\2026-12-04_live2d_reference_v020"
+    },
+    {
+      "class": "历史版本",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2-backup\\2026-12-04_live2d_reference_v022",
+      "to": "历史归档\\2026-12-04_live2d_reference_v022"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-02_live2d_reference_puppet.md",
+      "to": "制作记录\\2026-12-02_live2d_reference_puppet.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-02_live2d_reference_puppet_v002.md",
+      "to": "制作记录\\2026-12-02_live2d_reference_puppet_v002.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-02_live2d_reference_puppet_v003.md",
+      "to": "制作记录\\2026-12-02_live2d_reference_puppet_v003.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-02_live2d_reference_puppet_v005.md",
+      "to": "制作记录\\2026-12-02_live2d_reference_puppet_v005.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-02_live2d_reference_puppet_v006.md",
+      "to": "制作记录\\2026-12-02_live2d_reference_puppet_v006.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-03_live2d_reference_puppet_v007.md",
+      "to": "制作记录\\2026-12-03_live2d_reference_puppet_v007.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-03_live2d_reference_puppet_v008.md",
+      "to": "制作记录\\2026-12-03_live2d_reference_puppet_v008.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-03_live2d_reference_puppet_v009.md",
+      "to": "制作记录\\2026-12-03_live2d_reference_puppet_v009.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-03_live2d_reference_puppet_v010.md",
+      "to": "制作记录\\2026-12-03_live2d_reference_puppet_v010.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-03_live2d_reference_puppet_v011.md",
+      "to": "制作记录\\2026-12-03_live2d_reference_puppet_v011.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-03_live2d_reference_puppet_v012.md",
+      "to": "制作记录\\2026-12-03_live2d_reference_puppet_v012.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-03_live2d_reference_puppet_v013.md",
+      "to": "制作记录\\2026-12-03_live2d_reference_puppet_v013.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-03_live2d_reference_puppet_v014.md",
+      "to": "制作记录\\2026-12-03_live2d_reference_puppet_v014.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-03_live2d_reference_puppet_v015.md",
+      "to": "制作记录\\2026-12-03_live2d_reference_puppet_v015.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-03_live2d_reference_puppet_v016.md",
+      "to": "制作记录\\2026-12-03_live2d_reference_puppet_v016.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-03_live2d_reference_puppet_v017.md",
+      "to": "制作记录\\2026-12-03_live2d_reference_puppet_v017.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-03_live2d_reference_puppet_v018.md",
+      "to": "制作记录\\2026-12-03_live2d_reference_puppet_v018.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-03_live2d_reference_puppet_v019.md",
+      "to": "制作记录\\2026-12-03_live2d_reference_puppet_v019.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-04_live2d_reference_puppet_v020.md",
+      "to": "制作记录\\2026-12-04_live2d_reference_puppet_v020.md"
+    },
+    {
+      "class": "制作记录",
+      "from": "I:\\工作项目\\shellstrom2\\ShellStorm2\\docs\\v0.1\\development\\2026-12-04_live2d_reference_puppet_v022.md",
+      "to": "制作记录\\2026-12-04_live2d_reference_puppet_v022.md"
+    }
+  ]
+}

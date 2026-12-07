@@ -1,0 +1,10 @@
+{
+  "file": "live2d_reference_puppet_v006.blend",
+  "curves": {
+    "fire": "69428a3612a333c177f8356cb9e6226263c1280eb08787ab915db1bad813fc55",
+    "idle": "b738513b825d5aa6a85a32cc90563442b8bf2b59a9dc087d031fc78b6cbf1699",
+    "lift_review": "96894e6e5c2d1553517c12c1cb42d7b518153dc741c1925978952f0f9d0a806b"
+  },
+  "body_error_px": {},
+  "poses": {}
+}

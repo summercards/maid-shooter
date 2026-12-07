@@ -1,0 +1,40 @@
+{
+  "isolated_skirt_start_and_last_exact": true,
+  "duplicate_closing_frame_exact": true,
+  "original_reference_matches": {
+    "skirt_front": {
+      "body_center": {
+        "samples": 140,
+        "mean_px_before": 3.86,
+        "mean_px_after": 1.253
+      },
+      "right_drape": {
+        "samples": 109,
+        "mean_px_before": 14.392,
+        "mean_px_after": 5.972
+      },
+      "measured_span": {
+        "samples": 255,
+        "mean_px_before": 8.345,
+        "mean_px_after": 3.291
+      }
+    },
+    "skirt_lace": {
+      "body_center": {
+        "samples": 140,
+        "mean_px_before": 5.832,
+        "mean_px_after": 1.699
+      },
+      "right_drape": {
+        "samples": 109,
+        "mean_px_before": 13.59,
+        "mean_px_after": 3.389
+      },
+      "measured_span": {
+        "samples": 255,
+        "mean_px_before": 9.048,
+        "mean_px_after": 2.403
+      }
+    }
+  }
+}

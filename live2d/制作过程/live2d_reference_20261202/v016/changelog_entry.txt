@@ -1,0 +1,4 @@
+### 2026-12-03 · Live2D 图集 Image 2 重绘
+
+- ASSET-PIPELINE · [v016 制作与验收](2026-12-03_live2d_reference_puppet_v016.md)。在原 1024 图集上重绘并保留图块位置、UV 和透明间隔。修补衣料与边缘，实渲复查。
+

@@ -1,0 +1,83 @@
+08:46:54 - tripo_addon - [task.py:21] - INFO - WebSocket server started on port 60600
+08:46:54 - tripo_addon - [ws_server.py:113] - INFO - WebSocket server running on ws://127.0.0.1:60600
+08:46:54 - tripo_addon - [ws_server.py:118] - INFO - Heartbeat monitoring started (timeout: 120s)
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\zhuangmenghong\AppData\Roaming\Blender Foundation\Blender\4.5\scripts\addons\rokoko-studio-live-blender-1-4-2\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+Custom bone list not found.
+Custom name list file is not a valid name list file
+### Loaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon registered
+[Tripo3D] Log file: C:\Users\ZHUANG~1\AppData\Local\Temp\tripo3d_blender_bridge.log
+Reloading external rigs...
+Reloading external metarigs...
+skirt_front 64 (6.157, 9.604) (5.322, 7.658)
+skirt_lace 64 (6.382, 9.442) (5.574, 7.42)
+skirt_lace_back 52 (6.797, 9.031) (5.655, 7.521)
+skirt_lace_back_join 10 (6.54, 7.526) (5.826, 6.259)
+neck 23 (10.009, 10.9) (7.209, 7.973)
+head_occlusion_collar 61 (8.741, 10.946) (5.854, 7.777)
+arm_near 48 (9.941, 11.967) (5.941, 7.554)
+head_v032_back 69 (9.168, 11.306) (7.179, 8.926)
+head_v032_face 39 (10.315, 11.338) (7.136, 8.048)
+head_v032_fringe 37 (10.92, 11.68) (7.351, 8.576)
+head_v032_side 32 (10.525, 11.185) (7.153, 8.511)
+head_v032_bow 42 (9.461, 10.492) (7.422, 8.563)
+neck 1044.61 203.49 chest
+head 1084.34 160.28 neck
+skirt_yoke 807.74 193.1 pelvis
+skirt_back 794.19 239.95 pelvis
+skirt_back_l 718.3 230.06 skirt_back
+skirt_back_r 863.07 250.76 skirt_back
+skirt_gap_tab 789.17 326.9 skirt_back
+skirt_front 799.5 214.01 pelvis
+skirt_front_l 717.34 227.04 skirt_front
+skirt_front_c 793.54 209.94 skirt_front
+skirt_front_r 873.33 228.88 skirt_front
+skirt_bow 851.78 190.62 pelvis
+cloth_lace_near_01_fold 659.42 272.58 pelvis
+cloth_lace_near_01_hem 652.46 319.99 cloth_lace_near_01_fold
+cloth_lace_near_02_fold 710.84 211.18 pelvis
+cloth_lace_near_02_hem 709.95 243.39 cloth_lace_near_02_fold
+cloth_lace_near_03_fold 768.66 200.35 pelvis
+cloth_lace_near_03_hem 768.83 247.94 cloth_lace_near_03_fold
+cloth_lace_near_04_fold 833.34 201.17 pelvis
+cloth_lace_near_04_hem 834.58 248.45 cloth_lace_near_04_fold
+cloth_lace_near_05_fold 896.56 241.14 pelvis
+cloth_lace_near_05_hem 904.02 300.93 cloth_lace_near_05_fold
+cloth_lace_far_01_fold 669.48 268.3 pelvis
+cloth_lace_far_01_hem 662.63 290.38 cloth_lace_far_01_fold
+cloth_lace_far_02_fold 728.05 212.4 pelvis
+cloth_lace_far_02_hem 727.51 251.16 cloth_lace_far_02_fold
+cloth_lace_far_03_fold 798.96 213.55 pelvis
+cloth_lace_far_03_hem 799.76 248.03 cloth_lace_far_03_fold
+cloth_lace_far_04_fold 879.52 244.17 pelvis
+cloth_lace_far_04_hem 886.53 266.28 cloth_lace_far_04_fold
+crest_lace_near 744.31 244.33 pelvis
+lace_return_top_edge 654.02 320.29 pelvis
+lace_return_top_in 722.93 315.1 pelvis
+lace_return_mid_edge 657.6 344.73 pelvis
+lace_return_mid_in 740.65 345.71 pelvis
+lace_return_low_edge 658.77 357.29 pelvis
+lace_return_low_in 752.67 358.39 pelvis
+skirt_lift_outer 781.0 195.0 -
+skirt_lift_inner 823.0 212.0 -
+view rig 转视角｜平面错位控制 [('腿与支撑', 'pose.bones["View01_1"].location'), ('里外裙', 'pose.bones["View02_1"].location'), ('腰结', 'pose.bones["View03_1"].location'), ('躯干', 'pose.bones["View04_1"].location'), ('双手与臂', 'pose.bones["View05_1"].location'), ('道具', 'pose.bones["View06_1"].location'), ('头部', 'pose.bones["View07_1"].location')]
+08:46:57 - tripo_addon - [ws_server.py:88] - INFO - Stopping WebSocket server...
+08:46:57 - tripo_addon - [task.py:27] - INFO - WebSocket server stop requested
+08:46:57 - tripo_addon - [ws_server.py:77] - INFO - Event loop closed
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+BlenderMCP addon unregistered
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "I:\工作项目\女仆射击\live2d\live2d_reference_puppet_v044.blend"
+
+Blender quit

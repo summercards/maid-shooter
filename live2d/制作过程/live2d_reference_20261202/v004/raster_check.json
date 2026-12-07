@@ -1,0 +1,49 @@
+{
+  "version": "v004",
+  "rear_reference_time": [
+    0.0,
+    1.67
+  ],
+  "cloth_only": {
+    "skirt_back": {
+      "alpha_components": 1,
+      "enclosed_holes_pixels": 0,
+      "closed_or_extended_texels": 88,
+      "removed_fragment_texels": 4,
+      "image26_added_texels": 1714,
+      "non_fabric_repainted_texels": 105
+    },
+    "skirt_lace": {
+      "alpha_components": 1,
+      "enclosed_holes_pixels": 0,
+      "closed_or_extended_texels": 1718,
+      "removed_fragment_texels": 514,
+      "image26_added_texels": 3943,
+      "non_fabric_repainted_texels": 9
+    },
+    "skirt_front": {
+      "alpha_components": 1,
+      "enclosed_holes_pixels": 0,
+      "closed_or_extended_texels": 326,
+      "removed_fragment_texels": 2814,
+      "image26_added_texels": 8779,
+      "non_fabric_repainted_texels": 1597
+    },
+    "skirt_edge": {
+      "alpha_components": 1,
+      "enclosed_holes_pixels": 0,
+      "closed_or_extended_texels": 135,
+      "removed_fragment_texels": 89,
+      "image26_added_texels": 2711,
+      "non_fabric_repainted_texels": 104
+    }
+  },
+  "canvas_changed_pixels": 9285,
+  "canvas_changed_pixels_by_16_or_more": 6895,
+  "silhouette_iou": 0.9993896826842149,
+  "garment_region_mae_0_255": 2.882235630555654,
+  "petticoat_support_target_px": 22,
+  "petticoat_overlap_area_px": 18652,
+  "petticoat_overlap_pixels_at_least_18_px_from_exposed_hem": 9230,
+  "petticoat_overlap_pixels_at_least_22_px_from_exposed_hem": 7338
+}

@@ -1,0 +1,13 @@
+{
+  "time_samples": 909,
+  "same_camera_and_every_other_part": true,
+  "anchored_arm_vertices": [
+    14,
+    15,
+    16
+  ],
+  "wrist_tip_max_drift_px": 0.000197,
+  "arm_min_signed_area_ratio": 0.069405,
+  "equivalent_start_pose": true,
+  "packed_images_unchanged": 4
+}

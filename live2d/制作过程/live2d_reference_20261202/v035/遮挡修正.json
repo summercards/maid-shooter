@@ -1,0 +1,16 @@
+{
+  "image": "live2d_parts_atlas_v035.png",
+  "role": "torso",
+  "source": "live2d_parts_atlas_v034.png",
+  "alpha_pixels": 106,
+  "texture_bounds_yx": [
+    [
+      281,
+      547
+    ],
+    [
+      295,
+      564
+    ]
+  ]
+}
