@@ -1,0 +1,35 @@
+# ---- ImageGen 原始出图（约 53M，可重生成）----
+generated-images/
+
+# ---- outputs 根目录下的构建产物（outputs/lunaire/build.py 一键重建）----
+outputs/*.zip
+outputs/Lunaire*.html
+outputs/*-preview.html
+outputs/*-check.png
+outputs/*-before.png
+outputs/*-after.png
+outputs/*gameplay*.png
+outputs/*.gif
+
+# ---- live2d：Python 运行依赖（约 403M，pip 可重装，非制作过程）----
+live2d/制作过程/live2d_reference_20261202/_pydeps/
+live2d/制作过程/live2d_reference_20261202/psd_deps/
+live2d/制作过程/live2d_reference_20261202/ag_psd_deps/
+
+# ---- live2d：Blender / 编辑器临时备份 ----
+*.blend1
+*.blend2
+*.png~
+*.psd~
+
+# ---- 本地智能体会话记忆（只在本机，不入仓库）----
+.workbuddy/
+
+# ---- 系统 / 编辑器 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+__pycache__/
+*.pyc
