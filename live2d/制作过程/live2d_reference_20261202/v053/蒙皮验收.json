@@ -1,0 +1,12 @@
+{
+  "meshes": 14,
+  "bones": 23,
+  "quarter_frame_samples": 221,
+  "min_signed_triangle_area_ratio": 0.480604834783984,
+  "max_weight_sum_error": 6.51925802230835e-08,
+  "max_foot_drift_world": 4.76837158203125e-07,
+  "max_leg_length_delta_world": 7.61061390353035e-07,
+  "packed_52": [
+    "V052_腰腿.png"
+  ]
+}

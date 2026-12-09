@@ -1,0 +1,392 @@
+{
+  "blend": "live2d_reference_puppet_v065.blend",
+  "sha256": "17cbecee56dfb4e9bee51619fd1e251e628129e769f1cf77f2bfc7bf7d078cf6",
+  "asset_check": {
+    "opens_in": "06｜左视・正背・右后视（V065）",
+    "frame_range": [
+      1,
+      333
+    ],
+    "fps": 24.0,
+    "all_file_images": 17,
+    "packed_images": 17,
+    "missing_file_images": [],
+    "markers": [
+      [
+        1,
+        "左视"
+      ],
+      [
+        46,
+        "离开左视"
+      ],
+      [
+        183,
+        "正背停稳"
+      ],
+      [
+        192,
+        "正背 · V064"
+      ],
+      [
+        202,
+        "转向右后方"
+      ],
+      [
+        297,
+        "右后视"
+      ],
+      [
+        333,
+        "右视待机"
+      ]
+    ]
+  },
+  "scene": "06｜左视・正背・右后视（V065）",
+  "fps": 24,
+  "playback_frames": [
+    1,
+    333
+  ],
+  "rendered_frames_checked": 334,
+  "render_size": [
+    1672,
+    941
+  ],
+  "full_video_seconds": 13.875,
+  "preview_seconds": 5,
+  "anchor_comparisons": {
+    "1": {
+      "reference": "V057",
+      "pixels_with_any_RGBA_difference": 0,
+      "maximum_channel_delta_0_to_255": 0
+    },
+    "192": {
+      "reference": "V064",
+      "pixels_with_any_RGBA_difference": 1,
+      "maximum_channel_delta_0_to_255": 1
+    },
+    "297": {
+      "reference": "V057",
+      "pixels_with_any_RGBA_difference": 0,
+      "maximum_channel_delta_0_to_255": 0
+    }
+  },
+  "right_idle_loop_frame_297_equals_334_RGBA": true,
+  "foot_measurement": "Raster alpha >= 128, measured in two separate fixed shoe-only regions near the floor. Coordinates in native pixels.",
+  "sole_measurements": {
+    "left_idle": {
+      "screen_left": {
+        "sole_bottom_edge_range_px": [
+          890,
+          890
+        ],
+        "toe_to_heel_bounds_spread_x_px": [
+          0,
+          0
+        ]
+      },
+      "screen_right": {
+        "sole_bottom_edge_range_px": [
+          898,
+          898
+        ],
+        "toe_to_heel_bounds_spread_x_px": [
+          0,
+          0
+        ]
+      }
+    },
+    "rear_hold": {
+      "screen_left": {
+        "sole_bottom_edge_range_px": [
+          903,
+          903
+        ],
+        "toe_to_heel_bounds_spread_x_px": [
+          0,
+          0
+        ]
+      },
+      "screen_right": {
+        "sole_bottom_edge_range_px": [
+          882,
+          882
+        ],
+        "toe_to_heel_bounds_spread_x_px": [
+          0,
+          0
+        ]
+      }
+    },
+    "right_idle": {
+      "screen_left": {
+        "sole_bottom_edge_range_px": [
+          905,
+          905
+        ],
+        "toe_to_heel_bounds_spread_x_px": [
+          0,
+          0
+        ]
+      },
+      "screen_right": {
+        "sole_bottom_edge_range_px": [
+          852,
+          852
+        ],
+        "toe_to_heel_bounds_spread_x_px": [
+          0,
+          0
+        ]
+      }
+    },
+    "right_turn_contact_correction": {
+      "screen_left": {
+        "sole_bottom_edge_range_px": [
+          904,
+          906
+        ],
+        "toe_to_heel_bounds_spread_x_px": [
+          23,
+          28
+        ]
+      },
+      "screen_right": {
+        "sole_bottom_edge_range_px": [
+          853,
+          859
+        ],
+        "toe_to_heel_bounds_spread_x_px": [
+          16,
+          14
+        ]
+      }
+    }
+  },
+  "minimum_solid_pixel_count": 149942,
+  "rendered_character_bounds_union": [
+    491,
+    29,
+    1304,
+    909
+  ],
+  "largest_adjacent_frame_changes": [
+    [
+      2.7295,
+      266
+    ],
+    [
+      2.1384,
+      297
+    ],
+    [
+      2.0684,
+      20
+    ],
+    [
+      2.0677,
+      57
+    ],
+    [
+      2.0479,
+      21
+    ],
+    [
+      2.047,
+      58
+    ],
+    [
+      2.0238,
+      56
+    ],
+    [
+      2.0214,
+      19
+    ]
+  ],
+  "adjacent_metric": "Mean absolute luma difference on a 209 × 118 whole-frame thumbnail, 0–255.",
+  "turn_leg_sock_shoe_mesh_check": {
+    "mesh_count": 12,
+    "sample_frames": [
+      203.0,
+      203.5,
+      204.0,
+      204.5,
+      205.0,
+      205.5,
+      206.0,
+      206.5,
+      207.0,
+      207.5,
+      208.0,
+      208.5,
+      209.0,
+      209.5,
+      210.0,
+      210.5,
+      211.0,
+      211.5,
+      212.0,
+      212.5,
+      213.0,
+      213.5,
+      214.0,
+      214.5,
+      215.0,
+      215.5,
+      216.0,
+      216.5,
+      217.0,
+      217.5,
+      218.0,
+      218.5,
+      219.0,
+      219.5,
+      220.0,
+      220.5,
+      221.0,
+      221.5,
+      222.0,
+      222.5,
+      223.0,
+      223.5,
+      224.0,
+      224.5,
+      225.0,
+      225.5,
+      226.0,
+      226.5,
+      227.0,
+      227.5,
+      228.0,
+      228.5,
+      229.0,
+      229.5,
+      230.0,
+      230.5,
+      231.0,
+      231.5,
+      232.0,
+      232.5,
+      233.0,
+      233.5,
+      234.0,
+      234.5,
+      235.0,
+      235.5,
+      236.0,
+      236.5,
+      237.0,
+      237.5,
+      238.0,
+      238.5,
+      239.0,
+      239.5,
+      240.0,
+      240.5,
+      241.0,
+      241.5,
+      242.0,
+      242.5,
+      243.0,
+      243.5,
+      244.0,
+      244.5,
+      245.0,
+      245.5,
+      246.0,
+      246.5,
+      247.0,
+      247.5,
+      248.0,
+      248.5,
+      249.0,
+      249.5,
+      250.0,
+      250.5,
+      251.0,
+      251.5,
+      252.0,
+      252.5,
+      253.0,
+      253.5,
+      254.0,
+      254.5,
+      255.0,
+      255.5,
+      256.0,
+      256.5,
+      257.0,
+      257.5,
+      258.0,
+      258.5,
+      259.0,
+      259.5,
+      260.0,
+      260.5,
+      261.0,
+      261.5,
+      262.0,
+      262.5,
+      263.0,
+      263.5,
+      264.0,
+      264.5,
+      265.0,
+      265.5,
+      266.0,
+      266.5,
+      267.0,
+      267.5,
+      268.0,
+      268.5,
+      269.0,
+      269.5,
+      270.0,
+      270.5,
+      271.0,
+      271.5,
+      272.0,
+      272.5,
+      273.0,
+      273.5,
+      274.0,
+      274.5,
+      275.0,
+      275.5,
+      276.0,
+      276.5,
+      277.0,
+      277.5,
+      278.0,
+      278.5,
+      279.0,
+      279.5,
+      280.0,
+      280.5,
+      281.0
+    ],
+    "triangle_checks": 2117616,
+    "introduced_winding_reversals": 0,
+    "first_occurrences": [],
+    "worst": [
+      0,
+      null
+    ]
+  },
+  "decoded_video_checks": {
+    "V065_三视角连续转向_5秒.mp4": {
+      "decoded_frames": 120,
+      "fps": 24.0,
+      "duration_seconds": 5.0,
+      "sha256": "730c63527f1f371fe702cc8758f03349c226712fee012f5cffaa702752439470"
+    },
+    "V065_三视角连续转向_原速.mp4": {
+      "decoded_frames": 333,
+      "fps": 24.0,
+      "duration_seconds": 13.875,
+      "sha256": "25ddcaf5f6848c49359e401a3b9b5a035d0cb9a41bbaa3ecede4a7b016c416d6"
+    }
+  }
+}

@@ -1,0 +1,902 @@
+{
+  "live2d_head_atlas_v032.png": {
+    "role": "共用或历史页",
+    "alphaMismatch": 0,
+    "nonzero": 448193,
+    "slots": [],
+    "corrections": {}
+  },
+  "live2d_head_atlas_v033.png": {
+    "role": "共用或历史页",
+    "alphaMismatch": 0,
+    "nonzero": 448193,
+    "slots": [
+      {
+        "k": "head_v032_back",
+        "box": [
+          5,
+          5,
+          744,
+          607
+        ],
+        "color": [
+          84,
+          182,
+          166
+        ]
+      },
+      {
+        "k": "head_v032_face",
+        "box": [
+          5,
+          617,
+          361,
+          934
+        ],
+        "color": [
+          215,
+          93,
+          156
+        ]
+      },
+      {
+        "k": "head_v032_fringe",
+        "box": [
+          754,
+          5,
+          1000,
+          430
+        ],
+        "color": [
+          236,
+          181,
+          77
+        ]
+      },
+      {
+        "k": "head_v032_side",
+        "box": [
+          754,
+          440,
+          976,
+          911
+        ],
+        "color": [
+          131,
+          135,
+          203
+        ]
+      },
+      {
+        "k": "head_v032_bow",
+        "box": [
+          371,
+          617,
+          729,
+          1012
+        ],
+        "color": [
+          100,
+          147,
+          219
+        ]
+      }
+    ],
+    "corrections": {}
+  },
+  "live2d_parts_atlas_v035.png": {
+    "role": "共用或历史页",
+    "alphaMismatch": 0,
+    "nonzero": 151757,
+    "slots": [
+      {
+        "k": "skirt_bow",
+        "box": [
+          516,
+          35,
+          958,
+          230
+        ],
+        "color": [
+          234,
+          99,
+          166
+        ]
+      },
+      {
+        "k": "torso",
+        "box": [
+          518,
+          266,
+          701,
+          422
+        ],
+        "color": [
+          215,
+          93,
+          156
+        ]
+      },
+      {
+        "k": "arm_near",
+        "box": [
+          8,
+          388,
+          406,
+          714
+        ],
+        "color": [
+          236,
+          181,
+          77
+        ]
+      },
+      {
+        "k": "hand_far",
+        "box": [
+          738,
+          266,
+          786,
+          315
+        ],
+        "color": [
+          131,
+          135,
+          203
+        ]
+      },
+      {
+        "k": "gun",
+        "box": [
+          8,
+          8,
+          502,
+          364
+        ],
+        "color": [
+          100,
+          147,
+          219
+        ]
+      }
+    ],
+    "corrections": {}
+  },
+  "live2d_reference_atlas_v023.png": {
+    "role": "共用或历史页",
+    "alphaMismatch": 0,
+    "nonzero": 337699,
+    "slots": [
+      {
+        "k": "leg_left",
+        "box": [
+          264,
+          424,
+          459,
+          827
+        ],
+        "color": [
+          237,
+          154,
+          54
+        ]
+      },
+      {
+        "k": "leg_right",
+        "box": [
+          9,
+          439,
+          252,
+          822
+        ],
+        "color": [
+          57,
+          143,
+          225
+        ]
+      },
+      {
+        "k": "sock_left",
+        "box": [
+          638,
+          710,
+          741,
+          878
+        ],
+        "color": [
+          228,
+          189,
+          64
+        ]
+      },
+      {
+        "k": "sock_right",
+        "box": [
+          754,
+          597,
+          872,
+          763
+        ],
+        "color": [
+          53,
+          193,
+          225
+        ]
+      },
+      {
+        "k": "shoe_left",
+        "box": [
+          886,
+          675,
+          976,
+          752
+        ],
+        "color": [
+          170,
+          100,
+          51
+        ]
+      },
+      {
+        "k": "shoe_right",
+        "box": [
+          663,
+          597,
+          741,
+          678
+        ],
+        "color": [
+          55,
+          107,
+          170
+        ]
+      },
+      {
+        "k": "pelvis",
+        "box": [
+          789,
+          7,
+          1004,
+          136
+        ],
+        "color": [
+          118,
+          204,
+          150
+        ]
+      },
+      {
+        "k": "skirt_back",
+        "box": [
+          484,
+          228,
+          766,
+          420
+        ],
+        "color": [
+          117,
+          79,
+          147
+        ]
+      },
+      {
+        "k": "skirt_lace",
+        "box": [
+          5,
+          846,
+          280,
+          1004
+        ],
+        "color": [
+          239,
+          188,
+          208
+        ]
+      },
+      {
+        "k": "skirt_front",
+        "box": [
+          484,
+          18,
+          777,
+          202
+        ],
+        "color": [
+          204,
+          67,
+          90
+        ]
+      },
+      {
+        "k": "skirt_edge",
+        "box": [
+          755,
+          857,
+          846,
+          1015
+        ],
+        "color": [
+          255,
+          180,
+          107
+        ]
+      },
+      {
+        "k": "skirt_lace_back",
+        "box": [
+          510,
+          433,
+          705,
+          561
+        ],
+        "color": [
+          172,
+          140,
+          205
+        ]
+      },
+      {
+        "k": "skirt_lace_back_join",
+        "box": [
+          548,
+          517,
+          599,
+          561
+        ],
+        "color": [
+          118,
+          187,
+          166
+        ]
+      },
+      {
+        "k": "neck",
+        "box": [
+          935,
+          856,
+          1006,
+          922
+        ],
+        "color": [
+          215,
+          93,
+          156
+        ]
+      },
+      {
+        "k": "head_occlusion_collar",
+        "box": [
+          291,
+          840,
+          474,
+          996
+        ],
+        "color": [
+          236,
+          181,
+          77
+        ]
+      },
+      {
+        "k": "arm_far",
+        "box": [
+          755,
+          776,
+          971,
+          843
+        ],
+        "color": [
+          131,
+          135,
+          203
+        ]
+      },
+      {
+        "k": "hand_near",
+        "box": [
+          919,
+          956,
+          968,
+          1000
+        ],
+        "color": [
+          100,
+          147,
+          219
+        ]
+      }
+    ],
+    "corrections": {
+      "leg_left": {
+        "removedCoveragePixels": 1563,
+        "filledCoveragePixels": 21,
+        "greenFringeSamples": 162
+      },
+      "leg_right": {
+        "removedCoveragePixels": 1958,
+        "filledCoveragePixels": 21063,
+        "greenFringeSamples": 129
+      }
+    }
+  },
+  "V049_右视下身1024.png": {
+    "role": "共用或历史页",
+    "alphaMismatch": 0,
+    "nonzero": 198409,
+    "slots": [],
+    "corrections": {}
+  },
+  "V049_腰结格位1024.png": {
+    "role": "共用或历史页",
+    "alphaMismatch": 0,
+    "nonzero": 40298,
+    "slots": [],
+    "corrections": {}
+  },
+  "V049_衬裙搭口1024.png": {
+    "role": "共用或历史页",
+    "alphaMismatch": 0,
+    "nonzero": 1330,
+    "slots": [],
+    "corrections": {}
+  },
+  "V050_右视下身1024.png": {
+    "role": "右姿用页",
+    "alphaMismatch": 0,
+    "nonzero": 189845,
+    "slots": [
+      {
+        "k": "sock_left",
+        "box": [
+          638,
+          710,
+          741,
+          878
+        ],
+        "color": [
+          228,
+          189,
+          64
+        ]
+      },
+      {
+        "k": "sock_right",
+        "box": [
+          754,
+          597,
+          872,
+          763
+        ],
+        "color": [
+          53,
+          193,
+          225
+        ]
+      },
+      {
+        "k": "shoe_left",
+        "box": [
+          886,
+          675,
+          976,
+          752
+        ],
+        "color": [
+          170,
+          100,
+          51
+        ]
+      },
+      {
+        "k": "shoe_right",
+        "box": [
+          663,
+          597,
+          741,
+          678
+        ],
+        "color": [
+          55,
+          107,
+          170
+        ]
+      }
+    ],
+    "corrections": {}
+  },
+  "V050_腰结格位1024.png": {
+    "role": "共用或历史页",
+    "alphaMismatch": 0,
+    "nonzero": 36845,
+    "slots": [],
+    "corrections": {}
+  },
+  "V050_衬裙搭口1024.png": {
+    "role": "共用或历史页",
+    "alphaMismatch": 0,
+    "nonzero": 1196,
+    "slots": [],
+    "corrections": {}
+  },
+  "V052_腰腿.png": {
+    "role": "右姿用页",
+    "alphaMismatch": 0,
+    "nonzero": 96787,
+    "slots": [
+      {
+        "k": "leg_left",
+        "box": [
+          264,
+          424,
+          459,
+          827
+        ],
+        "color": [
+          237,
+          154,
+          54
+        ]
+      },
+      {
+        "k": "leg_right",
+        "box": [
+          9,
+          439,
+          252,
+          822
+        ],
+        "color": [
+          57,
+          143,
+          225
+        ]
+      },
+      {
+        "k": "pelvis",
+        "box": [
+          789,
+          7,
+          1004,
+          136
+        ],
+        "color": [
+          118,
+          204,
+          150
+        ]
+      }
+    ],
+    "corrections": {
+      "leg_left": {
+        "removedCoveragePixels": 1080,
+        "filledCoveragePixels": 40,
+        "greenFringeSamples": 639
+      },
+      "leg_right": {
+        "removedCoveragePixels": 2617,
+        "filledCoveragePixels": 43,
+        "greenFringeSamples": 852
+      }
+    }
+  },
+  "V051_裙装.png": {
+    "role": "右姿用页",
+    "alphaMismatch": 0,
+    "nonzero": 100134,
+    "slots": [
+      {
+        "k": "skirt_front",
+        "box": [
+          484,
+          18,
+          777,
+          202
+        ],
+        "color": [
+          204,
+          67,
+          90
+        ]
+      },
+      {
+        "k": "skirt_back",
+        "box": [
+          484,
+          228,
+          766,
+          420
+        ],
+        "color": [
+          117,
+          79,
+          147
+        ]
+      },
+      {
+        "k": "skirt_lace",
+        "box": [
+          5,
+          846,
+          280,
+          1004
+        ],
+        "color": [
+          239,
+          188,
+          208
+        ]
+      },
+      {
+        "k": "skirt_lace_back",
+        "box": [
+          510,
+          433,
+          705,
+          561
+        ],
+        "color": [
+          172,
+          140,
+          205
+        ]
+      },
+      {
+        "k": "skirt_edge",
+        "box": [
+          755,
+          857,
+          846,
+          1015
+        ],
+        "color": [
+          255,
+          180,
+          107
+        ]
+      }
+    ],
+    "corrections": {}
+  },
+  "V051_辅件.png": {
+    "role": "右姿用页",
+    "alphaMismatch": 0,
+    "nonzero": 35580,
+    "slots": [
+      {
+        "k": "skirt_bow",
+        "box": [
+          516,
+          35,
+          958,
+          230
+        ],
+        "color": [
+          234,
+          99,
+          166
+        ]
+      },
+      {
+        "k": "skirt_lace_back_join",
+        "box": [
+          548,
+          517,
+          599,
+          561
+        ],
+        "color": [
+          118,
+          187,
+          166
+        ]
+      }
+    ],
+    "corrections": {}
+  },
+  "右视_头部图集1024.png": {
+    "role": "右姿用页",
+    "alphaMismatch": 0,
+    "nonzero": 498772,
+    "slots": [
+      {
+        "k": "head_v032_back",
+        "box": [
+          5,
+          5,
+          744,
+          607
+        ],
+        "color": [
+          84,
+          182,
+          166
+        ]
+      },
+      {
+        "k": "head_v032_face",
+        "box": [
+          5,
+          617,
+          361,
+          934
+        ],
+        "color": [
+          215,
+          93,
+          156
+        ]
+      },
+      {
+        "k": "head_v032_fringe",
+        "box": [
+          754,
+          5,
+          1000,
+          430
+        ],
+        "color": [
+          236,
+          181,
+          77
+        ]
+      },
+      {
+        "k": "head_v032_side",
+        "box": [
+          754,
+          440,
+          976,
+          911
+        ],
+        "color": [
+          131,
+          135,
+          203
+        ]
+      },
+      {
+        "k": "head_v032_bow",
+        "box": [
+          371,
+          617,
+          729,
+          1012
+        ],
+        "color": [
+          100,
+          147,
+          219
+        ]
+      }
+    ],
+    "corrections": {}
+  },
+  "右视_衣饰图集1024.png": {
+    "role": "右姿用页",
+    "alphaMismatch": 0,
+    "nonzero": 177448,
+    "slots": [
+      {
+        "k": "torso",
+        "box": [
+          518,
+          266,
+          701,
+          422
+        ],
+        "color": [
+          84,
+          182,
+          166
+        ]
+      },
+      {
+        "k": "arm_near",
+        "box": [
+          8,
+          388,
+          406,
+          714
+        ],
+        "color": [
+          215,
+          93,
+          156
+        ]
+      },
+      {
+        "k": "hand_far",
+        "box": [
+          738,
+          266,
+          786,
+          315
+        ],
+        "color": [
+          236,
+          181,
+          77
+        ]
+      },
+      {
+        "k": "gun",
+        "box": [
+          8,
+          8,
+          502,
+          364
+        ],
+        "color": [
+          131,
+          135,
+          203
+        ]
+      }
+    ],
+    "corrections": {}
+  },
+  "右视_身体图集1024.png": {
+    "role": "右姿用页",
+    "alphaMismatch": 0,
+    "nonzero": 225203,
+    "slots": [
+      {
+        "k": "neck",
+        "box": [
+          935,
+          856,
+          1006,
+          922
+        ],
+        "color": [
+          84,
+          182,
+          166
+        ]
+      },
+      {
+        "k": "head_occlusion_collar",
+        "box": [
+          291,
+          840,
+          474,
+          996
+        ],
+        "color": [
+          215,
+          93,
+          156
+        ]
+      },
+      {
+        "k": "arm_far",
+        "box": [
+          755,
+          776,
+          971,
+          843
+        ],
+        "color": [
+          236,
+          181,
+          77
+        ]
+      },
+      {
+        "k": "hand_near",
+        "box": [
+          919,
+          956,
+          968,
+          1000
+        ],
+        "color": [
+          131,
+          135,
+          203
+        ]
+      }
+    ],
+    "corrections": {}
+  }
+}
