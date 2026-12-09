@@ -1,637 +1,958 @@
 ﻿场景,类型,对象,部件,材质,贴图
-01｜射击循环（V035）,MESH,05｜腿部｜画面左连续腿面,leg_left,leg_left｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,05｜腿部｜画面左连续腿面,leg_left,leg_left｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,06｜腿部｜画面右连续腿面,leg_right,leg_right｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,06｜腿部｜画面右连续腿面,leg_right,leg_right｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,08｜腿部｜画面左短袜,sock_left,sock_left｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,09｜腿部｜画面右短袜,sock_right,sock_right｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,10｜腿部｜画面左鞋,shoe_left,shoe_left｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,11｜腿部｜画面右鞋,shoe_right,shoe_right｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,04｜臀部｜最早原画内搭,pelvis,pelvis｜RGBA.001,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,04｜臀部｜最早原画内搭,pelvis,pelvis｜RGBA.001,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,01｜裙摆｜酒红后摆,skirt_back,skirt_back｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,18｜裙摆｜浅色前衬,skirt_lace,skirt_lace｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,19｜裙摆｜酒红前摆,skirt_front,skirt_front｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,20｜裙摆｜右侧滚边,skirt_edge,skirt_edge｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,21｜裙摆｜腰后大蝴蝶结,skirt_bow,V034｜skirt_bow,live2d_parts_atlas_v035.png
-01｜射击循环（V035）,MESH,02｜裙摆｜浅色后里层,skirt_lace_back,skirt_lace_back｜RGBA.001,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,02b｜裙摆｜白色后衬左搭口,skirt_lace_back_join,skirt_lace_back｜RGBA.001,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,07｜身体｜躯干与上衣,torso,V034｜腋下清边,live2d_parts_atlas_v035.png
-01｜射击循环（V035）,MESH,12｜身体｜颈部,neck,neck｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,07b｜身体｜肩背领口前景,head_occlusion_collar,V032｜肩背领口原图遮挡,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,03｜手臂｜远侧完整手臂,arm_far,arm_far｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,22｜手臂｜近侧连续手臂,arm_near,V034｜手臂精修,live2d_parts_atlas_v035.png
-01｜射击循环（V035）,MESH,23｜手臂｜远侧握持手,hand_far,V034｜远手握持边缘,live2d_parts_atlas_v035.png
-01｜射击循环（V035）,MESH,24｜手臂｜近侧握持手和腕带,hand_near,hand_near｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,14｜枪械｜整体枪体与背带,gun,V034｜gun,live2d_parts_atlas_v035.png
-01｜射击循环（V035）,ARMATURE,RIG｜面片骨架,,,
-01｜射击循环（V035）,CAMERA,正交镜头｜原图画布,,,
-01｜射击循环（V035）,MESH,flash_impact,,flash_impact｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,flash_bloom,,flash_bloom｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,V032｜01｜后发与头顶,head_v032_back,V032｜头部独立图集,live2d_head_atlas_v033.png
-01｜射击循环（V035）,MESH,V032｜02｜侧脸与耳朵,head_v032_face,V032｜头部独立图集,live2d_head_atlas_v033.png
-01｜射击循环（V035）,MESH,V032｜03｜前刘海,head_v032_fringe,V032｜头部独立图集,live2d_head_atlas_v033.png
-01｜射击循环（V035）,MESH,V032｜04｜耳侧发束,head_v032_side,V032｜头部独立图集,live2d_head_atlas_v033.png
-01｜射击循环（V035）,MESH,V032｜05｜酒红蝴蝶结,head_v032_bow,V032｜头部独立图集,live2d_head_atlas_v033.png
-01｜射击循环（V035）,MESH,V029｜13｜头发｜后发与外轮廓,v029_hair_back,hair_back｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,V029｜16｜头发｜刘海与侧发束,v029_hair_front,hair_front｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,V029｜17｜头发｜发饰蝴蝶结,v029_hair_bow,hair_bow｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,V029｜15｜脸部｜侧脸与耳朵底片,v029_face,face｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,V029｜25｜脸部｜眼睛,v029_eye,eye｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,V029｜26｜脸部｜眉毛,v029_brow,brow｜RGBA,live2d_reference_atlas_v023.png
-01｜射击循环（V035）,MESH,V029｜27｜脸部｜嘴线,v029_mouth,mouth｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,05｜腿部｜画面左连续腿面.001,leg_left,leg_left｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,05｜腿部｜画面左连续腿面.001,leg_left,leg_left｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,06｜腿部｜画面右连续腿面.001,leg_right,leg_right｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,06｜腿部｜画面右连续腿面.001,leg_right,leg_right｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,08｜腿部｜画面左短袜.001,sock_left,sock_left｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,09｜腿部｜画面右短袜.001,sock_right,sock_right｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,10｜腿部｜画面左鞋.001,shoe_left,shoe_left｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,11｜腿部｜画面右鞋.001,shoe_right,shoe_right｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,04｜臀部｜最早原画内搭.001,pelvis,pelvis｜RGBA.001,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,04｜臀部｜最早原画内搭.001,pelvis,pelvis｜RGBA.001,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,01｜裙摆｜酒红后摆.001,skirt_back,skirt_back｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,18｜裙摆｜浅色前衬.001,skirt_lace,skirt_lace｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,19｜裙摆｜酒红前摆.001,skirt_front,skirt_front｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,20｜裙摆｜右侧滚边.001,skirt_edge,skirt_edge｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,21｜裙摆｜腰后大蝴蝶结.001,skirt_bow,V034｜skirt_bow,live2d_parts_atlas_v035.png
-02｜待机摆动（V043）,MESH,02｜裙摆｜浅色后里层.001,skirt_lace_back,skirt_lace_back｜RGBA.001,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,02b｜裙摆｜白色后衬左搭口.001,skirt_lace_back_join,skirt_lace_back｜RGBA.001,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,07｜身体｜躯干与上衣.001,torso,V034｜腋下清边,live2d_parts_atlas_v035.png
-02｜待机摆动（V043）,MESH,12｜身体｜颈部.001,neck,neck｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,07b｜身体｜肩背领口前景.001,head_occlusion_collar,V032｜肩背领口原图遮挡,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,03｜手臂｜远侧完整手臂.001,arm_far,arm_far｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,22｜手臂｜近侧连续手臂.001,arm_near,V034｜手臂精修,live2d_parts_atlas_v035.png
-02｜待机摆动（V043）,MESH,23｜手臂｜远侧握持手.001,hand_far,V034｜远手握持边缘,live2d_parts_atlas_v035.png
-02｜待机摆动（V043）,MESH,24｜手臂｜近侧握持手和腕带.001,hand_near,hand_near｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,14｜枪械｜整体枪体与背带.001,gun,V034｜gun,live2d_parts_atlas_v035.png
-02｜待机摆动（V043）,ARMATURE,RIG｜面片骨架.001,,,
-02｜待机摆动（V043）,CAMERA,正交镜头｜原图画布.001,,,
-02｜待机摆动（V043）,MESH,flash_impact.001,,flash_impact｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,flash_bloom.001,,flash_bloom｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,V032｜01｜后发与头顶.001,head_v032_back,V032｜头部独立图集,live2d_head_atlas_v033.png
-02｜待机摆动（V043）,MESH,V032｜02｜侧脸与耳朵.001,head_v032_face,V032｜头部独立图集,live2d_head_atlas_v033.png
-02｜待机摆动（V043）,MESH,V032｜03｜前刘海.001,head_v032_fringe,V032｜头部独立图集,live2d_head_atlas_v033.png
-02｜待机摆动（V043）,MESH,V032｜04｜耳侧发束.001,head_v032_side,V032｜头部独立图集,live2d_head_atlas_v033.png
-02｜待机摆动（V043）,MESH,V032｜05｜酒红蝴蝶结.001,head_v032_bow,V032｜头部独立图集,live2d_head_atlas_v033.png
-02｜待机摆动（V043）,MESH,V029｜13｜头发｜后发与外轮廓.001,v029_hair_back,hair_back｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,V029｜16｜头发｜刘海与侧发束.001,v029_hair_front,hair_front｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,V029｜17｜头发｜发饰蝴蝶结.001,v029_hair_bow,hair_bow｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,V029｜15｜脸部｜侧脸与耳朵底片.001,v029_face,face｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,V029｜25｜脸部｜眼睛.001,v029_eye,eye｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,V029｜26｜脸部｜眉毛.001,v029_brow,brow｜RGBA,live2d_reference_atlas_v023.png
-02｜待机摆动（V043）,MESH,V029｜27｜脸部｜嘴线.001,v029_mouth,mouth｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,05｜腿部｜画面左连续腿面.002,leg_left,leg_left｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,05｜腿部｜画面左连续腿面.002,leg_left,leg_left｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,06｜腿部｜画面右连续腿面.002,leg_right,leg_right｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,06｜腿部｜画面右连续腿面.002,leg_right,leg_right｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,08｜腿部｜画面左短袜.002,sock_left,sock_left｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,09｜腿部｜画面右短袜.002,sock_right,sock_right｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,10｜腿部｜画面左鞋.002,shoe_left,shoe_left｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,11｜腿部｜画面右鞋.002,shoe_right,shoe_right｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,04｜臀部｜最早原画内搭.002,pelvis,pelvis｜RGBA.001,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,04｜臀部｜最早原画内搭.002,pelvis,pelvis｜RGBA.001,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,01｜裙摆｜酒红后摆.002,skirt_back,skirt_back｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,18｜裙摆｜浅色前衬.002,skirt_lace,skirt_lace｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,19｜裙摆｜酒红前摆.002,skirt_front,skirt_front｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,20｜裙摆｜右侧滚边.002,skirt_edge,skirt_edge｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,21｜裙摆｜腰后大蝴蝶结.002,skirt_bow,V034｜skirt_bow,live2d_parts_atlas_v035.png
-03｜镜头左移・手臂比例（V047）,MESH,02｜裙摆｜浅色后里层.002,skirt_lace_back,skirt_lace_back｜RGBA.001,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,02b｜裙摆｜白色后衬左搭口.002,skirt_lace_back_join,skirt_lace_back｜RGBA.001,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,07｜身体｜躯干与上衣.002,torso,躯干｜背视肩线遮挡,live2d_parts_atlas_v035.png
-03｜镜头左移・手臂比例（V047）,MESH,12｜身体｜颈部.002,neck,neck｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,07b｜身体｜肩背领口前景.002,head_occlusion_collar,V032｜肩背领口原图遮挡,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,03｜手臂｜远侧完整手臂.002,arm_far,arm_far｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,22｜手臂｜近侧连续手臂.002,arm_near,V034｜手臂精修,live2d_parts_atlas_v035.png
-03｜镜头左移・手臂比例（V047）,MESH,23｜手臂｜远侧握持手.002,hand_far,V034｜远手握持边缘,live2d_parts_atlas_v035.png
-03｜镜头左移・手臂比例（V047）,MESH,24｜手臂｜近侧握持手和腕带.002,hand_near,hand_near｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,14｜枪械｜整体枪体与背带.002,gun,V034｜gun,live2d_parts_atlas_v035.png
-03｜镜头左移・手臂比例（V047）,ARMATURE,RIG｜面片骨架.002,,,
-03｜镜头左移・手臂比例（V047）,ARMATURE,转视角｜平面错位控制,,,
-03｜镜头左移・手臂比例（V047）,ARMATURE,白衬｜左上褶与后衬搭口,,,
-03｜镜头左移・手臂比例（V047）,CAMERA,正交镜头｜原图画布.002,,,
-03｜镜头左移・手臂比例（V047）,MESH,flash_impact.002,,flash_impact｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,flash_bloom.002,,flash_bloom｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,V032｜01｜后发与头顶.002,head_v032_back,V032｜头部独立图集,live2d_head_atlas_v033.png
-03｜镜头左移・手臂比例（V047）,MESH,V032｜02｜侧脸与耳朵.002,head_v032_face,脸部｜原侧角,live2d_head_atlas_v033.png
-03｜镜头左移・手臂比例（V047）,MESH,V032｜03｜前刘海.002,head_v032_fringe,V032｜头部独立图集,live2d_head_atlas_v033.png
-03｜镜头左移・手臂比例（V047）,MESH,V032｜04｜耳侧发束.002,head_v032_side,V032｜头部独立图集,live2d_head_atlas_v033.png
-03｜镜头左移・手臂比例（V047）,MESH,V032｜05｜酒红蝴蝶结.002,head_v032_bow,V032｜头部独立图集,live2d_head_atlas_v033.png
-03｜镜头左移・手臂比例（V047）,MESH,V029｜13｜头发｜后发与外轮廓.002,v029_hair_back,hair_back｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,V029｜16｜头发｜刘海与侧发束.002,v029_hair_front,hair_front｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,V029｜17｜头发｜发饰蝴蝶结.002,v029_hair_bow,hair_bow｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,V029｜15｜脸部｜侧脸与耳朵底片.002,v029_face,face｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,V029｜25｜脸部｜眼睛.002,v029_eye,eye｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,V029｜26｜脸部｜眉毛.002,v029_brow,brow｜RGBA,live2d_reference_atlas_v023.png
-03｜镜头左移・手臂比例（V047）,MESH,V029｜27｜脸部｜嘴线.002,v029_mouth,mouth｜RGBA,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,05｜腿部｜画面左连续腿面.003,leg_left,leg_left｜RGBA.001,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,05｜腿部｜画面左连续腿面.003,leg_left,leg_left｜RGBA.001,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,06｜腿部｜画面右连续腿面.003,leg_right,leg_right｜RGBA.001,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,06｜腿部｜画面右连续腿面.003,leg_right,leg_right｜RGBA.001,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,08｜腿部｜画面左短袜.003,sock_left,sock_left｜RGBA.001,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,09｜腿部｜画面右短袜.003,sock_right,sock_right｜RGBA.001,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,10｜腿部｜画面左鞋.003,shoe_left,shoe_left｜RGBA.001,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,11｜腿部｜画面右鞋.003,shoe_right,shoe_right｜RGBA.001,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,04｜臀部｜最早原画内搭.003,pelvis,pelvis｜RGBA.002,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,04｜臀部｜最早原画内搭.003,pelvis,pelvis｜RGBA.002,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,01｜裙摆｜酒红后摆.003,skirt_back,skirt_back｜RGBA.001,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,18｜裙摆｜浅色前衬.003,skirt_lace,skirt_lace｜RGBA.001,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,19｜裙摆｜酒红前摆.003,skirt_front,skirt_front｜RGBA.001,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,20｜裙摆｜右侧滚边.003,skirt_edge,skirt_edge｜RGBA.001,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,21｜裙摆｜腰后大蝴蝶结.003,skirt_bow,V034｜skirt_bow.001,live2d_parts_atlas_v035.png
-04｜左视・正背独立发饰・右视（V057）,MESH,02｜裙摆｜浅色后里层.003,skirt_lace_back,skirt_lace_back｜RGBA.002,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,02b｜裙摆｜白色后衬左搭口.003,skirt_lace_back_join,skirt_lace_back｜RGBA.003,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,07｜身体｜躯干与上衣.003,torso,躯干｜背视肩线遮挡.001,live2d_parts_atlas_v035.png
-04｜左视・正背独立发饰・右视（V057）,MESH,12｜身体｜颈部.003,neck,neck｜RGBA.001,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,07b｜身体｜肩背领口前景.003,head_occlusion_collar,V032｜肩背领口原图遮挡.001,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,03｜手臂｜远侧完整手臂.003,arm_far,arm_far｜RGBA.001,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,22｜手臂｜近侧连续手臂.003,arm_near,V034｜手臂精修.001,live2d_parts_atlas_v035.png
-04｜左视・正背独立发饰・右视（V057）,MESH,23｜手臂｜远侧握持手.003,hand_far,V034｜远手握持边缘.001,live2d_parts_atlas_v035.png
-04｜左视・正背独立发饰・右视（V057）,MESH,24｜手臂｜近侧握持手和腕带.003,hand_near,hand_near｜RGBA.001,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,14｜枪械｜整体枪体与背带.003,gun,V034｜gun.001,live2d_parts_atlas_v035.png
-04｜左视・正背独立发饰・右视（V057）,ARMATURE,RIG｜面片骨架.003,,,
-04｜左视・正背独立发饰・右视（V057）,ARMATURE,转视角｜平面错位控制.001,,,
-04｜左视・正背独立发饰・右视（V057）,ARMATURE,白衬｜左上褶与后衬搭口.001,,,
-04｜左视・正背独立发饰・右视（V057）,CAMERA,正交镜头｜原图画布.003,,,
-04｜左视・正背独立发饰・右视（V057）,MESH,flash_impact.003,,flash_impact｜RGBA,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,flash_bloom.003,,flash_bloom｜RGBA,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,V032｜01｜后发与头顶.003,head_v032_back,V032｜头部独立图集.005,live2d_head_atlas_v033.png
-04｜左视・正背独立发饰・右视（V057）,MESH,V032｜02｜侧脸与耳朵.003,head_v032_face,脸部｜原侧角.002,live2d_head_atlas_v033.png
-04｜左视・正背独立发饰・右视（V057）,MESH,V032｜03｜前刘海.003,head_v032_fringe,V032｜头部独立图集.006,live2d_head_atlas_v033.png
-04｜左视・正背独立发饰・右视（V057）,MESH,V032｜04｜耳侧发束.003,head_v032_side,V032｜头部独立图集.007,live2d_head_atlas_v033.png
-04｜左视・正背独立发饰・右视（V057）,MESH,V032｜05｜酒红蝴蝶结.003,head_v032_bow,V032｜头部独立图集.008,live2d_head_atlas_v033.png
-04｜左视・正背独立发饰・右视（V057）,MESH,V029｜13｜头发｜后发与外轮廓.003,v029_hair_back,hair_back｜RGBA,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,V029｜16｜头发｜刘海与侧发束.003,v029_hair_front,hair_front｜RGBA,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,V029｜17｜头发｜发饰蝴蝶结.003,v029_hair_bow,hair_bow｜RGBA,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,V029｜15｜脸部｜侧脸与耳朵底片.003,v029_face,face｜RGBA,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,V029｜25｜脸部｜眼睛.003,v029_eye,eye｜RGBA,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,V029｜26｜脸部｜眉毛.003,v029_brow,brow｜RGBA,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,V029｜27｜脸部｜嘴线.003,v029_mouth,mouth｜RGBA,live2d_reference_atlas_v023.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视｜07｜身体｜躯干与上衣,torso,右视｜torso,右视_衣饰图集1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视｜12｜身体｜颈部,neck,右视｜neck,右视_身体图集1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视｜07b｜身体｜肩背领口前景,head_occlusion_collar,右视｜head_occlusion_collar,右视_身体图集1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视｜03｜手臂｜远侧完整手臂,arm_far,右视｜arm_far,右视_身体图集1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视｜22｜手臂｜近侧连续手臂,arm_near,右视｜arm_near,右视_衣饰图集1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视｜23｜手臂｜远侧握持手,hand_far,右视｜hand_far,右视_衣饰图集1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视｜24｜手臂｜近侧握持手和腕带,hand_near,右视｜hand_near,右视_身体图集1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视｜14｜枪械｜整体枪体与背带,gun,右视｜gun,右视_衣饰图集1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视｜V032｜01｜后发与头顶,head_v032_back,右视｜head_v032_back.001,右视_头部图集1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视｜V032｜02｜侧脸与耳朵,head_v032_face,右视｜head_v032_face.001,右视_头部图集1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视｜V032｜03｜前刘海,head_v032_fringe,右视｜head_v032_fringe.001,右视_头部图集1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视｜V032｜04｜耳侧发束,head_v032_side,右视｜head_v032_side.001,右视_头部图集1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视｜V032｜05｜酒红蝴蝶结,head_v032_bow,右视｜head_v032_bow.001,右视_头部图集1024.png
-04｜左视・正背独立发饰・右视（V057）,ARMATURE,RIG｜右视下半身独立骨骼,,,
-04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜leg_left,leg_left,右独立下身｜leg_left.001,V056_腰腿.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜leg_right,leg_right,右独立下身｜leg_right.001,V052_腰腿.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜sock_left,sock_left,image-2 通道面片｜sock_left,V050_右视下身1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜sock_right,sock_right,image-2 通道面片｜sock_right,V050_右视下身1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜shoe_left,shoe_left,image-2 通道面片｜shoe_left,V050_右视下身1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜shoe_right,shoe_right,image-2 通道面片｜shoe_right,V050_右视下身1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜pelvis,pelvis,右独立下身｜pelvis.001,V052_腰腿.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_front,skirt_front,image-2 通道面片｜skirt_front.001,V051_裙装.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_back,skirt_back,image-2 通道面片｜skirt_back.001,V051_裙装.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_lace,skirt_lace,image-2 通道面片｜skirt_lace.001,V051_裙装.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_lace_back,skirt_lace_back,image-2 通道面片｜skirt_lace_back.001,V056_裙装.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_edge,skirt_edge,image-2 通道面片｜skirt_edge.001,V051_裙装.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_bow,skirt_bow,image-2 通道面片｜skirt_bow.001,V051_辅件.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_lace_back_join,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join.001,V051_辅件.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜leg_left,leg_left,右独立下身｜leg_left,V049_右视下身1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜leg_right,leg_right,右独立下身｜leg_right,V049_右视下身1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜pelvis,pelvis,右独立下身｜pelvis,V049_右视下身1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_front,skirt_front,image-2 通道面片｜skirt_front,V050_右视下身1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_back,skirt_back,image-2 通道面片｜skirt_back,V050_右视下身1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_lace,skirt_lace,image-2 通道面片｜skirt_lace,V050_右视下身1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_lace_back,skirt_lace_back,image-2 通道面片｜skirt_lace_back,V050_右视下身1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_edge,skirt_edge,image-2 通道面片｜skirt_edge,V050_右视下身1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_bow,skirt_bow,image-2 通道面片｜skirt_bow,V050_腰结格位1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_lace_back_join,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join,V050_衬裙搭口1024.png
-04｜左视・正背独立发饰・右视（V057）,EMPTY,正背｜随头部蒙皮,,,
-04｜左视・正背独立发饰・右视（V057）,ARMATURE,正背｜蝴蝶结控制骨架,,,
-04｜左视・正背独立发饰・右视（V057）,MESH,正背｜后发,,正背｜后发,正背头发与独立蝴蝶结_1024.png
-04｜左视・正背独立发饰・右视（V057）,MESH,正背｜独立蝴蝶结,,正背｜独立蝴蝶结,正背头发与独立蝴蝶结_1024.png
-05｜正背待机・头位左下微调（V064）,ARMATURE,正背裙摆｜下缘与衬边,,,
-05｜正背待机・头位左下微调（V064）,EMPTY,正背｜腰后结位置,,,
-05｜正背待机・头位左下微调（V064）,EMPTY,正背｜左下白衬收边,,,
-05｜正背待机・头位左下微调（V064）,EMPTY,正背｜结心倾角,,,
-05｜正背待机・头位左下微调（V064）,EMPTY,正背｜右褶下垂,,,
-05｜正背待机・头位左下微调（V064）,EMPTY,正背｜肩臂内收,,,
-05｜正背待机・头位左下微调（V064）,EMPTY,正背｜肩背遮挡位置,,,
-05｜正背待机・头位左下微调（V064）,MESH,05｜腿部｜画面左连续腿面.004,leg_left,leg_left｜RGBA.002,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,05｜腿部｜画面左连续腿面.004,leg_left,leg_left｜RGBA.002,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,06｜腿部｜画面右连续腿面.004,leg_right,leg_right｜RGBA.002,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,06｜腿部｜画面右连续腿面.004,leg_right,leg_right｜RGBA.002,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,08｜腿部｜画面左短袜.004,sock_left,sock_left｜RGBA.002,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,09｜腿部｜画面右短袜.004,sock_right,sock_right｜RGBA.002,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,10｜腿部｜画面左鞋.004,shoe_left,shoe_left｜RGBA.002,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,11｜腿部｜画面右鞋.004,shoe_right,shoe_right｜RGBA.002,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,04｜臀部｜最早原画内搭.004,pelvis,pelvis｜RGBA.003,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,04｜臀部｜最早原画内搭.004,pelvis,pelvis｜RGBA.003,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,01｜裙摆｜酒红后摆.004,skirt_back,skirt_back｜RGBA.002,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,18｜裙摆｜浅色前衬.004,skirt_lace,skirt_lace｜RGBA.002,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,19｜裙摆｜酒红前摆.004,skirt_front,skirt_front｜RGBA.002,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,20｜裙摆｜右侧滚边.004,skirt_edge,正背｜滚边肩线收口,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,21｜裙摆｜腰后大蝴蝶结.004,skirt_bow,V034｜skirt_bow.002,live2d_parts_atlas_v035.png
-05｜正背待机・头位左下微调（V064）,MESH,02｜裙摆｜浅色后里层.004,skirt_lace_back,skirt_lace_back｜RGBA.004,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,02b｜裙摆｜白色后衬左搭口.004,skirt_lace_back_join,skirt_lace_back｜RGBA.005,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,07｜身体｜躯干与上衣.004,torso,躯干｜背视肩线遮挡.002,live2d_parts_atlas_v035.png
-05｜正背待机・头位左下微调（V064）,MESH,12｜身体｜颈部.004,neck,neck｜RGBA.002,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,07b｜身体｜肩背领口前景.004,head_occlusion_collar,V032｜肩背领口原图遮挡.002,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,22｜手臂｜近侧连续手臂.004,arm_near,V034｜手臂精修.003,live2d_parts_atlas_v035.png
-05｜正背待机・头位左下微调（V064）,ARMATURE,RIG｜面片骨架.004,,,
-05｜正背待机・头位左下微调（V064）,ARMATURE,转视角｜平面错位控制.002,,,
-05｜正背待机・头位左下微调（V064）,ARMATURE,白衬｜左上褶与后衬搭口.002,,,
-05｜正背待机・头位左下微调（V064）,CAMERA,正交镜头｜原图画布.004,,,
-05｜正背待机・头位左下微调（V064）,MESH,flash_impact.004,,flash_impact｜RGBA.001,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,flash_bloom.004,,flash_bloom｜RGBA.001,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,V032｜01｜后发与头顶.004,head_v032_back,V032｜头部独立图集.001,live2d_head_atlas_v033.png
-05｜正背待机・头位左下微调（V064）,MESH,V032｜02｜侧脸与耳朵.004,head_v032_face,脸部｜原侧角.001,live2d_head_atlas_v033.png
-05｜正背待机・头位左下微调（V064）,MESH,V032｜03｜前刘海.004,head_v032_fringe,V032｜头部独立图集.002,live2d_head_atlas_v033.png
-05｜正背待机・头位左下微调（V064）,MESH,V032｜04｜耳侧发束.004,head_v032_side,V032｜头部独立图集.003,live2d_head_atlas_v033.png
-05｜正背待机・头位左下微调（V064）,MESH,V032｜05｜酒红蝴蝶结.004,head_v032_bow,V032｜头部独立图集.004,live2d_head_atlas_v033.png
-05｜正背待机・头位左下微调（V064）,MESH,V029｜13｜头发｜后发与外轮廓.004,v029_hair_back,hair_back｜RGBA,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,V029｜16｜头发｜刘海与侧发束.004,v029_hair_front,hair_front｜RGBA,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,V029｜17｜头发｜发饰蝴蝶结.004,v029_hair_bow,hair_bow｜RGBA,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,V029｜15｜脸部｜侧脸与耳朵底片.004,v029_face,face｜RGBA,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,V029｜25｜脸部｜眼睛.004,v029_eye,eye｜RGBA,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,V029｜26｜脸部｜眉毛.004,v029_brow,brow｜RGBA,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,V029｜27｜脸部｜嘴线.004,v029_mouth,mouth｜RGBA,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,右视｜07｜身体｜躯干与上衣.001,torso,右视｜torso.001,右视_衣饰图集1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视｜12｜身体｜颈部.001,neck,右视｜neck.001,右视_身体图集1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视｜07b｜身体｜肩背领口前景.001,head_occlusion_collar,右视｜head_occlusion_collar.001,右视_身体图集1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视｜03｜手臂｜远侧完整手臂.001,arm_far,右视｜arm_far.001,右视_身体图集1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视｜22｜手臂｜近侧连续手臂.001,arm_near,右视｜arm_near.001,右视_衣饰图集1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视｜23｜手臂｜远侧握持手.001,hand_far,右视｜hand_far.001,右视_衣饰图集1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视｜24｜手臂｜近侧握持手和腕带.001,hand_near,右视｜hand_near.001,右视_身体图集1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视｜14｜枪械｜整体枪体与背带.001,gun,右视｜gun.001,右视_衣饰图集1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视｜V032｜01｜后发与头顶.001,head_v032_back,右视｜head_v032_back.002,右视_头部图集1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视｜V032｜02｜侧脸与耳朵.001,head_v032_face,右视｜head_v032_face.002,右视_头部图集1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视｜V032｜03｜前刘海.001,head_v032_fringe,右视｜head_v032_fringe.002,右视_头部图集1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视｜V032｜04｜耳侧发束.001,head_v032_side,右视｜head_v032_side.002,右视_头部图集1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视｜V032｜05｜酒红蝴蝶结.001,head_v032_bow,右视｜head_v032_bow.002,右视_头部图集1024.png
-05｜正背待机・头位左下微调（V064）,ARMATURE,RIG｜右视下半身独立骨骼.001,,,
-05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜leg_left.001,leg_left,右独立下身｜leg_left.002,V056_腰腿.png
-05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜leg_right.001,leg_right,右独立下身｜leg_right.002,V052_腰腿.png
-05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜sock_left.001,sock_left,image-2 通道面片｜sock_left.001,V050_右视下身1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜sock_right.001,sock_right,image-2 通道面片｜sock_right.001,V050_右视下身1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜shoe_left.001,shoe_left,image-2 通道面片｜shoe_left.001,V050_右视下身1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜shoe_right.001,shoe_right,image-2 通道面片｜shoe_right.001,V050_右视下身1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜pelvis.001,pelvis,右独立下身｜pelvis.002,V052_腰腿.png
-05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_front.001,skirt_front,image-2 通道面片｜skirt_front.002,V051_裙装.png
-05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_back.001,skirt_back,image-2 通道面片｜skirt_back.002,V051_裙装.png
-05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_lace.001,skirt_lace,image-2 通道面片｜skirt_lace.002,V051_裙装.png
-05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_lace_back.001,skirt_lace_back,image-2 通道面片｜skirt_lace_back.002,V056_裙装.png
-05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_edge.001,skirt_edge,image-2 通道面片｜skirt_edge.002,V051_裙装.png
-05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_bow.001,skirt_bow,image-2 通道面片｜skirt_bow.002,V051_辅件.png
-05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_lace_back_join.001,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join.002,V051_辅件.png
-05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜leg_left.001,leg_left,右独立下身｜leg_left.003,V049_右视下身1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜leg_right.001,leg_right,右独立下身｜leg_right.003,V049_右视下身1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜pelvis.001,pelvis,右独立下身｜pelvis.003,V049_右视下身1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_front.001,skirt_front,image-2 通道面片｜skirt_front.003,V050_右视下身1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_back.001,skirt_back,image-2 通道面片｜skirt_back.003,V050_右视下身1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_lace.001,skirt_lace,image-2 通道面片｜skirt_lace.003,V050_右视下身1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_lace_back.001,skirt_lace_back,image-2 通道面片｜skirt_lace_back.003,V050_右视下身1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_edge.001,skirt_edge,image-2 通道面片｜skirt_edge.003,V050_右视下身1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_bow.001,skirt_bow,image-2 通道面片｜skirt_bow.003,V050_腰结格位1024.png
-05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_lace_back_join.001,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join.003,V050_衬裙搭口1024.png
-05｜正背待机・头位左下微调（V064）,EMPTY,正背｜随头部蒙皮.001,,,
-05｜正背待机・头位左下微调（V064）,ARMATURE,正背｜蝴蝶结控制骨架.001,,,
-05｜正背待机・头位左下微调（V064）,MESH,正背｜后发.001,,正背｜后发.001,正背头发与独立蝴蝶结_1024.png
-05｜正背待机・头位左下微调（V064）,MESH,正背｜独立蝴蝶结.001,,正背｜独立蝴蝶结.001,正背头发与独立蝴蝶结_1024.png
-05｜正背待机・头位左下微调（V064）,MESH,03｜手臂｜远侧完整手臂.004,arm_far,arm_far｜RGBA.002,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,24｜手臂｜近侧握持手和腕带.004,hand_near,hand_near｜RGBA.002,live2d_reference_atlas_v023.png
-05｜正背待机・头位左下微调（V064）,MESH,23｜手臂｜远侧握持手.004,hand_far,V034｜远手握持边缘.002,live2d_parts_atlas_v035.png
-05｜正背待机・头位左下微调（V064）,MESH,14｜枪械｜整体枪体与背带.004,gun,V034｜gun.002,live2d_parts_atlas_v035.png
-06｜左视・正背・右后视（V065）,ARMATURE,正背裙摆｜下缘与衬边.001,,,
-06｜左视・正背・右后视（V065）,EMPTY,正背｜腰后结位置.001,,,
-06｜左视・正背・右后视（V065）,EMPTY,正背｜左下白衬收边.001,,,
-06｜左视・正背・右后视（V065）,EMPTY,正背｜结心倾角.001,,,
-06｜左视・正背・右后视（V065）,EMPTY,正背｜右褶下垂.001,,,
-06｜左视・正背・右后视（V065）,EMPTY,正背｜肩臂内收.001,,,
-06｜左视・正背・右后视（V065）,EMPTY,正背｜肩背遮挡位置.001,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角｜入侧手臂透视,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角｜出侧手臂透视,,,
-06｜左视・正背・右后视（V065）,EMPTY,投影｜左侧握持与肘部,,,
-06｜左视・正背・右后视（V065）,EMPTY,腰裙｜同轴换面中,,,
-06｜左视・正背・右后视（V065）,EMPTY,腰裙｜同轴换面右,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角深度｜skirt_front,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角深度｜skirt_lace,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角深度｜skirt_back,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角深度｜skirt_lace_back,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角深度｜skirt_bow,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角深度｜skirt_lace_back_join,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角深度｜skirt_edge,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角深度｜pelvis,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角深度｜leg_left,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角深度｜leg_right,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角深度｜sock_left,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角深度｜sock_right,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角深度｜shoe_left,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角深度｜shoe_right,,,
-06｜左视・正背・右后视（V065）,EMPTY,发型投影｜L侧面,,,
-06｜左视・正背・右后视（V065）,EMPTY,发型投影｜L正背,,,
-06｜左视・正背・右后视（V065）,EMPTY,发型投影｜R侧面,,,
-06｜左视・正背・右后视（V065）,EMPTY,发型投影｜R正背,,,
-06｜左视・正背・右后视（V065）,EMPTY,换面｜右姿整体景深,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角｜腰结与裙褶合拢中,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角｜腰结与裙褶合拢右,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角｜前景肩与肘,,,
-06｜左视・正背・右后视（V065）,MESH,转角｜入场连续臂面,arm_near,V034｜手臂精修.004,live2d_parts_atlas_v035.png
-06｜左视・正背・右后视（V065）,EMPTY,转角｜肩线露出,,,
-06｜左视・正背・右后视（V065）,EMPTY,转角｜肩前持物共同投影,,,
-06｜左视・正背・右后视（V065）,EMPTY,右转｜画面左脚接地补偿,,,
-06｜左视・正背・右后视（V065）,EMPTY,转向配准｜L头部轮廓,,,
-06｜左视・正背・右后视（V065）,EMPTY,转向配准｜L结心,,,
-06｜左视・正背・右后视（V065）,EMPTY,转向配准｜R头部轮廓,,,
-06｜左视・正背・右后视（V065）,EMPTY,转向配准｜R结心,,,
-06｜左视・正背・右后视（V065）,MESH,05｜腿部｜画面左连续腿面.005,leg_left,leg_left｜RGBA.003,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,05｜腿部｜画面左连续腿面.005,leg_left,leg_left｜RGBA.003,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,06｜腿部｜画面右连续腿面.005,leg_right,leg_right｜RGBA.003,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,06｜腿部｜画面右连续腿面.005,leg_right,leg_right｜RGBA.003,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,08｜腿部｜画面左短袜.005,sock_left,sock_left｜RGBA.003,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,09｜腿部｜画面右短袜.005,sock_right,sock_right｜RGBA.003,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,10｜腿部｜画面左鞋.005,shoe_left,shoe_left｜RGBA.003,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,11｜腿部｜画面右鞋.005,shoe_right,shoe_right｜RGBA.003,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,04｜臀部｜最早原画内搭.005,pelvis,pelvis｜RGBA.004,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,04｜臀部｜最早原画内搭.005,pelvis,pelvis｜RGBA.004,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,01｜裙摆｜酒红后摆.005,skirt_back,skirt_back｜RGBA.003,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,18｜裙摆｜浅色前衬.005,skirt_lace,skirt_lace｜RGBA.003,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,19｜裙摆｜酒红前摆.005,skirt_front,skirt_front｜RGBA.003,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,20｜裙摆｜右侧滚边.005,skirt_edge,正背｜滚边肩线收口.001,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,21｜裙摆｜腰后大蝴蝶结.005,skirt_bow,V034｜skirt_bow.003,live2d_parts_atlas_v035.png
-06｜左视・正背・右后视（V065）,MESH,02｜裙摆｜浅色后里层.005,skirt_lace_back,skirt_lace_back｜RGBA.006,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,02b｜裙摆｜白色后衬左搭口.005,skirt_lace_back_join,skirt_lace_back｜RGBA.007,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,07｜身体｜躯干与上衣.005,torso,躯干｜背视肩线遮挡.003,live2d_parts_atlas_v035.png
-06｜左视・正背・右后视（V065）,MESH,12｜身体｜颈部.005,neck,neck｜RGBA.003,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,07b｜身体｜肩背领口前景.005,head_occlusion_collar,V032｜肩背领口原图遮挡.003,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,22｜手臂｜近侧连续手臂.005,arm_near,V034｜手臂精修.002,live2d_parts_atlas_v035.png
-06｜左视・正背・右后视（V065）,ARMATURE,RIG｜面片骨架.005,,,
-06｜左视・正背・右后视（V065）,ARMATURE,转视角｜平面错位控制.003,,,
-06｜左视・正背・右后视（V065）,ARMATURE,白衬｜左上褶与后衬搭口.003,,,
-06｜左视・正背・右后视（V065）,CAMERA,正交镜头｜原图画布.005,,,
-06｜左视・正背・右后视（V065）,MESH,flash_impact.005,,flash_impact｜RGBA.002,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,flash_bloom.005,,flash_bloom｜RGBA.002,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,V032｜01｜后发与头顶.005,head_v032_back,V032｜头部独立图集.009,live2d_head_atlas_v033.png
-06｜左视・正背・右后视（V065）,MESH,V032｜02｜侧脸与耳朵.005,head_v032_face,脸部｜原侧角.003,live2d_head_atlas_v033.png
-06｜左视・正背・右后视（V065）,MESH,V032｜03｜前刘海.005,head_v032_fringe,V032｜头部独立图集.010,live2d_head_atlas_v033.png
-06｜左视・正背・右后视（V065）,MESH,V032｜04｜耳侧发束.005,head_v032_side,V032｜头部独立图集.011,live2d_head_atlas_v033.png
-06｜左视・正背・右后视（V065）,MESH,V032｜05｜酒红蝴蝶结.005,head_v032_bow,V032｜头部独立图集.012,live2d_head_atlas_v033.png
-06｜左视・正背・右后视（V065）,MESH,V029｜13｜头发｜后发与外轮廓.005,v029_hair_back,hair_back｜RGBA.001,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,V029｜16｜头发｜刘海与侧发束.005,v029_hair_front,hair_front｜RGBA.001,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,V029｜17｜头发｜发饰蝴蝶结.005,v029_hair_bow,hair_bow｜RGBA.001,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,V029｜15｜脸部｜侧脸与耳朵底片.005,v029_face,face｜RGBA.001,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,V029｜25｜脸部｜眼睛.005,v029_eye,eye｜RGBA.001,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,V029｜26｜脸部｜眉毛.005,v029_brow,brow｜RGBA.001,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,V029｜27｜脸部｜嘴线.005,v029_mouth,mouth｜RGBA.001,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,右视｜07｜身体｜躯干与上衣.002,torso,右视｜torso.002,右视_衣饰图集1024.png
-06｜左视・正背・右后视（V065）,MESH,右视｜12｜身体｜颈部.002,neck,右视｜neck.002,右视_身体图集1024.png
-06｜左视・正背・右后视（V065）,MESH,右视｜07b｜身体｜肩背领口前景.002,head_occlusion_collar,右视｜head_occlusion_collar.002,右视_身体图集1024.png
-06｜左视・正背・右后视（V065）,MESH,右视｜03｜手臂｜远侧完整手臂.002,arm_far,右视｜arm_far.002,右视_身体图集1024.png
-06｜左视・正背・右后视（V065）,MESH,右视｜22｜手臂｜近侧连续手臂.002,arm_near,右视｜arm_near.002,右视_衣饰图集1024.png
-06｜左视・正背・右后视（V065）,MESH,右视｜23｜手臂｜远侧握持手.002,hand_far,右视｜hand_far.002,右视_衣饰图集1024.png
-06｜左视・正背・右后视（V065）,MESH,右视｜24｜手臂｜近侧握持手和腕带.002,hand_near,右视｜hand_near.002,右视_身体图集1024.png
-06｜左视・正背・右后视（V065）,MESH,右视｜14｜枪械｜整体枪体与背带.002,gun,右视｜gun.002,右视_衣饰图集1024.png
-06｜左视・正背・右后视（V065）,MESH,右视｜V032｜01｜后发与头顶.002,head_v032_back,右视｜head_v032_back.003,右视_头部图集1024.png
-06｜左视・正背・右后视（V065）,MESH,右视｜V032｜02｜侧脸与耳朵.002,head_v032_face,右视｜head_v032_face.003,右视_头部图集1024.png
-06｜左视・正背・右后视（V065）,MESH,右视｜V032｜03｜前刘海.002,head_v032_fringe,右视｜head_v032_fringe.003,右视_头部图集1024.png
-06｜左视・正背・右后视（V065）,MESH,右视｜V032｜04｜耳侧发束.002,head_v032_side,右视｜head_v032_side.003,右视_头部图集1024.png
-06｜左视・正背・右后视（V065）,MESH,右视｜V032｜05｜酒红蝴蝶结.002,head_v032_bow,右视｜head_v032_bow.003,右视_头部图集1024.png
-06｜左视・正背・右后视（V065）,ARMATURE,RIG｜右视下半身独立骨骼.002,,,
-06｜左视・正背・右后视（V065）,MESH,右视独立下身｜leg_left.002,leg_left,右独立下身｜leg_left.004,V056_腰腿.png
-06｜左视・正背・右后视（V065）,MESH,右视独立下身｜leg_right.002,leg_right,右独立下身｜leg_right.004,V052_腰腿.png
-06｜左视・正背・右后视（V065）,MESH,右视独立下身｜sock_left.002,sock_left,image-2 通道面片｜sock_left.002,V050_右视下身1024.png
-06｜左视・正背・右后视（V065）,MESH,右视独立下身｜sock_right.002,sock_right,image-2 通道面片｜sock_right.002,V050_右视下身1024.png
-06｜左视・正背・右后视（V065）,MESH,右视独立下身｜shoe_left.002,shoe_left,image-2 通道面片｜shoe_left.002,V050_右视下身1024.png
-06｜左视・正背・右后视（V065）,MESH,右视独立下身｜shoe_right.002,shoe_right,image-2 通道面片｜shoe_right.002,V050_右视下身1024.png
-06｜左视・正背・右后视（V065）,MESH,右视独立下身｜pelvis.002,pelvis,右独立下身｜pelvis.004,V052_腰腿.png
-06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_front.002,skirt_front,image-2 通道面片｜skirt_front.004,V051_裙装.png
-06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_back.002,skirt_back,image-2 通道面片｜skirt_back.004,V051_裙装.png
-06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_lace.002,skirt_lace,image-2 通道面片｜skirt_lace.004,V051_裙装.png
-06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_lace_back.002,skirt_lace_back,image-2 通道面片｜skirt_lace_back.004,V056_裙装.png
-06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_edge.002,skirt_edge,image-2 通道面片｜skirt_edge.004,V051_裙装.png
-06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_bow.002,skirt_bow,image-2 通道面片｜skirt_bow.004,V051_辅件.png
-06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_lace_back_join.002,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join.004,V051_辅件.png
-06｜左视・正背・右后视（V065）,MESH,右视换面原件｜leg_left.002,leg_left,右独立下身｜leg_left.005,V049_右视下身1024.png
-06｜左视・正背・右后视（V065）,MESH,右视换面原件｜leg_right.002,leg_right,右独立下身｜leg_right.005,V049_右视下身1024.png
-06｜左视・正背・右后视（V065）,MESH,右视换面原件｜pelvis.002,pelvis,右独立下身｜pelvis.005,V049_右视下身1024.png
-06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_front.002,skirt_front,image-2 通道面片｜skirt_front.005,V050_右视下身1024.png
-06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_back.002,skirt_back,image-2 通道面片｜skirt_back.005,V050_右视下身1024.png
-06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_lace.002,skirt_lace,image-2 通道面片｜skirt_lace.005,V050_右视下身1024.png
-06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_lace_back.002,skirt_lace_back,image-2 通道面片｜skirt_lace_back.005,V050_右视下身1024.png
-06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_edge.002,skirt_edge,image-2 通道面片｜skirt_edge.005,V050_右视下身1024.png
-06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_bow.002,skirt_bow,image-2 通道面片｜skirt_bow.005,V050_腰结格位1024.png
-06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_lace_back_join.002,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join.005,V050_衬裙搭口1024.png
-06｜左视・正背・右后视（V065）,EMPTY,正背｜随头部蒙皮.002,,,
-06｜左视・正背・右后视（V065）,ARMATURE,正背｜蝴蝶结控制骨架.002,,,
-06｜左视・正背・右后视（V065）,MESH,正背｜后发.002,,正背｜后发.002,正背头发与独立蝴蝶结_1024.png
-06｜左视・正背・右后视（V065）,MESH,正背｜独立蝴蝶结.002,,正背｜独立蝴蝶结.002,正背头发与独立蝴蝶结_1024.png
-06｜左视・正背・右后视（V065）,MESH,03｜手臂｜远侧完整手臂.005,arm_far,arm_far｜RGBA.003,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,24｜手臂｜近侧握持手和腕带.005,hand_near,hand_near｜RGBA.003,live2d_reference_atlas_v023.png
-06｜左视・正背・右后视（V065）,MESH,23｜手臂｜远侧握持手.005,hand_far,V034｜远手握持边缘.003,live2d_parts_atlas_v035.png
-06｜左视・正背・右后视（V065）,MESH,14｜枪械｜整体枪体与背带.005,gun,V034｜gun.003,live2d_parts_atlas_v035.png
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜中｜shoe_right,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜右｜shoe_right,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜中｜shoe_left,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜右｜shoe_left,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜中｜skirt_back,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜右｜skirt_back,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜中｜pelvis,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜右｜pelvis,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜中｜skirt_lace_back,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜右｜skirt_lace_back,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜中｜leg_right,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜右｜leg_right,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜中｜skirt_bow,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜右｜skirt_bow,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜中｜skirt_front,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜右｜skirt_front,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜中｜sock_right,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜右｜sock_right,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜中｜sock_left,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜右｜sock_left,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜中｜skirt_lace,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜右｜skirt_lace,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜中｜leg_left,,,
-06｜左视・正背・右后视（V065）,LATTICE,换面配准｜右｜leg_left,,,
-07｜固定上身・三视角平移（V068）,CAMERA,正交镜头｜三个姿势共用画布,,,
-07｜固定上身・三视角平移（V068）,EMPTY,整组平移｜左,,,
-07｜固定上身・三视角平移（V068）,MESH,左｜面片｜胸背与颈,,三视角｜胸背与颈.001,L_torso.png
-07｜固定上身・三视角平移（V068）,MESH,左｜面片｜胸背与颈,,三视角｜胸背与颈.001,SDF_L_torso.png
-07｜固定上身・三视角平移（V068）,MESH,左｜面片｜胸背与颈,,三视角｜胸背与颈.001,C_torso.png
-07｜固定上身・三视角平移（V068）,MESH,左｜面片｜胸背与颈,,三视角｜胸背与颈.001,SDF_C_torso.png
-07｜固定上身・三视角平移（V068）,MESH,左｜面片｜胸背与颈,,三视角｜胸背与颈.001,R_torso.png
-07｜固定上身・三视角平移（V068）,MESH,左｜面片｜胸背与颈,,三视角｜胸背与颈.001,SDF_R_torso.png
-07｜固定上身・三视角平移（V068）,EMPTY,整组平移｜背,,,
-07｜固定上身・三视角平移（V068）,MESH,背｜面片｜胸背与颈,,三视角｜胸背与颈.002,L_torso.png
-07｜固定上身・三视角平移（V068）,MESH,背｜面片｜胸背与颈,,三视角｜胸背与颈.002,SDF_L_torso.png
-07｜固定上身・三视角平移（V068）,MESH,背｜面片｜胸背与颈,,三视角｜胸背与颈.002,C_torso.png
-07｜固定上身・三视角平移（V068）,MESH,背｜面片｜胸背与颈,,三视角｜胸背与颈.002,SDF_C_torso.png
-07｜固定上身・三视角平移（V068）,MESH,背｜面片｜胸背与颈,,三视角｜胸背与颈.002,R_torso.png
-07｜固定上身・三视角平移（V068）,MESH,背｜面片｜胸背与颈,,三视角｜胸背与颈.002,SDF_R_torso.png
-07｜固定上身・三视角平移（V068）,EMPTY,整组平移｜右,,,
-07｜固定上身・三视角平移（V068）,MESH,右｜面片｜胸背与颈,,三视角｜胸背与颈.003,L_torso.png
-07｜固定上身・三视角平移（V068）,MESH,右｜面片｜胸背与颈,,三视角｜胸背与颈.003,SDF_L_torso.png
-07｜固定上身・三视角平移（V068）,MESH,右｜面片｜胸背与颈,,三视角｜胸背与颈.003,C_torso.png
-07｜固定上身・三视角平移（V068）,MESH,右｜面片｜胸背与颈,,三视角｜胸背与颈.003,SDF_C_torso.png
-07｜固定上身・三视角平移（V068）,MESH,右｜面片｜胸背与颈,,三视角｜胸背与颈.003,R_torso.png
-07｜固定上身・三视角平移（V068）,MESH,右｜面片｜胸背与颈,,三视角｜胸背与颈.003,SDF_R_torso.png
-07｜固定上身・三视角平移（V068）,EMPTY,平移｜后裙与里衬,,,
-07｜固定上身・三视角平移（V068）,EMPTY,平移｜画面右腿,,,
-07｜固定上身・三视角平移（V068）,EMPTY,平移｜右袜,,,
-07｜固定上身・三视角平移（V068）,EMPTY,平移｜右鞋,,,
-07｜固定上身・三视角平移（V068）,EMPTY,平移｜画面左腿,,,
-07｜固定上身・三视角平移（V068）,EMPTY,平移｜左袜,,,
-07｜固定上身・三视角平移（V068）,EMPTY,平移｜左鞋,,,
-07｜固定上身・三视角平移（V068）,EMPTY,平移｜骨盆,,,
-07｜固定上身・三视角平移（V068）,EMPTY,平移｜握持组,,,
-07｜固定上身・三视角平移（V068）,EMPTY,平移｜胸背与颈,,,
-07｜固定上身・三视角平移（V068）,EMPTY,平移｜整头,,,
-07｜固定上身・三视角平移（V068）,EMPTY,平移｜发结,,,
-07｜固定上身・三视角平移（V068）,EMPTY,平移｜近肩与手臂,,,
-07｜固定上身・三视角平移（V068）,EMPTY,平移｜外裙与白衬,,,
-07｜固定上身・三视角平移（V068）,EMPTY,平移｜腰结,,,
-07｜固定上身・三视角平移（V068）,MESH,面片｜后裙与里衬,,三视角｜后裙与里衬,L_skirtback.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜后裙与里衬,,三视角｜后裙与里衬,SDF_L_skirtback.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜后裙与里衬,,三视角｜后裙与里衬,C_skirtback.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜后裙与里衬,,三视角｜后裙与里衬,SDF_C_skirtback.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜后裙与里衬,,三视角｜后裙与里衬,R_skirtback.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜后裙与里衬,,三视角｜后裙与里衬,SDF_R_skirtback.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜画面右腿,,三视角｜画面右腿,L_leg_right.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜画面右腿,,三视角｜画面右腿,SDF_L_leg_right.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜画面右腿,,三视角｜画面右腿,C_leg_right.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜画面右腿,,三视角｜画面右腿,SDF_C_leg_right.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜画面右腿,,三视角｜画面右腿,R_leg_right.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜画面右腿,,三视角｜画面右腿,SDF_R_leg_right.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜右袜,,三视角｜右袜,L_sock_right.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜右袜,,三视角｜右袜,SDF_L_sock_right.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜右袜,,三视角｜右袜,C_sock_right.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜右袜,,三视角｜右袜,SDF_C_sock_right.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜右袜,,三视角｜右袜,R_sock_right.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜右袜,,三视角｜右袜,SDF_R_sock_right.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜右鞋,,三视角｜右鞋,L_shoe_right.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜右鞋,,三视角｜右鞋,SDF_L_shoe_right.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜右鞋,,三视角｜右鞋,C_shoe_right.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜右鞋,,三视角｜右鞋,SDF_C_shoe_right.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜右鞋,,三视角｜右鞋,R_shoe_right.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜右鞋,,三视角｜右鞋,SDF_R_shoe_right.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜画面左腿,,三视角｜画面左腿,L_leg_left.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜画面左腿,,三视角｜画面左腿,SDF_L_leg_left.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜画面左腿,,三视角｜画面左腿,C_leg_left.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜画面左腿,,三视角｜画面左腿,SDF_C_leg_left.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜画面左腿,,三视角｜画面左腿,R_leg_left.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜画面左腿,,三视角｜画面左腿,SDF_R_leg_left.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜左袜,,三视角｜左袜,L_sock_left.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜左袜,,三视角｜左袜,SDF_L_sock_left.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜左袜,,三视角｜左袜,C_sock_left.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜左袜,,三视角｜左袜,SDF_C_sock_left.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜左袜,,三视角｜左袜,R_sock_left.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜左袜,,三视角｜左袜,SDF_R_sock_left.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜左鞋,,三视角｜左鞋,L_shoe_left.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜左鞋,,三视角｜左鞋,SDF_L_shoe_left.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜左鞋,,三视角｜左鞋,C_shoe_left.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜左鞋,,三视角｜左鞋,SDF_C_shoe_left.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜左鞋,,三视角｜左鞋,R_shoe_left.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜左鞋,,三视角｜左鞋,SDF_R_shoe_left.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜骨盆,,三视角｜骨盆,L_pelvis.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜骨盆,,三视角｜骨盆,SDF_L_pelvis.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜骨盆,,三视角｜骨盆,C_pelvis.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜骨盆,,三视角｜骨盆,SDF_C_pelvis.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜骨盆,,三视角｜骨盆,R_pelvis.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜骨盆,,三视角｜骨盆,SDF_R_pelvis.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜握持组,,三视角｜握持组,L_grip.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜握持组,,三视角｜握持组,SDF_L_grip.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜握持组,,三视角｜握持组,C_grip.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜握持组,,三视角｜握持组,SDF_C_grip.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜握持组,,三视角｜握持组,R_grip.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜握持组,,三视角｜握持组,SDF_R_grip.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜胸背与颈,,三视角｜胸背与颈,L_torso.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜胸背与颈,,三视角｜胸背与颈,SDF_L_torso.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜胸背与颈,,三视角｜胸背与颈,C_torso.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜胸背与颈,,三视角｜胸背与颈,SDF_C_torso.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜胸背与颈,,三视角｜胸背与颈,R_torso.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜胸背与颈,,三视角｜胸背与颈,SDF_R_torso.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜整头,,三视角｜整头,L_head.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜整头,,三视角｜整头,SDF_L_head.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜整头,,三视角｜整头,C_head.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜整头,,三视角｜整头,SDF_C_head.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜整头,,三视角｜整头,R_head.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜整头,,三视角｜整头,SDF_R_head.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜发结,,三视角｜发结,L_hairbow.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜发结,,三视角｜发结,SDF_L_hairbow.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜发结,,三视角｜发结,C_hairbow.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜发结,,三视角｜发结,SDF_C_hairbow.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜发结,,三视角｜发结,R_hairbow.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜发结,,三视角｜发结,SDF_R_hairbow.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜近肩与手臂,,三视角｜近肩与手臂,L_arm.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜近肩与手臂,,三视角｜近肩与手臂,SDF_L_arm.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜近肩与手臂,,三视角｜近肩与手臂,C_arm.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜近肩与手臂,,三视角｜近肩与手臂,SDF_C_arm.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜近肩与手臂,,三视角｜近肩与手臂,R_arm.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜近肩与手臂,,三视角｜近肩与手臂,SDF_R_arm.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜外裙与白衬,,三视角｜外裙与白衬,L_skirtfront.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜外裙与白衬,,三视角｜外裙与白衬,SDF_L_skirtfront.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜外裙与白衬,,三视角｜外裙与白衬,C_skirtfront.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜外裙与白衬,,三视角｜外裙与白衬,SDF_C_skirtfront.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜外裙与白衬,,三视角｜外裙与白衬,R_skirtfront.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜外裙与白衬,,三视角｜外裙与白衬,SDF_R_skirtfront.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜腰结,,三视角｜腰结,L_skirt_bow.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜腰结,,三视角｜腰结,SDF_L_skirt_bow.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜腰结,,三视角｜腰结,C_skirt_bow.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜腰结,,三视角｜腰结,SDF_C_skirt_bow.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜腰结,,三视角｜腰结,R_skirt_bow.png
-07｜固定上身・三视角平移（V068）,MESH,面片｜腰结,,三视角｜腰结,SDF_R_skirt_bow.png
-09｜正背射击（V075）,CAMERA,镜头｜09｜正背射击（V069）,,,
-09｜正背射击（V075）,ARMATURE,09｜正背射击（V071）｜动作骨架,,,
-09｜正背射击（V075）,MESH,背射｜05｜腿部｜画面左连续腿面,leg_left,leg_left｜RGBA.004,live2d_reference_atlas_v023.png
-09｜正背射击（V075）,MESH,背射｜05｜腿部｜画面左连续腿面,leg_left,leg_left｜RGBA.004,live2d_reference_atlas_v023.png
-09｜正背射击（V075）,MESH,背射｜06｜腿部｜画面右连续腿面,leg_right,leg_right｜RGBA.004,live2d_reference_atlas_v023.png
-09｜正背射击（V075）,MESH,背射｜06｜腿部｜画面右连续腿面,leg_right,leg_right｜RGBA.004,live2d_reference_atlas_v023.png
-09｜正背射击（V075）,MESH,背射｜08｜腿部｜画面左短袜,sock_left,sock_left｜RGBA.004,live2d_reference_atlas_v023.png
-09｜正背射击（V075）,MESH,背射｜09｜腿部｜画面右短袜,sock_right,sock_right｜RGBA.004,live2d_reference_atlas_v023.png
-09｜正背射击（V075）,MESH,背射｜10｜腿部｜画面左鞋,shoe_left,shoe_left｜RGBA.004,live2d_reference_atlas_v023.png
-09｜正背射击（V075）,MESH,背射｜11｜腿部｜画面右鞋,shoe_right,shoe_right｜RGBA.004,live2d_reference_atlas_v023.png
-09｜正背射击（V075）,MESH,背射｜04｜臀部｜最早原画内搭,pelvis,pelvis｜RGBA.005,live2d_reference_atlas_v023.png
-09｜正背射击（V075）,MESH,背射｜04｜臀部｜最早原画内搭,pelvis,pelvis｜RGBA.005,live2d_reference_atlas_v023.png
-09｜正背射击（V075）,MESH,背射｜01｜裙摆｜酒红后摆,skirt_back,skirt_back｜RGBA.004,live2d_reference_atlas_v023.png
-09｜正背射击（V075）,MESH,背射｜18｜裙摆｜浅色前衬,skirt_lace,skirt_lace｜RGBA.004,live2d_reference_atlas_v023.png
-09｜正背射击（V075）,MESH,背射｜19｜裙摆｜酒红前摆,skirt_front,skirt_front｜RGBA.004,live2d_reference_atlas_v023.png
-09｜正背射击（V075）,MESH,背射｜20｜裙摆｜右侧滚边,skirt_edge,正背｜滚边肩线收口.002,live2d_reference_atlas_v023.png
-09｜正背射击（V075）,MESH,背射｜21｜裙摆｜腰后大蝴蝶结,skirt_bow,V034｜skirt_bow.004,live2d_parts_atlas_v035.png
-09｜正背射击（V075）,MESH,背射｜02｜裙摆｜浅色后里层,skirt_lace_back,skirt_lace_back｜RGBA.008,live2d_reference_atlas_v023.png
-09｜正背射击（V075）,MESH,背射｜02b｜裙摆｜白色后衬左搭口,skirt_lace_back_join,skirt_lace_back｜RGBA.009,live2d_reference_atlas_v023.png
-09｜正背射击（V075）,MESH,背射｜07｜身体｜躯干与上衣,torso,躯干｜背视肩线遮挡.004,live2d_parts_atlas_v035.png
-09｜正背射击（V075）,MESH,背射｜12｜身体｜颈部,neck,neck｜RGBA.004,live2d_reference_atlas_v023.png
-09｜正背射击（V075）,MESH,背射｜07b｜身体｜肩背领口前景,head_occlusion_collar,V032｜肩背领口原图遮挡.004,live2d_reference_atlas_v023.png
-09｜正背射击（V075）,MESH,背射｜22｜手臂｜近侧连续手臂,arm_near,V034｜手臂精修.005,live2d_parts_atlas_v035.png
-09｜正背射击（V075）,MESH,背射｜正背｜后发,rearhead,正背｜后发.003,正背头发与独立蝴蝶结_1024.png
-09｜正背射击（V075）,MESH,背射｜正背｜独立蝴蝶结,rearbow,正背｜独立蝴蝶结.003,正背头发与独立蝴蝶结_1024.png
-10｜右后视射击（V070）,CAMERA,镜头｜10｜右后视射击（V069）,,,
-10｜右后视射击（V070）,ARMATURE,10｜右后视射击（V070）｜动作骨架,,,
-10｜右后视射击（V070）,MESH,右射｜右视｜07｜身体｜躯干与上衣,torso,右视｜torso.003,右视_衣饰图集1024.png
-10｜右后视射击（V070）,MESH,右射｜右视｜12｜身体｜颈部,neck,右视｜neck.003,右视_身体图集1024.png
-10｜右后视射击（V070）,MESH,右射｜右视｜07b｜身体｜肩背领口前景,head_occlusion_collar,右视｜head_occlusion_collar.003,右视_身体图集1024.png
-10｜右后视射击（V070）,MESH,右射｜右视｜03｜手臂｜远侧完整手臂,arm_far,右视｜arm_far.003,右视_身体图集1024.png
-10｜右后视射击（V070）,MESH,右射｜右视｜22｜手臂｜近侧连续手臂,arm_near,右视｜arm_near.003,右视_衣饰图集1024.png
-10｜右后视射击（V070）,MESH,右射｜右视｜23｜手臂｜远侧握持手,hand_far,右视｜hand_far.003,右视_衣饰图集1024.png
-10｜右后视射击（V070）,MESH,右射｜右视｜24｜手臂｜近侧握持手和腕带,hand_near,右视｜hand_near.003,右视_身体图集1024.png
-10｜右后视射击（V070）,MESH,右射｜右视｜14｜枪械｜整体枪体与背带,gun,右视｜gun.003,右视_衣饰图集1024.png
-10｜右后视射击（V070）,MESH,右射｜右视｜V032｜01｜后发与头顶,head_v032_back,右视｜head_v032_back.004,右视_头部图集1024.png
-10｜右后视射击（V070）,MESH,右射｜右视｜V032｜02｜侧脸与耳朵,head_v032_face,右视｜head_v032_face.004,右视_头部图集1024.png
-10｜右后视射击（V070）,MESH,右射｜右视｜V032｜03｜前刘海,head_v032_fringe,右视｜head_v032_fringe.004,右视_头部图集1024.png
-10｜右后视射击（V070）,MESH,右射｜右视｜V032｜04｜耳侧发束,head_v032_side,右视｜head_v032_side.004,右视_头部图集1024.png
-10｜右后视射击（V070）,MESH,右射｜右视｜V032｜05｜酒红蝴蝶结,head_v032_bow,右视｜head_v032_bow.004,右视_头部图集1024.png
-10｜右后视射击（V070）,MESH,右射｜右视独立下身｜leg_left,leg_left,右独立下身｜leg_left.006,V056_腰腿.png
-10｜右后视射击（V070）,MESH,右射｜右视独立下身｜leg_right,leg_right,右独立下身｜leg_right.006,V052_腰腿.png
-10｜右后视射击（V070）,MESH,右射｜右视独立下身｜sock_left,sock_left,image-2 通道面片｜sock_left.003,V050_右视下身1024.png
-10｜右后视射击（V070）,MESH,右射｜右视独立下身｜sock_right,sock_right,image-2 通道面片｜sock_right.003,V050_右视下身1024.png
-10｜右后视射击（V070）,MESH,右射｜右视独立下身｜shoe_left,shoe_left,image-2 通道面片｜shoe_left.003,V050_右视下身1024.png
-10｜右后视射击（V070）,MESH,右射｜右视独立下身｜shoe_right,shoe_right,image-2 通道面片｜shoe_right.003,V050_右视下身1024.png
-10｜右后视射击（V070）,MESH,右射｜右视独立下身｜pelvis,pelvis,右独立下身｜pelvis.006,V052_腰腿.png
-10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_front,skirt_front,image-2 通道面片｜skirt_front.006,V051_裙装.png
-10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_back,skirt_back,image-2 通道面片｜skirt_back.006,V051_裙装.png
-10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_lace,skirt_lace,image-2 通道面片｜skirt_lace.006,V051_裙装.png
-10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_lace_back,skirt_lace_back,image-2 通道面片｜skirt_lace_back.006,V056_裙装.png
-10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_edge,skirt_edge,image-2 通道面片｜skirt_edge.006,V051_裙装.png
-10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_bow,skirt_bow,image-2 通道面片｜skirt_bow.006,V051_辅件.png
-10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_lace_back_join,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join.006,V051_辅件.png
-10｜右后视射击（V070）,MESH,右射｜flash_impact,fx,flash_impact｜RGBA.003,live2d_reference_atlas_v023.png
-10｜右后视射击（V070）,MESH,右射｜flash_bloom,fx,flash_bloom｜RGBA.003,live2d_reference_atlas_v023.png
+01｜射击循环（V035）,MESH,05｜腿部｜画面左连续腿面,leg_left,leg_left｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,05｜腿部｜画面左连续腿面,leg_left,leg_left｜RGBA｜固定图集,maid_v080_left_rear_part_id_1024.png
+01｜射击循环（V035）,MESH,05｜腿部｜画面左连续腿面,leg_left,leg_left｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,06｜腿部｜画面右连续腿面,leg_right,leg_right｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,06｜腿部｜画面右连续腿面,leg_right,leg_right｜RGBA｜固定图集,maid_v080_left_rear_part_id_1024.png
+01｜射击循环（V035）,MESH,06｜腿部｜画面右连续腿面,leg_right,leg_right｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,08｜腿部｜画面左短袜,sock_left,sock_left｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,08｜腿部｜画面左短袜,sock_left,sock_left｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,09｜腿部｜画面右短袜,sock_right,sock_right｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,09｜腿部｜画面右短袜,sock_right,sock_right｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,10｜腿部｜画面左鞋,shoe_left,shoe_left｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,10｜腿部｜画面左鞋,shoe_left,shoe_left｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,11｜腿部｜画面右鞋,shoe_right,shoe_right｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,11｜腿部｜画面右鞋,shoe_right,shoe_right｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,04｜臀部｜最早原画内搭,pelvis,pelvis｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,04｜臀部｜最早原画内搭,pelvis,pelvis｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,01｜裙摆｜酒红后摆,skirt_back,skirt_back｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,01｜裙摆｜酒红后摆,skirt_back,skirt_back｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,18｜裙摆｜浅色前衬,skirt_lace,skirt_lace｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,18｜裙摆｜浅色前衬,skirt_lace,skirt_lace｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,19｜裙摆｜酒红前摆,skirt_front,skirt_front｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,19｜裙摆｜酒红前摆,skirt_front,skirt_front｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,20｜裙摆｜右侧滚边,skirt_edge,skirt_edge｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,20｜裙摆｜右侧滚边,skirt_edge,skirt_edge｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,21｜裙摆｜腰后大蝴蝶结,skirt_bow,V034｜skirt_bow｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,21｜裙摆｜腰后大蝴蝶结,skirt_bow,V034｜skirt_bow｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,02｜裙摆｜浅色后里层,skirt_lace_back,skirt_lace_back｜RGBA.001｜固定图集.001,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,02｜裙摆｜浅色后里层,skirt_lace_back,skirt_lace_back｜RGBA.001｜固定图集.001,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,02b｜裙摆｜白色后衬左搭口,skirt_lace_back_join,skirt_lace_back｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,02b｜裙摆｜白色后衬左搭口,skirt_lace_back_join,skirt_lace_back｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,07｜身体｜躯干与上衣,torso,V034｜腋下清边｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,07｜身体｜躯干与上衣,torso,V034｜腋下清边｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,12｜身体｜颈部,neck,neck｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,12｜身体｜颈部,neck,neck｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,07b｜身体｜肩背领口前景,head_occlusion_collar,V032｜肩背领口原图遮挡｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,07b｜身体｜肩背领口前景,head_occlusion_collar,V032｜肩背领口原图遮挡｜固定图集,maid_v080_left_rear_part_id_1024.png
+01｜射击循环（V035）,MESH,07b｜身体｜肩背领口前景,head_occlusion_collar,V032｜肩背领口原图遮挡｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,03｜手臂｜远侧完整手臂,arm_far,arm_far｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,03｜手臂｜远侧完整手臂,arm_far,arm_far｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,22｜手臂｜近侧连续手臂,arm_near,V034｜手臂精修｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,22｜手臂｜近侧连续手臂,arm_near,V034｜手臂精修｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,23｜手臂｜远侧握持手,hand_far,V034｜远手握持边缘｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,23｜手臂｜远侧握持手,hand_far,V034｜远手握持边缘｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,24｜手臂｜近侧握持手和腕带,hand_near,hand_near｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,24｜手臂｜近侧握持手和腕带,hand_near,hand_near｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,14｜枪械｜整体枪体与背带,gun,V034｜gun｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,14｜枪械｜整体枪体与背带,gun,V034｜gun｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,flash_impact,,flash_impact｜RGBA｜固定图集,maid_v080_muzzle_flash_256x128.png
+01｜射击循环（V035）,MESH,flash_bloom,,flash_bloom｜RGBA｜固定图集,maid_v080_muzzle_flash_256x128.png
+01｜射击循环（V035）,MESH,V032｜01｜后发与头顶,head_v032_back,V032｜头部独立图集｜固定图集,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,V032｜01｜后发与头顶,head_v032_back,V032｜头部独立图集｜固定图集,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,V032｜02｜侧脸与耳朵,head_v032_face,V032｜头部独立图集｜固定图集.001,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,V032｜02｜侧脸与耳朵,head_v032_face,V032｜头部独立图集｜固定图集.001,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,V032｜03｜前刘海,head_v032_fringe,V032｜头部独立图集｜固定图集.002,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,V032｜03｜前刘海,head_v032_fringe,V032｜头部独立图集｜固定图集.002,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,V032｜04｜耳侧发束,head_v032_side,V032｜头部独立图集｜固定图集.003,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,V032｜04｜耳侧发束,head_v032_side,V032｜头部独立图集｜固定图集.003,maid_v081_lighting_normal_2048x1024.png
+01｜射击循环（V035）,MESH,V032｜05｜酒红蝴蝶结,head_v032_bow,V032｜头部独立图集｜固定图集.004,maid_v080_left_rear_basecolor_1024.png
+01｜射击循环（V035）,MESH,V032｜05｜酒红蝴蝶结,head_v032_bow,V032｜头部独立图集｜固定图集.004,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,05｜腿部｜画面左连续腿面.001,leg_left,leg_left｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,05｜腿部｜画面左连续腿面.001,leg_left,leg_left｜RGBA｜固定图集,maid_v080_left_rear_part_id_1024.png
+02｜待机摆动（V043）,MESH,05｜腿部｜画面左连续腿面.001,leg_left,leg_left｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,06｜腿部｜画面右连续腿面.001,leg_right,leg_right｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,06｜腿部｜画面右连续腿面.001,leg_right,leg_right｜RGBA｜固定图集,maid_v080_left_rear_part_id_1024.png
+02｜待机摆动（V043）,MESH,06｜腿部｜画面右连续腿面.001,leg_right,leg_right｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,08｜腿部｜画面左短袜.001,sock_left,sock_left｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,08｜腿部｜画面左短袜.001,sock_left,sock_left｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,09｜腿部｜画面右短袜.001,sock_right,sock_right｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,09｜腿部｜画面右短袜.001,sock_right,sock_right｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,10｜腿部｜画面左鞋.001,shoe_left,shoe_left｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,10｜腿部｜画面左鞋.001,shoe_left,shoe_left｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,11｜腿部｜画面右鞋.001,shoe_right,shoe_right｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,11｜腿部｜画面右鞋.001,shoe_right,shoe_right｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,04｜臀部｜最早原画内搭.001,pelvis,pelvis｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,04｜臀部｜最早原画内搭.001,pelvis,pelvis｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,01｜裙摆｜酒红后摆.001,skirt_back,skirt_back｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,01｜裙摆｜酒红后摆.001,skirt_back,skirt_back｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,18｜裙摆｜浅色前衬.001,skirt_lace,skirt_lace｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,18｜裙摆｜浅色前衬.001,skirt_lace,skirt_lace｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,19｜裙摆｜酒红前摆.001,skirt_front,skirt_front｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,19｜裙摆｜酒红前摆.001,skirt_front,skirt_front｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,20｜裙摆｜右侧滚边.001,skirt_edge,skirt_edge｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,20｜裙摆｜右侧滚边.001,skirt_edge,skirt_edge｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,21｜裙摆｜腰后大蝴蝶结.001,skirt_bow,V034｜skirt_bow｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,21｜裙摆｜腰后大蝴蝶结.001,skirt_bow,V034｜skirt_bow｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,02｜裙摆｜浅色后里层.001,skirt_lace_back,skirt_lace_back｜RGBA.001｜固定图集.001,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,02｜裙摆｜浅色后里层.001,skirt_lace_back,skirt_lace_back｜RGBA.001｜固定图集.001,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,02b｜裙摆｜白色后衬左搭口.001,skirt_lace_back_join,skirt_lace_back｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,02b｜裙摆｜白色后衬左搭口.001,skirt_lace_back_join,skirt_lace_back｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,07｜身体｜躯干与上衣.001,torso,V034｜腋下清边｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,07｜身体｜躯干与上衣.001,torso,V034｜腋下清边｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,12｜身体｜颈部.001,neck,neck｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,12｜身体｜颈部.001,neck,neck｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,07b｜身体｜肩背领口前景.001,head_occlusion_collar,V032｜肩背领口原图遮挡｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,07b｜身体｜肩背领口前景.001,head_occlusion_collar,V032｜肩背领口原图遮挡｜固定图集,maid_v080_left_rear_part_id_1024.png
+02｜待机摆动（V043）,MESH,07b｜身体｜肩背领口前景.001,head_occlusion_collar,V032｜肩背领口原图遮挡｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,03｜手臂｜远侧完整手臂.001,arm_far,arm_far｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,03｜手臂｜远侧完整手臂.001,arm_far,arm_far｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,22｜手臂｜近侧连续手臂.001,arm_near,V034｜手臂精修｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,22｜手臂｜近侧连续手臂.001,arm_near,V034｜手臂精修｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,23｜手臂｜远侧握持手.001,hand_far,V034｜远手握持边缘｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,23｜手臂｜远侧握持手.001,hand_far,V034｜远手握持边缘｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,24｜手臂｜近侧握持手和腕带.001,hand_near,hand_near｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,24｜手臂｜近侧握持手和腕带.001,hand_near,hand_near｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,14｜枪械｜整体枪体与背带.001,gun,V034｜gun｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,14｜枪械｜整体枪体与背带.001,gun,V034｜gun｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,flash_impact.001,,flash_impact｜RGBA｜固定图集,maid_v080_muzzle_flash_256x128.png
+02｜待机摆动（V043）,MESH,flash_bloom.001,,flash_bloom｜RGBA｜固定图集,maid_v080_muzzle_flash_256x128.png
+02｜待机摆动（V043）,MESH,V032｜01｜后发与头顶.001,head_v032_back,V032｜头部独立图集｜固定图集,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,V032｜01｜后发与头顶.001,head_v032_back,V032｜头部独立图集｜固定图集,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,V032｜02｜侧脸与耳朵.001,head_v032_face,V032｜头部独立图集｜固定图集.001,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,V032｜02｜侧脸与耳朵.001,head_v032_face,V032｜头部独立图集｜固定图集.001,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,V032｜03｜前刘海.001,head_v032_fringe,V032｜头部独立图集｜固定图集.002,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,V032｜03｜前刘海.001,head_v032_fringe,V032｜头部独立图集｜固定图集.002,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,V032｜04｜耳侧发束.001,head_v032_side,V032｜头部独立图集｜固定图集.003,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,V032｜04｜耳侧发束.001,head_v032_side,V032｜头部独立图集｜固定图集.003,maid_v081_lighting_normal_2048x1024.png
+02｜待机摆动（V043）,MESH,V032｜05｜酒红蝴蝶结.001,head_v032_bow,V032｜头部独立图集｜固定图集.004,maid_v080_left_rear_basecolor_1024.png
+02｜待机摆动（V043）,MESH,V032｜05｜酒红蝴蝶结.001,head_v032_bow,V032｜头部独立图集｜固定图集.004,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,05｜腿部｜画面左连续腿面.002,leg_left,leg_left｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,05｜腿部｜画面左连续腿面.002,leg_left,leg_left｜RGBA｜固定图集,maid_v080_left_rear_part_id_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,05｜腿部｜画面左连续腿面.002,leg_left,leg_left｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,06｜腿部｜画面右连续腿面.002,leg_right,leg_right｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,06｜腿部｜画面右连续腿面.002,leg_right,leg_right｜RGBA｜固定图集,maid_v080_left_rear_part_id_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,06｜腿部｜画面右连续腿面.002,leg_right,leg_right｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,08｜腿部｜画面左短袜.002,sock_left,sock_left｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,08｜腿部｜画面左短袜.002,sock_left,sock_left｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,09｜腿部｜画面右短袜.002,sock_right,sock_right｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,09｜腿部｜画面右短袜.002,sock_right,sock_right｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,10｜腿部｜画面左鞋.002,shoe_left,shoe_left｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,10｜腿部｜画面左鞋.002,shoe_left,shoe_left｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,11｜腿部｜画面右鞋.002,shoe_right,shoe_right｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,11｜腿部｜画面右鞋.002,shoe_right,shoe_right｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,04｜臀部｜最早原画内搭.002,pelvis,pelvis｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,04｜臀部｜最早原画内搭.002,pelvis,pelvis｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,01｜裙摆｜酒红后摆.002,skirt_back,skirt_back｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,01｜裙摆｜酒红后摆.002,skirt_back,skirt_back｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,18｜裙摆｜浅色前衬.002,skirt_lace,skirt_lace｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,18｜裙摆｜浅色前衬.002,skirt_lace,skirt_lace｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,19｜裙摆｜酒红前摆.002,skirt_front,skirt_front｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,19｜裙摆｜酒红前摆.002,skirt_front,skirt_front｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,20｜裙摆｜右侧滚边.002,skirt_edge,skirt_edge｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,20｜裙摆｜右侧滚边.002,skirt_edge,skirt_edge｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,21｜裙摆｜腰后大蝴蝶结.002,skirt_bow,V034｜skirt_bow｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,21｜裙摆｜腰后大蝴蝶结.002,skirt_bow,V034｜skirt_bow｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,02｜裙摆｜浅色后里层.002,skirt_lace_back,skirt_lace_back｜RGBA.001｜固定图集.001,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,02｜裙摆｜浅色后里层.002,skirt_lace_back,skirt_lace_back｜RGBA.001｜固定图集.001,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,02b｜裙摆｜白色后衬左搭口.002,skirt_lace_back_join,skirt_lace_back｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,02b｜裙摆｜白色后衬左搭口.002,skirt_lace_back_join,skirt_lace_back｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,07｜身体｜躯干与上衣.002,torso,躯干｜背视肩线遮挡｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,07｜身体｜躯干与上衣.002,torso,躯干｜背视肩线遮挡｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,12｜身体｜颈部.002,neck,neck｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,12｜身体｜颈部.002,neck,neck｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,07b｜身体｜肩背领口前景.002,head_occlusion_collar,V032｜肩背领口原图遮挡｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,07b｜身体｜肩背领口前景.002,head_occlusion_collar,V032｜肩背领口原图遮挡｜固定图集,maid_v080_left_rear_part_id_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,07b｜身体｜肩背领口前景.002,head_occlusion_collar,V032｜肩背领口原图遮挡｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,03｜手臂｜远侧完整手臂.002,arm_far,arm_far｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,03｜手臂｜远侧完整手臂.002,arm_far,arm_far｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,22｜手臂｜近侧连续手臂.002,arm_near,V034｜手臂精修｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,22｜手臂｜近侧连续手臂.002,arm_near,V034｜手臂精修｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,23｜手臂｜远侧握持手.002,hand_far,V034｜远手握持边缘｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,23｜手臂｜远侧握持手.002,hand_far,V034｜远手握持边缘｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,24｜手臂｜近侧握持手和腕带.002,hand_near,hand_near｜RGBA｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,24｜手臂｜近侧握持手和腕带.002,hand_near,hand_near｜RGBA｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,14｜枪械｜整体枪体与背带.002,gun,V034｜gun｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,14｜枪械｜整体枪体与背带.002,gun,V034｜gun｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,flash_impact.002,,flash_impact｜RGBA｜固定图集,maid_v080_muzzle_flash_256x128.png
+03｜镜头左移・手臂比例（V047）,MESH,flash_bloom.002,,flash_bloom｜RGBA｜固定图集,maid_v080_muzzle_flash_256x128.png
+03｜镜头左移・手臂比例（V047）,MESH,V032｜01｜后发与头顶.002,head_v032_back,V032｜头部独立图集｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,V032｜01｜后发与头顶.002,head_v032_back,V032｜头部独立图集｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,V032｜02｜侧脸与耳朵.002,head_v032_face,脸部｜原侧角｜固定图集,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,V032｜02｜侧脸与耳朵.002,head_v032_face,脸部｜原侧角｜固定图集,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,V032｜03｜前刘海.002,head_v032_fringe,V032｜头部独立图集｜固定图集.002,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,V032｜03｜前刘海.002,head_v032_fringe,V032｜头部独立图集｜固定图集.002,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,V032｜04｜耳侧发束.002,head_v032_side,V032｜头部独立图集｜固定图集.003,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,V032｜04｜耳侧发束.002,head_v032_side,V032｜头部独立图集｜固定图集.003,maid_v081_lighting_normal_2048x1024.png
+03｜镜头左移・手臂比例（V047）,MESH,V032｜05｜酒红蝴蝶结.002,head_v032_bow,V032｜头部独立图集｜固定图集.004,maid_v080_left_rear_basecolor_1024.png
+03｜镜头左移・手臂比例（V047）,MESH,V032｜05｜酒红蝴蝶结.002,head_v032_bow,V032｜头部独立图集｜固定图集.004,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,05｜腿部｜画面左连续腿面.003,leg_left,leg_left｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,05｜腿部｜画面左连续腿面.003,leg_left,leg_left｜RGBA.001｜固定图集,maid_v080_left_rear_part_id_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,05｜腿部｜画面左连续腿面.003,leg_left,leg_left｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,06｜腿部｜画面右连续腿面.003,leg_right,leg_right｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,06｜腿部｜画面右连续腿面.003,leg_right,leg_right｜RGBA.001｜固定图集,maid_v080_left_rear_part_id_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,06｜腿部｜画面右连续腿面.003,leg_right,leg_right｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,08｜腿部｜画面左短袜.003,sock_left,sock_left｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,08｜腿部｜画面左短袜.003,sock_left,sock_left｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,09｜腿部｜画面右短袜.003,sock_right,sock_right｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,09｜腿部｜画面右短袜.003,sock_right,sock_right｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,10｜腿部｜画面左鞋.003,shoe_left,shoe_left｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,10｜腿部｜画面左鞋.003,shoe_left,shoe_left｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,11｜腿部｜画面右鞋.003,shoe_right,shoe_right｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,11｜腿部｜画面右鞋.003,shoe_right,shoe_right｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,04｜臀部｜最早原画内搭.003,pelvis,pelvis｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,04｜臀部｜最早原画内搭.003,pelvis,pelvis｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,01｜裙摆｜酒红后摆.003,skirt_back,skirt_back｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,01｜裙摆｜酒红后摆.003,skirt_back,skirt_back｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,18｜裙摆｜浅色前衬.003,skirt_lace,skirt_lace｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,18｜裙摆｜浅色前衬.003,skirt_lace,skirt_lace｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,19｜裙摆｜酒红前摆.003,skirt_front,skirt_front｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,19｜裙摆｜酒红前摆.003,skirt_front,skirt_front｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,20｜裙摆｜右侧滚边.003,skirt_edge,skirt_edge｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,20｜裙摆｜右侧滚边.003,skirt_edge,skirt_edge｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,21｜裙摆｜腰后大蝴蝶结.003,skirt_bow,V034｜skirt_bow.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,21｜裙摆｜腰后大蝴蝶结.003,skirt_bow,V034｜skirt_bow.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,02｜裙摆｜浅色后里层.003,skirt_lace_back,skirt_lace_back｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,02｜裙摆｜浅色后里层.003,skirt_lace_back,skirt_lace_back｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,02b｜裙摆｜白色后衬左搭口.003,skirt_lace_back_join,skirt_lace_back｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,02b｜裙摆｜白色后衬左搭口.003,skirt_lace_back_join,skirt_lace_back｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,07｜身体｜躯干与上衣.003,torso,躯干｜背视肩线遮挡.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,07｜身体｜躯干与上衣.003,torso,躯干｜背视肩线遮挡.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,12｜身体｜颈部.003,neck,neck｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,12｜身体｜颈部.003,neck,neck｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,07b｜身体｜肩背领口前景.003,head_occlusion_collar,V032｜肩背领口原图遮挡.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,07b｜身体｜肩背领口前景.003,head_occlusion_collar,V032｜肩背领口原图遮挡.001｜固定图集,maid_v080_left_rear_part_id_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,07b｜身体｜肩背领口前景.003,head_occlusion_collar,V032｜肩背领口原图遮挡.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,03｜手臂｜远侧完整手臂.003,arm_far,arm_far｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,03｜手臂｜远侧完整手臂.003,arm_far,arm_far｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,22｜手臂｜近侧连续手臂.003,arm_near,V034｜手臂精修.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,22｜手臂｜近侧连续手臂.003,arm_near,V034｜手臂精修.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,23｜手臂｜远侧握持手.003,hand_far,V034｜远手握持边缘.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,23｜手臂｜远侧握持手.003,hand_far,V034｜远手握持边缘.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,24｜手臂｜近侧握持手和腕带.003,hand_near,hand_near｜RGBA.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,24｜手臂｜近侧握持手和腕带.003,hand_near,hand_near｜RGBA.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,14｜枪械｜整体枪体与背带.003,gun,V034｜gun.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,14｜枪械｜整体枪体与背带.003,gun,V034｜gun.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,flash_impact.003,,flash_impact｜RGBA｜固定图集,maid_v080_muzzle_flash_256x128.png
+04｜左视・正背独立发饰・右视（V057）,MESH,flash_bloom.003,,flash_bloom｜RGBA｜固定图集,maid_v080_muzzle_flash_256x128.png
+04｜左视・正背独立发饰・右视（V057）,MESH,V032｜01｜后发与头顶.003,head_v032_back,V032｜头部独立图集.005｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,V032｜01｜后发与头顶.003,head_v032_back,V032｜头部独立图集.005｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,V032｜02｜侧脸与耳朵.003,head_v032_face,脸部｜原侧角.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,V032｜02｜侧脸与耳朵.003,head_v032_face,脸部｜原侧角.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,V032｜03｜前刘海.003,head_v032_fringe,V032｜头部独立图集.006｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,V032｜03｜前刘海.003,head_v032_fringe,V032｜头部独立图集.006｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,V032｜04｜耳侧发束.003,head_v032_side,V032｜头部独立图集.007｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,V032｜04｜耳侧发束.003,head_v032_side,V032｜头部独立图集.007｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,V032｜05｜酒红蝴蝶结.003,head_v032_bow,V032｜头部独立图集.008｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,V032｜05｜酒红蝴蝶结.003,head_v032_bow,V032｜头部独立图集.008｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视｜07｜身体｜躯干与上衣,torso,右视｜torso｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视｜07｜身体｜躯干与上衣,torso,右视｜torso｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视｜03｜手臂｜远侧完整手臂,arm_far,右视｜arm_far｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视｜03｜手臂｜远侧完整手臂,arm_far,右视｜arm_far｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视｜22｜手臂｜近侧连续手臂,arm_near,右视｜arm_near｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视｜22｜手臂｜近侧连续手臂,arm_near,右视｜arm_near｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视｜23｜手臂｜远侧握持手,hand_far,右视｜hand_far｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视｜23｜手臂｜远侧握持手,hand_far,右视｜hand_far｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视｜24｜手臂｜近侧握持手和腕带,hand_near,右视｜hand_near｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视｜24｜手臂｜近侧握持手和腕带,hand_near,右视｜hand_near｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视｜14｜枪械｜整体枪体与背带,gun,右视｜gun｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视｜14｜枪械｜整体枪体与背带,gun,右视｜gun｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视｜V032｜01｜后发与头顶,head_v032_back,右视｜head_v032_back.001｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视｜V032｜01｜后发与头顶,head_v032_back,右视｜head_v032_back.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视｜V032｜05｜酒红蝴蝶结,head_v032_bow,右视｜head_v032_bow.001｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视｜V032｜05｜酒红蝴蝶结,head_v032_bow,右视｜head_v032_bow.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜leg_left,leg_left,右独立下身｜leg_left.001｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜leg_left,leg_left,右独立下身｜leg_left.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜leg_right,leg_right,右独立下身｜leg_right.001｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜leg_right,leg_right,右独立下身｜leg_right.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜sock_left,sock_left,image-2 通道面片｜sock_left｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜sock_left,sock_left,image-2 通道面片｜sock_left｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜sock_right,sock_right,image-2 通道面片｜sock_right｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜sock_right,sock_right,image-2 通道面片｜sock_right｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜shoe_left,shoe_left,image-2 通道面片｜shoe_left｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜shoe_left,shoe_left,image-2 通道面片｜shoe_left｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜shoe_right,shoe_right,image-2 通道面片｜shoe_right｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜shoe_right,shoe_right,image-2 通道面片｜shoe_right｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜pelvis,pelvis,右独立下身｜pelvis.001｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜pelvis,pelvis,右独立下身｜pelvis.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_front,skirt_front,image-2 通道面片｜skirt_front.001｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_front,skirt_front,image-2 通道面片｜skirt_front.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_back,skirt_back,image-2 通道面片｜skirt_back.001｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_back,skirt_back,image-2 通道面片｜skirt_back.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_lace,skirt_lace,image-2 通道面片｜skirt_lace.001｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_lace,skirt_lace,image-2 通道面片｜skirt_lace.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_lace_back,skirt_lace_back,image-2 通道面片｜skirt_lace_back.001｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_lace_back,skirt_lace_back,image-2 通道面片｜skirt_lace_back.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_edge,skirt_edge,image-2 通道面片｜skirt_edge.001｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_edge,skirt_edge,image-2 通道面片｜skirt_edge.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_bow,skirt_bow,image-2 通道面片｜skirt_bow.001｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_bow,skirt_bow,image-2 通道面片｜skirt_bow.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_lace_back_join,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join.001｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视独立下身｜skirt_lace_back_join,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜leg_left,leg_left,右独立下身｜leg_left｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜leg_left,leg_left,右独立下身｜leg_left｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜leg_right,leg_right,右独立下身｜leg_right｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜leg_right,leg_right,右独立下身｜leg_right｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜pelvis,pelvis,右独立下身｜pelvis｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜pelvis,pelvis,右独立下身｜pelvis｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_front,skirt_front,image-2 通道面片｜skirt_front｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_front,skirt_front,image-2 通道面片｜skirt_front｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_back,skirt_back,image-2 通道面片｜skirt_back｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_back,skirt_back,image-2 通道面片｜skirt_back｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_lace,skirt_lace,image-2 通道面片｜skirt_lace｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_lace,skirt_lace,image-2 通道面片｜skirt_lace｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_lace_back,skirt_lace_back,image-2 通道面片｜skirt_lace_back｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_lace_back,skirt_lace_back,image-2 通道面片｜skirt_lace_back｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_edge,skirt_edge,image-2 通道面片｜skirt_edge｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_edge,skirt_edge,image-2 通道面片｜skirt_edge｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_bow,skirt_bow,image-2 通道面片｜skirt_bow｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_bow,skirt_bow,image-2 通道面片｜skirt_bow｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_lace_back_join,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join｜固定图集,maid_v080_right_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,右视换面原件｜skirt_lace_back_join,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,正背｜后发,,正背｜后发｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,正背｜后发,,正背｜后发｜固定图集,maid_v081_lighting_normal_2048x1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,正背｜独立蝴蝶结,,正背｜独立蝴蝶结｜固定图集,maid_v080_left_rear_basecolor_1024.png
+04｜左视・正背独立发饰・右视（V057）,MESH,正背｜独立蝴蝶结,,正背｜独立蝴蝶结｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,05｜腿部｜画面左连续腿面.004,leg_left,leg_left｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,05｜腿部｜画面左连续腿面.004,leg_left,leg_left｜RGBA.002｜固定图集,maid_v080_left_rear_part_id_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,05｜腿部｜画面左连续腿面.004,leg_left,leg_left｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,06｜腿部｜画面右连续腿面.004,leg_right,leg_right｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,06｜腿部｜画面右连续腿面.004,leg_right,leg_right｜RGBA.002｜固定图集,maid_v080_left_rear_part_id_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,06｜腿部｜画面右连续腿面.004,leg_right,leg_right｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,08｜腿部｜画面左短袜.004,sock_left,sock_left｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,08｜腿部｜画面左短袜.004,sock_left,sock_left｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,09｜腿部｜画面右短袜.004,sock_right,sock_right｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,09｜腿部｜画面右短袜.004,sock_right,sock_right｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,10｜腿部｜画面左鞋.004,shoe_left,shoe_left｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,10｜腿部｜画面左鞋.004,shoe_left,shoe_left｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,11｜腿部｜画面右鞋.004,shoe_right,shoe_right｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,11｜腿部｜画面右鞋.004,shoe_right,shoe_right｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,04｜臀部｜最早原画内搭.004,pelvis,pelvis｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,04｜臀部｜最早原画内搭.004,pelvis,pelvis｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,01｜裙摆｜酒红后摆.004,skirt_back,skirt_back｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,01｜裙摆｜酒红后摆.004,skirt_back,skirt_back｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,18｜裙摆｜浅色前衬.004,skirt_lace,skirt_lace｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,18｜裙摆｜浅色前衬.004,skirt_lace,skirt_lace｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,19｜裙摆｜酒红前摆.004,skirt_front,skirt_front｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,19｜裙摆｜酒红前摆.004,skirt_front,skirt_front｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,20｜裙摆｜右侧滚边.004,skirt_edge,正背｜滚边肩线收口｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,20｜裙摆｜右侧滚边.004,skirt_edge,正背｜滚边肩线收口｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,21｜裙摆｜腰后大蝴蝶结.004,skirt_bow,V034｜skirt_bow.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,21｜裙摆｜腰后大蝴蝶结.004,skirt_bow,V034｜skirt_bow.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,02｜裙摆｜浅色后里层.004,skirt_lace_back,skirt_lace_back｜RGBA.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,02｜裙摆｜浅色后里层.004,skirt_lace_back,skirt_lace_back｜RGBA.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,02b｜裙摆｜白色后衬左搭口.004,skirt_lace_back_join,skirt_lace_back｜RGBA.005｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,02b｜裙摆｜白色后衬左搭口.004,skirt_lace_back_join,skirt_lace_back｜RGBA.005｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,07｜身体｜躯干与上衣.004,torso,躯干｜背视肩线遮挡.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,07｜身体｜躯干与上衣.004,torso,躯干｜背视肩线遮挡.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,12｜身体｜颈部.004,neck,neck｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,12｜身体｜颈部.004,neck,neck｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,07b｜身体｜肩背领口前景.004,head_occlusion_collar,V032｜肩背领口原图遮挡.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,07b｜身体｜肩背领口前景.004,head_occlusion_collar,V032｜肩背领口原图遮挡.002｜固定图集,maid_v080_left_rear_part_id_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,07b｜身体｜肩背领口前景.004,head_occlusion_collar,V032｜肩背领口原图遮挡.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,22｜手臂｜近侧连续手臂.004,arm_near,V034｜手臂精修.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,22｜手臂｜近侧连续手臂.004,arm_near,V034｜手臂精修.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,flash_impact.004,,flash_impact｜RGBA.001｜固定图集,maid_v080_muzzle_flash_256x128.png
+05｜正背待机・头位左下微调（V064）,MESH,flash_bloom.004,,flash_bloom｜RGBA.001｜固定图集,maid_v080_muzzle_flash_256x128.png
+05｜正背待机・头位左下微调（V064）,MESH,V032｜01｜后发与头顶.004,head_v032_back,V032｜头部独立图集.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,V032｜01｜后发与头顶.004,head_v032_back,V032｜头部独立图集.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,V032｜02｜侧脸与耳朵.004,head_v032_face,脸部｜原侧角.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,V032｜02｜侧脸与耳朵.004,head_v032_face,脸部｜原侧角.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,V032｜03｜前刘海.004,head_v032_fringe,V032｜头部独立图集.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,V032｜03｜前刘海.004,head_v032_fringe,V032｜头部独立图集.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,V032｜04｜耳侧发束.004,head_v032_side,V032｜头部独立图集.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,V032｜04｜耳侧发束.004,head_v032_side,V032｜头部独立图集.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,V032｜05｜酒红蝴蝶结.004,head_v032_bow,V032｜头部独立图集.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,V032｜05｜酒红蝴蝶结.004,head_v032_bow,V032｜头部独立图集.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视｜07｜身体｜躯干与上衣.001,torso,右视｜torso.001｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视｜07｜身体｜躯干与上衣.001,torso,右视｜torso.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视｜03｜手臂｜远侧完整手臂.001,arm_far,右视｜arm_far.001｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视｜03｜手臂｜远侧完整手臂.001,arm_far,右视｜arm_far.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视｜22｜手臂｜近侧连续手臂.001,arm_near,右视｜arm_near.001｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视｜22｜手臂｜近侧连续手臂.001,arm_near,右视｜arm_near.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视｜23｜手臂｜远侧握持手.001,hand_far,右视｜hand_far.001｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视｜23｜手臂｜远侧握持手.001,hand_far,右视｜hand_far.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视｜24｜手臂｜近侧握持手和腕带.001,hand_near,右视｜hand_near.001｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视｜24｜手臂｜近侧握持手和腕带.001,hand_near,右视｜hand_near.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视｜14｜枪械｜整体枪体与背带.001,gun,右视｜gun.001｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视｜14｜枪械｜整体枪体与背带.001,gun,右视｜gun.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视｜V032｜01｜后发与头顶.001,head_v032_back,右视｜head_v032_back.002｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视｜V032｜01｜后发与头顶.001,head_v032_back,右视｜head_v032_back.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视｜V032｜05｜酒红蝴蝶结.001,head_v032_bow,右视｜head_v032_bow.002｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视｜V032｜05｜酒红蝴蝶结.001,head_v032_bow,右视｜head_v032_bow.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜leg_left.001,leg_left,右独立下身｜leg_left.002｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜leg_left.001,leg_left,右独立下身｜leg_left.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜leg_right.001,leg_right,右独立下身｜leg_right.002｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜leg_right.001,leg_right,右独立下身｜leg_right.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜sock_left.001,sock_left,image-2 通道面片｜sock_left.001｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜sock_left.001,sock_left,image-2 通道面片｜sock_left.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜sock_right.001,sock_right,image-2 通道面片｜sock_right.001｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜sock_right.001,sock_right,image-2 通道面片｜sock_right.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜shoe_left.001,shoe_left,image-2 通道面片｜shoe_left.001｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜shoe_left.001,shoe_left,image-2 通道面片｜shoe_left.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜shoe_right.001,shoe_right,image-2 通道面片｜shoe_right.001｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜shoe_right.001,shoe_right,image-2 通道面片｜shoe_right.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜pelvis.001,pelvis,右独立下身｜pelvis.002｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜pelvis.001,pelvis,右独立下身｜pelvis.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_front.001,skirt_front,image-2 通道面片｜skirt_front.002｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_front.001,skirt_front,image-2 通道面片｜skirt_front.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_back.001,skirt_back,image-2 通道面片｜skirt_back.002｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_back.001,skirt_back,image-2 通道面片｜skirt_back.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_lace.001,skirt_lace,image-2 通道面片｜skirt_lace.002｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_lace.001,skirt_lace,image-2 通道面片｜skirt_lace.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_lace_back.001,skirt_lace_back,image-2 通道面片｜skirt_lace_back.002｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_lace_back.001,skirt_lace_back,image-2 通道面片｜skirt_lace_back.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_edge.001,skirt_edge,image-2 通道面片｜skirt_edge.002｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_edge.001,skirt_edge,image-2 通道面片｜skirt_edge.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_bow.001,skirt_bow,image-2 通道面片｜skirt_bow.002｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_bow.001,skirt_bow,image-2 通道面片｜skirt_bow.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_lace_back_join.001,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join.002｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视独立下身｜skirt_lace_back_join.001,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜leg_left.001,leg_left,右独立下身｜leg_left.003｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜leg_left.001,leg_left,右独立下身｜leg_left.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜leg_right.001,leg_right,右独立下身｜leg_right.003｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜leg_right.001,leg_right,右独立下身｜leg_right.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜pelvis.001,pelvis,右独立下身｜pelvis.003｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜pelvis.001,pelvis,右独立下身｜pelvis.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_front.001,skirt_front,image-2 通道面片｜skirt_front.003｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_front.001,skirt_front,image-2 通道面片｜skirt_front.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_back.001,skirt_back,image-2 通道面片｜skirt_back.003｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_back.001,skirt_back,image-2 通道面片｜skirt_back.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_lace.001,skirt_lace,image-2 通道面片｜skirt_lace.003｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_lace.001,skirt_lace,image-2 通道面片｜skirt_lace.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_lace_back.001,skirt_lace_back,image-2 通道面片｜skirt_lace_back.003｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_lace_back.001,skirt_lace_back,image-2 通道面片｜skirt_lace_back.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_edge.001,skirt_edge,image-2 通道面片｜skirt_edge.003｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_edge.001,skirt_edge,image-2 通道面片｜skirt_edge.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_bow.001,skirt_bow,image-2 通道面片｜skirt_bow.003｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_bow.001,skirt_bow,image-2 通道面片｜skirt_bow.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_lace_back_join.001,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join.003｜固定图集,maid_v080_right_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,右视换面原件｜skirt_lace_back_join.001,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,正背｜后发.001,,正背｜后发.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,正背｜后发.001,,正背｜后发.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,正背｜独立蝴蝶结.001,,正背｜独立蝴蝶结.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,正背｜独立蝴蝶结.001,,正背｜独立蝴蝶结.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,03｜手臂｜远侧完整手臂.004,arm_far,arm_far｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,03｜手臂｜远侧完整手臂.004,arm_far,arm_far｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,24｜手臂｜近侧握持手和腕带.004,hand_near,hand_near｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,24｜手臂｜近侧握持手和腕带.004,hand_near,hand_near｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,23｜手臂｜远侧握持手.004,hand_far,V034｜远手握持边缘.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,23｜手臂｜远侧握持手.004,hand_far,V034｜远手握持边缘.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+05｜正背待机・头位左下微调（V064）,MESH,14｜枪械｜整体枪体与背带.004,gun,V034｜gun.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+05｜正背待机・头位左下微调（V064）,MESH,14｜枪械｜整体枪体与背带.004,gun,V034｜gun.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,转角｜入场连续臂面,arm_near,V034｜手臂精修.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,转角｜入场连续臂面,arm_near,V034｜手臂精修.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,05｜腿部｜画面左连续腿面.005,leg_left,leg_left｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,05｜腿部｜画面左连续腿面.005,leg_left,leg_left｜RGBA.003｜固定图集,maid_v080_left_rear_part_id_1024.png
+06｜左视・正背・右后视（V065）,MESH,05｜腿部｜画面左连续腿面.005,leg_left,leg_left｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,06｜腿部｜画面右连续腿面.005,leg_right,leg_right｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,06｜腿部｜画面右连续腿面.005,leg_right,leg_right｜RGBA.003｜固定图集,maid_v080_left_rear_part_id_1024.png
+06｜左视・正背・右后视（V065）,MESH,06｜腿部｜画面右连续腿面.005,leg_right,leg_right｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,08｜腿部｜画面左短袜.005,sock_left,sock_left｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,08｜腿部｜画面左短袜.005,sock_left,sock_left｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,09｜腿部｜画面右短袜.005,sock_right,sock_right｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,09｜腿部｜画面右短袜.005,sock_right,sock_right｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,10｜腿部｜画面左鞋.005,shoe_left,shoe_left｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,10｜腿部｜画面左鞋.005,shoe_left,shoe_left｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,11｜腿部｜画面右鞋.005,shoe_right,shoe_right｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,11｜腿部｜画面右鞋.005,shoe_right,shoe_right｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,04｜臀部｜最早原画内搭.005,pelvis,pelvis｜RGBA.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,04｜臀部｜最早原画内搭.005,pelvis,pelvis｜RGBA.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,01｜裙摆｜酒红后摆.005,skirt_back,skirt_back｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,01｜裙摆｜酒红后摆.005,skirt_back,skirt_back｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,18｜裙摆｜浅色前衬.005,skirt_lace,skirt_lace｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,18｜裙摆｜浅色前衬.005,skirt_lace,skirt_lace｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,19｜裙摆｜酒红前摆.005,skirt_front,skirt_front｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,19｜裙摆｜酒红前摆.005,skirt_front,skirt_front｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,20｜裙摆｜右侧滚边.005,skirt_edge,正背｜滚边肩线收口.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,20｜裙摆｜右侧滚边.005,skirt_edge,正背｜滚边肩线收口.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,21｜裙摆｜腰后大蝴蝶结.005,skirt_bow,V034｜skirt_bow.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,21｜裙摆｜腰后大蝴蝶结.005,skirt_bow,V034｜skirt_bow.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,02｜裙摆｜浅色后里层.005,skirt_lace_back,skirt_lace_back｜RGBA.006｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,02｜裙摆｜浅色后里层.005,skirt_lace_back,skirt_lace_back｜RGBA.006｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,02b｜裙摆｜白色后衬左搭口.005,skirt_lace_back_join,skirt_lace_back｜RGBA.007｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,02b｜裙摆｜白色后衬左搭口.005,skirt_lace_back_join,skirt_lace_back｜RGBA.007｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,07｜身体｜躯干与上衣.005,torso,躯干｜背视肩线遮挡.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,07｜身体｜躯干与上衣.005,torso,躯干｜背视肩线遮挡.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,12｜身体｜颈部.005,neck,neck｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,12｜身体｜颈部.005,neck,neck｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,07b｜身体｜肩背领口前景.005,head_occlusion_collar,V032｜肩背领口原图遮挡.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,07b｜身体｜肩背领口前景.005,head_occlusion_collar,V032｜肩背领口原图遮挡.003｜固定图集,maid_v080_left_rear_part_id_1024.png
+06｜左视・正背・右后视（V065）,MESH,07b｜身体｜肩背领口前景.005,head_occlusion_collar,V032｜肩背领口原图遮挡.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,22｜手臂｜近侧连续手臂.005,arm_near,V034｜手臂精修.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,22｜手臂｜近侧连续手臂.005,arm_near,V034｜手臂精修.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,flash_impact.005,,flash_impact｜RGBA.002｜固定图集,maid_v080_muzzle_flash_256x128.png
+06｜左视・正背・右后视（V065）,MESH,flash_bloom.005,,flash_bloom｜RGBA.002｜固定图集,maid_v080_muzzle_flash_256x128.png
+06｜左视・正背・右后视（V065）,MESH,V032｜01｜后发与头顶.005,head_v032_back,V032｜头部独立图集.009｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,V032｜01｜后发与头顶.005,head_v032_back,V032｜头部独立图集.009｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,V032｜02｜侧脸与耳朵.005,head_v032_face,脸部｜原侧角.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,V032｜02｜侧脸与耳朵.005,head_v032_face,脸部｜原侧角.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,V032｜03｜前刘海.005,head_v032_fringe,V032｜头部独立图集.010｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,V032｜03｜前刘海.005,head_v032_fringe,V032｜头部独立图集.010｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,V032｜04｜耳侧发束.005,head_v032_side,V032｜头部独立图集.011｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,V032｜04｜耳侧发束.005,head_v032_side,V032｜头部独立图集.011｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,V032｜05｜酒红蝴蝶结.005,head_v032_bow,V032｜头部独立图集.012｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,V032｜05｜酒红蝴蝶结.005,head_v032_bow,V032｜头部独立图集.012｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视｜07｜身体｜躯干与上衣.002,torso,右视｜torso.002｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视｜07｜身体｜躯干与上衣.002,torso,右视｜torso.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视｜03｜手臂｜远侧完整手臂.002,arm_far,右视｜arm_far.002｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视｜03｜手臂｜远侧完整手臂.002,arm_far,右视｜arm_far.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视｜22｜手臂｜近侧连续手臂.002,arm_near,右视｜arm_near.002｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视｜22｜手臂｜近侧连续手臂.002,arm_near,右视｜arm_near.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视｜23｜手臂｜远侧握持手.002,hand_far,右视｜hand_far.002｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视｜23｜手臂｜远侧握持手.002,hand_far,右视｜hand_far.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视｜24｜手臂｜近侧握持手和腕带.002,hand_near,右视｜hand_near.002｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视｜24｜手臂｜近侧握持手和腕带.002,hand_near,右视｜hand_near.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视｜14｜枪械｜整体枪体与背带.002,gun,右视｜gun.002｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视｜14｜枪械｜整体枪体与背带.002,gun,右视｜gun.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视｜V032｜01｜后发与头顶.002,head_v032_back,右视｜head_v032_back.003｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视｜V032｜01｜后发与头顶.002,head_v032_back,右视｜head_v032_back.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视｜V032｜05｜酒红蝴蝶结.002,head_v032_bow,右视｜head_v032_bow.003｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视｜V032｜05｜酒红蝴蝶结.002,head_v032_bow,右视｜head_v032_bow.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜leg_left.002,leg_left,右独立下身｜leg_left.004｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜leg_left.002,leg_left,右独立下身｜leg_left.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜leg_right.002,leg_right,右独立下身｜leg_right.004｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜leg_right.002,leg_right,右独立下身｜leg_right.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜sock_left.002,sock_left,image-2 通道面片｜sock_left.002｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜sock_left.002,sock_left,image-2 通道面片｜sock_left.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜sock_right.002,sock_right,image-2 通道面片｜sock_right.002｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜sock_right.002,sock_right,image-2 通道面片｜sock_right.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜shoe_left.002,shoe_left,image-2 通道面片｜shoe_left.002｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜shoe_left.002,shoe_left,image-2 通道面片｜shoe_left.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜shoe_right.002,shoe_right,image-2 通道面片｜shoe_right.002｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜shoe_right.002,shoe_right,image-2 通道面片｜shoe_right.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜pelvis.002,pelvis,右独立下身｜pelvis.004｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜pelvis.002,pelvis,右独立下身｜pelvis.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_front.002,skirt_front,image-2 通道面片｜skirt_front.004｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_front.002,skirt_front,image-2 通道面片｜skirt_front.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_back.002,skirt_back,image-2 通道面片｜skirt_back.004｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_back.002,skirt_back,image-2 通道面片｜skirt_back.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_lace.002,skirt_lace,image-2 通道面片｜skirt_lace.004｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_lace.002,skirt_lace,image-2 通道面片｜skirt_lace.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_lace_back.002,skirt_lace_back,image-2 通道面片｜skirt_lace_back.004｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_lace_back.002,skirt_lace_back,image-2 通道面片｜skirt_lace_back.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_edge.002,skirt_edge,image-2 通道面片｜skirt_edge.004｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_edge.002,skirt_edge,image-2 通道面片｜skirt_edge.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_bow.002,skirt_bow,image-2 通道面片｜skirt_bow.004｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_bow.002,skirt_bow,image-2 通道面片｜skirt_bow.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_lace_back_join.002,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join.004｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视独立下身｜skirt_lace_back_join.002,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜leg_left.002,leg_left,右独立下身｜leg_left.005｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜leg_left.002,leg_left,右独立下身｜leg_left.005｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜leg_right.002,leg_right,右独立下身｜leg_right.005｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜leg_right.002,leg_right,右独立下身｜leg_right.005｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜pelvis.002,pelvis,右独立下身｜pelvis.005｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜pelvis.002,pelvis,右独立下身｜pelvis.005｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_front.002,skirt_front,image-2 通道面片｜skirt_front.005｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_front.002,skirt_front,image-2 通道面片｜skirt_front.005｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_back.002,skirt_back,image-2 通道面片｜skirt_back.005｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_back.002,skirt_back,image-2 通道面片｜skirt_back.005｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_lace.002,skirt_lace,image-2 通道面片｜skirt_lace.005｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_lace.002,skirt_lace,image-2 通道面片｜skirt_lace.005｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_lace_back.002,skirt_lace_back,image-2 通道面片｜skirt_lace_back.005｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_lace_back.002,skirt_lace_back,image-2 通道面片｜skirt_lace_back.005｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_edge.002,skirt_edge,image-2 通道面片｜skirt_edge.005｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_edge.002,skirt_edge,image-2 通道面片｜skirt_edge.005｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_bow.002,skirt_bow,image-2 通道面片｜skirt_bow.005｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_bow.002,skirt_bow,image-2 通道面片｜skirt_bow.005｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_lace_back_join.002,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join.005｜固定图集,maid_v080_right_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,右视换面原件｜skirt_lace_back_join.002,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join.005｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,正背｜后发.002,,正背｜后发.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,正背｜后发.002,,正背｜后发.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,正背｜独立蝴蝶结.002,,正背｜独立蝴蝶结.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,正背｜独立蝴蝶结.002,,正背｜独立蝴蝶结.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,03｜手臂｜远侧完整手臂.005,arm_far,arm_far｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,03｜手臂｜远侧完整手臂.005,arm_far,arm_far｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,24｜手臂｜近侧握持手和腕带.005,hand_near,hand_near｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,24｜手臂｜近侧握持手和腕带.005,hand_near,hand_near｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,23｜手臂｜远侧握持手.005,hand_far,V034｜远手握持边缘.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,23｜手臂｜远侧握持手.005,hand_far,V034｜远手握持边缘.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+06｜左视・正背・右后视（V065）,MESH,14｜枪械｜整体枪体与背带.005,gun,V034｜gun.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+06｜左视・正背・右后视（V065）,MESH,14｜枪械｜整体枪体与背带.005,gun,V034｜gun.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜skirt_back,skirt_back,左背面｜skirt_back,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜skirt_back,skirt_back,左背面｜skirt_back,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜skirt_back,skirt_back,右面｜skirt_back,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜skirt_back,skirt_back,右面｜skirt_back,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜skirt_lace_back,skirt_lace_back,左背面｜skirt_lace_back,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜skirt_lace_back,skirt_lace_back,左背面｜skirt_lace_back,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜skirt_lace_back,skirt_lace_back,右面｜skirt_lace_back,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜skirt_lace_back,skirt_lace_back,右面｜skirt_lace_back,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜skirt_lace_back_join,skirt_lace_back_join,左背面｜skirt_lace_back_join,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜skirt_lace_back_join,skirt_lace_back_join,左背面｜skirt_lace_back_join,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜skirt_lace_back_join,skirt_lace_back_join,右面｜skirt_lace_back_join,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜skirt_lace_back_join,skirt_lace_back_join,右面｜skirt_lace_back_join,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜pelvis4,pelvis4,左背面｜pelvis4,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜pelvis4,pelvis4,左背面｜pelvis4,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜pelvis5,pelvis5,左背面｜pelvis5,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜pelvis5,pelvis5,左背面｜pelvis5,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜pelvis5,pelvis5,右面｜pelvis5,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜pelvis5,pelvis5,右面｜pelvis5,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜leg_right,leg_right,左背面｜leg_right,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜leg_right,leg_right,左背面｜leg_right,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜leg_right,leg_right,右面｜leg_right,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜leg_right,leg_right,右面｜leg_right,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜sock_right,sock_right,左背面｜sock_right,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜sock_right,sock_right,左背面｜sock_right,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜sock_right,sock_right,右面｜sock_right,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜sock_right,sock_right,右面｜sock_right,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜shoe_right,shoe_right,左背面｜shoe_right,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜shoe_right,shoe_right,左背面｜shoe_right,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜shoe_right,shoe_right,右面｜shoe_right,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜shoe_right,shoe_right,右面｜shoe_right,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜leg_left,leg_left,左背面｜leg_left,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜leg_left,leg_left,左背面｜leg_left,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜leg_left,leg_left,右面｜leg_left,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜leg_left,leg_left,右面｜leg_left,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜sock_left,sock_left,左背面｜sock_left,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜sock_left,sock_left,左背面｜sock_left,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜sock_left,sock_left,右面｜sock_left,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜sock_left,sock_left,右面｜sock_left,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜shoe_left,shoe_left,左背面｜shoe_left,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜shoe_left,shoe_left,左背面｜shoe_left,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜shoe_left,shoe_left,右面｜shoe_left,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜shoe_left,shoe_left,右面｜shoe_left,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜arm_far,arm_far,左背面｜arm_far,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜arm_far,arm_far,左背面｜arm_far,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜arm_far,arm_far,右面｜arm_far,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜arm_far,arm_far,右面｜arm_far,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜gun,gun,左背面｜gun,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜gun,gun,左背面｜gun,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜gun,gun,右面｜gun,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜gun,gun,右面｜gun,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜hand_far,hand_far,左背面｜hand_far,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜hand_far,hand_far,左背面｜hand_far,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜hand_far,hand_far,右面｜hand_far,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜hand_far,hand_far,右面｜hand_far,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜hand_near,hand_near,左背面｜hand_near,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜hand_near,hand_near,左背面｜hand_near,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜hand_near,hand_near,右面｜hand_near,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜hand_near,hand_near,右面｜hand_near,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜torso,torso,左背面｜torso,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜torso,torso,左背面｜torso,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜torso,torso,右面｜torso,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜torso,torso,右面｜torso,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜neck,neck,左背面｜neck,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜neck,neck,左背面｜neck,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜head_occlusion_collar,head_occlusion_collar,左背面｜head_occlusion_collar,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜head_occlusion_collar,head_occlusion_collar,左背面｜head_occlusion_collar,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜head_v032_back,head_v032_back,左背面｜head_v032_back,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜head_v032_back,head_v032_back,左背面｜head_v032_back,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜head_v032_back,head_v032_back,右面｜head_v032_back,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜head_v032_back,head_v032_back,右面｜head_v032_back,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜head_v032_face,head_v032_face,左背面｜head_v032_face,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜head_v032_face,head_v032_face,左背面｜head_v032_face,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜head_v032_fringe,head_v032_fringe,左背面｜head_v032_fringe,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜head_v032_fringe,head_v032_fringe,左背面｜head_v032_fringe,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜head_v032_side,head_v032_side,左背面｜head_v032_side,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜head_v032_side,head_v032_side,左背面｜head_v032_side,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜head_v032_bow,head_v032_bow,左背面｜head_v032_bow,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜head_v032_bow,head_v032_bow,左背面｜head_v032_bow,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜head_v032_bow,head_v032_bow,右面｜head_v032_bow,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜head_v032_bow,head_v032_bow,右面｜head_v032_bow,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜rearhead,rearhead,左背面｜rearhead,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜rearhead,rearhead,左背面｜rearhead,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜rearbow,rearbow,左背面｜rearbow,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜rearbow,rearbow,左背面｜rearbow,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜arm_near,arm_near,左背面｜arm_near,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜arm_near,arm_near,左背面｜arm_near,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜arm_near,arm_near,右面｜arm_near,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜arm_near,arm_near,右面｜arm_near,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜skirt_lace,skirt_lace,左背面｜skirt_lace,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜skirt_lace,skirt_lace,左背面｜skirt_lace,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜skirt_lace,skirt_lace,右面｜skirt_lace,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜skirt_lace,skirt_lace,右面｜skirt_lace,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜skirt_front,skirt_front,左背面｜skirt_front,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜skirt_front,skirt_front,左背面｜skirt_front,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜skirt_front,skirt_front,右面｜skirt_front,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜skirt_front,skirt_front,右面｜skirt_front,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜skirt_edge,skirt_edge,左背面｜skirt_edge,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜skirt_edge,skirt_edge,左背面｜skirt_edge,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜skirt_edge,skirt_edge,右面｜skirt_edge,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜skirt_edge,skirt_edge,右面｜skirt_edge,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜skirt_bow,skirt_bow,左背面｜skirt_bow,maid_v080_left_rear_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,左背面｜skirt_bow,skirt_bow,左背面｜skirt_bow,maid_v081_lighting_normal_2048x1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜skirt_bow,skirt_bow,右面｜skirt_bow,maid_v080_right_basecolor_1024.png
+07｜固定UV曲面转场（V077）,MESH,右面｜skirt_bow,skirt_bow,右面｜skirt_bow,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜05｜腿部｜画面左连续腿面,leg_left,leg_left｜RGBA.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜05｜腿部｜画面左连续腿面,leg_left,leg_left｜RGBA.004｜固定图集,maid_v080_left_rear_part_id_1024.png
+09｜正背射击（V075）,MESH,背射｜05｜腿部｜画面左连续腿面,leg_left,leg_left｜RGBA.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜06｜腿部｜画面右连续腿面,leg_right,leg_right｜RGBA.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜06｜腿部｜画面右连续腿面,leg_right,leg_right｜RGBA.004｜固定图集,maid_v080_left_rear_part_id_1024.png
+09｜正背射击（V075）,MESH,背射｜06｜腿部｜画面右连续腿面,leg_right,leg_right｜RGBA.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜08｜腿部｜画面左短袜,sock_left,sock_left｜RGBA.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜08｜腿部｜画面左短袜,sock_left,sock_left｜RGBA.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜09｜腿部｜画面右短袜,sock_right,sock_right｜RGBA.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜09｜腿部｜画面右短袜,sock_right,sock_right｜RGBA.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜10｜腿部｜画面左鞋,shoe_left,shoe_left｜RGBA.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜10｜腿部｜画面左鞋,shoe_left,shoe_left｜RGBA.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜11｜腿部｜画面右鞋,shoe_right,shoe_right｜RGBA.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜11｜腿部｜画面右鞋,shoe_right,shoe_right｜RGBA.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜04｜臀部｜最早原画内搭,pelvis,pelvis｜RGBA.005｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜04｜臀部｜最早原画内搭,pelvis,pelvis｜RGBA.005｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜01｜裙摆｜酒红后摆,skirt_back,skirt_back｜RGBA.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜01｜裙摆｜酒红后摆,skirt_back,skirt_back｜RGBA.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜18｜裙摆｜浅色前衬,skirt_lace,skirt_lace｜RGBA.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜18｜裙摆｜浅色前衬,skirt_lace,skirt_lace｜RGBA.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜19｜裙摆｜酒红前摆,skirt_front,skirt_front｜RGBA.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜19｜裙摆｜酒红前摆,skirt_front,skirt_front｜RGBA.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜20｜裙摆｜右侧滚边,skirt_edge,正背｜滚边肩线收口.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜20｜裙摆｜右侧滚边,skirt_edge,正背｜滚边肩线收口.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜21｜裙摆｜腰后大蝴蝶结,skirt_bow,V034｜skirt_bow.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜21｜裙摆｜腰后大蝴蝶结,skirt_bow,V034｜skirt_bow.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜02｜裙摆｜浅色后里层,skirt_lace_back,skirt_lace_back｜RGBA.008｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜02｜裙摆｜浅色后里层,skirt_lace_back,skirt_lace_back｜RGBA.008｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜02b｜裙摆｜白色后衬左搭口,skirt_lace_back_join,skirt_lace_back｜RGBA.009｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜02b｜裙摆｜白色后衬左搭口,skirt_lace_back_join,skirt_lace_back｜RGBA.009｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜07｜身体｜躯干与上衣,torso,躯干｜背视肩线遮挡.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜07｜身体｜躯干与上衣,torso,躯干｜背视肩线遮挡.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜12｜身体｜颈部,neck,neck｜RGBA.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜12｜身体｜颈部,neck,neck｜RGBA.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜07b｜身体｜肩背领口前景,head_occlusion_collar,V032｜肩背领口原图遮挡.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜07b｜身体｜肩背领口前景,head_occlusion_collar,V032｜肩背领口原图遮挡.004｜固定图集,maid_v080_left_rear_part_id_1024.png
+09｜正背射击（V075）,MESH,背射｜07b｜身体｜肩背领口前景,head_occlusion_collar,V032｜肩背领口原图遮挡.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜22｜手臂｜近侧连续手臂,arm_near,V034｜手臂精修.005｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜22｜手臂｜近侧连续手臂,arm_near,V034｜手臂精修.005｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜正背｜后发,rearhead,正背｜后发.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜正背｜后发,rearhead,正背｜后发.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+09｜正背射击（V075）,MESH,背射｜正背｜独立蝴蝶结,rearbow,正背｜独立蝴蝶结.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+09｜正背射击（V075）,MESH,背射｜正背｜独立蝴蝶结,rearbow,正背｜独立蝴蝶结.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视｜07｜身体｜躯干与上衣,torso,右视｜torso.003｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视｜07｜身体｜躯干与上衣,torso,右视｜torso.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视｜03｜手臂｜远侧完整手臂,arm_far,右视｜arm_far.003｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视｜03｜手臂｜远侧完整手臂,arm_far,右视｜arm_far.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视｜22｜手臂｜近侧连续手臂,arm_near,右视｜arm_near.003｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视｜22｜手臂｜近侧连续手臂,arm_near,右视｜arm_near.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视｜23｜手臂｜远侧握持手,hand_far,右视｜hand_far.003｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视｜23｜手臂｜远侧握持手,hand_far,右视｜hand_far.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视｜24｜手臂｜近侧握持手和腕带,hand_near,右视｜hand_near.003｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视｜24｜手臂｜近侧握持手和腕带,hand_near,右视｜hand_near.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视｜14｜枪械｜整体枪体与背带,gun,右视｜gun.003｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视｜14｜枪械｜整体枪体与背带,gun,右视｜gun.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视｜V032｜01｜后发与头顶,head_v032_back,右视｜head_v032_back.004｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视｜V032｜01｜后发与头顶,head_v032_back,右视｜head_v032_back.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视｜V032｜05｜酒红蝴蝶结,head_v032_bow,右视｜head_v032_bow.004｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视｜V032｜05｜酒红蝴蝶结,head_v032_bow,右视｜head_v032_bow.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜leg_left,leg_left,右独立下身｜leg_left.006｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜leg_left,leg_left,右独立下身｜leg_left.006｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜leg_right,leg_right,右独立下身｜leg_right.006｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜leg_right,leg_right,右独立下身｜leg_right.006｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜sock_left,sock_left,image-2 通道面片｜sock_left.003｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜sock_left,sock_left,image-2 通道面片｜sock_left.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜sock_right,sock_right,image-2 通道面片｜sock_right.003｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜sock_right,sock_right,image-2 通道面片｜sock_right.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜shoe_left,shoe_left,image-2 通道面片｜shoe_left.003｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜shoe_left,shoe_left,image-2 通道面片｜shoe_left.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜shoe_right,shoe_right,image-2 通道面片｜shoe_right.003｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜shoe_right,shoe_right,image-2 通道面片｜shoe_right.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜pelvis,pelvis,右独立下身｜pelvis.006｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜pelvis,pelvis,右独立下身｜pelvis.006｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_front,skirt_front,image-2 通道面片｜skirt_front.006｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_front,skirt_front,image-2 通道面片｜skirt_front.006｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_back,skirt_back,image-2 通道面片｜skirt_back.006｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_back,skirt_back,image-2 通道面片｜skirt_back.006｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_lace,skirt_lace,image-2 通道面片｜skirt_lace.006｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_lace,skirt_lace,image-2 通道面片｜skirt_lace.006｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_lace_back,skirt_lace_back,image-2 通道面片｜skirt_lace_back.006｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_lace_back,skirt_lace_back,image-2 通道面片｜skirt_lace_back.006｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_edge,skirt_edge,image-2 通道面片｜skirt_edge.006｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_edge,skirt_edge,image-2 通道面片｜skirt_edge.006｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_bow,skirt_bow,image-2 通道面片｜skirt_bow.006｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_bow,skirt_bow,image-2 通道面片｜skirt_bow.006｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_lace_back_join,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join.006｜固定图集,maid_v080_right_basecolor_1024.png
+10｜右后视射击（V070）,MESH,右射｜右视独立下身｜skirt_lace_back_join,skirt_lace_back_join,image-2 通道面片｜skirt_lace_back_join.006｜固定图集,maid_v081_lighting_normal_2048x1024.png
+10｜右后视射击（V070）,MESH,右射｜flash_impact,fx,flash_impact｜RGBA.003｜固定图集,maid_v080_muzzle_flash_256x128.png
+10｜右后视射击（V070）,MESH,右射｜flash_bloom,fx,flash_bloom｜RGBA.003｜固定图集,maid_v080_muzzle_flash_256x128.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·转角｜入场连续臂面,,左视光照·V034｜手臂精修.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·转角｜入场连续臂面,,左视光照·V034｜手臂精修.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·05｜腿部｜画面左连续腿面.005,,左视光照·leg_left｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·05｜腿部｜画面左连续腿面.005,,左视光照·leg_left｜RGBA.003｜固定图集,maid_v080_left_rear_part_id_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·05｜腿部｜画面左连续腿面.005,,左视光照·leg_left｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·06｜腿部｜画面右连续腿面.005,,左视光照·leg_right｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·06｜腿部｜画面右连续腿面.005,,左视光照·leg_right｜RGBA.003｜固定图集,maid_v080_left_rear_part_id_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·06｜腿部｜画面右连续腿面.005,,左视光照·leg_right｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·08｜腿部｜画面左短袜.005,,左视光照·sock_left｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·08｜腿部｜画面左短袜.005,,左视光照·sock_left｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·09｜腿部｜画面右短袜.005,,左视光照·sock_right｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·09｜腿部｜画面右短袜.005,,左视光照·sock_right｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·10｜腿部｜画面左鞋.005,,左视光照·shoe_left｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·10｜腿部｜画面左鞋.005,,左视光照·shoe_left｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·11｜腿部｜画面右鞋.005,,左视光照·shoe_right｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·11｜腿部｜画面右鞋.005,,左视光照·shoe_right｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·04｜臀部｜最早原画内搭.005,,左视光照·pelvis｜RGBA.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·04｜臀部｜最早原画内搭.005,,左视光照·pelvis｜RGBA.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·01｜裙摆｜酒红后摆.005,,左视光照·skirt_back｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·01｜裙摆｜酒红后摆.005,,左视光照·skirt_back｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·18｜裙摆｜浅色前衬.005,,左视光照·skirt_lace｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·18｜裙摆｜浅色前衬.005,,左视光照·skirt_lace｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·19｜裙摆｜酒红前摆.005,,左视光照·skirt_front｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·19｜裙摆｜酒红前摆.005,,左视光照·skirt_front｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·20｜裙摆｜右侧滚边.005,,左视光照·正背｜滚边肩线收口.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·20｜裙摆｜右侧滚边.005,,左视光照·正背｜滚边肩线收口.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·21｜裙摆｜腰后大蝴蝶结.005,,左视光照·V034｜skirt_bow.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·21｜裙摆｜腰后大蝴蝶结.005,,左视光照·V034｜skirt_bow.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·02｜裙摆｜浅色后里层.005,,左视光照·skirt_lace_back｜RGBA.006｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·02｜裙摆｜浅色后里层.005,,左视光照·skirt_lace_back｜RGBA.006｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·02b｜裙摆｜白色后衬左搭口.005,,左视光照·skirt_lace_back｜RGBA.007｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·02b｜裙摆｜白色后衬左搭口.005,,左视光照·skirt_lace_back｜RGBA.007｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·07｜身体｜躯干与上衣.005,,左视光照·躯干｜背视肩线遮挡.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·07｜身体｜躯干与上衣.005,,左视光照·躯干｜背视肩线遮挡.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·12｜身体｜颈部.005,,左视光照·neck｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·12｜身体｜颈部.005,,左视光照·neck｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·07b｜身体｜肩背领口前景.005,,左视光照·V032｜肩背领口原图遮挡.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·07b｜身体｜肩背领口前景.005,,左视光照·V032｜肩背领口原图遮挡.003｜固定图集,maid_v080_left_rear_part_id_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·07b｜身体｜肩背领口前景.005,,左视光照·V032｜肩背领口原图遮挡.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·22｜手臂｜近侧连续手臂.005,,左视光照·V034｜手臂精修.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·22｜手臂｜近侧连续手臂.005,,左视光照·V034｜手臂精修.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·V032｜01｜后发与头顶.005,,左视光照·V032｜头部独立图集.009｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·V032｜01｜后发与头顶.005,,左视光照·V032｜头部独立图集.009｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·V032｜02｜侧脸与耳朵.005,,左视光照·脸部｜原侧角.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·V032｜02｜侧脸与耳朵.005,,左视光照·脸部｜原侧角.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·V032｜03｜前刘海.005,,左视光照·V032｜头部独立图集.010｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·V032｜03｜前刘海.005,,左视光照·V032｜头部独立图集.010｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·V032｜04｜耳侧发束.005,,左视光照·V032｜头部独立图集.011｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·V032｜04｜耳侧发束.005,,左视光照·V032｜头部独立图集.011｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·V032｜05｜酒红蝴蝶结.005,,左视光照·V032｜头部独立图集.012｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·V032｜05｜酒红蝴蝶结.005,,左视光照·V032｜头部独立图集.012｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·正背｜后发.002,,左视光照·正背｜后发.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·正背｜后发.002,,左视光照·正背｜后发.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·正背｜独立蝴蝶结.002,,左视光照·正背｜独立蝴蝶结.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·正背｜独立蝴蝶结.002,,左视光照·正背｜独立蝴蝶结.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·03｜手臂｜远侧完整手臂.005,,左视光照·arm_far｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·03｜手臂｜远侧完整手臂.005,,左视光照·arm_far｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·24｜手臂｜近侧握持手和腕带.005,,左视光照·hand_near｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·24｜手臂｜近侧握持手和腕带.005,,左视光照·hand_near｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·23｜手臂｜远侧握持手.005,,左视光照·V034｜远手握持边缘.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·23｜手臂｜远侧握持手.005,,左视光照·V034｜远手握持边缘.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·14｜枪械｜整体枪体与背带.005,,左视光照·V034｜gun.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,左视·14｜枪械｜整体枪体与背带.005,,左视光照·V034｜gun.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·05｜腿部｜画面左连续腿面.004,,正背光照·leg_left｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·05｜腿部｜画面左连续腿面.004,,正背光照·leg_left｜RGBA.002｜固定图集,maid_v080_left_rear_part_id_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·05｜腿部｜画面左连续腿面.004,,正背光照·leg_left｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·06｜腿部｜画面右连续腿面.004,,正背光照·leg_right｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·06｜腿部｜画面右连续腿面.004,,正背光照·leg_right｜RGBA.002｜固定图集,maid_v080_left_rear_part_id_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·06｜腿部｜画面右连续腿面.004,,正背光照·leg_right｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·08｜腿部｜画面左短袜.004,,正背光照·sock_left｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·08｜腿部｜画面左短袜.004,,正背光照·sock_left｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·09｜腿部｜画面右短袜.004,,正背光照·sock_right｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·09｜腿部｜画面右短袜.004,,正背光照·sock_right｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·10｜腿部｜画面左鞋.004,,正背光照·shoe_left｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·10｜腿部｜画面左鞋.004,,正背光照·shoe_left｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·11｜腿部｜画面右鞋.004,,正背光照·shoe_right｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·11｜腿部｜画面右鞋.004,,正背光照·shoe_right｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·04｜臀部｜最早原画内搭.004,,正背光照·pelvis｜RGBA.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·04｜臀部｜最早原画内搭.004,,正背光照·pelvis｜RGBA.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·01｜裙摆｜酒红后摆.004,,正背光照·skirt_back｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·01｜裙摆｜酒红后摆.004,,正背光照·skirt_back｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·18｜裙摆｜浅色前衬.004,,正背光照·skirt_lace｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·18｜裙摆｜浅色前衬.004,,正背光照·skirt_lace｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·19｜裙摆｜酒红前摆.004,,正背光照·skirt_front｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·19｜裙摆｜酒红前摆.004,,正背光照·skirt_front｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·20｜裙摆｜右侧滚边.004,,正背光照·正背｜滚边肩线收口｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·20｜裙摆｜右侧滚边.004,,正背光照·正背｜滚边肩线收口｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·21｜裙摆｜腰后大蝴蝶结.004,,正背光照·V034｜skirt_bow.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·21｜裙摆｜腰后大蝴蝶结.004,,正背光照·V034｜skirt_bow.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·02｜裙摆｜浅色后里层.004,,正背光照·skirt_lace_back｜RGBA.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·02｜裙摆｜浅色后里层.004,,正背光照·skirt_lace_back｜RGBA.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·02b｜裙摆｜白色后衬左搭口.004,,正背光照·skirt_lace_back｜RGBA.005｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·02b｜裙摆｜白色后衬左搭口.004,,正背光照·skirt_lace_back｜RGBA.005｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·07｜身体｜躯干与上衣.004,,正背光照·躯干｜背视肩线遮挡.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·07｜身体｜躯干与上衣.004,,正背光照·躯干｜背视肩线遮挡.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·12｜身体｜颈部.004,,正背光照·neck｜RGBA.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·12｜身体｜颈部.004,,正背光照·neck｜RGBA.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·07b｜身体｜肩背领口前景.004,,正背光照·V032｜肩背领口原图遮挡.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·07b｜身体｜肩背领口前景.004,,正背光照·V032｜肩背领口原图遮挡.002｜固定图集,maid_v080_left_rear_part_id_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·07b｜身体｜肩背领口前景.004,,正背光照·V032｜肩背领口原图遮挡.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·22｜手臂｜近侧连续手臂.004,,正背光照·V034｜手臂精修.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·22｜手臂｜近侧连续手臂.004,,正背光照·V034｜手臂精修.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·V032｜01｜后发与头顶.004,,正背光照·V032｜头部独立图集.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·V032｜01｜后发与头顶.004,,正背光照·V032｜头部独立图集.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·V032｜02｜侧脸与耳朵.004,,正背光照·脸部｜原侧角.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·V032｜02｜侧脸与耳朵.004,,正背光照·脸部｜原侧角.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·V032｜03｜前刘海.004,,正背光照·V032｜头部独立图集.002｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·V032｜03｜前刘海.004,,正背光照·V032｜头部独立图集.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·V032｜04｜耳侧发束.004,,正背光照·V032｜头部独立图集.003｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·V032｜04｜耳侧发束.004,,正背光照·V032｜头部独立图集.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·V032｜05｜酒红蝴蝶结.004,,正背光照·V032｜头部独立图集.004｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·V032｜05｜酒红蝴蝶结.004,,正背光照·V032｜头部独立图集.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视｜07｜身体｜躯干与上衣.001,,正背光照·右视｜torso.001｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视｜07｜身体｜躯干与上衣.001,,正背光照·右视｜torso.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视｜03｜手臂｜远侧完整手臂.001,,正背光照·右视｜arm_far.001｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视｜03｜手臂｜远侧完整手臂.001,,正背光照·右视｜arm_far.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视｜22｜手臂｜近侧连续手臂.001,,正背光照·右视｜arm_near.001｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视｜22｜手臂｜近侧连续手臂.001,,正背光照·右视｜arm_near.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视｜23｜手臂｜远侧握持手.001,,正背光照·右视｜hand_far.001｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视｜23｜手臂｜远侧握持手.001,,正背光照·右视｜hand_far.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视｜24｜手臂｜近侧握持手和腕带.001,,正背光照·右视｜hand_near.001｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视｜24｜手臂｜近侧握持手和腕带.001,,正背光照·右视｜hand_near.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视｜14｜枪械｜整体枪体与背带.001,,正背光照·右视｜gun.001｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视｜14｜枪械｜整体枪体与背带.001,,正背光照·右视｜gun.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视｜V032｜01｜后发与头顶.001,,正背光照·右视｜head_v032_back.002｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视｜V032｜01｜后发与头顶.001,,正背光照·右视｜head_v032_back.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视｜V032｜05｜酒红蝴蝶结.001,,正背光照·右视｜head_v032_bow.002｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视｜V032｜05｜酒红蝴蝶结.001,,正背光照·右视｜head_v032_bow.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视独立下身｜sock_left.001,,正背光照·image-2 通道面片｜sock_left.001｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视独立下身｜sock_left.001,,正背光照·image-2 通道面片｜sock_left.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视独立下身｜sock_right.001,,正背光照·image-2 通道面片｜sock_right.001｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视独立下身｜sock_right.001,,正背光照·image-2 通道面片｜sock_right.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视独立下身｜shoe_left.001,,正背光照·image-2 通道面片｜shoe_left.001｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视独立下身｜shoe_left.001,,正背光照·image-2 通道面片｜shoe_left.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视独立下身｜shoe_right.001,,正背光照·image-2 通道面片｜shoe_right.001｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视独立下身｜shoe_right.001,,正背光照·image-2 通道面片｜shoe_right.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜leg_left.001,,正背光照·右独立下身｜leg_left.003｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜leg_left.001,,正背光照·右独立下身｜leg_left.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜leg_right.001,,正背光照·右独立下身｜leg_right.003｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜leg_right.001,,正背光照·右独立下身｜leg_right.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜pelvis.001,,正背光照·右独立下身｜pelvis.003｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜pelvis.001,,正背光照·右独立下身｜pelvis.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜skirt_front.001,,正背光照·image-2 通道面片｜skirt_front.003｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜skirt_front.001,,正背光照·image-2 通道面片｜skirt_front.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜skirt_back.001,,正背光照·image-2 通道面片｜skirt_back.003｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜skirt_back.001,,正背光照·image-2 通道面片｜skirt_back.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜skirt_lace.001,,正背光照·image-2 通道面片｜skirt_lace.003｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜skirt_lace.001,,正背光照·image-2 通道面片｜skirt_lace.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜skirt_lace_back.001,,正背光照·image-2 通道面片｜skirt_lace_back.003｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜skirt_lace_back.001,,正背光照·image-2 通道面片｜skirt_lace_back.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜skirt_edge.001,,正背光照·image-2 通道面片｜skirt_edge.003｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜skirt_edge.001,,正背光照·image-2 通道面片｜skirt_edge.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜skirt_bow.001,,正背光照·image-2 通道面片｜skirt_bow.003｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜skirt_bow.001,,正背光照·image-2 通道面片｜skirt_bow.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜skirt_lace_back_join.001,,正背光照·image-2 通道面片｜skirt_lace_back_join.003｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·右视换面原件｜skirt_lace_back_join.001,,正背光照·image-2 通道面片｜skirt_lace_back_join.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·正背｜后发.001,,正背光照·正背｜后发.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·正背｜后发.001,,正背光照·正背｜后发.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·正背｜独立蝴蝶结.001,,正背光照·正背｜独立蝴蝶结.001｜固定图集,maid_v080_left_rear_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,正背·正背｜独立蝴蝶结.001,,正背光照·正背｜独立蝴蝶结.001｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视｜07｜身体｜躯干与上衣.002,,右视光照·右视｜torso.002｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视｜07｜身体｜躯干与上衣.002,,右视光照·右视｜torso.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视｜03｜手臂｜远侧完整手臂.002,,右视光照·右视｜arm_far.002｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视｜03｜手臂｜远侧完整手臂.002,,右视光照·右视｜arm_far.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视｜22｜手臂｜近侧连续手臂.002,,右视光照·右视｜arm_near.002｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视｜22｜手臂｜近侧连续手臂.002,,右视光照·右视｜arm_near.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视｜23｜手臂｜远侧握持手.002,,右视光照·右视｜hand_far.002｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视｜23｜手臂｜远侧握持手.002,,右视光照·右视｜hand_far.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视｜24｜手臂｜近侧握持手和腕带.002,,右视光照·右视｜hand_near.002｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视｜24｜手臂｜近侧握持手和腕带.002,,右视光照·右视｜hand_near.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视｜14｜枪械｜整体枪体与背带.002,,右视光照·右视｜gun.002｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视｜14｜枪械｜整体枪体与背带.002,,右视光照·右视｜gun.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视｜V032｜01｜后发与头顶.002,,右视光照·右视｜head_v032_back.003｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视｜V032｜01｜后发与头顶.002,,右视光照·右视｜head_v032_back.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视｜V032｜05｜酒红蝴蝶结.002,,右视光照·右视｜head_v032_bow.003｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视｜V032｜05｜酒红蝴蝶结.002,,右视光照·右视｜head_v032_bow.003｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜leg_left.002,,右视光照·右独立下身｜leg_left.004｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜leg_left.002,,右视光照·右独立下身｜leg_left.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜leg_right.002,,右视光照·右独立下身｜leg_right.004｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜leg_right.002,,右视光照·右独立下身｜leg_right.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜sock_left.002,,右视光照·image-2 通道面片｜sock_left.002｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜sock_left.002,,右视光照·image-2 通道面片｜sock_left.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜sock_right.002,,右视光照·image-2 通道面片｜sock_right.002｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜sock_right.002,,右视光照·image-2 通道面片｜sock_right.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜shoe_left.002,,右视光照·image-2 通道面片｜shoe_left.002｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜shoe_left.002,,右视光照·image-2 通道面片｜shoe_left.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜shoe_right.002,,右视光照·image-2 通道面片｜shoe_right.002｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜shoe_right.002,,右视光照·image-2 通道面片｜shoe_right.002｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜pelvis.002,,右视光照·右独立下身｜pelvis.004｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜pelvis.002,,右视光照·右独立下身｜pelvis.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜skirt_front.002,,右视光照·image-2 通道面片｜skirt_front.004｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜skirt_front.002,,右视光照·image-2 通道面片｜skirt_front.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜skirt_back.002,,右视光照·image-2 通道面片｜skirt_back.004｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜skirt_back.002,,右视光照·image-2 通道面片｜skirt_back.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜skirt_lace.002,,右视光照·image-2 通道面片｜skirt_lace.004｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜skirt_lace.002,,右视光照·image-2 通道面片｜skirt_lace.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜skirt_lace_back.002,,右视光照·image-2 通道面片｜skirt_lace_back.004｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜skirt_lace_back.002,,右视光照·image-2 通道面片｜skirt_lace_back.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜skirt_edge.002,,右视光照·image-2 通道面片｜skirt_edge.004｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜skirt_edge.002,,右视光照·image-2 通道面片｜skirt_edge.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜skirt_bow.002,,右视光照·image-2 通道面片｜skirt_bow.004｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜skirt_bow.002,,右视光照·image-2 通道面片｜skirt_bow.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜skirt_lace_back_join.002,,右视光照·image-2 通道面片｜skirt_lace_back_join.004｜固定图集,maid_v080_right_basecolor_1024.png
+11｜三视角待机 · 环绕光照模拟,MESH,右视·右视独立下身｜skirt_lace_back_join.002,,右视光照·image-2 通道面片｜skirt_lace_back_join.004｜固定图集,maid_v081_lighting_normal_2048x1024.png
