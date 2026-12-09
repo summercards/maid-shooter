@@ -1,9 +1,7 @@
-# maid-animal — Live2D 轻量支线
+# maid-animal-0.1
 
-这条分支用于跨机取用当前 Live2D 制作源。保留最新母版、近期对照版本和必要预览，不复制主分支的完整历史归档、全量逐帧实渲或本机依赖。
+当前角色制作母版为 [V075](live2d/live2d_reference_puppet_v075.blend)，包含 10 个场景。106 张材质贴图已内嵌。场景 08 通过序列片段引用场景 05、06、07。
 
-## 当前版本 V050
+[资产与材质对应表](live2d/资产使用.csv) · [贴图及内容校验值](live2d/贴图使用.csv) · [本版预览与验收](live2d/制作过程/live2d_reference_20261202/v075/)
 
-- [Blender V050 母版](live2d/live2d_reference_puppet_v050.blend)：重拆右视裙层、腰结和袜鞋，贴图已内嵌。场景 04 在第 192 帧转到正背、第 297 帧转到右视。
-- [Codex 压缩交接](live2d/制作记录/2026-12-08_Codex_Live2D_上下文压缩.md)：制作约束、版本决策、图集、验收帧与续作清单。
-- [制作记录](live2d/制作记录/CHANGELOG.md)：V047–V049 母版保留作对照；更早版本和历史归档见 [`main` 的 Live2D 目录](https://github.com/summercards/maid-shooter/tree/main/live2d)。
+完整制作过程保存在 maid-animal 分支。
