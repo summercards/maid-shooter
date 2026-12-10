@@ -1,0 +1,24 @@
+{
+  "frames": 960,
+  "fps": 24,
+  "size": [
+    1920,
+    1080
+  ],
+  "seconds": 40,
+  "segments": [
+    [
+      1,
+      360
+    ],
+    [
+      361,
+      720
+    ],
+    [
+      721,
+      960
+    ]
+  ],
+  "idle_min_adjacent_frame_difference": 0.2646759259259259
+}
