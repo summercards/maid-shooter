@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="MaidPlayer.tscn" id="maid"]
+[ext_resource type="Script" path="preview.gd" id="demo"]
+
+[sub_resource type="Environment" id="world"]
+background_mode = 1
+background_color = Color(0.235, 0.25, 0.28, 1)
+ambient_light_source = 1
+
+[node name="Preview" type="Node3D"]
+script = ExtResource("demo")
+
+[node name="MaidPlayer" parent="." instance=ExtResource("maid")]
+
+[node name="Environment" type="WorldEnvironment" parent="."]
+environment = SubResource("world")
+
+[node name="Camera" type="Camera3D" parent="."]
+position = Vector3(-0.23408, 0.83749, 6)
+projection = 1
+keep_aspect = 0
+size = 3.344
+current = true
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.4434, -0.6687, 0)
+light_energy = 1.0
+shadow_enabled = false

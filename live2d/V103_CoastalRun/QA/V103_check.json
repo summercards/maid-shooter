@@ -1,0 +1,29 @@
+{
+  "pixels": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frames": 720,
+  "seconds": 30,
+  "preview_frames": 120,
+  "concat_lossless": true,
+  "all_pts_continuous": true,
+  "solid_car_props": 18,
+  "debris_groups": 39,
+  "max_ground_error_mm": 0.7211081683635712,
+  "max_anchor_drift_mm": 0.0,
+  "max_contact_shadow_motion_mm": 0.0,
+  "max_road_projection_error_px": 0.14278316545460396,
+  "character_action_signature": "3bb9d6b2bacbc4f50d0ec3a07d0c4799ce2b8ff852c9b370932c960d736f2a4d",
+  "max_matrix_change": 0.0,
+  "min_anchors_in_frustum": 6,
+  "max_anchors_in_frustum": 52,
+  "method": "evaluated mesh support point, evaluated moving camera, road ray cast",
+  "reference_version": "V102",
+  "media_sha256": {
+    "CoastalRun_V103.mp4": "f77e7183be55b72aa1e9aed263616fdf41211b16a02a8e9e6726ba164268fa0b",
+    "V103_1080p_5s.mp4": "19bc8433a398a59ca3c79c0c8b5ef14ff875dac24422447a6ca5982e5de685ce"
+  },
+  "ground_check_scope": "57 solid props, counting support points inside frame even if occluded. The three preexisting parked cars are excluded from this numerical test."
+}

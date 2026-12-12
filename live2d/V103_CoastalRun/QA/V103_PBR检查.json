@@ -1,0 +1,74 @@
+{
+  "Side": {
+    "BaseColor": {
+      "file": "Lark_Side_BaseColor.jpg",
+      "width": 3061,
+      "height": 1312,
+      "sha256": "7912d43a19d37b2b11225fd71010136119ea61d1426d04f7e557cc36b81a5735"
+    },
+    "Normal": {
+      "file": "Lark_Side_Normal.png",
+      "width": 3061,
+      "height": 1312,
+      "sha256": "185149e80cd83455dab90bc1e3c4dca6ceae8b848fddb4e5068c82a7508f0d2e",
+      "max_vector_length_error": 0.00480198860168457,
+      "min_z": 0.9686274528503418
+    },
+    "Metallic": {
+      "file": "Lark_Side_Metallic.png",
+      "width": 3061,
+      "height": 1312,
+      "sha256": "ec366611d132240cf7655e8a495cb4d93262c137faa6e2fe6ecad33a50387114",
+      "range": [
+        0,
+        250
+      ]
+    },
+    "Roughness": {
+      "file": "Lark_Side_Roughness.png",
+      "width": 3061,
+      "height": 1312,
+      "sha256": "e605aeec1d18b5053a171233a4c738a8e8c1741bc889f5480679f0625b22cbd3",
+      "range": [
+        54,
+        245
+      ]
+    }
+  },
+  "Top": {
+    "BaseColor": {
+      "file": "Lark_Top_BaseColor.jpg",
+      "width": 2720,
+      "height": 1530,
+      "sha256": "1d6370d85bc186326a1ae1638f727c58e0513b9c27f98be50f413eb357860470"
+    },
+    "Normal": {
+      "file": "Lark_Top_Normal.png",
+      "width": 2720,
+      "height": 1530,
+      "sha256": "315bcdb50929cbe6e685d27037b1e3965b4a6fd4223604b3456822acd8d25847",
+      "max_vector_length_error": 0.004495859146118164,
+      "min_z": 0.9686274528503418
+    },
+    "Metallic": {
+      "file": "Lark_Top_Metallic.png",
+      "width": 2720,
+      "height": 1530,
+      "sha256": "58fd57ae0aeffdb1a8d4242e57b2b717555034260041542b3b850387b9a62973",
+      "range": [
+        0,
+        247
+      ]
+    },
+    "Roughness": {
+      "file": "Lark_Top_Roughness.png",
+      "width": 2720,
+      "height": 1530,
+      "sha256": "9816a9543164aea7db5f766006efed7ffee6b22e0b2c9007a6a010b54e5d138f",
+      "range": [
+        33,
+        227
+      ]
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "frames": 720,
+  "seconds": 30.0,
+  "video": "H.264 High / yuv420p / BT.709",
+  "continuous_dts_pts": true,
+  "decode_success": true,
+  "all_segment_join_hashes_verified": true,
+  "rendered_idle_frames": 42,
+  "new_render_frame_ranges": [
+    [
+      1,
+      16
+    ],
+    [
+      331,
+      340
+    ],
+    [
+      705,
+      720
+    ]
+  ],
+  "unchanged_vcl_packets": 662,
+  "unchanged_decoded_frames": 662,
+  "gop_bridge_frames": [
+    {
+      "frame": 17,
+      "psnr_db": 65.845,
+      "peak_error_8bit": 1
+    },
+    {
+      "frame": 18,
+      "psnr_db": 63.3,
+      "peak_error_8bit": 2
+    },
+    {
+      "frame": 341,
+      "psnr_db": 65.996,
+      "peak_error_8bit": 1
+    },
+    {
+      "frame": 342,
+      "psnr_db": 63.474,
+      "peak_error_8bit": 2
+    },
+    {
+      "frame": 343,
+      "psnr_db": 63.122,
+      "peak_error_8bit": 2
+    },
+    {
+      "frame": 344,
+      "psnr_db": 62.958,
+      "peak_error_8bit": 2
+    },
+    {
+      "frame": 345,
+      "psnr_db": 62.881,
+      "peak_error_8bit": 2
+    },
+    {
+      "frame": 346,
+      "psnr_db": 62.941,
+      "peak_error_8bit": 2
+    },
+    {
+      "frame": 347,
+      "psnr_db": 62.831,
+      "peak_error_8bit": 2
+    },
+    {
+      "frame": 348,
+      "psnr_db": 62.873,
+      "peak_error_8bit": 2
+    },
+    {
+      "frame": 349,
+      "psnr_db": 62.858,
+      "peak_error_8bit": 2
+    },
+    {
+      "frame": 350,
+      "psnr_db": 62.859,
+      "peak_error_8bit": 2
+    },
+    {
+      "frame": 351,
+      "psnr_db": 62.874,
+      "peak_error_8bit": 2
+    },
+    {
+      "frame": 352,
+      "psnr_db": 62.844,
+      "peak_error_8bit": 2
+    },
+    {
+      "frame": 353,
+      "psnr_db": 62.834,
+      "peak_error_8bit": 2
+    },
+    {
+      "frame": 354,
+      "psnr_db": 62.85,
+      "peak_error_8bit": 2
+    }
+  ],
+  "gop_ranges": [
+    [
+      1,
+      16,
+      "patch"
+    ],
+    [
+      17,
+      18,
+      "bridge"
+    ],
+    [
+      19,
+      330,
+      "copy"
+    ],
+    [
+      331,
+      340,
+      "patch"
+    ],
+    [
+      341,
+      354,
+      "bridge"
+    ],
+    [
+      355,
+      704,
+      "copy"
+    ],
+    [
+      705,
+      720,
+      "patch"
+    ]
+  ],
+  "bytes": 66567848,
+  "sha256": "8bd775b2e6da3f4a5f096e34c6cb6d2ce87e6f7ff2a90ca61bfa1931527f68c1"
+}

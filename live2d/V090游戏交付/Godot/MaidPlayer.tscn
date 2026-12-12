@@ -1,0 +1,167 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="../模型/Maid.glb" id="model"]
+
+[ext_resource type="Script" path="maid_materials.gd" id="shader"]
+
+[ext_resource type="Animation" path="动作/Idle_Left.res" id="Idle_Left"]
+
+[ext_resource type="Animation" path="动作/Idle_Back.res" id="Idle_Back"]
+
+[ext_resource type="Animation" path="动作/Idle_Right.res" id="Idle_Right"]
+
+[ext_resource type="Animation" path="动作/Fire_Left.res" id="Fire_Left"]
+
+[ext_resource type="Animation" path="动作/Fire_Back.res" id="Fire_Back"]
+
+[ext_resource type="Animation" path="动作/Fire_Right.res" id="Fire_Right"]
+
+[ext_resource type="Animation" path="动作/Turn_Left_Back.res" id="Turn_Left_Back"]
+
+[ext_resource type="Animation" path="动作/Turn_Back_Right.res" id="Turn_Back_Right"]
+
+[ext_resource type="Animation" path="动作/Settle_Left.res" id="Settle_Left"]
+
+[ext_resource type="Animation" path="动作/Settle_Right.res" id="Settle_Right"]
+
+[sub_resource type="AnimationLibrary" id="lib"]
+
+_data = {&"Idle_Left": ExtResource("Idle_Left"), &"Idle_Back": ExtResource("Idle_Back"), &"Idle_Right": ExtResource("Idle_Right"), &"Fire_Left": ExtResource("Fire_Left"), &"Fire_Back": ExtResource("Fire_Back"), &"Fire_Right": ExtResource("Fire_Right"), &"Turn_Left_Back": ExtResource("Turn_Left_Back"), &"Turn_Back_Right": ExtResource("Turn_Back_Right"), &"Settle_Left": ExtResource("Settle_Left"), &"Settle_Right": ExtResource("Settle_Right")}
+
+[sub_resource type="AnimationNodeAnimation" id="node_Idle_Left"]
+
+animation = &"Idle_Left"
+
+[sub_resource type="AnimationNodeAnimation" id="node_Idle_Back"]
+
+animation = &"Idle_Back"
+
+[sub_resource type="AnimationNodeAnimation" id="node_Idle_Right"]
+
+animation = &"Idle_Right"
+
+[sub_resource type="AnimationNodeAnimation" id="node_Fire_Left"]
+
+animation = &"Fire_Left"
+
+[sub_resource type="AnimationNodeAnimation" id="node_Fire_Back"]
+
+animation = &"Fire_Back"
+
+[sub_resource type="AnimationNodeAnimation" id="node_Fire_Right"]
+
+animation = &"Fire_Right"
+
+[sub_resource type="AnimationNodeAnimation" id="node_Turn_Left_Back"]
+
+animation = &"Turn_Left_Back"
+
+[sub_resource type="AnimationNodeAnimation" id="node_Turn_Back_Right"]
+
+animation = &"Turn_Back_Right"
+
+[sub_resource type="AnimationNodeAnimation" id="node_Settle_Left"]
+
+animation = &"Settle_Left"
+
+[sub_resource type="AnimationNodeAnimation" id="node_Settle_Right"]
+
+animation = &"Settle_Right"
+
+[sub_resource type="AnimationNodeAnimation" id="node_Turn_Back_Left"]
+
+animation = &"Turn_Left_Back"
+
+play_mode = 1
+
+[sub_resource type="AnimationNodeAnimation" id="node_Turn_Right_Back"]
+
+animation = &"Turn_Back_Right"
+
+play_mode = 1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="switch"]
+
+advance_mode = 1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="entry"]
+
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachine" id="sm"]
+
+states/Idle_Left/node = SubResource("node_Idle_Left")
+
+states/Idle_Left/position = Vector2(180, 70)
+
+states/Idle_Back/node = SubResource("node_Idle_Back")
+
+states/Idle_Back/position = Vector2(375, 70)
+
+states/Idle_Right/node = SubResource("node_Idle_Right")
+
+states/Idle_Right/position = Vector2(570, 70)
+
+states/Fire_Left/node = SubResource("node_Fire_Left")
+
+states/Fire_Left/position = Vector2(180, 180)
+
+states/Fire_Back/node = SubResource("node_Fire_Back")
+
+states/Fire_Back/position = Vector2(375, 180)
+
+states/Fire_Right/node = SubResource("node_Fire_Right")
+
+states/Fire_Right/position = Vector2(570, 180)
+
+states/Turn_Left_Back/node = SubResource("node_Turn_Left_Back")
+
+states/Turn_Left_Back/position = Vector2(180, 290)
+
+states/Turn_Back_Right/node = SubResource("node_Turn_Back_Right")
+
+states/Turn_Back_Right/position = Vector2(375, 290)
+
+states/Settle_Left/node = SubResource("node_Settle_Left")
+
+states/Settle_Left/position = Vector2(570, 290)
+
+states/Settle_Right/node = SubResource("node_Settle_Right")
+
+states/Settle_Right/position = Vector2(180, 400)
+
+states/Turn_Back_Left/node = SubResource("node_Turn_Back_Left")
+
+states/Turn_Back_Left/position = Vector2(375, 400)
+
+states/Turn_Right_Back/node = SubResource("node_Turn_Right_Back")
+
+states/Turn_Right_Back/position = Vector2(570, 400)
+
+transitions = ["Start", "Idle_Left", SubResource("entry"), "Idle_Left", "Fire_Left", SubResource("switch"), "Idle_Back", "Fire_Back", SubResource("switch"), "Idle_Right", "Fire_Right", SubResource("switch"), "Fire_Left", "Idle_Left", SubResource("switch"), "Fire_Back", "Idle_Back", SubResource("switch"), "Fire_Right", "Idle_Right", SubResource("switch"), "Idle_Left", "Turn_Left_Back", SubResource("switch"), "Turn_Left_Back", "Idle_Back", SubResource("switch"), "Idle_Back", "Turn_Back_Left", SubResource("switch"), "Turn_Back_Left", "Idle_Left", SubResource("switch"), "Turn_Back_Left", "Settle_Left", SubResource("switch"), "Settle_Left", "Idle_Left", SubResource("switch"), "Idle_Back", "Turn_Back_Right", SubResource("switch"), "Turn_Back_Right", "Idle_Right", SubResource("switch"), "Turn_Back_Right", "Settle_Right", SubResource("switch"), "Settle_Right", "Idle_Right", SubResource("switch"), "Idle_Right", "Turn_Right_Back", SubResource("switch"), "Turn_Right_Back", "Idle_Back", SubResource("switch")]
+
+[node name="MaidPlayer" type="Node3D"]
+
+[node name="Model" parent="." instance=ExtResource("model")]
+
+[node name="Player" type="AnimationPlayer" parent="."]
+
+root_node = NodePath("../Model")
+
+libraries = {&"": SubResource("lib")}
+
+[node name="AnimationTree" type="AnimationTree" parent="."]
+
+root_node = NodePath("../Model")
+
+anim_player = NodePath("../Player")
+
+tree_root = SubResource("sm")
+
+active = true
+
+[node name="Materials" type="Node" parent="."]
+
+script = ExtResource("shader")
+
+root_path = NodePath("../Model")

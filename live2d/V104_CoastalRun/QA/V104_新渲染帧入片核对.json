@@ -1,0 +1,217 @@
+{
+  "frames": 42,
+  "min_roundtrip_psnr_db": 45.166,
+  "max_contact_region_mean_luma_error_8bit": 1.425,
+  "per_frame": [
+    {
+      "frame": 1,
+      "yuv_psnr_db": 48.251,
+      "local_luma_mae_110x44": 0.921
+    },
+    {
+      "frame": 2,
+      "yuv_psnr_db": 47.577,
+      "local_luma_mae_110x44": 0.953
+    },
+    {
+      "frame": 3,
+      "yuv_psnr_db": 47.467,
+      "local_luma_mae_110x44": 0.973
+    },
+    {
+      "frame": 4,
+      "yuv_psnr_db": 47.394,
+      "local_luma_mae_110x44": 1.006
+    },
+    {
+      "frame": 5,
+      "yuv_psnr_db": 47.322,
+      "local_luma_mae_110x44": 1.043
+    },
+    {
+      "frame": 6,
+      "yuv_psnr_db": 47.253,
+      "local_luma_mae_110x44": 1.047
+    },
+    {
+      "frame": 7,
+      "yuv_psnr_db": 47.158,
+      "local_luma_mae_110x44": 1.122
+    },
+    {
+      "frame": 8,
+      "yuv_psnr_db": 47.065,
+      "local_luma_mae_110x44": 1.171
+    },
+    {
+      "frame": 9,
+      "yuv_psnr_db": 46.989,
+      "local_luma_mae_110x44": 1.262
+    },
+    {
+      "frame": 10,
+      "yuv_psnr_db": 46.972,
+      "local_luma_mae_110x44": 1.184
+    },
+    {
+      "frame": 11,
+      "yuv_psnr_db": 46.862,
+      "local_luma_mae_110x44": 1.126
+    },
+    {
+      "frame": 12,
+      "yuv_psnr_db": 46.758,
+      "local_luma_mae_110x44": 1.172
+    },
+    {
+      "frame": 13,
+      "yuv_psnr_db": 46.648,
+      "local_luma_mae_110x44": 1.209
+    },
+    {
+      "frame": 14,
+      "yuv_psnr_db": 46.46,
+      "local_luma_mae_110x44": 1.25
+    },
+    {
+      "frame": 15,
+      "yuv_psnr_db": 46.114,
+      "local_luma_mae_110x44": 1.338
+    },
+    {
+      "frame": 16,
+      "yuv_psnr_db": 45.453,
+      "local_luma_mae_110x44": 1.425
+    },
+    {
+      "frame": 331,
+      "yuv_psnr_db": 47.504,
+      "local_luma_mae_110x44": 0.915
+    },
+    {
+      "frame": 332,
+      "yuv_psnr_db": 46.818,
+      "local_luma_mae_110x44": 1.029
+    },
+    {
+      "frame": 333,
+      "yuv_psnr_db": 46.715,
+      "local_luma_mae_110x44": 1.082
+    },
+    {
+      "frame": 334,
+      "yuv_psnr_db": 46.544,
+      "local_luma_mae_110x44": 1.095
+    },
+    {
+      "frame": 335,
+      "yuv_psnr_db": 46.501,
+      "local_luma_mae_110x44": 1.156
+    },
+    {
+      "frame": 336,
+      "yuv_psnr_db": 46.457,
+      "local_luma_mae_110x44": 1.191
+    },
+    {
+      "frame": 337,
+      "yuv_psnr_db": 46.315,
+      "local_luma_mae_110x44": 1.108
+    },
+    {
+      "frame": 338,
+      "yuv_psnr_db": 46.158,
+      "local_luma_mae_110x44": 1.165
+    },
+    {
+      "frame": 339,
+      "yuv_psnr_db": 45.664,
+      "local_luma_mae_110x44": 1.243
+    },
+    {
+      "frame": 340,
+      "yuv_psnr_db": 45.166,
+      "local_luma_mae_110x44": 1.348
+    },
+    {
+      "frame": 705,
+      "yuv_psnr_db": 48.292,
+      "local_luma_mae_110x44": 0.867
+    },
+    {
+      "frame": 706,
+      "yuv_psnr_db": 47.594,
+      "local_luma_mae_110x44": 0.98
+    },
+    {
+      "frame": 707,
+      "yuv_psnr_db": 47.53,
+      "local_luma_mae_110x44": 1.025
+    },
+    {
+      "frame": 708,
+      "yuv_psnr_db": 47.465,
+      "local_luma_mae_110x44": 1.019
+    },
+    {
+      "frame": 709,
+      "yuv_psnr_db": 47.361,
+      "local_luma_mae_110x44": 1.032
+    },
+    {
+      "frame": 710,
+      "yuv_psnr_db": 47.386,
+      "local_luma_mae_110x44": 0.961
+    },
+    {
+      "frame": 711,
+      "yuv_psnr_db": 47.322,
+      "local_luma_mae_110x44": 0.996
+    },
+    {
+      "frame": 712,
+      "yuv_psnr_db": 47.239,
+      "local_luma_mae_110x44": 1.11
+    },
+    {
+      "frame": 713,
+      "yuv_psnr_db": 47.209,
+      "local_luma_mae_110x44": 1.091
+    },
+    {
+      "frame": 714,
+      "yuv_psnr_db": 47.144,
+      "local_luma_mae_110x44": 1.125
+    },
+    {
+      "frame": 715,
+      "yuv_psnr_db": 47.098,
+      "local_luma_mae_110x44": 1.152
+    },
+    {
+      "frame": 716,
+      "yuv_psnr_db": 47.002,
+      "local_luma_mae_110x44": 1.135
+    },
+    {
+      "frame": 717,
+      "yuv_psnr_db": 46.867,
+      "local_luma_mae_110x44": 1.195
+    },
+    {
+      "frame": 718,
+      "yuv_psnr_db": 46.694,
+      "local_luma_mae_110x44": 1.188
+    },
+    {
+      "frame": 719,
+      "yuv_psnr_db": 46.422,
+      "local_luma_mae_110x44": 1.231
+    },
+    {
+      "frame": 720,
+      "yuv_psnr_db": 45.823,
+      "local_luma_mae_110x44": 1.295
+    }
+  ]
+}
