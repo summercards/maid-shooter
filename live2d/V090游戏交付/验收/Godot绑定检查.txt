@@ -1,0 +1,13 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+CLIP Fire_Back 0.45833334326744 tracks 176 missing 0
+CLIP Fire_Left 0.45833334326744 tracks 219 missing 0
+CLIP Fire_Right 0.45833334326744 tracks 198 missing 0
+CLIP Idle_Back 1.5 tracks 186 missing 0
+CLIP Idle_Left 1.5 tracks 211 missing 0
+CLIP Idle_Right 1.5 tracks 190 missing 0
+CLIP Settle_Left 1.41666662693024 tracks 213 missing 0
+CLIP Settle_Right 1.41666662693024 tracks 193 missing 0
+CLIP Turn_Back_Right 2.25 tracks 533 missing 0
+CLIP Turn_Left_Back 2.25 tracks 503 missing 0
+PASS 10 bones 224
