@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>余晖 · AFTERLIGHT</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#090e13">
+<link rel="icon" href="data:,">
+<style>/* STYLES */</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <symbol id="mark" viewBox="0 0 45 34">
+  <path d="M1 30 18.4 2h7.7L8.7 30zm11.9 0L28 5.7l3.8 6.2L20.4 30zm11.8 0 9.3-15 9.3 15h-7.6L34 27.2 32.3 30z" fill="currentColor" stroke="none"/>
+ </symbol>
+ <symbol id="sound-on" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z M15.5 8.5q3.8 3.5 0 7M18 5.5q6.5 6.5 0 13"/></symbol>
+ <symbol id="sound-off" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z M16 9l6 6m0-6-6 6"/></symbol>
+ <symbol id="screen-on" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+ <symbol id="screen-off" viewBox="0 0 24 24"><path d="M9 4v5H4m11-5v5h5m0 6h-5v5m-6 0v-5H4"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3" stroke-linecap="square"/></symbol>
+ <symbol id="mouse" viewBox="0 0 26 24"><rect x="7" y="2.5" width="12" height="19" rx="6"/><path d="M13 6v4M4 9l-2.5 3L4 15M22 9l2.5 3-2.5 3"/></symbol>
+ <symbol id="skip" viewBox="0 0 24 24"><path d="M5 5l10 7-10 7zM19 5v14"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M5 3.3v17.4L20 12z"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+ <symbol id="return" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 .8 5M4 5v6h6"/></symbol>
+</defs></svg>
+<canvas id="view" tabindex="-1" aria-label="余晖，第一人称游戏"></canvas>
+<div id="hud" class="idle" hidden>
+  <header>
+    <div id="brand"><svg><use href="#mark"/></svg><b>AFTERLIGHT</b></div>
+    <nav>
+      <button title="声音 M" aria-label="声音" id="audio"><svg><use href="#sound-on"/></svg></button>
+      <button title="全屏 F" aria-label="全屏" id="fullscreen"><svg><use href="#screen-on"/></svg></button>
+      <button title="暂停与章节 Esc" aria-label="暂停与章节" id="menu"><svg><use href="#pause"/></svg></button>
+    </nav>
+  </header>
+  <div id="chapter"><span id="number">01</span><span class="line"></span><span id="location">移动工坊</span></div>
+  <div id="hint"><svg><use href="#mouse"/></svg><span>拖动环顾</span></div>
+  <button id="engage" class="action"><kbd>E</kbd><span>戴上头显</span><i></i></button>
+  <button id="next" title="跳至下一章 N"><span>下一章</span><svg><use href="#skip"/></svg></button>
+  <div id="rail"><div></div></div>
+  <div id="quest">
+    <div id="walk">点击锁定视角　<kbd>W A S D</kbd> 移动　<kbd>Shift</kbd> 奔跑　<kbd>空格</kbd> 跳跃　<kbd>C</kbd> 蹲下</div>
+    <div id="pad"><i></i></div>
+    <button id="jump">跳跃</button>
+  </div>
+  <div id="notice" aria-live="polite"></div>
+</div>
+<section id="panel" hidden aria-label="暂停与章节">
+  <div class="wrap">
+    <div class="row"><div class="overline">AFTERLIGHT　 /　余晖</div><button id="close-menu" title="关闭" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
+    <h1>旅程暂停</h1>
+    <div id="chapters"></div>
+    <div class="timeline"><span id="elapsed">00:00</span><input type="range" min="0" max="84.034" step=".001" value="0" id="scrub" aria-label="跳转到影片时间"><span>01:24</span></div>
+    <div class="settings">
+      <div class="choice"><label>画质</label><div id="quality"><button>流畅</button><button>均衡</button><button>极致</button></div></div>
+      <div class="choice"><label for="volume">音量</label><input type="range" min="0" max="100" value="66" id="volume"></div>
+      <div class="choice"><label>显示界面</label><button id="overlay" title="H">开</button></div>
+    </div>
+    <div class="row controls"><button id="resume"><svg><use href="#play"/></svg>继续旅程</button><button id="reset"><svg><use href="#return"/></svg>重新开始</button><span>拖动环顾　·　N 下一章　·　H 显隐界面　·　Esc 菜单</span></div>
+  </div>
+</section>
+<div id="loading">
+  <svg><use href="#mark"/></svg>
+  <b>AFTERLIGHT</b>
+  <div><i></i></div>
+  <small>正在构建移动工坊</small>
+</div>
+<noscript>请允许浏览器运行 JavaScript。</noscript>
+<script>/* SCRIPT */</script>
+</body>
+</html>

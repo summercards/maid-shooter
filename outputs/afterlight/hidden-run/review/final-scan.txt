@@ -1,0 +1,57 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'review/Afterlight-Secret.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.3.100
+  Duration: 00:02:08.25, start: 0.000000, bitrate: 16717 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1280x720 [SAR 1:1 DAR 16:9], 16519 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc62.11.100 libx264
+    Side data:
+      ICC Profile
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 192 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+      vendor_id       : [0][0][0][0]
+[Parsed_volumedetect_0 @ 000002be9a5ea400] n_samples: 0
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+[swscaler @ 000002be9c2dd740] deprecated pixel format used, make sure you did set range correctly
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.3.100
+  Stream #0:0(und): Video: wrapped_avframe, yuvj420p(pc, bt470bg/unknown/unknown, progressive), 320x180 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 24 fps, 24 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 wrapped_avframe
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      ICC Profile
+  Stream #0:1(und): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      encoder         : Lavc62.11.100 pcm_s16le
+      handler_name    : SoundHandler
+      vendor_id       : [0][0][0][0]
+frame=  860 fps=0.0 q=-0.0 size=N/A time=00:00:35.79 bitrate=N/A speed=68.6x elapsed=0:00:00.52    
+frame= 1622 fps=1570 q=-0.0 size=N/A time=00:01:07.58 bitrate=N/A speed=65.4x elapsed=0:00:01.03    
+frame= 2546 fps=1642 q=-0.0 size=N/A time=00:01:46.08 bitrate=N/A speed=68.4x elapsed=0:00:01.55    
+[Parsed_volumedetect_0 @ 000002be9b8e9040] n_samples: 12312576
+[Parsed_volumedetect_0 @ 000002be9b8e9040] mean_volume: -20.4 dB
+[Parsed_volumedetect_0 @ 000002be9b8e9040] max_volume: -2.0 dB
+[Parsed_volumedetect_0 @ 000002be9b8e9040] histogram_2db: 19
+[Parsed_volumedetect_0 @ 000002be9b8e9040] histogram_3db: 142
+[Parsed_volumedetect_0 @ 000002be9b8e9040] histogram_4db: 466
+[Parsed_volumedetect_0 @ 000002be9b8e9040] histogram_5db: 1372
+[Parsed_volumedetect_0 @ 000002be9b8e9040] histogram_6db: 3134
+[Parsed_volumedetect_0 @ 000002be9b8e9040] histogram_7db: 6621
+[Parsed_volumedetect_0 @ 000002be9b8e9040] histogram_8db: 14023
+[out#0/null @ 000002be9a558a00] video:1250KiB audio:24048KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 3078 fps=1701 q=-0.0 Lsize=N/A time=00:02:08.25 bitrate=N/A speed=70.9x elapsed=0:00:01.80    

@@ -1,0 +1,27 @@
+{
+  "name": "afterlight",
+  "version": "1.0.0",
+  "private": true,
+  "description": "余晖 / Afterlight — a procedural voyage and a playable city race",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test.mjs",
+    "test:race": "node test-physics.mjs && node test-race.mjs",
+    "render:race": "node render-race.mjs",
+    "test:offline": "node test-offline.mjs",
+    "test:joins": "node test-joins.mjs",
+    "test:video": "node continuity.mjs Afterlight.mp4",
+    "test:wave": "node test-wave.cjs",
+    "render": "node render.mjs",
+    "review": "node review.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.19.3",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright": "1.58.2"
+  }
+}

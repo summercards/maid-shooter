@@ -1,0 +1,2 @@
+12 chapters 128.25
+Offline launch without query parameters OK
