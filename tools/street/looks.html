@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>女仆射击 · 城市色彩试驾</title>
+<style>
+*{box-sizing:border-box}
+body{background:#101013;color:#f6f3ed;margin:0 auto;max-width:1440px;padding:22px;font:16px system-ui,sans-serif}
+header,footer,section,nav{display:flex;align-items:center;gap:12px}
+header,footer{justify-content:space-between}
+header{margin:0 0 20px;flex-wrap:wrap}
+h1{font-size:clamp(19px,3vw,30px);margin:0;letter-spacing:.04em}
+em{color:#ffb959;font-weight:800}
+small{font-size:14px;color:#b4b4bf}
+main{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+button,a{font:inherit;color:inherit;cursor:pointer;text-decoration:none;background:#2c2c34;border:0;padding:.55em .9em;border-radius:5px}
+button:hover,a:hover{filter:brightness(1.15)}
+main button{position:relative;background:#1d1d24;padding:0;text-align:left;overflow:hidden;border-radius:8px}
+img{display:block;width:100%;aspect-ratio:16/9}
+section{padding:10px 16px}
+section small{margin-left:auto}
+section b{font-size:18px;letter-spacing:.04em}
+i{width:14px;height:14px;border-radius:50%;display:inline-block}
+dialog{background:#18181f;color:inherit;width:min(96vw,136vh,1280px);border:0;border-radius:10px;padding:0}
+dialog::backdrop{background:#07070aeb}
+nav,footer{padding:12px;flex-wrap:wrap}
+nav strong{margin-right:auto}
+figure{position:relative;margin:0}
+figure img+img{position:absolute;inset:0;clip-path:inset(0 0 0 var(--cut,0%))}
+input{width:100%;margin:0;position:absolute;bottom:0;height:100%;cursor:ew-resize;appearance:none;background:transparent;touch-action:pan-y}
+input::-webkit-slider-thumb{appearance:none;width:4px;height:100vh;background:white;box-shadow:0 0 6px black}
+input::-moz-range-thumb{width:3px;height:100vh;background:white;border:none}
+figure{overflow:hidden}
+a{background:#ffb959;font-weight:700;color:#20170a}
+@media(max-width:760px){main{grid-template-columns:1fr}body{padding:12px}section{padding:8px 10px;gap:7px}section b{font-size:15px}small,button,a{font-size:13px}nav,footer{gap:6px;padding:8px}}
+</style>
+<header><h1><em>女仆射击</em>　城市色彩试驾</h1><small>同一巡航机位　·　点击画面，对比原版或开始试玩</small></header>
+<main id="grid"></main>
+<dialog aria-labelledby="chosen">
+<nav><strong id="chosen"></strong><button id="prev" aria-label="上一套">←</button><button id="next" aria-label="下一套">→</button><button id="closeView">关闭</button></nav>
+<figure><img alt="原版"><img alt="新配色"><input type="range" aria-label="左右拖动对比原版与新配色" min="0" max="100" value="0"></figure>
+<footer><small>左右拖动看原版　·　左侧原版，右侧新配色</small><a id="play" target="_blank" rel="noopener">试玩这套配色 ↗</a></footer>
+</dialog>
+<script>
+const {data,looks}=/*DATA*/
+const dialog=document.querySelector('dialog')
+const [base,preview]=document.querySelectorAll('figure img')
+const range=document.querySelector('input')
+const title=i=>String(i+1).padStart(2,'0')+'　'+looks[i].name
+let current=0
+function compare(){
+  range.parentElement.style.setProperty('--cut',range.value+'%')
+  range.style.opacity=range.value==0||range.value==100?'0':'1'
+}
+function select(i){
+  current=(i+looks.length)%looks.length
+  document.querySelector('#chosen').textContent=title(current)
+  base.src=data[looks[current].scene==='coast'?1:0]
+  preview.src=data[current+2]
+  document.querySelector('#play').href='drive.html?look='+(current+1)
+  range.value=0
+  compare()
+  if(!dialog.open)dialog.showModal()
+}
+looks.forEach(({scene,name,palette},i)=>{
+  const button=document.createElement('button')
+  const swatches=[6,3,5].map(k=>'<i style="background:#'+palette[k].toString(16).padStart(6,'0')+'"></i>').join('')
+  button.innerHTML='<img alt="'+name+'" src="'+data[i+2]+'"><section><em>'+String(i+1).padStart(2,'0')+'</em><b>'+name+'</b><small>'+(scene==='coast'?'海岸公路':'灰雾大道')+'</small>'+swatches+'</section>'
+  button.onclick=()=>select(i)
+  document.querySelector('#grid').append(button)
+})
+range.oninput=compare
+document.querySelector('#closeView').onclick=()=>dialog.close()
+document.querySelector('#prev').onclick=()=>select(current-1)
+document.querySelector('#next').onclick=()=>select(current+1)
+dialog.onkeydown=e=>{
+  if(e.target===range)return
+  if(e.key==='ArrowLeft')select(current-1)
+  if(e.key==='ArrowRight')select(current+1)
+}
+</script>
+</html>

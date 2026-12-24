@@ -1,0 +1,568 @@
+[
+ {
+  "mesh": "AM_L_Bag.R",
+  "vertices": 221,
+  "triangles": 384,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 2.920150757290685e-05,
+  "groups": [
+   "Bag.R",
+   "Hips"
+  ]
+ },
+ {
+  "mesh": "AM_L_Bag.L",
+  "vertices": 198,
+  "triangles": 340,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 3.0403137202483776e-05,
+  "groups": [
+   "Bag.L",
+   "Hips"
+  ]
+ },
+ {
+  "mesh": "AM_L_Sleeve.R",
+  "vertices": 255,
+  "triangles": 448,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 3.1356811518890026e-05,
+  "groups": [
+   "Chest",
+   "Shoulder.R"
+  ]
+ },
+ {
+  "mesh": "AM_L_Palm.R",
+  "vertices": 42,
+  "triangles": 60,
+  "weight_error": 0.0,
+  "uv_error_px": 2.3803710973879788e-05,
+  "groups": [
+   "Grip"
+  ]
+ },
+ {
+  "mesh": "AM_L_Palm.L",
+  "vertices": 20,
+  "triangles": 24,
+  "weight_error": 0.0,
+  "uv_error_px": 3.1194686926028226e-05,
+  "groups": [
+   "Grip"
+  ]
+ },
+ {
+  "mesh": "AM_L_Hair",
+  "vertices": 552,
+  "triangles": 1012,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 4.2076110844391224e-05,
+  "groups": [
+   "Hair",
+   "Head"
+  ]
+ },
+ {
+  "mesh": "AM_L_Head",
+  "vertices": 336,
+  "triangles": 600,
+  "weight_error": 0.0,
+  "uv_error_px": 2.9678344731109974e-05,
+  "groups": [
+   "Head"
+  ]
+ },
+ {
+  "mesh": "AM_L_Arm.R",
+  "vertices": 500,
+  "triangles": 912,
+  "weight_error": 4.470348358154297e-08,
+  "uv_error_px": 3.22246551149874e-05,
+  "groups": [
+   "Elbow.R",
+   "Grip",
+   "Shoulder.R"
+  ]
+ },
+ {
+  "mesh": "AM_L_Prop",
+  "vertices": 273,
+  "triangles": 480,
+  "weight_error": 0.0,
+  "uv_error_px": 2.9449462886077526e-05,
+  "groups": [
+   "Grip"
+  ]
+ },
+ {
+  "mesh": "AM_L_Shorts",
+  "vertices": 476,
+  "triangles": 864,
+  "weight_error": 0.0,
+  "uv_error_px": 2.920150757290685e-05,
+  "groups": [
+   "Hips"
+  ]
+ },
+ {
+  "mesh": "AM_L_Body",
+  "vertices": 837,
+  "triangles": 1560,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 3.7307739262359974e-05,
+  "groups": [
+   "Chest",
+   "Hem",
+   "Hips"
+  ]
+ },
+ {
+  "mesh": "AM_L_Band.L",
+  "vertices": 84,
+  "triangles": 132,
+  "weight_error": 2.60770320892334e-08,
+  "uv_error_px": 2.6158094442507718e-05,
+  "groups": [
+   "Hips",
+   "Knee.L"
+  ]
+ },
+ {
+  "mesh": "AM_L_Shoe.L",
+  "vertices": 156,
+  "triangles": 264,
+  "weight_error": 0.0,
+  "uv_error_px": 3.2701492273190524e-05,
+  "groups": [
+   "Foot.L"
+  ]
+ },
+ {
+  "mesh": "AM_L_Shoe.R",
+  "vertices": 156,
+  "triangles": 264,
+  "weight_error": 0.0,
+  "uv_error_px": 3.667831424536416e-05,
+  "groups": [
+   "Foot.R"
+  ]
+ },
+ {
+  "mesh": "AM_L_Sock.L",
+  "vertices": 56,
+  "triangles": 84,
+  "weight_error": 1.6763806343078613e-08,
+  "uv_error_px": 3.226757053198526e-05,
+  "groups": [
+   "Foot.L",
+   "Knee.L"
+  ]
+ },
+ {
+  "mesh": "AM_L_Sock.R",
+  "vertices": 64,
+  "triangles": 98,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 2.44331359908756e-05,
+  "groups": [
+   "Foot.R",
+   "Knee.R"
+  ]
+ },
+ {
+  "mesh": "AM_L_Leg.L",
+  "vertices": 2691,
+  "triangles": 5168,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 4.791081960320298e-05,
+  "groups": [
+   "Foot.L",
+   "Hips",
+   "Knee.L"
+  ]
+ },
+ {
+  "mesh": "AM_L_Leg.R",
+  "vertices": 3468,
+  "triangles": 6700,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 3.861133868099387e-05,
+  "groups": [
+   "Foot.R",
+   "Hips",
+   "Knee.R"
+  ]
+ },
+ {
+  "mesh": "AM_B_Bag.R",
+  "vertices": 168,
+  "triangles": 286,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 2.44331359908756e-05,
+  "groups": [
+   "B.Bag.R",
+   "B.Hips"
+  ]
+ },
+ {
+  "mesh": "AM_B_Bag.L",
+  "vertices": 272,
+  "triangles": 480,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 4.23240661575619e-05,
+  "groups": [
+   "B.Bag.L",
+   "B.Hips"
+  ]
+ },
+ {
+  "mesh": "AM_B_Hair",
+  "vertices": 216,
+  "triangles": 374,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 3.5400390629547474e-05,
+  "groups": [
+   "B.Hair",
+   "B.Head"
+  ]
+ },
+ {
+  "mesh": "AM_B_Head",
+  "vertices": 168,
+  "triangles": 286,
+  "weight_error": 0.0,
+  "uv_error_px": 2.9691457712033298e-05,
+  "groups": [
+   "B.Head"
+  ]
+ },
+ {
+  "mesh": "AM_B_Sleeve.R",
+  "vertices": 130,
+  "triangles": 216,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 2.9678344731109974e-05,
+  "groups": [
+   "B.Chest",
+   "B.Shoulder.R"
+  ]
+ },
+ {
+  "mesh": "AM_B_Shorts",
+  "vertices": 459,
+  "triangles": 832,
+  "weight_error": 0.0,
+  "uv_error_px": 2.89726257278744e-05,
+  "groups": [
+   "B.Hips"
+  ]
+ },
+ {
+  "mesh": "AM_B_Body",
+  "vertices": 558,
+  "triangles": 1020,
+  "weight_error": 2.2351741790771484e-08,
+  "uv_error_px": 2.9900073968747165e-05,
+  "groups": [
+   "B.Chest",
+   "B.Hem",
+   "B.Hips"
+  ]
+ },
+ {
+  "mesh": "AM_B_Arm.R",
+  "vertices": 154,
+  "triangles": 260,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 2.89726257278744e-05,
+  "groups": [
+   "B.Elbow.R",
+   "B.Shoulder.R"
+  ]
+ },
+ {
+  "mesh": "AM_B_Band.L",
+  "vertices": 66,
+  "triangles": 100,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 1.9426345829742786e-05,
+  "groups": [
+   "B.Hips",
+   "B.Knee.L"
+  ]
+ },
+ {
+  "mesh": "AM_B_Shoe.L",
+  "vertices": 144,
+  "triangles": 242,
+  "weight_error": 0.0,
+  "uv_error_px": 3.103256221947959e-05,
+  "groups": [
+   "B.Foot.L"
+  ]
+ },
+ {
+  "mesh": "AM_B_Shoe.R",
+  "vertices": 132,
+  "triangles": 220,
+  "weight_error": 0.0,
+  "uv_error_px": 2.5515556330901745e-05,
+  "groups": [
+   "B.Foot.R"
+  ]
+ },
+ {
+  "mesh": "AM_B_Sock.L",
+  "vertices": 64,
+  "triangles": 98,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 3.127098079858115e-05,
+  "groups": [
+   "B.Foot.L",
+   "B.Knee.L"
+  ]
+ },
+ {
+  "mesh": "AM_B_Sock.R",
+  "vertices": 64,
+  "triangles": 98,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 3.572463992895791e-05,
+  "groups": [
+   "B.Foot.R",
+   "B.Knee.R"
+  ]
+ },
+ {
+  "mesh": "AM_B_Leg.L",
+  "vertices": 2210,
+  "triangles": 4224,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 2.517204814012075e-05,
+  "groups": [
+   "B.Foot.L",
+   "B.Hips",
+   "B.Knee.L"
+  ]
+ },
+ {
+  "mesh": "AM_B_Leg.R",
+  "vertices": 2898,
+  "triangles": 5580,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 5.0267842880202807e-05,
+  "groups": [
+   "B.Foot.R",
+   "B.Hips",
+   "B.Knee.R"
+  ]
+ },
+ {
+  "mesh": "AM_R_Bag.L",
+  "vertices": 208,
+  "triangles": 360,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 3.77845764205631e-05,
+  "groups": [
+   "R.Bag.L",
+   "R.Hips"
+  ]
+ },
+ {
+  "mesh": "AM_R_Bag.R",
+  "vertices": 195,
+  "triangles": 336,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 2.9678344731109974e-05,
+  "groups": [
+   "R.Bag.R",
+   "R.Hips"
+  ]
+ },
+ {
+  "mesh": "AM_R_Hair",
+  "vertices": 380,
+  "triangles": 684,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 2.4909973149078724e-05,
+  "groups": [
+   "R.Hair",
+   "R.Head"
+  ]
+ },
+ {
+  "mesh": "AM_R_Head",
+  "vertices": 168,
+  "triangles": 286,
+  "weight_error": 0.0,
+  "uv_error_px": 3.564834594271815e-05,
+  "groups": [
+   "R.Head"
+  ]
+ },
+ {
+  "mesh": "AM_R_Sleeve.L",
+  "vertices": 156,
+  "triangles": 264,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 3.9215087895172474e-05,
+  "groups": [
+   "R.Chest",
+   "R.Shoulder.L"
+  ]
+ },
+ {
+  "mesh": "AM_R_Palm.L",
+  "vertices": 42,
+  "triangles": 60,
+  "weight_error": 0.0,
+  "uv_error_px": 5.2337646479827526e-05,
+  "groups": [
+   "R.Grip"
+  ]
+ },
+ {
+  "mesh": "AM_R_Arm.L",
+  "vertices": 340,
+  "triangles": 608,
+  "weight_error": 4.1385646909475327e-08,
+  "uv_error_px": 2.89726257278744e-05,
+  "groups": [
+   "R.Elbow.L",
+   "R.Grip",
+   "R.Shoulder.L"
+  ]
+ },
+ {
+  "mesh": "AM_R_Shorts",
+  "vertices": 400,
+  "triangles": 720,
+  "weight_error": 0.0,
+  "uv_error_px": 4.827499390103185e-05,
+  "groups": [
+   "R.Hips"
+  ]
+ },
+ {
+  "mesh": "AM_R_Body",
+  "vertices": 896,
+  "triangles": 1674,
+  "weight_error": 4.304752110328991e-08,
+  "uv_error_px": 2.25257873580631e-05,
+  "groups": [
+   "R.Chest",
+   "R.Hem",
+   "R.Hips"
+  ]
+ },
+ {
+  "mesh": "AM_R_Palm.R",
+  "vertices": 49,
+  "triangles": 72,
+  "weight_error": 0.0,
+  "uv_error_px": 2.5863647465484974e-05,
+  "groups": [
+   "R.Grip"
+  ]
+ },
+ {
+  "mesh": "AM_R_Arm.R",
+  "vertices": 40,
+  "triangles": 56,
+  "weight_error": 2.8638169169425964e-08,
+  "uv_error_px": 2.5634765620452526e-05,
+  "groups": [
+   "R.Elbow.R",
+   "R.Grip",
+   "R.Shoulder.R"
+  ]
+ },
+ {
+  "mesh": "AM_R_Prop",
+  "vertices": 234,
+  "triangles": 408,
+  "weight_error": 0.0,
+  "uv_error_px": 2.729415894009435e-05,
+  "groups": [
+   "R.Grip"
+  ]
+ },
+ {
+  "mesh": "AM_R_Band.L",
+  "vertices": 117,
+  "triangles": 192,
+  "weight_error": 2.468004822731018e-08,
+  "uv_error_px": 1.3475418086272839e-05,
+  "groups": [
+   "R.Hips",
+   "R.Knee.L"
+  ]
+ },
+ {
+  "mesh": "AM_R_Shoe.L",
+  "vertices": 180,
+  "triangles": 308,
+  "weight_error": 0.0,
+  "uv_error_px": 3.095626834692666e-05,
+  "groups": [
+   "R.Foot.L"
+  ]
+ },
+ {
+  "mesh": "AM_R_Shoe.R",
+  "vertices": 130,
+  "triangles": 216,
+  "weight_error": 0.0,
+  "uv_error_px": 7.233619726321194e-06,
+  "groups": [
+   "R.Foot.R"
+  ]
+ },
+ {
+  "mesh": "AM_R_Sock.L",
+  "vertices": 81,
+  "triangles": 128,
+  "weight_error": 2.2351741790771484e-08,
+  "uv_error_px": 7.147789006012317e-06,
+  "groups": [
+   "R.Foot.L",
+   "R.Knee.L"
+  ]
+ },
+ {
+  "mesh": "AM_R_Sock.R",
+  "vertices": 64,
+  "triangles": 98,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 3.210544582543662e-05,
+  "groups": [
+   "R.Foot.R",
+   "R.Knee.R"
+  ]
+ },
+ {
+  "mesh": "AM_R_Leg.L",
+  "vertices": 3082,
+  "triangles": 5940,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 4.61387634231869e-05,
+  "groups": [
+   "R.Foot.L",
+   "R.Hips",
+   "R.Knee.L"
+  ]
+ },
+ {
+  "mesh": "AM_R_Leg.R",
+  "vertices": 1827,
+  "triangles": 3472,
+  "weight_error": 2.9802322387695312e-08,
+  "uv_error_px": 2.8724670414703724e-05,
+  "groups": [
+   "R.Foot.R",
+   "R.Hips",
+   "R.Knee.R"
+  ]
+ }
+]

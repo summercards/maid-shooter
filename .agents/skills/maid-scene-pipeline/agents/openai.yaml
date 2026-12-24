@@ -1,0 +1,4 @@
+interface:
+  display_name: "女仆射击 · 场景制作"
+  short_description: "从单张概念图完成道路白模、环境资产、独立场景与行车镜头验收"
+  default_prompt: "用 $maid-scene-pipeline 根据这张概念图制作新场景，按项目标准开始。"

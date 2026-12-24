@@ -1,0 +1,4 @@
+interface:
+  display_name: "女仆射击 · 僵尸制作"
+  short_description: "从一张感染者概念图制作独立僵尸、动作图集、绿色受击反馈与三车道验收"
+  default_prompt: "用 $maid-zombie-pipeline 根据这张概念图制作新僵尸，按项目标准开始。"

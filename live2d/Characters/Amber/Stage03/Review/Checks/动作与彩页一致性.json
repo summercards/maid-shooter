@@ -1,0 +1,19 @@
+{
+  "reference": "Stage02_R08",
+  "identical": {
+    "Animations/Fire_Back.blend": "8e73049b6fe143b5b3c4bc9e65c7639ebda18e5bc70160881fb65b10602d3978",
+    "Animations/Fire_Left.blend": "51646005a1a5546b0c3764f7ed7ec72400c301cc5ab165a007804997b70b2a43",
+    "Animations/Fire_Right.blend": "0a95fc6ce5f59db60b54619dbc13e8f71922e711c412014f5638cd73f61607f5",
+    "Animations/Idle_Back.blend": "7e4e96f68a8be3413be29a0ef4fb98baa28a763a524154263338e25ea1df8c15",
+    "Animations/Idle_Left.blend": "61756c5f45867d0384f9c180a2ee02052decb630a3ccb2f66a776a7beaf6f1a7",
+    "Animations/Idle_Right.blend": "71eddeb788dfa256df1cf72b3c11ccbd823acdb5b1b26402a84efd6f72297c1b",
+    "Animations/Settle_Left.blend": "f5578d7823cc2fd7760747db9feadeccda74535a92b2ffb992e07d11f61ee123",
+    "Animations/Settle_Right.blend": "c9cd9799c6f18d4bba45eba489bcddf649c8dd27439cc5163b6965d5f6db73f1",
+    "Animations/Turn_Back_Right.blend": "f1ae31a4c832911ab8e5690b6a140d8a614593bb3dc7e11e3dfba71e0224e173",
+    "Animations/Turn_Left_Back.blend": "237f032849955775ed97dac612deba5ec1ae172ba085b3f0446d90113ee4ec8c",
+    "Textures/Amber_1_Color.png": "a5ade32dbc6d0f240aa0dde4e41f8f8f3ebae42a37e994c8cdc8a9040588bf4c",
+    "Textures/Amber_1_ID.png": "90a0afde70663263966fd5ba16f6b47bcaa01353fd4cce9409e749502dd5b3f0",
+    "Textures/Amber_2_Color.png": "0e03698da3a1503537c43dab5c0400bff0c15f5c7e16371677459b18eae11f97",
+    "Textures/Amber_2_ID.png": "893b375d8d0fefe96399d2c5334fe6c0e1dd03b73b54be15d24ff3f7c917af7a"
+  }
+}

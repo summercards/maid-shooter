@@ -1,0 +1,12 @@
+{
+  "1": {
+    "parts": 41,
+    "base_scale": 0.816,
+    "gutter": 3
+  },
+  "2": {
+    "parts": 23,
+    "base_scale": 1.0008,
+    "gutter": 3
+  }
+}

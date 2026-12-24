@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>女仆射击 /*VERSION*/ · 战役手册与分关试玩</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#242037;background:#fbf4e6;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+main{width:min(1120px,92%);margin:0 auto;padding-bottom:40px}button{cursor:pointer;border:none;background:none;color:inherit;font:inherit}button:focus-visible{outline:3px solid #3e91f7;outline-offset:2px}button:hover{filter:brightness(1.1)}
+header{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:25px 0 18px}h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,4vw,50px);letter-spacing:-.06em;line-height:1.2;font-weight:1000;font-style:italic}h1 em{color:#d82256;margin-right:.32em}
+.eyebrow{font:italic 900 12px Arial;letter-spacing:.16em;color:#b31643;margin-bottom:.45em}
+.time{text-align:right;font-size:13px;line-height:1.5;white-space:nowrap}.time b{display:block;font:italic 900 25px Arial}
+#chapters{display:grid;grid-template-columns:repeat(8,1fr);gap:4px}
+#chapters button{background:#332941;color:white;padding:12px 0 14px;font-weight:800;border-bottom:4px solid transparent}
+#chapters button b{display:block;font:italic 900 20px Arial;color:#ffdc54}
+#chapters button.active{background:#d02250;border-color:#961535}
+#chapters button.active b{color:white}#chapters button:hover{background:#5b436b}
+#brief{display:flex;align-items:center;gap:24px;padding:15px 0}
+#brief b{font-size:18px;white-space:nowrap;display:block}#brief small{display:block;white-space:nowrap;color:#6b5966;font-weight:600}
+#brief p{font-weight:550;max-width:720px}.faces{display:flex;margin-left:auto;flex:none}.faces img{display:block;width:58px;height:58px;object-fit:cover;background:#e9bece;border-radius:50%;border:3px solid #fbf4e6;margin-left:-7px}.faces img:nth-child(2){background:#edbd71}.faces img:nth-child(3){background:#bd91ea}
+#stage{display:grid;grid-template-columns:minmax(245px,33%) 1fr;border:2px solid #271e33;background:#fffdf8;box-shadow:5px 6px #30243c}
+#stops{display:grid;grid-template-rows:repeat(6,1fr)}#stops button{padding:14px 20px;display:flex;align-items:center;text-align:left;gap:14px;font-weight:800;border-bottom:1px solid #d3ccd0}#stops button:last-child{border:none}#stops button:hover{background:#fce8cf}
+#stops .stop-info{display:grid;gap:3px}
+.stop-info span{font-size:12px;color:#655668;font-weight:500}
+.stop-info .unlock{color:#a11643;font-weight:750}
+#stops button.active{background:#fece39;color:#211631}
+#stops b{font:italic 900 24px Arial}#stops small{margin-left:auto;font-weight:500;color:#605165;font-variant-numeric:tabular-nums}
+#detail{padding:18px 26px;color:white;background:#282137}#detail h2{display:flex;align-items:center;gap:10px;font-size:24px}
+#detail h2 small{font:italic 900 17px Arial;color:#ffde70;margin-left:auto;white-space:nowrap}
+#detail p{margin:6px 0 14px;color:#e3dceb;font-size:14px}#detail b{color:#ffcf48}
+table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:14px;text-align:center;background:#342a43}th,td{padding:.26em .16em;border-bottom:1px solid #57485d}
+th{width:18%;font-weight:500;color:#d2bfcf;text-align:left;padding-left:.95em}td{font-variant-numeric:tabular-nums;font-weight:650}td.hot{background:#803250;color:#fff0a1}
+tr:nth-child(4) td{color:#ff92a3}tr:nth-child(5) td{color:#6fe6ea}
+tr.forks td{color:#ffe68b}tr.forks td small{display:block;font-size:12px;color:#e6d9fa}
+#detail .gates{font-size:13px;margin:6px 0;line-height:1.55;color:#d6cbe4}
+#detail .versus{margin:9px 0 0;padding-top:8px;border-top:1px solid #66546e}
+#prep{margin-top:15px;padding-top:13px;border-top:1px solid #66546e}
+.options,.banks,.toggle{display:flex;gap:9px;align-items:center}
+.options{justify-content:space-between;flex-wrap:wrap}
+.banks{gap:0}
+.banks button{border:1px solid #9384a7;color:#eee5fe;padding:4px 12px;font-weight:bold;font-size:14px}
+.banks button[aria-pressed=true]{background:#ffdc6c;color:#20172c;border-color:#ffdc6c}
+#build{margin:10px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+#build label{display:grid;align-content:start;gap:4px}
+.slot{font-size:12px;color:#ffd464;font-weight:700;letter-spacing:.05em}
+select{width:100%;min-width:0;cursor:pointer;background:#463a58;border:1px solid #796989;color:white;font-family:inherit;font-size:14px;padding:8px 4px;font-weight:700}
+select:focus-visible,input:focus-visible{outline:3px solid #6fe6ea;outline-offset:2px}
+select:disabled{opacity:.7;cursor:default}
+#build small,.toggle{font-size:13px;line-height:1.5;color:#dbd0eb}
+.toggle{cursor:pointer;background:#3e3250;padding:10px 13px;border-left:3px solid transparent}
+.toggle:has(input:checked){background:#672840;border-color:#ff849c}
+.toggle:hover{filter:brightness(1.15)}
+.toggle input{accent-color:#f73961;margin:0;width:17px;height:17px;flex:none}
+.toggle strong{color:#fff}
+.toggle em{font-weight:bold;color:#ffdb58;margin-left:auto;white-space:nowrap;font-style:normal}
+.toggle span{display:block}tr:last-child td,tr:last-child th{border:0}
+.play{border-top:1px solid #66546e;margin-top:14px;padding-top:14px;display:flex;align-items:center;gap:16px}
+.play small>span{display:block}.play small{color:#ddd0ed;font-size:13px}
+.speed{cursor:pointer;font-size:14px;font-weight:700;margin-left:auto;white-space:nowrap;display:flex;gap:6px;align-items:center}
+.speed input{width:17px;height:17px;margin:0;accent-color:#d02653}
+@media(max-width:640px){.play{display:grid!important;grid-template-columns:1fr auto;gap:15px;align-items:center!important}.play small{grid-area:2/1/3/3}.speed{font-size:12px;align-self:center}}.cta{background:#ffce39;color:#201727;font-size:17px;font-weight:900;padding:10px 24px;transform:skew(-8deg);white-space:nowrap}
+#milestones{padding:16px 0 0;border-top:2px solid #272037;margin:0 0 24px}
+#milestones h3{color:#262236;font-size:18px;margin:0 0 10px}
+#milestones p{font-size:14px;color:#6c5860;margin-bottom:10px}
+#parts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#parts button{display:grid;grid-template-columns:3.2rem 1fr auto;gap:2px 10px;text-align:left;padding:10px 14px;align-content:start;background:#efe4d8;width:100%;border-left:3px solid transparent}
+#parts button.unlocked{background:#ffedb5}
+#parts button.just{border-color:#d02250;background:#ffdd7b}
+#parts b{font:italic 900 17px Arial;color:#ad1346}
+#parts small{grid-column:2/-1;font-size:12px;line-height:1.55}
+#parts span{font-size:12px;text-align:right}
+#parts button:hover{background:#ffda73;filter:none}
+aside{margin:25px 0;color:#6c5860;font-size:13px}.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}article{border-top:3px solid #272037;padding-top:8px}article h3{margin:4px 0 8px;font-size:18px}article p{font-size:14px}
+#perks{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:22px}#perks span{background:#efe4d8;padding:8px 12px;font-size:13px}#perks span.on{background:#ffdd7b}#perks b{display:inline-block;min-width:3.9em}
+#demo{position:fixed;inset:0;background:#151120;color:white;z-index:3}#demo:not([hidden]){display:flex;flex-direction:column}#demo nav{display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:14px;padding:5px 15px;min-height:42px}#demo nav button{color:#ffdb4d;font-weight:800}iframe{width:100%;border:none;flex:1}
+@media(max-width:860px){#chapters{grid-template-columns:repeat(4,1fr)}#chapters button{padding:7px}#chapters button b{font-size:14px}.faces{display:none}#stage{display:block}#stops{grid-template-columns:repeat(3,1fr);grid-template-rows:auto auto}#stops button{padding:10px;gap:6px;font-size:14px;border:1px solid #e3d8c7}#stops button b{font-size:17px}#perks{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){header{margin:20px 0}.time b{font-size:18px}.eyebrow,.time{font-size:10px}#brief{display:block;padding:13px 0;font-size:13px}#brief b,#brief small{display:inline-block;margin-right:14px}#stops{grid-template-columns:1fr 1fr}#stops button{font-size:12px}#detail{padding:14px 10px}#detail h2{font-size:20px}#detail p,#perks span{font-size:12px}table{font-size:11px}th{padding-left:2px;white-space:nowrap}td{padding:.48em 0}.play{align-items:start;flex-direction:column}.cta{width:100%;transform:none}.strip{grid-template-columns:1fr;gap:16px}#demo nav{font-size:12px}#demo nav button{white-space:nowrap}}
+#quick{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 12px;font-size:14px}
+#quick b{color:#ac1f46}
+#quick button{border-bottom:1px solid #dcb4bc;padding:4px 8px;font-weight:700}
+#quick button:hover,#quick button[aria-pressed=true]{background:#ffdb5e;border-color:#eea428}
+#quick button b{margin-right:9px}
+#quick a{color:#a61241;font-size:13px;margin-left:auto;text-decoration:underline;text-underline-offset:3px}
+#detail #lesson{border-left:3px solid #ffdc6c;padding:6px 12px;background:#453149;color:#fff3c9;margin:0 0 11px}
+#detail #lesson:empty{display:none}
+@media(min-width:861px){.play{position:sticky;bottom:0;background:#282137;padding:12px 8px;margin-bottom:-12px}}
+@media(max-width:960px){#parts{grid-template-columns:repeat(2,minmax(0,1fr))}#detail{padding:16px 20px}#stops button{padding:12px 14px}}
+@media(max-width:860px){#quick{gap:8px}#quick button{padding-inline:3px}#stops button{padding:10px}.stop-info span{font-size:11px}}
+@media(max-width:640px){
+  #quick{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:13px}
+  #quick a{grid-area:1/2}
+  #quick button{padding:7px 4px}
+  #parts{grid-template-columns:1fr;gap:5px}
+  #parts button{padding:8px 10px}
+  #detail{padding:15px 11px}
+  #detail h2{font-size:19px}
+  #detail h2 small{font-size:14px}
+  #detail .gates,.toggle{font-size:12px}
+  #stops button{gap:6px;padding:9px 5px}
+  #stops button b{font-size:15px}
+  .stop-info span{font-size:10px}
+  #stops small{font-size:10px}
+  #build{gap:6px}
+  #build small{font-size:11px}
+  .banks button{font-size:12px;padding:6px 10px}
+  .options{font-size:13px}
+  select{font-size:12px;padding:9px 0}
+  .toggle{padding:8px}
+  .toggle em{display:none}
+  .toggle span strong::after{content:attr(data-award);color:#ffe586}
+  tr.forks td small{font-size:10px}
+  .play{gap:10px}
+  .play small{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;width:100%;font-size:11px}
+}
+@media(max-width:365px){header{gap:4px}h1{font-size:22px}.time b{font-size:16px}#chapters button{padding:5px 1px;font-size:13px}table{font-size:10px}#stops small{display:none}#stops button{justify-content:flex-start}#detail h2{font-size:17px}#detail p,.slot{font-size:11px}.options{gap:4px}.banks button{font-size:11px;padding-inline:7px}}
+</style>
+</head>
+<body>
+<main>
+<header><div><div class="eyebrow">MAID SHOOTER　/　/*VERSION*/</div><h1><em>女仆射击</em>战役手册</h1></div><div class="time"><b id="total"></b>48 关 · 主门模拟首通</div></header>
+<nav id="quick" aria-label="直接试装搭配"></nav>
+<nav id="chapters" aria-label="按章节浏览"></nav>
+<div id="brief"></div>
+<section id="stage"><nav id="stops" aria-label="选择关卡"></nav><div id="detail"></div></section>
+<aside id="note"></aside>
+<div id="milestones"><h3>改装进度　<span id="known"></span></h3>
+<p>点零件跳到它首次可用的关卡，时间按主门模拟路线估算。每个槽位装一件，可以免费更换。通关会解锁零件和电力，完成 6 个不同关卡的高危委托再得 1 点电力。</p>
+<div id="parts"></div></div>
+<div class="strip">
+<article><h3>01　司机只管换道</h3><p>先开 <span id="cruise"></span> 秒车，再对准红门。射成正数后继续打，同道穿门拿走最后的百分比。第 2 关起，遇到双门可选主门拿大数字，或去隔壁叠加战术。过门后整波敌人跟着你选的车道来。</p></article>
+<article><h3>02　两次电台呼叫</h3><p>第 31 关接萝丝，第 37 关接罗莎莉娅。错过第 3 道头像门，留意第 5 道和后续关卡。新队员比最高等级低两级，最低 1 级。到整备页再换人。结尾随队员是否到齐而变化。</p></article>
+<article><h3>03　让下一趟更强</h3><p>本关的火力和攻速会重置。结算后用金币训练，每级增加 8 耐久和 8% 基础攻击。6 级增强角色被动，20 级封顶。通关、击败达标和保留一半耐久各得一星，全队共享强化。</p></article>
+</div>
+<div id="perks"></div>
+<aside>上方星级强化中，金色表示本关开局已经生效。普通模式的参考数据由游戏逻辑按每秒 60 步模拟，司机看到目标改变后等 0.4 秒再转向，逐关用当局收入训练琥珀。含巡航与补给，未计漫画、运镜、菜单和重试。八章共用已有滨海街景和角色资产，沿途色调从晚霞过渡到黎明。</aside>
+</main>
+<div id="demo" hidden><nav><span id="playing"></span><button id="back">退出试玩　×</button></nav></div>
+<script>
+const {story,rows,garage,faces,parts,modNames,examples,cruiseSeconds,gateSeconds,supplySeconds}=/*DATA*/
+const byId=id=>document.getElementById(id)
+const pad=n=>String(n).padStart(2,'0')
+const time=n=>Math.floor(n/60)+':'+pad(Math.floor(n%60))
+const road=x=>['左','中','右'][x+1]
+const tableRow=(label,list,hot=-1)=>'<tr><th>'+label+'</th>'+list.map((v,i)=>'<td class="'+(i===hot?'hot':'')+'">'+v+'</td>').join('')+'</tr>'
+const button=(n,title,active)=>'<button data-index="'+n+'" aria-pressed="'+active+'" class="'+(active?'active':'')+'">'+title+'</button>'
+byId('total').textContent=time(rows.at(-1).total).replace(':',' 分 ')+' 秒'
+byId('cruise').textContent=cruiseSeconds
+byId('quick').innerHTML='<strong>直接试装</strong>'+examples.map((e,n)=>
+  '<button data-example="'+n+'"><b>'+pad(e.stage)+'</b>'+e.name+'</button>').join('')+
+  '<a href="#milestones">查看 '+parts.length+' 件零件 ↓</a>'
+const modEffect={blast:'击败后溅射',frost:'减速并延长预警',mark:'每 4 击引爆'}
+const slots=['弹药','底盘','联动']
+const byTime=parts.slice().sort((a,b)=>a.at-b.at)
+const partById=Object.fromEntries(parts.map(p=>[p.id,p]))
+const demand=id=>partById[id]?.cost ?? 0
+const empty=()=>['','','']
+let selected=0, loadout=empty(), hard=false
+
+// Re-colour the timeline and jump to the first stage where a part is playable.
+function milestoneList(r){
+  const count=parts.filter(p=>p.at<=r.passed).length
+  byId('known').textContent=count+' / '+parts.length+' 件可用'
+  byId('parts').innerHTML=byTime.map(p=>{
+    const at=p.at>0?rows[p.at-1].total:0
+    const style=p.at===r.passed?'just':p.at<r.passed?'unlocked':''
+    return '<button data-part="'+p.id+'" class="'+style+'"><b>'+time(at)+'</b><strong>'+p.name+'</strong><span>'+slots[p.slot]+' · '+p.cost+' 电</span>'+
+      '<small>第 '+pad(p.at+1)+' 关起　'+p.desc+'</small></button>'
+  }).join('')
+}
+
+// Do not write into the reference profile. All edits are discarded on a stage
+// change. Keeping the controls alive while changing parts preserves focus.
+function dress(){
+  const r=rows[selected]
+  const watts=loadout.reduce((sum,id)=>sum+demand(id),0)
+  const lesson=examples.find(e=>e.stage===r.id && e.loadout.every((id,k)=>loadout[k]===id))
+  for(const button of byId('quick').querySelectorAll('button')){
+    button.setAttribute('aria-pressed',examples[Number(button.dataset.example)]===lesson)
+  }
+  byId('lesson').textContent=lesson?.tip ?? ''
+  byId('watts').textContent='电力 '+watts+' / '+r.power
+  byId('stock').setAttribute('aria-pressed',!loadout.some(Boolean))
+  byId('recommended').setAttribute('aria-pressed',r.preset.every((id,i)=>loadout[i]===id))
+  slots.forEach((_,slot)=>{
+    const picker=byId('socket'+slot)
+    const choices=parts.filter(p=>p.slot===slot && p.at<=r.passed)
+    const budget=r.power-watts+demand(loadout[slot])
+    picker.innerHTML='<option value="">空槽</option>'+choices.map(p=>
+      '<option value="'+p.id+'" '+(p.cost>budget?'disabled':'')+'>'+p.name+' · '+p.cost+'电</option>').join('')
+    picker.disabled=choices.length===0
+    picker.value=loadout[slot]
+    const next=byTime.find(p=>p.slot===slot && p.at>r.passed)
+    byId('desc'+slot).textContent=partById[loadout[slot]]?.desc ??
+      (choices.length?'可选 '+choices.length+' 件':'第 '+(next.at+1)+' 关开放')
+  })
+}
+function changes(r){
+  const partsNow=parts.filter(p=>p.at===r.passed)
+  if(partsNow.length)return '<span class="unlock">'+(r.passed?'新解锁 · ':'初始 · ')+partsNow.map(p=>p.name).join(' / ')+'</span>'
+  if(r.id===2)return '<span class="unlock">首次双门 · 爆破</span>'
+  if(r.passed && rows[r.passed-1].power<r.power)return '<span class="unlock">电力上限升至 '+r.power+'</span>'
+  return '<span>'+r.forks.filter(Boolean).map(f=>modNames[f.mod]).join(' · ')+'</span>'
+}
+
+function select(i){
+  selected=i
+  loadout=empty()
+  hard=false
+  const r=rows[i], ch=r.chapter, first=ch*6, end=first+5
+  const stars=r.profile.stars.reduce((a,b)=>a+b,0)
+  byId('chapters').innerHTML=story.map((s,n)=>button(n*6,'<b>'+pad(n+1)+'</b>'+rows[n*6].title,ch===n)).join('')
+  byId('brief').innerHTML='<div><b>第 '+(first+1)+' – '+(end+1)+' 关</b><small>'+time(first?rows[first-1].total:0)+' 至 '+time(rows[end].total)+'</small></div><p>'+story[ch]+'</p><div class="faces">'+faces.slice(0,ch<5?1:ch===5?2:3).map(f=>'<img alt="'+f.name+'" src="'+f.src+'">').join('')+'</div>'
+  byId('stops').innerHTML=rows.slice(first,end+1).map(s=>button(s.id-1,'<b>'+pad(s.id)+'</b><span class="stop-info">'+s.name+changes(s)+'</span><small>'+time(s.seconds)+'</small>',s.id===r.id)).join('')
+  const rescue=i===30 || i===36
+  const role=i===30?'萝丝':'罗莎莉娅'
+  const forks=r.forks.map((f,j)=>f?modNames[f.mod]+'<small>'+road(f.lane)+' '+(r.initial[j]-9)+'</small>':'—')
+  const mods=[...new Set(r.forks.filter(Boolean).map(f=>f.mod))]
+  const award='首次达标 +'+r.bounty+' 金币'
+  byId('detail').innerHTML='<h2>'+pad(r.id)+'　'+r.name+'<small>建议 LV.'+pad(r.rank)+'</small></h2><p>'+r.focus+'。每波打门 '+gateSeconds+' 秒，迎敌 '+r.combat+' 秒，再补给 '+supplySeconds+' 秒。</p><table>'+
+    tableRow('波次',[1,2,rescue?role:3,4,5,6],rescue?2:-1)+
+    tableRow('主门车道',r.route.slice(0,6).map(road))+tableRow('敌人数',r.packs)+
+    tableRow('主门初值',r.gates.map((g,j)=>g+r.initial[j]))+tableRow('主门增幅',r.doors.map(n=>'+'+n+'%'))+
+    '<tr class="forks"><th>战术门</th>'+forks.map(f=>'<td>'+f+'</td>').join('')+'</tr></table>'+
+    '<p class="gates">'+(mods.length?mods.map(m=>modNames[m]+' · '+modEffect[m]).join('　／　')+'。<br>战术门比主门低 9 点，打正穿过便能附加效果，同类最多叠 3 层，本关结束时清空。':'先熟悉红门变蓝。下一关的第 2、4 波会同时出现主门和爆破门。')+'</p>'+
+    '<p class="versus"><b>'+r.boss+' · '+r.pattern+'</b>　从'+road(r.route[6])+'道进场，耐久 '+r.hp+'，预警 '+r.warning.toFixed(2)+' 秒。击败目标 '+r.goal+'</p>'+
+    '<div id="prep"><div class="options"><strong>战前试装　<b id="watts" aria-live="polite"></b></strong>'+
+    '<div class="banks"><button id="stock">原装</button><button id="recommended">推荐搭配</button></div></div>'+
+    '<div id="build">'+slots.map((label,k)=>'<label><span class="slot">'+label+'</span><select aria-label="'+label+'" id="socket'+k+'"></select><small id="desc'+k+'"></small></label>').join('')+'</div>'+
+    '<p id="lesson"></p><label class="toggle"><input id="hard" type="checkbox"><span><strong data-award="　'+award+'">高危委托 · '+r.hazard.name+'</strong><br>'+r.hazard.desc+'</span><em>'+award+'</em></label></div>'+
+    '<div class="play"><button class="cta" id="play">试玩第 '+r.id+' 关　▶</button><small><span>琥珀 LV.'+pad(r.profile.ranks[r.profile.active])+'　'+stars+' 星</span><span>临时存档，退出即重置。</span></small><label class="speed"><input type="checkbox" id="skip-comic">跳过剧情</label></div>'
+  byId('note').textContent='表内为原装、普通难度下的参考值。火代表火力，速代表攻速。战术门下方为车道与初值。'+(rescue?'标色门是本章首次接人的机会。':'')+'主门模拟路线击败 '+r.kills+' 人，换道 '+r.changes+' 次，首领战用时 '+r.bossTime.toFixed(1)+' 秒，结算 '+r.income+' 金币。'
+  byId('perks').innerHTML=garage.map(g=>'<span class="'+(g.stars<=stars?'on':'')+'"><b>★ '+g.stars+'</b>'+g.label+'</span>').join('')
+  milestoneList(r)
+  dress()
+  byId('recommended').onclick=()=>{loadout=r.preset.slice();dress()}
+  byId('stock').onclick=()=>{loadout=empty();dress()}
+  slots.forEach((_,slot)=>byId('socket'+slot).onchange=e=>{loadout[slot]=e.target.value;dress()})
+  byId('hard').onchange=e=>{hard=e.target.checked}
+  byId('play').onclick=launch
+}
+document.querySelector('main').addEventListener('click',e=>{
+  const pick=e.target.closest('[data-index]')
+  if(pick)select(Number(pick.dataset.index))
+  const quick=e.target.closest('[data-example]')
+  if(quick){
+    const sample=examples[Number(quick.dataset.example)]
+    select(sample.stage-1)
+    loadout=sample.loadout.slice()
+    dress()
+    byId('prep').scrollIntoView({block:'center'})
+  }
+  const card=e.target.closest('[data-part]')
+  if(card){
+    const p=partById[card.dataset.part]
+    select(p.at)
+    loadout[p.slot]=p.id
+    dress()
+    byId('prep').scrollIntoView({block:'center'})
+    byId('socket'+p.slot).focus({preventScroll:true})
+  }
+})
+const demo=byId('demo')
+function launch(){
+  const row=rows[selected]
+  const frame=document.createElement('iframe')
+  const profile=JSON.stringify(JSON.stringify({...row.profile,loadout,hard,quick:byId('skip-comic').checked}))
+  // Lexically scoped to the child module. Storage lives only for this preview.
+  const opening='<script type="module">'
+  const memory='const localStorage={value:'+profile+',getItem(){return this.value},setItem(k,value){this.value=value}};'
+  const html=game.replace(opening,()=>opening+memory)
+  frame.src=URL.createObjectURL(new Blob([html],{type:'text/html;charset=utf-8'}))
+  frame.title='女仆射击试玩'
+  frame.allow='fullscreen'
+  byId('playing').textContent='临时试玩　·　'+pad(row.id)+' '+row.name+(hard?'　·　高危 '+row.hazard.name:'')
+  demo.hidden=false
+  document.body.style.overflow='hidden'
+  demo.append(frame)
+  frame.focus()
+}
+byId('back').onclick=()=>{
+  const frame=demo.querySelector('iframe')
+  if(!frame)return
+  URL.revokeObjectURL(frame.src)
+  frame.remove()
+  // Let the compositor retire the game's surface before handing pointer
+  // events back to the controls beneath it.
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    demo.hidden=true
+    document.body.style.overflow=''
+    byId('play').focus({preventScroll:true})
+  }))
+}
+select(0)
+const game=/*GAME*/
+</script>
+</body>
+</html>

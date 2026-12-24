@@ -1,0 +1,1562 @@
+[
+ {
+  "key": "L_Bag.R",
+  "name": "Bag.R",
+  "view": "L",
+  "depth": 1,
+  "file": "Art/Layers/L_Bag.R.png",
+  "rect": [
+   1029,
+   231,
+   79,
+   106
+  ],
+  "color": [
+   206,
+   42,
+   250
+  ],
+  "lap": 0,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 4518,
+  "candidate_group": 4,
+  "slot": [
+   785,
+   604,
+   79,
+   106
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Bag.L",
+  "name": "Bag.L",
+  "view": "L",
+  "depth": 2,
+  "file": "Art/Layers/L_Bag.L.png",
+  "rect": [
+   833,
+   214,
+   114,
+   66
+  ],
+  "color": [
+   77,
+   219,
+   148
+  ],
+  "lap": 0,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 3250,
+  "candidate_group": 4,
+  "slot": [
+   785,
+   781,
+   114,
+   66
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Sleeve.R",
+  "name": "Sleeve.R",
+  "view": "L",
+  "depth": 3,
+  "file": "Art/Layers/L_Sleeve.R.png",
+  "rect": [
+   1141,
+   211,
+   108,
+   94
+  ],
+  "color": [
+   219,
+   75,
+   37
+  ],
+  "lap": 3,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 5669,
+  "candidate_group": 2,
+  "slot": [
+   671,
+   710,
+   108,
+   94
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Palm.R",
+  "name": "Palm.R",
+  "view": "L",
+  "depth": 4,
+  "file": "Art/Layers/L_Palm.R.png",
+  "rect": [
+   1278,
+   261,
+   71,
+   59
+  ],
+  "color": [
+   87,
+   102,
+   250
+  ],
+  "lap": 1,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 2416,
+  "candidate_group": 3,
+  "slot": [
+   785,
+   716,
+   71,
+   59
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Palm.L",
+  "name": "Palm.L",
+  "view": "L",
+  "depth": 5,
+  "file": "Art/Layers/L_Palm.L.png",
+  "rect": [
+   1368,
+   249,
+   31,
+   37
+  ],
+  "color": [
+   106,
+   219,
+   37
+  ],
+  "lap": 0,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 475,
+  "candidate_group": 3,
+  "slot": [
+   942,
+   959,
+   31,
+   37
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Hair",
+  "name": "Hair",
+  "view": "L",
+  "depth": 6,
+  "file": "Art/Layers/L_Hair.png",
+  "rect": [
+   1075,
+   72,
+   156,
+   153
+  ],
+  "color": [
+   219,
+   77,
+   172
+  ],
+  "lap": 3,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 8547,
+  "candidate_group": 1,
+  "slot": [
+   857,
+   3,
+   156,
+   153
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Head",
+  "name": "Head",
+  "view": "L",
+  "depth": 7,
+  "file": "Art/Layers/L_Head.png",
+  "rect": [
+   1107,
+   74,
+   231,
+   180
+  ],
+  "color": [
+   42,
+   242,
+   250
+  ],
+  "lap": 13,
+  "filled": 2508,
+  "candidate": 1903,
+  "visible": 19987,
+  "candidate_group": 1,
+  "slot": [
+   3,
+   835,
+   231,
+   180
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Arm.R",
+  "name": "Arm.R",
+  "view": "L",
+  "depth": 8,
+  "file": "Art/Layers/L_Arm.R.png",
+  "rect": [
+   1166,
+   256,
+   167,
+   133
+  ],
+  "color": [
+   219,
+   183,
+   77
+  ],
+  "lap": 14,
+  "filled": 1932,
+  "candidate": 973,
+  "visible": 8064,
+  "candidate_group": 3,
+  "slot": [
+   854,
+   192,
+   167,
+   133
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Prop",
+  "name": "Prop",
+  "view": "L",
+  "depth": 9,
+  "file": "Art/Layers/L_Prop.png",
+  "rect": [
+   1226,
+   194,
+   237,
+   136
+  ],
+  "color": [
+   120,
+   37,
+   219
+  ],
+  "lap": 12,
+  "filled": 2759,
+  "candidate": 570,
+  "visible": 12195,
+  "candidate_group": 3,
+  "slot": [
+   240,
+   871,
+   237,
+   136
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Shorts",
+  "name": "Shorts",
+  "view": "L",
+  "depth": 10,
+  "file": "Art/Layers/L_Shorts.png",
+  "rect": [
+   795,
+   222,
+   314,
+   183
+  ],
+  "color": [
+   87,
+   250,
+   114
+  ],
+  "lap": 10,
+  "filled": 2385,
+  "candidate": 226,
+  "visible": 19399,
+  "candidate_group": 4,
+  "slot": [
+   537,
+   3,
+   314,
+   183
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Body",
+  "name": "Body",
+  "view": "L",
+  "depth": 11,
+  "file": "Art/Layers/L_Body.png",
+  "rect": [
+   1041,
+   197,
+   209,
+   181
+  ],
+  "color": [
+   219,
+   37,
+   61
+  ],
+  "lap": 18,
+  "filled": 11165,
+  "candidate": 6894,
+  "visible": 11381,
+  "candidate_group": 2,
+  "slot": [
+   537,
+   382,
+   209,
+   181
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Band.L",
+  "name": "Band.L",
+  "view": "L",
+  "depth": 12,
+  "file": "Art/Layers/L_Band.L.png",
+  "rect": [
+   803,
+   391,
+   122,
+   65
+  ],
+  "color": [
+   77,
+   137,
+   219
+  ],
+  "lap": 0,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 2439,
+  "candidate_group": 4,
+  "slot": [
+   870,
+   710,
+   122,
+   65
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Shoe.L",
+  "name": "Shoe.L",
+  "view": "L",
+  "depth": 13,
+  "file": "Art/Layers/L_Shoe.L.png",
+  "rect": [
+   643,
+   762,
+   139,
+   131
+  ],
+  "color": [
+   190,
+   250,
+   42
+  ],
+  "lap": 0,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 11970,
+  "candidate_group": 4,
+  "slot": [
+   752,
+   467,
+   139,
+   131
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Shoe.R",
+  "name": "Shoe.R",
+  "view": "L",
+  "depth": 14,
+  "file": "Art/Layers/L_Shoe.R.png",
+  "rect": [
+   1222,
+   765,
+   130,
+   135
+  ],
+  "color": [
+   219,
+   77,
+   219
+  ],
+  "lap": 0,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 11755,
+  "candidate_group": 4,
+  "slot": [
+   537,
+   569,
+   130,
+   135
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Sock.L",
+  "name": "Sock.L",
+  "view": "L",
+  "depth": 15,
+  "file": "Art/Layers/L_Sock.L.png",
+  "rect": [
+   669,
+   726,
+   76,
+   72
+  ],
+  "color": [
+   37,
+   219,
+   165
+  ],
+  "lap": 10,
+  "filled": 780,
+  "candidate": 0,
+  "visible": 2315,
+  "candidate_group": 4,
+  "slot": [
+   860,
+   928,
+   76,
+   72
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Sock.R",
+  "name": "Sock.R",
+  "view": "L",
+  "depth": 16,
+  "file": "Art/Layers/L_Sock.R.png",
+  "rect": [
+   1209,
+   730,
+   84,
+   73
+  ],
+  "color": [
+   250,
+   154,
+   87
+  ],
+  "lap": 10,
+  "filled": 845,
+  "candidate": 0,
+  "visible": 2151,
+  "candidate_group": 4,
+  "slot": [
+   752,
+   382,
+   84,
+   73
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Leg.L",
+  "name": "Leg.L",
+  "view": "L",
+  "depth": 17,
+  "file": "Art/Layers/L_Leg.L.png",
+  "rect": [
+   690,
+   287,
+   262,
+   472
+  ],
+  "color": [
+   59,
+   37,
+   219
+  ],
+  "lap": 18,
+  "filled": 6693,
+  "candidate": 0,
+  "visible": 38050,
+  "candidate_group": 4,
+  "slot": [
+   293,
+   435,
+   238,
+   430
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Leg.R",
+  "name": "Leg.R",
+  "view": "L",
+  "depth": 18,
+  "file": "Art/Layers/L_Leg.R.png",
+  "rect": [
+   918,
+   297,
+   347,
+   468
+  ],
+  "color": [
+   101,
+   219,
+   77
+  ],
+  "lap": 18,
+  "filled": 5204,
+  "candidate": 0,
+  "visible": 46580,
+  "candidate_group": 4,
+  "slot": [
+   3,
+   3,
+   316,
+   426
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Bag.R",
+  "name": "Bag.R",
+  "view": "B",
+  "depth": 1,
+  "file": "Art/Layers/B_Bag.R.png",
+  "rect": [
+   1003,
+   227,
+   77,
+   91
+  ],
+  "color": [
+   250,
+   42,
+   139
+  ],
+  "lap": 0,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 3731,
+  "candidate_group": 4,
+  "slot": [
+   697,
+   810,
+   77,
+   91
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Bag.L",
+  "name": "Bag.L",
+  "view": "B",
+  "depth": 2,
+  "file": "Art/Layers/B_Bag.L.png",
+  "rect": [
+   777,
+   204,
+   108,
+   103
+  ],
+  "color": [
+   77,
+   185,
+   219
+  ],
+  "lap": 0,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 4203,
+  "candidate_group": 4,
+  "slot": [
+   897,
+   601,
+   108,
+   103
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Hair",
+  "name": "Hair",
+  "view": "B",
+  "depth": 3,
+  "file": "Art/Layers/B_Hair.png",
+  "rect": [
+   906,
+   54,
+   72,
+   113
+  ],
+  "color": [
+   219,
+   211,
+   37
+  ],
+  "lap": 1,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 2030,
+  "candidate_group": 1,
+  "slot": [
+   673,
+   569,
+   72,
+   113
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Head",
+  "name": "Head",
+  "view": "B",
+  "depth": 4,
+  "file": "Art/Layers/B_Head.png",
+  "rect": [
+   929,
+   41,
+   155,
+   130
+  ],
+  "color": [
+   195,
+   87,
+   250
+  ],
+  "lap": 9,
+  "filled": 723,
+  "candidate": 531,
+  "visible": 13465,
+  "candidate_group": 1,
+  "slot": [
+   854,
+   331,
+   155,
+   130
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Sleeve.R",
+  "name": "Sleeve.R",
+  "view": "B",
+  "depth": 5,
+  "file": "Art/Layers/B_Sleeve.R.png",
+  "rect": [
+   1031,
+   159,
+   61,
+   83
+  ],
+  "color": [
+   37,
+   219,
+   104
+  ],
+  "lap": 3,
+  "filled": 18,
+  "candidate": 0,
+  "visible": 3016,
+  "candidate_group": 2,
+  "slot": [
+   942,
+   870,
+   61,
+   83
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Shorts",
+  "name": "Shorts",
+  "view": "B",
+  "depth": 6,
+  "file": "Art/Layers/B_Shorts.png",
+  "rect": [
+   772,
+   208,
+   312,
+   184
+  ],
+  "color": [
+   219,
+   88,
+   77
+  ],
+  "lap": 13,
+  "filled": 3155,
+  "candidate": 410,
+  "visible": 26943,
+  "candidate_group": 4,
+  "slot": [
+   536,
+   192,
+   312,
+   184
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Body",
+  "name": "Body",
+  "view": "B",
+  "depth": 7,
+  "file": "Art/Layers/B_Body.png",
+  "rect": [
+   882,
+   146,
+   208,
+   117
+  ],
+  "color": [
+   42,
+   87,
+   250
+  ],
+  "lap": 16,
+  "filled": 6945,
+  "candidate": 5103,
+  "visible": 7230,
+  "candidate_group": 2,
+  "slot": [
+   483,
+   871,
+   208,
+   117
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Arm.R",
+  "name": "Arm.R",
+  "view": "B",
+  "depth": 8,
+  "file": "Art/Layers/B_Arm.R.png",
+  "rect": [
+   1038,
+   209,
+   68,
+   88
+  ],
+  "color": [
+   149,
+   219,
+   77
+  ],
+  "lap": 14,
+  "filled": 1058,
+  "candidate": 833,
+  "visible": 2098,
+  "candidate_group": 3,
+  "slot": [
+   786,
+   928,
+   68,
+   88
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Band.L",
+  "name": "Band.L",
+  "view": "B",
+  "depth": 9,
+  "file": "Art/Layers/B_Band.L.png",
+  "rect": [
+   786,
+   392,
+   120,
+   52
+  ],
+  "color": [
+   219,
+   37,
+   183
+  ],
+  "lap": 0,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 2395,
+  "candidate_group": 4,
+  "slot": [
+   786,
+   870,
+   120,
+   52
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Shoe.L",
+  "name": "Shoe.L",
+  "view": "B",
+  "depth": 10,
+  "file": "Art/Layers/B_Shoe.L.png",
+  "rect": [
+   637,
+   778,
+   128,
+   128
+  ],
+  "color": [
+   87,
+   250,
+   235
+  ],
+  "lap": 0,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 10590,
+  "candidate_group": 4,
+  "slot": [
+   537,
+   710,
+   128,
+   128
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Shoe.R",
+  "name": "Shoe.R",
+  "view": "B",
+  "depth": 11,
+  "file": "Art/Layers/B_Shoe.R.png",
+  "rect": [
+   1191,
+   756,
+   110,
+   128
+  ],
+  "color": [
+   219,
+   150,
+   37
+  ],
+  "lap": 0,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 8891,
+  "candidate_group": 4,
+  "slot": [
+   897,
+   467,
+   110,
+   128
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Sock.L",
+  "name": "Sock.L",
+  "view": "B",
+  "depth": 12,
+  "file": "Art/Layers/B_Sock.L.png",
+  "rect": [
+   669,
+   725,
+   83,
+   83
+  ],
+  "color": [
+   123,
+   77,
+   219
+  ],
+  "lap": 9,
+  "filled": 682,
+  "candidate": 0,
+  "visible": 3261,
+  "candidate_group": 4,
+  "slot": [
+   697,
+   907,
+   83,
+   83
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Sock.R",
+  "name": "Sock.R",
+  "view": "B",
+  "depth": 13,
+  "file": "Art/Layers/B_Sock.R.png",
+  "rect": [
+   1176,
+   708,
+   83,
+   83
+  ],
+  "color": [
+   42,
+   250,
+   50
+  ],
+  "lap": 9,
+  "filled": 591,
+  "candidate": 0,
+  "visible": 2866,
+  "candidate_group": 4,
+  "slot": [
+   905,
+   781,
+   83,
+   83
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Leg.L",
+  "name": "Leg.L",
+  "view": "B",
+  "depth": 14,
+  "file": "Art/Layers/B_Leg.L.png",
+  "rect": [
+   694,
+   309,
+   225,
+   448
+  ],
+  "color": [
+   219,
+   77,
+   113
+  ],
+  "lap": 16,
+  "filled": 5625,
+  "candidate": 0,
+  "visible": 33119,
+  "candidate_group": 4,
+  "slot": [
+   325,
+   3,
+   205,
+   408
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Leg.R",
+  "name": "Leg.R",
+  "view": "B",
+  "depth": 15,
+  "file": "Art/Layers/B_Leg.R.png",
+  "rect": [
+   919,
+   312,
+   312,
+   433
+  ],
+  "color": [
+   37,
+   137,
+   219
+  ],
+  "lap": 16,
+  "filled": 3528,
+  "candidate": 0,
+  "visible": 38637,
+  "candidate_group": 4,
+  "slot": [
+   3,
+   435,
+   284,
+   394
+  ],
+  "page": 1
+ },
+ {
+  "key": "R_Bag.L",
+  "name": "Bag.L",
+  "view": "R",
+  "depth": 1,
+  "file": "Art/Layers/R_Bag.L.png",
+  "rect": [
+   902,
+   236,
+   79,
+   100
+  ],
+  "color": [
+   217,
+   250,
+   42
+  ],
+  "lap": 0,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 4458,
+  "candidate_group": 4,
+  "slot": [
+   574,
+   3,
+   79,
+   100
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Bag.R",
+  "name": "Bag.R",
+  "view": "R",
+  "depth": 2,
+  "file": "Art/Layers/R_Bag.R.png",
+  "rect": [
+   1054,
+   221,
+   97,
+   81
+  ],
+  "color": [
+   200,
+   77,
+   219
+  ],
+  "lap": 0,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 2933,
+  "candidate_group": 4,
+  "slot": [
+   574,
+   109,
+   97,
+   81
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Hair",
+  "name": "Hair",
+  "view": "R",
+  "depth": 3,
+  "file": "Art/Layers/R_Hair.png",
+  "rect": [
+   842,
+   84,
+   123,
+   132
+  ],
+  "color": [
+   37,
+   219,
+   142
+  ],
+  "lap": 1,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 8655,
+  "candidate_group": 1,
+  "slot": [
+   573,
+   787,
+   123,
+   132
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Head",
+  "name": "Head",
+  "view": "R",
+  "depth": 4,
+  "file": "Art/Layers/R_Head.png",
+  "rect": [
+   777,
+   84,
+   146,
+   130
+  ],
+  "color": [
+   250,
+   134,
+   87
+  ],
+  "lap": 12,
+  "filled": 1885,
+  "candidate": 1426,
+  "visible": 8602,
+  "candidate_group": 1,
+  "slot": [
+   422,
+   651,
+   146,
+   130
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Sleeve.L",
+  "name": "Sleeve.L",
+  "view": "R",
+  "depth": 5,
+  "file": "Art/Layers/R_Sleeve.L.png",
+  "rect": [
+   763,
+   195,
+   71,
+   79
+  ],
+  "color": [
+   37,
+   39,
+   219
+  ],
+  "lap": 3,
+  "filled": 59,
+  "candidate": 0,
+  "visible": 2919,
+  "candidate_group": 2,
+  "slot": [
+   490,
+   88,
+   71,
+   79
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Palm.L",
+  "name": "Palm.L",
+  "view": "R",
+  "depth": 6,
+  "file": "Art/Layers/R_Palm.L.png",
+  "rect": [
+   668,
+   244,
+   65,
+   51
+  ],
+  "color": [
+   120,
+   219,
+   77
+  ],
+  "lap": 1,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 1443,
+  "candidate_group": 3,
+  "slot": [
+   935,
+   3,
+   65,
+   51
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Arm.L",
+  "name": "Arm.L",
+  "view": "R",
+  "depth": 7,
+  "file": "Art/Layers/R_Arm.L.png",
+  "rect": [
+   683,
+   227,
+   131,
+   107
+  ],
+  "color": [
+   250,
+   42,
+   165
+  ],
+  "lap": 15,
+  "filled": 1449,
+  "candidate": 704,
+  "visible": 4277,
+  "candidate_group": 3,
+  "slot": [
+   702,
+   3,
+   131,
+   107
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Shorts",
+  "name": "Shorts",
+  "view": "R",
+  "depth": 8,
+  "file": "Art/Layers/R_Shorts.png",
+  "rect": [
+   887,
+   225,
+   280,
+   175
+  ],
+  "color": [
+   77,
+   203,
+   219
+  ],
+  "lap": 10,
+  "filled": 2824,
+  "candidate": 706,
+  "visible": 18377,
+  "candidate_group": 4,
+  "slot": [
+   204,
+   470,
+   280,
+   175
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Body",
+  "name": "Body",
+  "view": "R",
+  "depth": 9,
+  "file": "Art/Layers/R_Body.png",
+  "rect": [
+   763,
+   182,
+   212,
+   185
+  ],
+  "color": [
+   219,
+   187,
+   37
+  ],
+  "lap": 15,
+  "filled": 6979,
+  "candidate": 4692,
+  "visible": 13750,
+  "candidate_group": 2,
+  "slot": [
+   204,
+   651,
+   212,
+   185
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Palm.R",
+  "name": "Palm.R",
+  "view": "R",
+  "depth": 10,
+  "file": "Art/Layers/R_Palm.R.png",
+  "rect": [
+   764,
+   269,
+   66,
+   69
+  ],
+  "color": [
+   174,
+   87,
+   250
+  ],
+  "lap": 10,
+  "filled": 633,
+  "candidate": 0,
+  "visible": 1717,
+  "candidate_group": 3,
+  "slot": [
+   490,
+   173,
+   66,
+   69
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Arm.R",
+  "name": "Arm.R",
+  "view": "R",
+  "depth": 11,
+  "file": "Art/Layers/R_Arm.R.png",
+  "rect": [
+   841,
+   342,
+   45,
+   25
+  ],
+  "color": [
+   37,
+   219,
+   81
+  ],
+  "lap": 12,
+  "filled": 390,
+  "candidate": 195,
+  "visible": 126,
+  "candidate_group": 3,
+  "slot": [
+   153,
+   910,
+   45,
+   25
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Prop",
+  "name": "Prop",
+  "view": "R",
+  "depth": 12,
+  "file": "Art/Layers/R_Prop.png",
+  "rect": [
+   617,
+   195,
+   198,
+   141
+  ],
+  "color": [
+   219,
+   77,
+   84
+  ],
+  "lap": 14,
+  "filled": 2893,
+  "candidate": 1005,
+  "visible": 5023,
+  "candidate_group": 3,
+  "slot": [
+   204,
+   842,
+   198,
+   141
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Band.L",
+  "name": "Band.L",
+  "view": "R",
+  "depth": 13,
+  "file": "Art/Layers/R_Band.L.png",
+  "rect": [
+   881,
+   373,
+   135,
+   85
+  ],
+  "color": [
+   42,
+   114,
+   250
+  ],
+  "lap": 1,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 3424,
+  "candidate_group": 4,
+  "slot": [
+   573,
+   925,
+   135,
+   85
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Shoe.L",
+  "name": "Shoe.L",
+  "view": "R",
+  "depth": 14,
+  "file": "Art/Layers/R_Shoe.L.png",
+  "rect": [
+   657,
+   795,
+   159,
+   127
+  ],
+  "color": [
+   167,
+   219,
+   77
+  ],
+  "lap": 0,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 12550,
+  "candidate_group": 4,
+  "slot": [
+   408,
+   842,
+   159,
+   127
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Shoe.R",
+  "name": "Shoe.R",
+  "view": "R",
+  "depth": 15,
+  "file": "Art/Layers/R_Shoe.R.png",
+  "rect": [
+   1054,
+   761,
+   144,
+   106
+  ],
+  "color": [
+   219,
+   37,
+   206
+  ],
+  "lap": 0,
+  "filled": 0,
+  "candidate": 0,
+  "visible": 9572,
+  "candidate_group": 4,
+  "slot": [
+   3,
+   910,
+   144,
+   106
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Sock.L",
+  "name": "Sock.L",
+  "view": "R",
+  "depth": 16,
+  "file": "Art/Layers/R_Sock.L.png",
+  "rect": [
+   735,
+   739,
+   90,
+   87
+  ],
+  "color": [
+   87,
+   250,
+   214
+  ],
+  "lap": 10,
+  "filled": 742,
+  "candidate": 0,
+  "visible": 3288,
+  "candidate_group": 4,
+  "slot": [
+   839,
+   3,
+   90,
+   87
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Sock.R",
+  "name": "Sock.R",
+  "view": "R",
+  "depth": 17,
+  "file": "Art/Layers/R_Sock.R.png",
+  "rect": [
+   1085,
+   710,
+   78,
+   79
+  ],
+  "color": [
+   219,
+   127,
+   37
+  ],
+  "lap": 10,
+  "filled": 608,
+  "candidate": 0,
+  "visible": 2595,
+  "candidate_group": 4,
+  "slot": [
+   490,
+   3,
+   78,
+   79
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Leg.L",
+  "name": "Leg.L",
+  "view": "R",
+  "depth": 18,
+  "file": "Art/Layers/R_Leg.L.png",
+  "rect": [
+   768,
+   306,
+   314,
+   461
+  ],
+  "color": [
+   105,
+   77,
+   219
+  ],
+  "lap": 17,
+  "filled": 8338,
+  "candidate": 0,
+  "visible": 38841,
+  "candidate_group": 4,
+  "slot": [
+   3,
+   3,
+   314,
+   461
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Leg.R",
+  "name": "Leg.R",
+  "view": "R",
+  "depth": 19,
+  "file": "Art/Layers/R_Leg.R.png",
+  "rect": [
+   971,
+   310,
+   195,
+   434
+  ],
+  "color": [
+   62,
+   250,
+   42
+  ],
+  "lap": 17,
+  "filled": 5055,
+  "candidate": 0,
+  "visible": 31481,
+  "candidate_group": 4,
+  "slot": [
+   3,
+   470,
+   195,
+   434
+  ],
+  "page": 2
+ }
+]

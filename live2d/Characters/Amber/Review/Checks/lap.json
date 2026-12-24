@@ -1,0 +1,65 @@
+[
+  {
+    "view": "L",
+    "sign": -1,
+    "missing": 0,
+    "reference_interior": 166249,
+    "full_difference": null
+  },
+  {
+    "view": "L",
+    "sign": 0,
+    "missing": 0,
+    "reference_interior": 166249,
+    "full_difference": 0
+  },
+  {
+    "view": "L",
+    "sign": 1,
+    "missing": 0,
+    "reference_interior": 166249,
+    "full_difference": null
+  },
+  {
+    "view": "B",
+    "sign": -1,
+    "missing": 0,
+    "reference_interior": 130531,
+    "full_difference": null
+  },
+  {
+    "view": "B",
+    "sign": 0,
+    "missing": 0,
+    "reference_interior": 130531,
+    "full_difference": 0
+  },
+  {
+    "view": "B",
+    "sign": 1,
+    "missing": 0,
+    "reference_interior": 130531,
+    "full_difference": null
+  },
+  {
+    "view": "R",
+    "sign": -1,
+    "missing": 0,
+    "reference_interior": 138015,
+    "full_difference": null
+  },
+  {
+    "view": "R",
+    "sign": 0,
+    "missing": 0,
+    "reference_interior": 138015,
+    "full_difference": 0
+  },
+  {
+    "view": "R",
+    "sign": 1,
+    "missing": 0,
+    "reference_interior": 138015,
+    "full_difference": null
+  }
+]

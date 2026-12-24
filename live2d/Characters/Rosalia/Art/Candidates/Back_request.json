@@ -1,0 +1,13 @@
+{
+  "model": "gemini-nano-banana-3",
+  "prompt": "Character turnaround asset for a hand-painted 2D fantasy video game. Use both supplied side references of the same adult gothic stage performer. Create one full-body orthographic EXACT CENTERED REAR VIEW. Camera directly behind at waist level, head looks straight away, only the back of the head is visible. Both shoulders nearly level, knees slightly bent, wide planted stance and slight forward lean. Both elbows drawn in at sides, hands holding her stage prop in front of her torso, hidden by her body. Maintain identical ink and cel shading, lavender curled ponytail, black lace hair bow with magenta rose at its base, black bodice with narrow straps, black waist bow, raspberry pleated short skirt with dark flounced lining, golden waist chain and cross, plum floral tights and pink platform Mary Janes. Let the skirt drape down naturally at the back. Full composition, show both entire shoes and hair, well separated silhouette with clear empty margin. No portrait inset, lettering, ground shadow, glow, flashes, extra items or model sheet. One single cutout with true transparent background.",
+  "inputs": [
+    "L_input.png",
+    "R_input.png"
+  ],
+  "additional": [
+    "--thinking-level",
+    "high"
+  ],
+  "target": "Back_design.png"
+}

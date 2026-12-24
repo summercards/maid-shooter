@@ -1,0 +1,42 @@
+{
+  "model": "gemini-nano-banana-3",
+  "base_url": "https://llm-api-proxy.hnfunny.com",
+  "endpoint": "https://llm-api-proxy.hnfunny.com/v1beta/models/gemini-nano-banana-3:generateContent",
+  "protocol": "gemini-native",
+  "returned_image_count": 4,
+  "saved_image_count": 4,
+  "outputs": [
+    "/Users/summercards/Documents/maid-shooter/live2d/Characters/Amber/Art/Candidates/R_split-1.png",
+    "/Users/summercards/Documents/maid-shooter/live2d/Characters/Amber/Art/Candidates/R_split-2.png",
+    "/Users/summercards/Documents/maid-shooter/live2d/Characters/Amber/Art/Candidates/R_split-3.png",
+    "/Users/summercards/Documents/maid-shooter/live2d/Characters/Amber/Art/Candidates/R_split-4.png"
+  ],
+  "usage": {
+    "promptTokenCount": 1291,
+    "candidatesTokenCount": 7829,
+    "totalTokenCount": 16590,
+    "trafficType": "ON_DEMAND",
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1120
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 171
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1109
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 6720
+      }
+    ],
+    "thoughtsTokenCount": 7470
+  },
+  "response_id": "Kpoba9CJHbHIk7QPzpWXmQ0"
+}

@@ -1,0 +1,1173 @@
+{
+  "RS_L_Hair.Trail": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Hair.Curl": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Skirt.Lining": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Leg.L": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Leg.R": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Shoe.L": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Shoe.R": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Hip": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Sleeve.Far": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Bodice": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_UpperArm": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Head": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Hair.Crown": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Hair.Fringe": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Hair.Rose": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Skirt.Outer.L": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Skirt.Outer.R": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Waist.Bow": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Prop": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Hand.Far": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Sleeve.Near": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_L_Hand.Near": {
+    "initial": true,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · L\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 0 == 2 else (turn < 20.505 if 0 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 0 == 1 else (turn < 10.505 if 0 == 0 else 0)) if turn >= 9 else view == 0)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_FX_L_Flash": {
+    "initial": false,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"Angle and event\"].invert_vertex_group",
+        "index": 0,
+        "expression": "view == 0 and event > 0.001",
+        "variables": {
+          "view": "[\"View\"]",
+          "event": "pose.bones[\"FX.Flash\"].location[1]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_FX_L_Case": {
+    "initial": false,
+    "view": "L",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"Angle and event\"].invert_vertex_group",
+        "index": 0,
+        "expression": "view == 0 and event > 0.001",
+        "variables": {
+          "view": "[\"View\"]",
+          "event": "pose.bones[\"FX.Case\"].location[1]"
+        }
+      }
+    ],
+    "shape_drivers": [
+      {
+        "path": "key_blocks[\"Travel\"].value",
+        "index": 0,
+        "expression": "min(1,max(0,event))",
+        "variables": {
+          "event": "pose.bones[\"FX.Case\"].location[1]"
+        }
+      },
+      {
+        "path": "key_blocks[\"Arc\"].value",
+        "index": 0,
+        "expression": "max(0,4*event*(1-event))",
+        "variables": {
+          "event": "pose.bones[\"FX.Case\"].location[1]"
+        }
+      }
+    ]
+  },
+  "RS_B_Hair.Trail": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 1 == 2 else (turn < 20.505 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 1 == 1 else (turn < 10.505 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_B_Hair.Curl": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 1 == 2 else (turn < 20.505 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 1 == 1 else (turn < 10.505 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_B_Skirt.Lining": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 1 == 2 else (turn < 20.505 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 1 == 1 else (turn < 10.505 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_B_Leg.L": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 1 == 2 else (turn < 20.505 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 1 == 1 else (turn < 10.505 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_B_Leg.R": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 1 == 2 else (turn < 20.505 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 1 == 1 else (turn < 10.505 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_B_Shoe.L": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 1 == 2 else (turn < 20.505 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 1 == 1 else (turn < 10.505 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_B_Shoe.R": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 1 == 2 else (turn < 20.505 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 1 == 1 else (turn < 10.505 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_B_Hip": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 1 == 2 else (turn < 20.505 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 1 == 1 else (turn < 10.505 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_B_Bodice": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 1 == 2 else (turn < 20.505 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 1 == 1 else (turn < 10.505 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_B_UpperArm": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 1 == 2 else (turn < 20.505 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 1 == 1 else (turn < 10.505 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_B_Head": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 1 == 2 else (turn < 20.505 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 1 == 1 else (turn < 10.505 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_B_Hair.Crown": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 1 == 2 else (turn < 20.505 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 1 == 1 else (turn < 10.505 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_B_Hair.Fringe": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 1 == 2 else (turn < 20.505 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 1 == 1 else (turn < 10.505 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_B_Hair.Rose": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 1 == 2 else (turn < 20.505 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 1 == 1 else (turn < 10.505 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_B_Skirt.Outer.L": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 1 == 2 else (turn < 20.505 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 1 == 1 else (turn < 10.505 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_B_Skirt.Outer.R": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 1 == 2 else (turn < 20.505 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 1 == 1 else (turn < 10.505 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_B_Waist.Bow": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 1 == 2 else (turn < 20.505 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 1 == 1 else (turn < 10.505 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_B_Chain": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.52 if 1 == 2 else (turn < 20.52 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.52 if 1 == 1 else (turn < 10.52 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_B_Sleeve.Near": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · B\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 1 == 2 else (turn < 20.505 if 1 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 1 == 1 else (turn < 10.505 if 1 == 0 else 0)) if turn >= 9 else view == 1)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_FX_B_Flash": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"Angle and event\"].invert_vertex_group",
+        "index": 0,
+        "expression": "view == 1 and event > 0.001",
+        "variables": {
+          "view": "[\"View\"]",
+          "event": "pose.bones[\"FX.Flash\"].location[1]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_FX_B_Case": {
+    "initial": false,
+    "view": "B",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"Angle and event\"].invert_vertex_group",
+        "index": 0,
+        "expression": "view == 1 and event > 0.001",
+        "variables": {
+          "view": "[\"View\"]",
+          "event": "pose.bones[\"FX.Case\"].location[1]"
+        }
+      }
+    ],
+    "shape_drivers": [
+      {
+        "path": "key_blocks[\"Travel\"].value",
+        "index": 0,
+        "expression": "min(1,max(0,event))",
+        "variables": {
+          "event": "pose.bones[\"FX.Case\"].location[1]"
+        }
+      },
+      {
+        "path": "key_blocks[\"Arc\"].value",
+        "index": 0,
+        "expression": "max(0,4*event*(1-event))",
+        "variables": {
+          "event": "pose.bones[\"FX.Case\"].location[1]"
+        }
+      }
+    ]
+  },
+  "RS_R_Hair.Trail": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Hair.Curl": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Skirt.Lining": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Leg.L": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Leg.R": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Shoe.L": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Shoe.R": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Hip": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Arm.Far": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Bodice": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_UpperArm": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Head": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Hair.Crown": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Hair.Fringe": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Hair.Rose": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Skirt.Outer.L": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Skirt.Outer.R": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Waist.Bow": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Chain": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.52 if 2 == 2 else (turn < 20.52 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.52 if 2 == 1 else (turn < 10.52 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Prop": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Hand.Far": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Sleeve.Near": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_R_Hand.Near": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"View · R\"].invert_vertex_group",
+        "index": 0,
+        "expression": "(turn >= 20.505 if 2 == 2 else (turn < 20.505 if 2 == 1 else 0)) if turn >= 19 else ((turn >= 10.505 if 2 == 1 else (turn < 10.505 if 2 == 0 else 0)) if turn >= 9 else view == 2)",
+        "variables": {
+          "view": "[\"View\"]",
+          "turn": "pose.bones[\"MaterialFrame\"].location[0]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_FX_R_Flash": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"Angle and event\"].invert_vertex_group",
+        "index": 0,
+        "expression": "view == 2 and event > 0.001",
+        "variables": {
+          "view": "[\"View\"]",
+          "event": "pose.bones[\"FX.Flash\"].location[1]"
+        }
+      }
+    ],
+    "shape_drivers": []
+  },
+  "RS_FX_R_Case": {
+    "initial": false,
+    "view": "R",
+    "object_drivers": [
+      {
+        "path": "modifiers[\"Angle and event\"].invert_vertex_group",
+        "index": 0,
+        "expression": "view == 2 and event > 0.001",
+        "variables": {
+          "view": "[\"View\"]",
+          "event": "pose.bones[\"FX.Case\"].location[1]"
+        }
+      }
+    ],
+    "shape_drivers": [
+      {
+        "path": "key_blocks[\"Travel\"].value",
+        "index": 0,
+        "expression": "min(1,max(0,event))",
+        "variables": {
+          "event": "pose.bones[\"FX.Case\"].location[1]"
+        }
+      },
+      {
+        "path": "key_blocks[\"Arc\"].value",
+        "index": 0,
+        "expression": "max(0,4*event*(1-event))",
+        "variables": {
+          "event": "pose.bones[\"FX.Case\"].location[1]"
+        }
+      }
+    ]
+  }
+}

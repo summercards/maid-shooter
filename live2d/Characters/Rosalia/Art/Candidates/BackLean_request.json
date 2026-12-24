@@ -1,0 +1,15 @@
+{
+  "model": "gemini-nano-banana-3",
+  "prompt": "Draw the center rear sprite of the adult lavender-haired performer for a three-angle game rig. Follow the first input as the approximate body silhouette, stance and center of gravity; it is only a gray pose guide. The second and third images give the canonical outfit, perspective and bent-forward gesture on either side. The fourth gives the inferred rear design. From directly behind, give a wide grounded athletic stance, left shoe slightly lower on screen than the right, torso angled well forward away from camera so the visible distance from shoulders to skirt waist is very short. Head faces fully away over center-right, elbows tucked in, prop concealed in front. Keep the long curled lavender hair lifted to one side by the same wind, with the black lace bow and magenta rose at the root. Keep the black rear bow, magenta pleats, dark under-ruffle, black fitted safety shorts, chain with cross, heels and floral stocking patterns. Crisp faithful anime ink, flat orthographic clean full-body cutout. One character, entire shoes and hair inside frame, transparent background, no text, shadow, flame or diagram.",
+  "inputs": [
+    "Back_pose_guide.png",
+    "L_input.png",
+    "R_input.png",
+    "Back_design.png"
+  ],
+  "additional": [
+    "--thinking-level",
+    "high"
+  ],
+  "target": "Back_lean.png"
+}

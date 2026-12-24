@@ -1,0 +1,133 @@
+{
+  "format": "R8",
+  "sample": "nearest",
+  "origin": "top left",
+  "off": 0,
+  "on": 255,
+  "width": 70,
+  "height": 327,
+  "column_objects": [
+    "RS_B_Bodice",
+    "RS_B_Chain",
+    "RS_B_Hair.Crown",
+    "RS_B_Hair.Curl",
+    "RS_B_Hair.Fringe",
+    "RS_B_Hair.Rose",
+    "RS_B_Hair.Trail",
+    "RS_B_Head",
+    "RS_B_Hip",
+    "RS_B_Leg.L",
+    "RS_B_Leg.R",
+    "RS_B_Shoe.L",
+    "RS_B_Shoe.R",
+    "RS_B_Skirt.Lining",
+    "RS_B_Skirt.Outer.L",
+    "RS_B_Skirt.Outer.R",
+    "RS_B_Sleeve.Near",
+    "RS_B_UpperArm",
+    "RS_B_Waist.Bow",
+    "RS_FX_B_Case",
+    "RS_FX_B_Flash",
+    "RS_FX_L_Case",
+    "RS_FX_L_Flash",
+    "RS_FX_R_Case",
+    "RS_FX_R_Flash",
+    "RS_L_Bodice",
+    "RS_L_Hair.Crown",
+    "RS_L_Hair.Curl",
+    "RS_L_Hair.Fringe",
+    "RS_L_Hair.Rose",
+    "RS_L_Hair.Trail",
+    "RS_L_Hand.Far",
+    "RS_L_Hand.Near",
+    "RS_L_Head",
+    "RS_L_Hip",
+    "RS_L_Leg.L",
+    "RS_L_Leg.R",
+    "RS_L_Prop",
+    "RS_L_Shoe.L",
+    "RS_L_Shoe.R",
+    "RS_L_Skirt.Lining",
+    "RS_L_Skirt.Outer.L",
+    "RS_L_Skirt.Outer.R",
+    "RS_L_Sleeve.Far",
+    "RS_L_Sleeve.Near",
+    "RS_L_UpperArm",
+    "RS_L_Waist.Bow",
+    "RS_R_Arm.Far",
+    "RS_R_Bodice",
+    "RS_R_Chain",
+    "RS_R_Hair.Crown",
+    "RS_R_Hair.Curl",
+    "RS_R_Hair.Fringe",
+    "RS_R_Hair.Rose",
+    "RS_R_Hair.Trail",
+    "RS_R_Hand.Far",
+    "RS_R_Hand.Near",
+    "RS_R_Head",
+    "RS_R_Hip",
+    "RS_R_Leg.L",
+    "RS_R_Leg.R",
+    "RS_R_Prop",
+    "RS_R_Shoe.L",
+    "RS_R_Shoe.R",
+    "RS_R_Skirt.Lining",
+    "RS_R_Skirt.Outer.L",
+    "RS_R_Skirt.Outer.R",
+    "RS_R_Sleeve.Near",
+    "RS_R_UpperArm",
+    "RS_R_Waist.Bow"
+  ],
+  "clips": {
+    "Idle_Left": {
+      "first_row": 0,
+      "frame_count": 37,
+      "visibility_states": 1
+    },
+    "Idle_Back": {
+      "first_row": 37,
+      "frame_count": 37,
+      "visibility_states": 1
+    },
+    "Idle_Right": {
+      "first_row": 74,
+      "frame_count": 37,
+      "visibility_states": 1
+    },
+    "Fire_Left": {
+      "first_row": 111,
+      "frame_count": 12,
+      "visibility_states": 4
+    },
+    "Fire_Back": {
+      "first_row": 123,
+      "frame_count": 12,
+      "visibility_states": 4
+    },
+    "Fire_Right": {
+      "first_row": 135,
+      "frame_count": 12,
+      "visibility_states": 4
+    },
+    "Turn_Left_Back": {
+      "first_row": 147,
+      "frame_count": 55,
+      "visibility_states": 3
+    },
+    "Turn_Back_Right": {
+      "first_row": 202,
+      "frame_count": 55,
+      "visibility_states": 3
+    },
+    "Settle_Left": {
+      "first_row": 257,
+      "frame_count": 35,
+      "visibility_states": 1
+    },
+    "Settle_Right": {
+      "first_row": 292,
+      "frame_count": 35,
+      "visibility_states": 1
+    }
+  }
+}

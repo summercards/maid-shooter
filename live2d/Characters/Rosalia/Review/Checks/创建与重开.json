@@ -1,0 +1,13 @@
+{
+  "base": "Rosalia_Base.blend",
+  "blender": "5.2.2 LTS",
+  "unit": "METRIC",
+  "unit_scale": 1.0,
+  "fps": 24,
+  "objects": [
+    "Review Camera"
+  ],
+  "meshes": 0,
+  "libs": 0,
+  "actions": 0
+}

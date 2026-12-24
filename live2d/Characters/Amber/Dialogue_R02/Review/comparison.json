@@ -1,0 +1,95 @@
+{
+  "source_sha256": "39cd9095317b9a5a1b2264fccef8091bc16e4cfad4db50d999d6d8bdb6d9990e",
+  "before": {
+    "atlas_sha256": "a68c2a1e58d15448b7f1cf5c1247f6744d07bde01b8a8d1867e243f9fd22232d",
+    "placement_sha256": "15d06f49d56ab2a07ab0d04a25e2836396dc391d2078adb5a40469547b6411a2",
+    "opaque_interior_pct": 99.2082,
+    "outside_extra_pixels": 3504,
+    "interior": {
+      "pixels": 300832,
+      "mean_abs_rgb": 29.556,
+      "within_8_per_channel_pct": 19.265
+    },
+    "face": {
+      "pixels": 19418,
+      "mean_abs_rgb": 17.743,
+      "within_8_per_channel_pct": 42.934
+    },
+    "hair_goggles": {
+      "pixels": 11856,
+      "mean_abs_rgb": 32.821,
+      "within_8_per_channel_pct": 16.43
+    },
+    "shoulder": {
+      "pixels": 13921,
+      "mean_abs_rgb": 22.312,
+      "within_8_per_channel_pct": 35.522
+    },
+    "shirt": {
+      "pixels": 31297,
+      "mean_abs_rgb": 23.912,
+      "within_8_per_channel_pct": 21.897
+    },
+    "rifle": {
+      "pixels": 66377,
+      "mean_abs_rgb": 55.323,
+      "within_8_per_channel_pct": 10.915
+    },
+    "shorts": {
+      "pixels": 58832,
+      "mean_abs_rgb": 24.699,
+      "within_8_per_channel_pct": 20.479
+    },
+    "contour_band": {
+      "pixels": 42390,
+      "mean_abs_rgb": 40.072,
+      "within_8_per_channel_pct": 32.803
+    }
+  },
+  "after": {
+    "atlas_sha256": "faeec69928c31c1ffda24b0155eb95df7b892ad37a5d5dea34bb60af155233ab",
+    "placement_sha256": "20b87fb4fe01052dbba34ff1c94823fc710dc7cf2bde5275fdefde2ca3d5cf3e",
+    "opaque_interior_pct": 99.7377,
+    "outside_extra_pixels": 0,
+    "interior": {
+      "pixels": 300832,
+      "mean_abs_rgb": 0.017,
+      "within_8_per_channel_pct": 99.901
+    },
+    "face": {
+      "pixels": 19418,
+      "mean_abs_rgb": 0.0,
+      "within_8_per_channel_pct": 100.0
+    },
+    "hair_goggles": {
+      "pixels": 11856,
+      "mean_abs_rgb": 0.078,
+      "within_8_per_channel_pct": 99.545
+    },
+    "shoulder": {
+      "pixels": 13921,
+      "mean_abs_rgb": 0.0,
+      "within_8_per_channel_pct": 100.0
+    },
+    "shirt": {
+      "pixels": 31297,
+      "mean_abs_rgb": 0.0,
+      "within_8_per_channel_pct": 100.0
+    },
+    "rifle": {
+      "pixels": 66377,
+      "mean_abs_rgb": 0.005,
+      "within_8_per_channel_pct": 99.961
+    },
+    "shorts": {
+      "pixels": 58832,
+      "mean_abs_rgb": 0.0,
+      "within_8_per_channel_pct": 100.0
+    },
+    "contour_band": {
+      "pixels": 42390,
+      "mean_abs_rgb": 2.923,
+      "within_8_per_channel_pct": 87.113
+    }
+  }
+}

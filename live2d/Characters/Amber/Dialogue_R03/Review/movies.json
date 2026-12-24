@@ -1,0 +1,28 @@
+{
+  "琥珀出场": {
+    "frames": 1800,
+    "meta": [
+      "Duration: 00:00:30.00, start: 0.000000, bitrate: 7354 kb/s",
+      "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1280x720 [SAR 1:1 DAR 16:9], 7091 kb/s, 60 fps, 60 tbr, 15360 tbn (default)",
+      "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 249 kb/s (default)",
+      "Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))",
+      "Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))"
+    ]
+  },
+  "琥珀半速": {
+    "frames": 870,
+    "meta": [
+      "Duration: 00:00:29.00, start: 0.000000, bitrate: 2360 kb/s",
+      "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 972x1080 [SAR 1:1 DAR 9:10], 2357 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+      "Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))"
+    ]
+  },
+  "出场动作对比": {
+    "frames": 795,
+    "meta": [
+      "Duration: 00:00:26.50, start: 0.000000, bitrate: 2994 kb/s",
+      "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1280x720 [SAR 1:1 DAR 16:9], 2991 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+      "Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))"
+    ]
+  }
+}

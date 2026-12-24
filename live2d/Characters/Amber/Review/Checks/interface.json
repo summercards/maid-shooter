@@ -1,0 +1,130 @@
+{
+  "base": "a1aeb5c9d6d728b74ab32d0f069b51a2e9a24c2b8b92c19d0f7be8a66dad6be2",
+  "world": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "rig": "Amber",
+  "controls": 55,
+  "actions": 0,
+  "libraries": 0,
+  "rest": {
+    "Root": {
+      "measured": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_BU": 0.0
+    },
+    "Foot.L": {
+      "measured": [
+        -0.5087209939956665,
+        -0.07000000029802322,
+        0.08609449863433838
+      ],
+      "delta_BU": 0.0
+    },
+    "Foot.R": {
+      "measured": [
+        0.6352788209915161,
+        -0.07000000029802322,
+        0.07609450072050095
+      ],
+      "delta_BU": 0.0
+    },
+    "Hips": {
+      "measured": [
+        0.0059091998264193535,
+        -0.07000000029802322,
+        1.202383041381836
+      ],
+      "delta_BU": 0.0
+    },
+    "Chest": {
+      "measured": [
+        0.37338611483573914,
+        -0.07000000029802322,
+        1.2090646028518677
+      ],
+      "delta_BU": 0.0
+    },
+    "Head": {
+      "measured": [
+        0.5121464729309082,
+        -0.07000000029802322,
+        1.4656261205673218
+      ],
+      "delta_BU": 0.0
+    }
+  },
+  "images": {
+    "Amber_1_Color.png": {
+      "path": "//Textures/Amber_1_Color.png",
+      "sha": "2192f524010a56429f2d797bf5cf0c289d4f83408bf1249e1a49dd20523d2708",
+      "space": "sRGB"
+    },
+    "Amber_1_ID.png": {
+      "path": "//Textures/Amber_1_ID.png",
+      "sha": "218ca2739f937447d87e686f040a13f23ce05abbcbd02ee246eceec90cb37056",
+      "space": "Non-Color"
+    },
+    "Amber_2_Color.png": {
+      "path": "//Textures/Amber_2_Color.png",
+      "sha": "201ff9f95f1716e8036ac3b62503899360b9907073f8ae6367ed9cccec365b15",
+      "space": "sRGB"
+    },
+    "Amber_2_ID.png": {
+      "path": "//Textures/Amber_2_ID.png",
+      "sha": "8ce513c0948012579725f03e3232887abc6e29466b6a4a15c45e4a8ef3a4ec3e",
+      "space": "Non-Color"
+    },
+    "B.png": {
+      "path": "//Source/B.png",
+      "sha": "1b43dc5f5ba5c6399deba86ea84c62d81c99cc5d0a4fef2a6e43cb7c5102f10c",
+      "space": "sRGB"
+    },
+    "L.png": {
+      "path": "//Source/L.png",
+      "sha": "fbb19aee039e9cab99e54d11463ca7ed4ec176f3d94feeb34d22bb1ea68635b4",
+      "space": "sRGB"
+    },
+    "R.png": {
+      "path": "//Source/R.png",
+      "sha": "57148e4ffe6a2ccc8d82d85f694e858256888c9e9414e949e8542bcaedc11a46",
+      "space": "sRGB"
+    }
+  },
+  "views": {
+    "L": 18,
+    "B": 15,
+    "R": 19
+  },
+  "meshes": 52,
+  "vertices": 26677,
+  "triangles": 49592,
+  "camera": "Review Camera",
+  "frame": 1
+}

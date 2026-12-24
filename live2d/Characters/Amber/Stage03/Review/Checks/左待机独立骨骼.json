@@ -1,0 +1,23 @@
+{
+  "max_weight_sum_error": 5.960464477539063e-08,
+  "Bust": {
+    "parent": "Chest",
+    "nonzero": 207,
+    "min_weight": 3.878233655996155e-06,
+    "max_weight": 0.6442297101020813,
+    "peak_px": 5.035025960334605,
+    "max_outside_px": 0.0,
+    "max_rim_dy_px": 3.166136490776734,
+    "samples": 73
+  },
+  "Bust.Lower": {
+    "parent": "Hem",
+    "nonzero": 149,
+    "min_weight": 3.364446229170426e-06,
+    "max_weight": 0.534600019454956,
+    "peak_px": 5.8032383120804685,
+    "max_outside_px": 0.0,
+    "max_rim_dy_px": 4.848592426303627,
+    "samples": 73
+  }
+}

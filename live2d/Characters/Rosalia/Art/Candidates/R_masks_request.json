@@ -1,0 +1,12 @@
+{
+  "model": "gemini-nano-banana-3",
+  "prompt": "Create a registered FLAT COLOR PART-ID image for the given 2D sprite. Copy the existing silhouette, pixel positions and canvas exactly. Replace all visible surface pixels by a single flat identification color per material/part: all lavender hair = bright cyan, rose and black hair bow = green, face and neck = yellow, sleeved arms and both hands = orange, bodice and shoulder/back = red, raspberry skirt and waist bow = magenta, legs and stockings = blue, shoes = white, the held accessory = bright lime. Use pure black for background, including the holes. No outlines, shading, gradients or text. This is an animation segmentation guide.",
+  "inputs": [
+    "R_clean.png"
+  ],
+  "additional": [
+    "--thinking-level",
+    "high"
+  ],
+  "target": "R_regions.png"
+}

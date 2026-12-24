@@ -1,0 +1,60 @@
+{
+  "L": {
+    "vtx": 832,
+    "weighted": 207,
+    "peak": 0.9762000143527985,
+    "members": {
+      "Bust": 207,
+      "Bust.Lower": 149
+    }
+  },
+  "R": {
+    "vtx": 864,
+    "weighted": 159,
+    "peak": 0.9762000143527985,
+    "members": {
+      "R.Bust": 159,
+      "R.Bust.Lower": 108
+    }
+  },
+  "Idle_Left": {
+    "samples": 73,
+    "peak": 9.267446735369786,
+    "outside": 0.0
+  },
+  "Idle_Back": {
+    "samples": 73,
+    "peak": 0.0,
+    "outside": 0.0
+  },
+  "Idle_Right": {
+    "samples": 73,
+    "peak": 8.985074646621898,
+    "outside": 0.0
+  },
+  "Fire_Left": {
+    "samples": 23,
+    "peak": 9.113672988062707,
+    "outside": 0.0
+  },
+  "Fire_Back": {
+    "samples": 23,
+    "peak": 0.0,
+    "outside": 0.0
+  },
+  "Fire_Right": {
+    "samples": 23,
+    "peak": 8.886430176069437,
+    "outside": 0.0
+  },
+  "Settle_Left": {
+    "samples": 69,
+    "peak": 10.05229843264298,
+    "outside": 0.0
+  },
+  "Settle_Right": {
+    "samples": 69,
+    "peak": 9.898833409276609,
+    "outside": 0.0
+  }
+}

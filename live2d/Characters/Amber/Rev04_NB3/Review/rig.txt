@@ -1,0 +1,1 @@
+Amber Stage03 comparison passed {"changed":{"M00_LeftBack":406788,"M01_Right":216311},"frames":327,"bones":99,"meshes":86,"visibleMeshes":86,"vertices":3349161,"maxDelta":0}

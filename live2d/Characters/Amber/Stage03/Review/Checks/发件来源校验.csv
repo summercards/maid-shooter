@@ -1,0 +1,15 @@
+﻿part,model,raw,sha,original,source_fractional_alpha,alpha_levels,layer,visible_texel_diff,margin_max_alpha
+L_Hair.Side,gemini-nano-banana-3,L_b-4.png,45b95db825b53be32538a5fab25dcae93eb7069a3e07f298c3cbd2ed2406b1c6,"[1024, 1024]",4551,207,"(63, 126)",0,1
+L_Hair.Bangs,gemini-nano-banana-3,L_front.png,96aa2dfaab637a8d2b97ff93700873983d1cf4178b102223a9232de2a18e56d1,"[2048, 2048]",52280,251,"(108, 131)",0,1
+L_Hair.Edge.L,gemini-nano-banana-3,L_b-2.png,34f0a5546086289768df222c691d9842f3d5fdaa0dd2cf3a8a252470472edd4f,"[1024, 1024]",7835,254,"(166, 141)",0,1
+L_Hair.Crown,gemini-nano-banana-3,L_a-6.png,84a0c94a1d6ff7c7b38f782f88ce55cc9071ecef92f2f6e5b1876c25e4e52740,"[2048, 2048]",11497,156,"(76, 44)",0,0
+L_Hair.Back,gemini-nano-banana-3,L_c-1.png,94e9621766a8b4f6697587b042bacab24f82e9cc787118c89f075aeac9752031,"[1024, 1024]",9437,253,"(218, 145)",0,2
+L_Hair.Edge.R,gemini-nano-banana-3,L_nape.png,a8b55dfbb0da4e3bf76e83ce25a26497aa2493d731a33f7a590f7ca5aaf60e93,"[1024, 1024]",7911,197,"(64, 70)",0,0
+B_Hair.Edge.L,gemini-nano-banana-3,B_b-2.png,021901ca5be69cd0a6bb13f4dba534826e32490a8602964fd7e21c06ef710ec5,"[1024, 1024]",14906,247,"(112, 125)",0,1
+B_Hair.Edge.R,gemini-nano-banana-3,B_b-3.png,60f8569622bca8f78818da0e070ec928f4ea05a1c6e3cf973a3ca524c431fd77,"[1024, 1024]",8070,242,"(82, 124)",0,1
+B_Hair.Back,gemini-nano-banana-3,B_b-1.png,d45f7de6c3e744789e0844cf8fb8d693aa6deec6e6c84a9b1d5219b271834953,"[1024, 1024]",6562,252,"(170, 130)",0,0
+R_Hair.Side,gemini-nano-banana-3,R_a-4.png,b8a7c0d97bf7cb5604055e7d012cb50442c8171e5bc4448f207be3d76c26c1d8,"[2048, 2048]",18765,196,"(41, 99)",0,1
+R_Hair.Bangs,gemini-nano-banana-3,R_b-5.png,c8f31ab73454652b6af1d06cc18f09f7468af31f9e6fa7e82e52bf1fb6853507,"[1024, 1024]",3762,223,"(54, 103)",0,1
+R_Hair.Edge.R,gemini-nano-banana-3,R_a-3.png,ac38db0733ba8c1bda0560f45734f2b29c64e34d4e80d3c73600f2d23177704a,"[2048, 2048]",37781,242,"(92, 123)",0,1
+R_Hair.Back,gemini-nano-banana-3,R_b-1.png,235cc6ec3cca71d3a49ef11fc6932d64ca773bb1eb4d0989f259cd12265ebbd7,"[1024, 1024]",9417,253,"(154, 134)",0,0
+R_Hair.Edge.L,gemini-nano-banana-3,R_lock.png,248e8031c0454409ec314c17c98b30ba49e05e45d857336c5abcb361f2a1f873,"[1024, 1024]",10735,205,"(62, 94)",0,0

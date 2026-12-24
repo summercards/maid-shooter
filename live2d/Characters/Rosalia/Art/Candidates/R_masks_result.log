@@ -1,0 +1,39 @@
+{
+  "model": "gemini-nano-banana-3",
+  "base_url": "https://llm-api-proxy.hnfunny.com",
+  "endpoint": "https://llm-api-proxy.hnfunny.com/v1beta/models/gemini-nano-banana-3:generateContent",
+  "protocol": "gemini-native",
+  "returned_image_count": 1,
+  "saved_image_count": 1,
+  "outputs": [
+    "/Users/summercards/Documents/maid-shooter/live2d/Characters/Rosalia/Art/Candidates/R_regions.png"
+  ],
+  "usage": {
+    "promptTokenCount": 1252,
+    "candidatesTokenCount": 1754,
+    "totalTokenCount": 13053,
+    "trafficType": "ON_DEMAND",
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1120
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 132
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 634
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1120
+      }
+    ],
+    "thoughtsTokenCount": 10047
+  },
+  "response_id": "drkca6T2GpCIrtoPhY-mYA"
+}

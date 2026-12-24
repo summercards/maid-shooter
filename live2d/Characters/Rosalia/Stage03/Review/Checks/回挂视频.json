@@ -1,0 +1,68 @@
+[
+  {
+    "file": "Idle_Left_5s.mp4",
+    "decoded_frames": 120,
+    "fps": 24.0,
+    "seconds": 5.0
+  },
+  {
+    "file": "Idle_Back_5s.mp4",
+    "decoded_frames": 120,
+    "fps": 24.0,
+    "seconds": 5.0
+  },
+  {
+    "file": "Idle_Right_5s.mp4",
+    "decoded_frames": 120,
+    "fps": 24.0,
+    "seconds": 5.0
+  },
+  {
+    "file": "Fire_Left_5s.mp4",
+    "decoded_frames": 120,
+    "fps": 24.0,
+    "seconds": 5.0
+  },
+  {
+    "file": "Fire_Back_5s.mp4",
+    "decoded_frames": 120,
+    "fps": 24.0,
+    "seconds": 5.0
+  },
+  {
+    "file": "Fire_Right_5s.mp4",
+    "decoded_frames": 120,
+    "fps": 24.0,
+    "seconds": 5.0
+  },
+  {
+    "file": "Turn_Left_Back_5s.mp4",
+    "decoded_frames": 120,
+    "fps": 24.0,
+    "seconds": 5.0
+  },
+  {
+    "file": "Turn_Back_Right_5s.mp4",
+    "decoded_frames": 120,
+    "fps": 24.0,
+    "seconds": 5.0
+  },
+  {
+    "file": "Settle_Left_5s.mp4",
+    "decoded_frames": 120,
+    "fps": 24.0,
+    "seconds": 5.0
+  },
+  {
+    "file": "Settle_Right_5s.mp4",
+    "decoded_frames": 120,
+    "fps": 24.0,
+    "seconds": 5.0
+  },
+  {
+    "file": "Rosalia_十段回挂对照_50s.mp4",
+    "decoded_frames": 1200,
+    "fps": 24.0,
+    "seconds": 50.0
+  }
+]

@@ -1,0 +1,77 @@
+{
+  "L": {
+    "semantic_silhouette_iou": 0.982,
+    "affine": [
+      [
+        0.9983353614807129,
+        0.0,
+        -87.75601196289062
+      ],
+      [
+        0.013698630034923553,
+        0.9440000057220459,
+        3.3342466354370117
+      ]
+    ],
+    "bbox": [
+      646,
+      79,
+      1438,
+      896
+    ],
+    "max_rest_rgba_difference": 0,
+    "visible_rest_rgb_mae": 0.0,
+    "rest_alpha_max": 0,
+    "parts": 22
+  },
+  "B": {
+    "four_registered_plates": true,
+    "affine": [
+      [
+        1.0131926536560059,
+        0.0,
+        462.643798828125
+      ],
+      [
+        0.0035180298145860434,
+        1.0,
+        -35.761653900146484
+      ]
+    ],
+    "bbox": [
+      660,
+      51,
+      1303,
+      903
+    ],
+    "max_rest_rgba_difference": 0,
+    "visible_rest_rgb_mae": 0.0,
+    "rest_alpha_max": 0,
+    "parts": 19
+  },
+  "R": {
+    "semantic_silhouette_iou": 0.9552,
+    "affine": [
+      [
+        0.700015127658844,
+        0.0,
+        540.8651733398438
+      ],
+      [
+        -0.015428301878273487,
+        0.6690000295639038,
+        34.499473571777344
+      ]
+    ],
+    "bbox": [
+      616,
+      92,
+      1201,
+      919
+    ],
+    "max_rest_rgba_difference": 0,
+    "visible_rest_rgb_mae": 0.0,
+    "rest_alpha_max": 0,
+    "parts": 23
+  }
+}

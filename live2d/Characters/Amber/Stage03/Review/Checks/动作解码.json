@@ -1,0 +1,79 @@
+{
+  "Idle_Left_5s.mp4": {
+    "frames": 120,
+    "fps": 24,
+    "duration": 5.0,
+    "sha256": "52a6b04fda856ed8ddaa39007e72cdc4e2813ca40e17f9a017b54f393d8d890c",
+    "decoded": "a8ec1634446d72dfbd2cbd1a0b62bff81514c59d5be8077d40dfe95acdf9cdc6"
+  },
+  "Idle_Back_5s.mp4": {
+    "frames": 120,
+    "fps": 24,
+    "duration": 5.0,
+    "sha256": "e77edbe40eeeed2599426c4978d448c1765272a1d8322431b1f2e17604d7d384",
+    "decoded": "eefed50397c0f3abc9258eb13c068b5039a1fd8e374367cf6709b8880421590b"
+  },
+  "Idle_Right_5s.mp4": {
+    "frames": 120,
+    "fps": 24,
+    "duration": 5.0,
+    "sha256": "e33e970f7663696dda7ff45bf781e7234c1a3ca8f15b5f44f017f57035085959",
+    "decoded": "4f078859ffbb3f045f68ced3a5f81208bfbcc276de77691211c30607d76c6566"
+  },
+  "Fire_Left_5s.mp4": {
+    "frames": 120,
+    "fps": 24,
+    "duration": 5.0,
+    "sha256": "78b6c1fd4b871f6dea0d55bfc4a8bba698bbee9b4d929fbe4e4036ec5c3a2c19",
+    "decoded": "fcdc4142baf9d632eb61c3e88accfb73aa1c037fbdf7f99a0b5ec382eed59bd5"
+  },
+  "Fire_Back_5s.mp4": {
+    "frames": 120,
+    "fps": 24,
+    "duration": 5.0,
+    "sha256": "1db51ada75be05d98a9bb4b0f4da431faa46658a32f6bec4e76f8f12ddfe50fe",
+    "decoded": "3d9000c0fd332ebdf67ae86bc6090241dd36265366aaeb92ae759106c7edda93"
+  },
+  "Fire_Right_5s.mp4": {
+    "frames": 120,
+    "fps": 24,
+    "duration": 5.0,
+    "sha256": "c8200b6f5d4591556e66bcf487fc38a3045ad5cec40e7dc57829bb46f1041449",
+    "decoded": "3df33c91f205f33339ceff5b26527423111609acd34872cad8c6905c4754141a"
+  },
+  "Turn_Left_Back_5s.mp4": {
+    "frames": 120,
+    "fps": 24,
+    "duration": 5.0,
+    "sha256": "64d3f8afd3df19bfeae29829326d6d151e1770da496d99c52a04501f95ab1867",
+    "decoded": "d368437e3d36e9af53ffda434a3851ef5ce1b61f32a535d801f88387cc4cf2ac"
+  },
+  "Turn_Back_Right_5s.mp4": {
+    "frames": 120,
+    "fps": 24,
+    "duration": 5.0,
+    "sha256": "e7e48980bc6ce66e0f9e337a0b715a0bd244291c1bbfd77d28fdb0054f237cbd",
+    "decoded": "2f678fcc05ea320e3c2daa5fc3396c4036e0899c466f94336465044ffbf23d58"
+  },
+  "Settle_Left_5s.mp4": {
+    "frames": 120,
+    "fps": 24,
+    "duration": 5.0,
+    "sha256": "1a8fc809ab4aff7fbd7e5d0fa20dd671c46c146494ceece5631d655b5578fba4",
+    "decoded": "aeb36ea33c3ea1f5e2b3065c28cfadd30ba918352a3cafc96580a19066bd48ed"
+  },
+  "Settle_Right_5s.mp4": {
+    "frames": 120,
+    "fps": 24,
+    "duration": 5.0,
+    "sha256": "264bf1f8c3e7b0fe6109e9fea376927fcb4d732694578b848b44208b7062e44d",
+    "decoded": "e972f57a3f2b5c1f35c961b337014c07bfe2b567ab3131cfc3bbc009718a19d6"
+  },
+  "Amber_十段回挂对照_50s.mp4": {
+    "frames": 1200,
+    "fps": 24,
+    "duration": 50.0,
+    "sha256": "c349ccfb0b74e0032616c0f6b4abb416091dd0826c35eda36b9054469d30f921",
+    "decoded": "d35bf1c3ce9a55d6654d5d8b46645b22aba6717171b15420fe40b7db512044a5"
+  }
+}

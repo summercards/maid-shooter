@@ -1,0 +1,16 @@
+{
+  "model": "gemini-nano-banana-3",
+  "prompt": "Create registered animation sprite layers of this exact character from the provided local locked pose. Keep scale, canvas placement, outlines and colors. Return four separate PNG layers on identical transparent canvases. Bottom to top: legs with shoes; skirt, waist bow and torso; head with hair and hair ornaments; arms, draped sleeves, hands and visible held prop. Preserve negative spaces. Fill only small areas naturally occluded by the immediately upper layer. No shadows, captions, checker texture, new pose or contact sheet.",
+  "inputs": [
+    "R_input.png"
+  ],
+  "additional": [
+    "--layer-decomposition",
+    "true",
+    "--layer-max-images",
+    "4",
+    "--thinking-level",
+    "high"
+  ],
+  "target": "R_split.png"
+}

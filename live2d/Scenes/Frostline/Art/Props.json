@@ -1,0 +1,35 @@
+{
+  "model": "gemini-nano-banana-3",
+  "base_url": "https://llm-api-proxy.hnfunny.com",
+  "endpoint": "https://llm-api-proxy.hnfunny.com/v1beta/models/gemini-nano-banana-3:generateContent",
+  "protocol": "gemini-native",
+  "returned_image_count": 1,
+  "saved_image_count": 1,
+  "outputs": [
+    "/Users/summercards/Documents/maid-shooter/live2d/Scenes/Frostline/Art/Props.png"
+  ],
+  "usage": {
+    "promptTokenCount": 2520,
+    "candidatesTokenCount": 1680,
+    "totalTokenCount": 5676,
+    "trafficType": "ON_DEMAND",
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 2240
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 280
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1680
+      }
+    ],
+    "thoughtsTokenCount": 1476
+  },
+  "response_id": "1ysra_qBE_XbrtoP7-H7gA0"
+}

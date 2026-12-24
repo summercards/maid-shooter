@@ -1,0 +1,216 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 1760" width="1280" height="1760" role="img" aria-labelledby="chart-title chart-desc" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+  <title id="chart-title">单张效果图到三视角角色的制作流程</title>
+  <desc id="chart-desc">从左、正背和右姿定稿，经 NanoBanana3 拆图、遮挡补画、固定 UV 和骨骼蒙皮，到独立动作、法线、导出回挂与交付。三个检查项未通过时，按右侧虚线回到相应步骤修正。</desc>
+  <defs>
+    <marker id="arrow-main" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#395b5a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+    <marker id="arrow-redo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#a64f3a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1280" height="1760" rx="0" fill="#f7f7f2" stroke="none" stroke-width="1" />
+  <rect x="0" y="0" width="1280" height="165" rx="0" fill="#18383c" stroke="none" stroke-width="1" />
+  <text x="58" y="47" font-size="18" fill="#b6ddd0" font-weight="600" text-anchor="start" letter-spacing="1.5">MAID SHOOTER   /   角色制作手册</text>
+  <text x="55" y="109" font-size="51" fill="#ffffff" font-weight="700" text-anchor="start">从单张效果图到三视角角色</text>
+  <text x="60" y="143" font-size="20" fill="#d6e5df" font-weight="400" text-anchor="start">单套骨骼绑定   ·   Blender 面片角色   ·   左侧 / 正背 / 右侧</text>
+  <path d="M 1036 83 l 71 -28 l 70 28 l -70 29 z" stroke="#567774" stroke-width="2.5" fill="#23474a" />
+  <path d="M 1050 73 l 71 -28 l 70 28 l -70 29 z" stroke="#72918a" stroke-width="2.5" fill="#23474a" />
+  <path d="M 1064 63 l 71 -28 l 70 28 l -70 29 z" stroke="#addac3" stroke-width="2.5" fill="#23474a" />
+  <circle cx="1064" cy="63" r="4" fill="#bde5c8" />
+  <circle cx="1135" cy="92" r="4" fill="#bde5c8" />
+  <circle cx="1205" cy="63" r="4" fill="#bde5c8" />
+  <text x="1119" y="142" font-size="16" fill="#b6ddd0" font-weight="500" text-anchor="middle">3  个标准姿势</text>
+  <text x="62" y="198" font-size="18" fill="#3f6060" font-weight="650" text-anchor="start" letter-spacing="1">制作顺序</text>
+  <text x="895" y="198" font-size="18" fill="#3f6060" font-weight="650" text-anchor="start" letter-spacing="1">判断依据与返工</text>
+  <path d="M 160 192 H 825 M 1045 192 H 1220" stroke="#c8d5ce" stroke-width="1" />
+  <g id="connections">
+    <path d="M 442 302 V 325" fill="none" stroke="#395b5a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-main)" />
+    <path d="M 442 418 V 441" fill="none" stroke="#395b5a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-main)" />
+    <path d="M 442 532 V 559" fill="none" stroke="#395b5a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-main)" />
+    <path d="M 442 629 V 663" fill="none" stroke="#395b5a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-main)" />
+    <path d="M 442 753 V 776" fill="none" stroke="#395b5a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-main)" />
+    <path d="M 442 867 V 896" fill="none" stroke="#395b5a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-main)" />
+    <path d="M 442 966 V 1004" fill="none" stroke="#395b5a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-main)" />
+    <path d="M 442 1100 V 1135" fill="none" stroke="#395b5a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-main)" />
+    <path d="M 442 1226 V 1257" fill="none" stroke="#395b5a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-main)" />
+    <path d="M 442 1327 V 1370" fill="none" stroke="#395b5a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-main)" />
+    <path d="M 825 596 H 890" fill="none" stroke="#a64f3a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-redo)" stroke-dasharray="6 5" />
+    <path d="M 1060 561 V 385 Q 1060 373 1048 373 H 830" fill="none" stroke="#a64f3a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-redo)" stroke-dasharray="6 5" />
+    <path d="M 825 933 H 890" fill="none" stroke="#a64f3a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-redo)" stroke-dasharray="6 5" />
+    <path d="M 1060 896 V 722 Q 1060 710 1048 710 H 830" fill="none" stroke="#a64f3a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-redo)" stroke-dasharray="6 5" />
+    <path d="M 825 1294 H 890" fill="none" stroke="#a64f3a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-redo)" stroke-dasharray="6 5" />
+    <path d="M 1060 1253 V 1216 Q 1060 1204 1048 1204 H 830" fill="none" stroke="#a64f3a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-redo)" stroke-dasharray="6 5" />
+    <path d="M 825 1050 H 890" fill="none" stroke="#395b5a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-main)" />
+    <path d="M 1112 1108 V 1156 Q 1112 1168 1100 1168 H 830" fill="none" stroke="#395b5a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-main)" />
+  </g>
+  <text x="461" y="655" font-size="17" fill="#357159" font-weight="600" text-anchor="start">通过</text>
+  <text x="461" y="992" font-size="17" fill="#357159" font-weight="600" text-anchor="start">通过</text>
+  <text x="461" y="1353" font-size="17" fill="#357159" font-weight="600" text-anchor="start">通过</text>
+  <text x="860" y="587" font-size="15" fill="#924934" font-weight="600" text-anchor="middle">未过</text>
+  <text x="860" y="924" font-size="15" fill="#924934" font-weight="600" text-anchor="middle">未过</text>
+  <text x="860" y="1285" font-size="15" fill="#924934" font-weight="600" text-anchor="middle">未过</text>
+  <g id="production-stages">
+    <g id="art">
+      <title>建立原图依据与三姿定稿</title>
+      <a href="三视角角色设计与制作手册.md#0-从一张效果图建立依据" xlink:href="三视角角色设计与制作手册.md#0-从一张效果图建立依据">
+        <rect x="60" y="217" width="764" height="84" rx="12" fill="#ffffff" stroke="#bfd0ca" stroke-width="1.5" />
+        <rect x="78" y="236" width="57" height="46" rx="8" fill="#e5eeea" stroke="none" stroke-width="1" />
+        <text x="106.5" y="267" font-size="24" fill="#315957" font-weight="650" text-anchor="middle" font-family="Menlo, Consolas, monospace">01</text>
+        <text x="159" y="254" font-size="29" fill="#173239" font-weight="650" text-anchor="start">建立原图依据与三姿定稿</text>
+        <text x="160" y="284" font-size="20" fill="#3b5758" font-weight="400" text-anchor="start">标注可见与推定区域，对齐脚底、髋、肩和头部。</text>
+      </a>
+    </g>
+    <g id="references">
+      <title>定稿对照</title>
+      <a href="角色制作模板/单图角色制作任务单.md" xlink:href="角色制作模板/单图角色制作任务单.md">
+        <rect x="896" y="217" width="326" height="100" rx="12" fill="#edf2ef" stroke="#c7d5cc" stroke-width="1.3" />
+        <text x="914" y="247" font-size="20" fill="#3c625b" font-weight="700" text-anchor="start">定稿对照</text>
+        <text x="914" y="274" font-size="18" fill="#385249" font-weight="400" text-anchor="start">可见处对原图</text>
+        <text x="914" y="299" font-size="18" fill="#385249" font-weight="400" text-anchor="start">未见的角度对本次定稿</text>
+      </a>
+    </g>
+    <g id="decompose">
+      <title>用 NanoBanana3 拆图</title>
+      <a href="三视角角色设计与制作手册.md#2-按活动关节与遮挡关系拆件" xlink:href="三视角角色设计与制作手册.md#2-按活动关节与遮挡关系拆件">
+        <rect x="60" y="330" width="764" height="87" rx="12" fill="#fffaf0" stroke="#dab677" stroke-width="1.5" />
+        <rect x="78" y="349" width="57" height="46" rx="8" fill="#fbdf9f" stroke="none" stroke-width="1" />
+        <text x="106.5" y="380" font-size="24" fill="#634815" font-weight="650" text-anchor="middle" font-family="Menlo, Consolas, monospace">02</text>
+        <text x="159" y="367" font-size="29" fill="#173239" font-weight="650" text-anchor="start">用 NanoBanana3 拆图</text>
+        <text x="160" y="397" font-size="20" fill="#3b5758" font-weight="400" text-anchor="start">本机 sofunny-image 分层、分割，保留透明 RGBA。</text>
+      </a>
+    </g>
+    <g id="repair">
+      <title>补齐遮挡，原位拼回</title>
+      <a href="三视角角色设计与制作手册.md#3-补齐动作会揭开的部分" xlink:href="三视角角色设计与制作手册.md#3-补齐动作会揭开的部分">
+        <rect x="60" y="446" width="764" height="85" rx="12" fill="#ffffff" stroke="#bfd0ca" stroke-width="1.5" />
+        <rect x="78" y="465" width="57" height="46" rx="8" fill="#e5eeea" stroke="none" stroke-width="1" />
+        <text x="106.5" y="496" font-size="24" fill="#315957" font-weight="650" text-anchor="middle" font-family="Menlo, Consolas, monospace">03</text>
+        <text x="159" y="483" font-size="29" fill="#173239" font-weight="650" text-anchor="start">补齐遮挡，原位拼回</text>
+        <text x="160" y="513" font-size="20" fill="#3b5758" font-weight="400" text-anchor="start">裙侧转角接前后片，双腿夹在中间。抬起前层查搭口。</text>
+      </a>
+    </g>
+    <g id="check-A">
+      <title>轮廓对齐，动作极值也不露底？</title>
+      <a href="三视角角色设计与制作手册.md#3-补齐动作会揭开的部分" xlink:href="三视角角色设计与制作手册.md#3-补齐动作会揭开的部分">
+        <path d="M 81 564 H 803 L 824 596 L 803 628 H 81 L 60 596 Z" fill="#e2f2e9" stroke="#81ac95" stroke-width="1.6" />
+        <path d="M 102 580 L 118 596 L 102 612 L 86 596 Z" fill="#276d55" />
+        <text x="102" y="602" font-size="16" fill="white" font-weight="700" text-anchor="middle" font-family="Menlo, Consolas, monospace">A</text>
+        <text x="133" y="605" font-size="25" fill="#1b503e" font-weight="650" text-anchor="start">轮廓对齐，动作极值也不露底？</text>
+      </a>
+    </g>
+    <g id="redo-art">
+      <title>回到 02 / 03</title>
+      <a href="三视角角色设计与制作手册.md#3-补齐动作会揭开的部分" xlink:href="三视角角色设计与制作手册.md#3-补齐动作会揭开的部分">
+        <rect x="896" y="562" width="326" height="90" rx="12" fill="#fff0ea" stroke="#dea893" stroke-width="1.3" />
+        <text x="914" y="592" font-size="20" fill="#91452f" font-weight="700" text-anchor="start">回到 02 / 03</text>
+        <text x="914" y="619" font-size="18" fill="#593f37" font-weight="400" text-anchor="start">修部件边界、残边或搭口</text>
+        <text x="914" y="644" font-size="18" fill="#593f37" font-weight="400" text-anchor="start">再拼回同一姿势</text>
+      </a>
+    </g>
+    <g id="atlas">
+      <title>共用图集，固定 UV</title>
+      <a href="三视角角色设计与制作手册.md#4-分配图集面积锁定-uv" xlink:href="三视角角色设计与制作手册.md#4-分配图集面积锁定-uv">
+        <rect x="60" y="668" width="764" height="84" rx="12" fill="#ffffff" stroke="#bfd0ca" stroke-width="1.5" />
+        <rect x="78" y="687" width="57" height="46" rx="8" fill="#e5eeea" stroke="none" stroke-width="1" />
+        <text x="106.5" y="718" font-size="24" fill="#315957" font-weight="650" text-anchor="middle" font-family="Menlo, Consolas, monospace">04</text>
+        <text x="159" y="705" font-size="29" fill="#173239" font-weight="650" text-anchor="start">共用图集，固定 UV</text>
+        <text x="160" y="735" font-size="20" fill="#3b5758" font-weight="400" text-anchor="start">左侧与正背共页，右侧独页。两张 1024 彩图各配一张 ID 图。</text>
+      </a>
+    </g>
+    <g id="rig">
+      <title>Blender 组装、绑骨和蒙皮</title>
+      <a href="三视角角色设计与制作手册.md#5-在-blender-拼装绑骨和蒙皮" xlink:href="三视角角色设计与制作手册.md#5-在-blender-拼装绑骨和蒙皮">
+        <rect x="60" y="781" width="764" height="85" rx="12" fill="#ffffff" stroke="#bfd0ca" stroke-width="1.5" />
+        <rect x="78" y="800" width="57" height="46" rx="8" fill="#e5eeea" stroke="none" stroke-width="1" />
+        <text x="106.5" y="831" font-size="24" fill="#315957" font-weight="650" text-anchor="middle" font-family="Menlo, Consolas, monospace">05</text>
+        <text x="159" y="818" font-size="29" fill="#173239" font-weight="650" text-anchor="start">Blender 组装、绑骨和蒙皮</text>
+        <text x="160" y="848" font-size="20" fill="#3b5758" font-weight="400" text-anchor="start">一份基础母版维护网格、材质与骨架，母版无动作。</text>
+      </a>
+    </g>
+    <g id="check-B">
+      <title>ID 与 Alpha 对齐，关节试摆无破面？</title>
+      <a href="三视角角色设计与制作手册.md#三验收标准" xlink:href="三视角角色设计与制作手册.md#三验收标准">
+        <path d="M 81 901 H 803 L 824 933 L 803 965 H 81 L 60 933 Z" fill="#e2f2e9" stroke="#81ac95" stroke-width="1.6" />
+        <path d="M 102 917 L 118 933 L 102 949 L 86 933 Z" fill="#276d55" />
+        <text x="102" y="939" font-size="16" fill="white" font-weight="700" text-anchor="middle" font-family="Menlo, Consolas, monospace">B</text>
+        <text x="133" y="942" font-size="25" fill="#1b503e" font-weight="650" text-anchor="start">ID 与 Alpha 对齐，关节试摆无破面？</text>
+      </a>
+    </g>
+    <g id="redo-rig">
+      <title>回到 04 / 05</title>
+      <a href="三视角角色设计与制作手册.md#5-在-blender-拼装绑骨和蒙皮" xlink:href="三视角角色设计与制作手册.md#5-在-blender-拼装绑骨和蒙皮">
+        <rect x="896" y="897" width="326" height="91" rx="12" fill="#fff0ea" stroke="#dea893" stroke-width="1.3" />
+        <text x="914" y="927" font-size="20" fill="#91452f" font-weight="700" text-anchor="start">回到 04 / 05</text>
+        <text x="914" y="954" font-size="18" fill="#593f37" font-weight="400" text-anchor="start">核对格位、前后层和权重</text>
+        <text x="914" y="979" font-size="18" fill="#593f37" font-weight="400" text-anchor="start">重查共用部件的各个角度</text>
+      </a>
+    </g>
+    <g id="animate">
+      <title>制作十段独立动作</title>
+      <a href="三视角角色设计与制作手册.md#6-制作三个角度的待机攻击与转场" xlink:href="三视角角色设计与制作手册.md#6-制作三个角度的待机攻击与转场">
+        <rect x="60" y="1009" width="764" height="90" rx="12" fill="#ffffff" stroke="#bfd0ca" stroke-width="1.5" />
+        <rect x="78" y="1028" width="57" height="46" rx="8" fill="#e5eeea" stroke="none" stroke-width="1" />
+        <text x="106.5" y="1059" font-size="24" fill="#315957" font-weight="650" text-anchor="middle" font-family="Menlo, Consolas, monospace">06</text>
+        <text x="159" y="1046" font-size="29" fill="#173239" font-weight="650" text-anchor="start">制作十段独立动作</text>
+        <text x="160" y="1076" font-size="20" fill="#3b5758" font-weight="400" text-anchor="start">三视角各有待机与攻击，另有两段转场、两段到位回摆。</text>
+      </a>
+    </g>
+    <g id="normal">
+      <title>从三姿待机制作独立法线</title>
+      <a href="三视角角色设计与制作手册.md#8-用组装后的姿势制作独立法线" xlink:href="三视角角色设计与制作手册.md#8-用组装后的姿势制作独立法线">
+        <rect x="896" y="1001" width="326" height="105" rx="12" fill="#edf1fa" stroke="#b5c4df" stroke-width="1.3" />
+        <text x="914" y="1031" font-size="20" fill="#40577c" font-weight="700" text-anchor="start">从三姿待机制作独立法线</text>
+        <text x="914" y="1058" font-size="18" fill="#3e4e64" font-weight="400" text-anchor="start">按 ID 投回固定 UV</text>
+        <text x="914" y="1083" font-size="18" fill="#3e4e64" font-weight="400" text-anchor="start">同姿势换光，检查肩臂与衣边</text>
+      </a>
+    </g>
+    <g id="export">
+      <title>导出并回挂基础模型</title>
+      <a href="三视角角色设计与制作手册.md#9-从独立源文件导出挂回基础模型" xlink:href="三视角角色设计与制作手册.md#9-从独立源文件导出挂回基础模型">
+        <rect x="60" y="1140" width="764" height="85" rx="12" fill="#ffffff" stroke="#bfd0ca" stroke-width="1.5" />
+        <rect x="78" y="1159" width="57" height="46" rx="8" fill="#e5eeea" stroke="none" stroke-width="1" />
+        <text x="106.5" y="1190" font-size="24" fill="#315957" font-weight="650" text-anchor="middle" font-family="Menlo, Consolas, monospace">07</text>
+        <text x="159" y="1177" font-size="29" fill="#173239" font-weight="650" text-anchor="start">导出并回挂基础模型</text>
+        <text x="160" y="1207" font-size="20" fill="#3b5758" font-weight="400" text-anchor="start">导出基础 GLB 与各段 FBX，换目录重开后逐一回挂。</text>
+      </a>
+    </g>
+    <g id="check-C">
+      <title>同帧画面、循环和动作衔接都通过？</title>
+      <a href="三视角角色设计与制作手册.md#三验收标准" xlink:href="三视角角色设计与制作手册.md#三验收标准">
+        <path d="M 81 1262 H 803 L 824 1294 L 803 1326 H 81 L 60 1294 Z" fill="#e2f2e9" stroke="#81ac95" stroke-width="1.6" />
+        <path d="M 102 1278 L 118 1294 L 102 1310 L 86 1294 Z" fill="#276d55" />
+        <text x="102" y="1300" font-size="16" fill="white" font-weight="700" text-anchor="middle" font-family="Menlo, Consolas, monospace">C</text>
+        <text x="133" y="1303" font-size="25" fill="#1b503e" font-weight="650" text-anchor="start">同帧画面、循环和动作衔接都通过？</text>
+      </a>
+    </g>
+    <g id="redo-animation">
+      <title>按故障帧返回源文件</title>
+      <a href="三视角角色设计与制作手册.md#三验收标准" xlink:href="三视角角色设计与制作手册.md#三验收标准">
+        <rect x="896" y="1254" width="326" height="107" rx="12" fill="#fff0ea" stroke="#dea893" stroke-width="1.3" />
+        <text x="914" y="1284" font-size="20" fill="#91452f" font-weight="700" text-anchor="start">按故障帧返回源文件</text>
+        <text x="914" y="1311" font-size="18" fill="#593f37" font-weight="400" text-anchor="start">修权重、动作、法线或导出</text>
+        <text x="914" y="1336" font-size="18" fill="#593f37" font-weight="400" text-anchor="start">重挂并复查受影响的衔接</text>
+      </a>
+    </g>
+    <g id="delivery">
+      <title>交付可编辑角色与验收材料</title>
+      <a href="三视角角色设计与制作手册.md#二交付结果" xlink:href="三视角角色设计与制作手册.md#二交付结果">
+        <rect x="60" y="1375" width="1162" height="124" rx="15" fill="#1c4143" stroke="none" stroke-width="1" />
+        <rect x="81" y="1394" width="67" height="37" rx="6" fill="#b6e1ca" stroke="none" stroke-width="1" />
+        <text x="114.5" y="1420" font-size="20" fill="#173f36" font-weight="700" text-anchor="middle">交付</text>
+        <text x="168" y="1420" font-size="29" fill="#ffffff" font-weight="650" text-anchor="start">可编辑美术源、Blender 工程与验收材料</text>
+        <text x="85" y="1460" font-size="20" fill="#e0ede5" font-weight="400" text-anchor="start">1 份基础模型  /  10 份动作 .blend  /  交换文件、贴图及依赖清单</text>
+        <text x="85" y="1486" font-size="20" fill="#e0ede5" font-weight="400" text-anchor="start">三姿高清图  /  每段 5 秒预览  /  逐帧记录与已知偏差</text>
+      </a>
+    </g>
+  </g>
+  <text x="61" y="1537" font-size="17" fill="#4d635c" font-weight="550" text-anchor="start">项目技能  $maid-character-pipeline</text>
+  <text x="1219" y="1537" font-size="17" fill="#4d635c" font-weight="500" text-anchor="end">实线为制作顺序　·　虚线为返工路径</text>
+<rect x="26" y="1550" width="1228" height="190" rx="15" fill="#18383c"/>
+<g fill="white" font-size="22"><text x="58" y="1590" font-weight="700">用户验收共三次 · 每次附对照视频，通过后进入下一阶段</text>
+<text x="58" y="1630">第一阶段　步骤 1–4　　三姿、拆件与补画、图集与 UV、Blender 拼装与绑定</text>
+<text x="58" y="1672">第二阶段　步骤 4–5　　复核绑定、十段动作及衔接，检查动态裙角和转身时的臂袖遮挡</text>
+<text x="58" y="1714">第三阶段　步骤 6–7　　法线与光照、导出回挂及交付</text></g>
+</svg>

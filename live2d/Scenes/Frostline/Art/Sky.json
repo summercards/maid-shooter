@@ -1,0 +1,42 @@
+{
+  "model": "gemini-nano-banana-3",
+  "base_url": "https://llm-api-proxy.hnfunny.com",
+  "endpoint": "https://llm-api-proxy.hnfunny.com/v1beta/models/gemini-nano-banana-3:generateContent",
+  "protocol": "gemini-native",
+  "returned_image_count": 1,
+  "saved_image_count": 1,
+  "outputs": [
+    "/Users/summercards/Documents/maid-shooter/live2d/Scenes/Frostline/Art/Sky.jpg"
+  ],
+  "usage": {
+    "promptTokenCount": 2497,
+    "candidatesTokenCount": 1680,
+    "totalTokenCount": 6124,
+    "trafficType": "ON_DEMAND",
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 2240
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 257
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1680
+      }
+    ],
+    "thoughtsTokenCount": 1947
+  },
+  "response_id": "2Csra6GfNqeC88EPwanM2As",
+  "output_format_adjustments": [
+    {
+      "requested": "/Users/summercards/Documents/maid-shooter/live2d/Scenes/Frostline/Art/Sky.png",
+      "saved": "/Users/summercards/Documents/maid-shooter/live2d/Scenes/Frostline/Art/Sky.jpg",
+      "detected": "image/jpeg"
+    }
+  ]
+}

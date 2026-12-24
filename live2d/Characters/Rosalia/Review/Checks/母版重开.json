@@ -1,0 +1,61 @@
+{
+  "blender": "5.2.2 LTS",
+  "base_sha256": "28a0ee0419b04c2847549710185bb7bbe737466af9d339c52d0052b4b345ce2f",
+  "meshes": 64,
+  "bones": 79,
+  "vertices": 22156,
+  "triangles": 38240,
+  "actions": 0,
+  "libraries": 0,
+  "external_and_packed": {
+    "B.png": "//Art/Poses/B.png",
+    "L.png": "//Art/Poses/L.png",
+    "R.png": "//Art/Poses/R.png",
+    "Rosalia_1_Color.png": "//Textures/Rosalia_1_Color.png",
+    "Rosalia_1_ID.png": "//Textures/Rosalia_1_ID.png",
+    "Rosalia_2_Color.png": "//Textures/Rosalia_2_Color.png",
+    "Rosalia_2_ID.png": "//Textures/Rosalia_2_ID.png"
+  },
+  "rig_matrix": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "rest_head_errors_BU": {
+    "Root": 0.0,
+    "Foot.L": 6.004333474862733e-09,
+    "Foot.R": 2.0991516080925976e-08,
+    "Hips": 4.1381835957921e-08,
+    "Chest": 1.4835739137186721e-08,
+    "Head": 2.7069091745879348e-08
+  },
+  "space_error": 4.371138828673793e-08,
+  "max_weight_sum_error": 4.470348358154297e-08,
+  "max_uv_error": 5.3197145466477025e-08,
+  "views": {
+    "L": 22,
+    "B": 19,
+    "R": 23
+  }
+}

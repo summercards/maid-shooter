@@ -1,0 +1,35 @@
+{
+  "model": "gemini-nano-banana-3",
+  "base_url": "https://llm-api-proxy.hnfunny.com",
+  "endpoint": "https://llm-api-proxy.hnfunny.com/v1beta/models/gemini-nano-banana-3:generateContent",
+  "protocol": "gemini-native",
+  "returned_image_count": 1,
+  "saved_image_count": 1,
+  "outputs": [
+    "/Users/summercards/Documents/maid-shooter/live2d/Characters/Amber/Art/Candidates/Back_Design.png"
+  ],
+  "usage": {
+    "promptTokenCount": 3712,
+    "candidatesTokenCount": 1680,
+    "totalTokenCount": 12017,
+    "trafficType": "ON_DEMAND",
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 3360
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 352
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1680
+      }
+    ],
+    "thoughtsTokenCount": 6625
+  },
+  "response_id": "1pgba6HlEbadjMwP4equ2Ag"
+}

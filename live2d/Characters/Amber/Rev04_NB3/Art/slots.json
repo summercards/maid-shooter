@@ -1,0 +1,2326 @@
+[
+ {
+  "key": "L_Buckle.L",
+  "name": "Buckle.L",
+  "view": "L",
+  "depth": 1,
+  "file": "Art/Layers/L_Buckle.L.png",
+  "rect": [
+   851,
+   249,
+   21,
+   19
+  ],
+  "color": [
+   158,
+   230,
+   87
+  ],
+  "visible": 141,
+  "filled": 0,
+  "basis": "原画分出包身、翻盖和扣件，另续遮挡下的橙色面料",
+  "slot": [
+   800,
+   458,
+   19,
+   17
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Flap.L",
+  "name": "Flap.L",
+  "view": "L",
+  "depth": 2,
+  "file": "Art/Layers/L_Flap.L.png",
+  "rect": [
+   834,
+   217,
+   102,
+   57
+  ],
+  "color": [
+   230,
+   41,
+   190
+  ],
+  "visible": 1875,
+  "filled": 141,
+  "basis": "原画分出包身、翻盖和扣件，另续遮挡下的橙色面料",
+  "slot": [
+   930,
+   262,
+   92,
+   51
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Bag.L",
+  "name": "Bag.L",
+  "view": "L",
+  "depth": 3,
+  "file": "Art/Layers/L_Bag.L.png",
+  "rect": [
+   833,
+   214,
+   116,
+   62
+  ],
+  "color": [
+   77,
+   219,
+   148
+  ],
+  "visible": 1274,
+  "filled": 1915,
+  "basis": "原画分出包身、翻盖和扣件，另续遮挡下的橙色面料",
+  "slot": [
+   444,
+   953,
+   116,
+   62
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Buckle.R",
+  "name": "Buckle.R",
+  "view": "L",
+  "depth": 4,
+  "file": "Art/Layers/L_Buckle.R.png",
+  "rect": [
+   1075,
+   255,
+   19,
+   35
+  ],
+  "color": [
+   230,
+   159,
+   41
+  ],
+  "visible": 329,
+  "filled": 0,
+  "basis": "原画分出包身、翻盖和扣件，另续遮挡下的橙色面料",
+  "slot": [
+   52,
+   989,
+   17,
+   32
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Flap.R",
+  "name": "Flap.R",
+  "view": "L",
+  "depth": 5,
+  "file": "Art/Layers/L_Flap.R.png",
+  "rect": [
+   1035,
+   238,
+   72,
+   66
+  ],
+  "color": [
+   135,
+   87,
+   230
+  ],
+  "visible": 1326,
+  "filled": 317,
+  "basis": "原画分出包身、翻盖和扣件，另续遮挡下的橙色面料",
+  "slot": [
+   917,
+   920,
+   65,
+   59
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Bag.R",
+  "name": "Bag.R",
+  "view": "L",
+  "depth": 6,
+  "file": "Art/Layers/L_Bag.R.png",
+  "rect": [
+   1031,
+   238,
+   76,
+   99
+  ],
+  "color": [
+   206,
+   42,
+   250
+  ],
+  "visible": 2817,
+  "filled": 1610,
+  "basis": "原画分出包身、翻盖和扣件，另续遮挡下的橙色面料",
+  "slot": [
+   636,
+   726,
+   76,
+   99
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Sleeve.R",
+  "name": "Sleeve.R",
+  "view": "L",
+  "depth": 7,
+  "file": "Art/Layers/L_Sleeve.R.png",
+  "rect": [
+   1141,
+   211,
+   108,
+   94
+  ],
+  "color": [
+   219,
+   75,
+   37
+  ],
+  "visible": 5669,
+  "filled": 0,
+  "basis": "沿用首版原部件",
+  "slot": [
+   912,
+   612,
+   108,
+   94
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Palm.R",
+  "name": "Palm.R",
+  "view": "L",
+  "depth": 8,
+  "file": "Art/Layers/L_Palm.R.png",
+  "rect": [
+   1278,
+   261,
+   71,
+   59
+  ],
+  "color": [
+   87,
+   102,
+   250
+  ],
+  "visible": 2416,
+  "filled": 0,
+  "basis": "沿用首版原部件",
+  "slot": [
+   936,
+   857,
+   71,
+   59
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Palm.L",
+  "name": "Palm.L",
+  "view": "L",
+  "depth": 9,
+  "file": "Art/Layers/L_Palm.L.png",
+  "rect": [
+   1368,
+   249,
+   31,
+   37
+  ],
+  "color": [
+   106,
+   219,
+   37
+  ],
+  "visible": 475,
+  "filled": 0,
+  "basis": "沿用首版原部件",
+  "slot": [
+   666,
+   417,
+   31,
+   37
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Goggles",
+  "name": "Goggles",
+  "view": "L",
+  "depth": 10,
+  "file": "Art/Layers/L_Goggles.png",
+  "rect": [
+   1192,
+   91,
+   104,
+   51
+  ],
+  "color": [
+   206,
+   41,
+   230
+  ],
+  "visible": 2600,
+  "filled": 0,
+  "basis": "Nano Banana 左视 1/3 轮与原图套准",
+  "slot": [
+   760,
+   840,
+   104,
+   51
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Clip",
+  "name": "Clip",
+  "view": "L",
+  "depth": 11,
+  "file": "Art/Layers/L_Clip.png",
+  "rect": [
+   1212,
+   135,
+   34,
+   31
+  ],
+  "color": [
+   87,
+   230,
+   170
+  ],
+  "visible": 368,
+  "filled": 0,
+  "basis": "Nano Banana 左视 1/3 轮与原图套准",
+  "slot": [
+   986,
+   964,
+   34,
+   31
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Earring",
+  "name": "Earring",
+  "view": "L",
+  "depth": 12,
+  "file": "Art/Layers/L_Earring.png",
+  "rect": [
+   1196,
+   197,
+   19,
+   22
+  ],
+  "color": [
+   230,
+   96,
+   41
+  ],
+  "visible": 131,
+  "filled": 0,
+  "basis": "Nano Banana 左视 1/3 轮与原图套准",
+  "slot": [
+   902,
+   999,
+   19,
+   22
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Hair.Side",
+  "name": "Hair.Side",
+  "view": "L",
+  "depth": 13,
+  "file": "Art/Layers/L_Hair.Side.png",
+  "rect": [
+   1204,
+   111,
+   63,
+   126
+  ],
+  "color": [
+   87,
+   87,
+   230
+  ],
+  "visible": 1606,
+  "filled": 873,
+  "basis": "Nano Banana 3 整件原图 Art/Originals/L_Hair.Side.png，发根遮挡区由模型补全",
+  "slot": [
+   778,
+   615,
+   63,
+   126
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Hair.Bangs",
+  "name": "Hair.Bangs",
+  "view": "L",
+  "depth": 14,
+  "file": "Art/Layers/L_Hair.Bangs.png",
+  "rect": [
+   1200,
+   101,
+   108,
+   131
+  ],
+  "color": [
+   97,
+   230,
+   41
+  ],
+  "visible": 4918,
+  "filled": 1917,
+  "basis": "Nano Banana 3 整件原图 Art/Originals/L_Hair.Bangs.png，发根遮挡区由模型补全",
+  "slot": [
+   800,
+   480,
+   108,
+   131
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Hair.Edge.L",
+  "name": "Hair.Edge.L",
+  "view": "L",
+  "depth": 15,
+  "file": "Art/Layers/L_Hair.Edge.L.png",
+  "rect": [
+   1073,
+   78,
+   166,
+   141
+  ],
+  "color": [
+   230,
+   87,
+   170
+  ],
+  "visible": 8742,
+  "filled": 21,
+  "basis": "Nano Banana 3 整件原图 Art/Originals/L_Hair.Edge.L.png，发根遮挡区由模型补全",
+  "slot": [
+   492,
+   551,
+   166,
+   141
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Hair.Crown",
+  "name": "Hair.Crown",
+  "view": "L",
+  "depth": 16,
+  "file": "Art/Layers/L_Hair.Crown.png",
+  "rect": [
+   1205,
+   74,
+   76,
+   44
+  ],
+  "color": [
+   230,
+   205,
+   87
+  ],
+  "visible": 492,
+  "filled": 75,
+  "basis": "Nano Banana 3 整件原图 Art/Originals/L_Hair.Crown.png，发根遮挡区由模型补全",
+  "slot": [
+   677,
+   973,
+   76,
+   44
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Hair.Back",
+  "name": "Hair.Back",
+  "view": "L",
+  "depth": 17,
+  "file": "Art/Layers/L_Hair.Back.png",
+  "rect": [
+   1078,
+   80,
+   218,
+   145
+  ],
+  "color": [
+   143,
+   41,
+   230
+  ],
+  "visible": 6780,
+  "filled": 9614,
+  "basis": "Nano Banana 3 整件原图 Art/Originals/L_Hair.Back.png，发根遮挡区由模型补全",
+  "slot": [
+   490,
+   142,
+   218,
+   145
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Hair.Edge.R",
+  "name": "Hair.Edge.R",
+  "view": "L",
+  "depth": 18,
+  "file": "Art/Layers/L_Hair.Edge.R.png",
+  "rect": [
+   1115,
+   157,
+   64,
+   70
+  ],
+  "color": [
+   41,
+   206,
+   230
+  ],
+  "visible": 199,
+  "filled": 1475,
+  "basis": "Nano Banana 3 整件原图 Art/Originals/L_Hair.Edge.R.png，发根遮挡区由模型补全",
+  "slot": [
+   868,
+   797,
+   64,
+   70
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Arm.R",
+  "name": "Arm.R",
+  "view": "L",
+  "depth": 19,
+  "file": "Art/Layers/L_Arm.R.png",
+  "rect": [
+   1166,
+   256,
+   167,
+   133
+  ],
+  "color": [
+   219,
+   183,
+   77
+  ],
+  "visible": 8064,
+  "filled": 1932,
+  "basis": "腰包邻边按原画归属",
+  "slot": [
+   704,
+   321,
+   167,
+   133
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Prop",
+  "name": "Prop",
+  "view": "L",
+  "depth": 20,
+  "file": "Art/Layers/L_Prop.png",
+  "rect": [
+   1226,
+   194,
+   237,
+   136
+  ],
+  "color": [
+   120,
+   37,
+   219
+  ],
+  "visible": 12431,
+  "filled": 2048,
+  "basis": "领线或邻件从原头部遮罩中分离",
+  "slot": [
+   636,
+   2,
+   237,
+   136
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Shorts",
+  "name": "Shorts",
+  "view": "L",
+  "depth": 21,
+  "file": "Art/Layers/L_Shorts.png",
+  "rect": [
+   795,
+   230,
+   314,
+   175
+  ],
+  "color": [
+   87,
+   250,
+   114
+  ],
+  "visible": 19400,
+  "filled": 3283,
+  "basis": "Nano Banana 3 独立无包短裤。保留可见口袋与明线，补齐裤腰和两侧布面",
+  "slot": [
+   318,
+   774,
+   314,
+   175
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Body",
+  "name": "Body",
+  "view": "L",
+  "depth": 22,
+  "file": "Art/Layers/L_Body.png",
+  "rect": [
+   1035,
+   203,
+   214,
+   175
+  ],
+  "color": [
+   219,
+   37,
+   61
+  ],
+  "visible": 11838,
+  "filled": 9224,
+  "basis": "延续腰包内衣身，补齐发束抬起时的肩颈搭口",
+  "slot": [
+   712,
+   142,
+   214,
+   175
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Head.S",
+  "name": "Head.S",
+  "view": "L",
+  "depth": 23,
+  "file": "Art/Layers/L_Head.S.png",
+  "rect": [
+   1163,
+   101,
+   130,
+   155
+  ],
+  "color": [
+   230,
+   87,
+   218
+  ],
+  "visible": 4136,
+  "filled": 9677,
+  "basis": "Nano Banana 左视 1/3 轮与原图套准",
+  "slot": [
+   875,
+   321,
+   130,
+   155
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Band.L",
+  "name": "Band.L",
+  "view": "L",
+  "depth": 24,
+  "file": "Art/Layers/L_Band.L.png",
+  "rect": [
+   803,
+   391,
+   122,
+   65
+  ],
+  "color": [
+   77,
+   137,
+   219
+  ],
+  "visible": 2439,
+  "filled": 0,
+  "basis": "沿用首版原部件",
+  "slot": [
+   318,
+   953,
+   122,
+   65
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Shoe.L",
+  "name": "Shoe.L",
+  "view": "L",
+  "depth": 25,
+  "file": "Art/Layers/L_Shoe.L.png",
+  "rect": [
+   643,
+   762,
+   139,
+   131
+  ],
+  "color": [
+   190,
+   250,
+   42
+  ],
+  "visible": 11970,
+  "filled": 0,
+  "basis": "沿用首版原部件",
+  "slot": [
+   490,
+   2,
+   139,
+   131
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Shoe.R",
+  "name": "Shoe.R",
+  "view": "L",
+  "depth": 26,
+  "file": "Art/Layers/L_Shoe.R.png",
+  "rect": [
+   1222,
+   765,
+   130,
+   135
+  ],
+  "color": [
+   219,
+   77,
+   219
+  ],
+  "visible": 11755,
+  "filled": 0,
+  "basis": "沿用首版原部件",
+  "slot": [
+   666,
+   458,
+   130,
+   135
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Sock.L",
+  "name": "Sock.L",
+  "view": "L",
+  "depth": 27,
+  "file": "Art/Layers/L_Sock.L.png",
+  "rect": [
+   669,
+   726,
+   76,
+   72
+  ],
+  "color": [
+   37,
+   219,
+   165
+  ],
+  "visible": 2315,
+  "filled": 780,
+  "basis": "沿用首版原部件",
+  "slot": [
+   837,
+   895,
+   76,
+   72
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Sock.R",
+  "name": "Sock.R",
+  "view": "L",
+  "depth": 28,
+  "file": "Art/Layers/L_Sock.R.png",
+  "rect": [
+   1209,
+   730,
+   84,
+   73
+  ],
+  "color": [
+   250,
+   154,
+   87
+  ],
+  "visible": 2151,
+  "filled": 845,
+  "basis": "沿用首版原部件",
+  "slot": [
+   677,
+   896,
+   84,
+   73
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Leg.L",
+  "name": "Leg.L",
+  "view": "L",
+  "depth": 29,
+  "file": "Art/Layers/L_Leg.L.png",
+  "rect": [
+   690,
+   287,
+   262,
+   472
+  ],
+  "color": [
+   59,
+   37,
+   219
+  ],
+  "visible": 38057,
+  "filled": 6686,
+  "basis": "裤脚边界像素按归属收回，沿用原腿形与落点",
+  "slot": [
+   2,
+   406,
+   220,
+   396
+  ],
+  "page": 1
+ },
+ {
+  "key": "L_Leg.R",
+  "name": "Leg.R",
+  "view": "L",
+  "depth": 30,
+  "file": "Art/Layers/L_Leg.R.png",
+  "rect": [
+   918,
+   289,
+   347,
+   476
+  ],
+  "color": [
+   101,
+   219,
+   77
+  ],
+  "visible": 46582,
+  "filled": 5304,
+  "basis": "裤脚边界像素按归属收回，沿用原腿形与落点",
+  "slot": [
+   2,
+   2,
+   291,
+   400
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Buckle.L",
+  "name": "Buckle.L",
+  "view": "B",
+  "depth": 1,
+  "file": "Art/Layers/B_Buckle.L.png",
+  "rect": [
+   805,
+   213,
+   51,
+   36
+  ],
+  "color": [
+   230,
+   110,
+   87
+  ],
+  "visible": 586,
+  "filled": 0,
+  "basis": "原画分出包身、翻盖和扣件，另续遮挡下的橙色面料",
+  "slot": [
+   2,
+   989,
+   46,
+   32
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Flap.L",
+  "name": "Flap.L",
+  "view": "B",
+  "depth": 2,
+  "file": "Art/Layers/B_Flap.L.png",
+  "rect": [
+   804,
+   204,
+   70,
+   40
+  ],
+  "color": [
+   41,
+   66,
+   230
+  ],
+  "visible": 481,
+  "filled": 393,
+  "basis": "原画分出包身、翻盖和扣件，另续遮挡下的橙色面料",
+  "slot": [
+   796,
+   797,
+   63,
+   36
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Bag.L",
+  "name": "Bag.L",
+  "view": "B",
+  "depth": 3,
+  "file": "Art/Layers/B_Bag.L.png",
+  "rect": [
+   788,
+   204,
+   97,
+   71
+  ],
+  "color": [
+   77,
+   185,
+   219
+  ],
+  "visible": 2456,
+  "filled": 1001,
+  "basis": "原画分出包身、翻盖和扣件，另续遮挡下的橙色面料",
+  "slot": [
+   492,
+   696,
+   97,
+   71
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Buckle.R",
+  "name": "Buckle.R",
+  "view": "B",
+  "depth": 4,
+  "file": "Art/Layers/B_Buckle.R.png",
+  "rect": [
+   1035,
+   243,
+   38,
+   45
+  ],
+  "color": [
+   230,
+   41,
+   175
+  ],
+  "visible": 735,
+  "filled": 0,
+  "basis": "原画分出包身、翻盖和扣件，另续遮挡下的橙色面料",
+  "slot": [
+   986,
+   920,
+   34,
+   40
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Flap.R",
+  "name": "Flap.R",
+  "view": "B",
+  "depth": 5,
+  "file": "Art/Layers/B_Flap.R.png",
+  "rect": [
+   1006,
+   226,
+   68,
+   52
+  ],
+  "color": [
+   87,
+   230,
+   229
+  ],
+  "visible": 715,
+  "filled": 420,
+  "basis": "原画分出包身、翻盖和扣件，另续遮挡下的橙色面料",
+  "slot": [
+   837,
+   971,
+   61,
+   47
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Bag.R",
+  "name": "Bag.R",
+  "view": "B",
+  "depth": 6,
+  "file": "Art/Layers/B_Bag.R.png",
+  "rect": [
+   1004,
+   226,
+   76,
+   91
+  ],
+  "color": [
+   250,
+   42,
+   139
+  ],
+  "visible": 2405,
+  "filled": 1427,
+  "basis": "原画分出包身、翻盖和扣件，另续遮挡下的橙色面料",
+  "slot": [
+   716,
+   745,
+   76,
+   91
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Goggles",
+  "name": "Goggles",
+  "view": "B",
+  "depth": 7,
+  "file": "Art/Layers/B_Goggles.png",
+  "rect": [
+   955,
+   41,
+   109,
+   57
+  ],
+  "color": [
+   146,
+   87,
+   230
+  ],
+  "visible": 1001,
+  "filled": 0,
+  "basis": "正背独立后脑和两侧发束",
+  "slot": [
+   564,
+   953,
+   109,
+   57
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Earring",
+  "name": "Earring",
+  "view": "B",
+  "depth": 8,
+  "file": "Art/Layers/B_Earring.png",
+  "rect": [
+   1040,
+   148,
+   14,
+   18
+  ],
+  "color": [
+   41,
+   230,
+   64
+  ],
+  "visible": 56,
+  "filled": 0,
+  "basis": "正背独立后脑和两侧发束",
+  "slot": [
+   823,
+   458,
+   14,
+   18
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Hair.Edge.L",
+  "name": "Hair.Edge.L",
+  "view": "B",
+  "depth": 9,
+  "file": "Art/Layers/B_Hair.Edge.L.png",
+  "rect": [
+   903,
+   44,
+   112,
+   125
+  ],
+  "color": [
+   230,
+   87,
+   112
+  ],
+  "visible": 3339,
+  "filled": 201,
+  "basis": "Nano Banana 3 整件原图 Art/Originals/B_Hair.Edge.L.png，发根遮挡区由模型补全",
+  "slot": [
+   662,
+   597,
+   112,
+   125
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Hair.Edge.R",
+  "name": "Hair.Edge.R",
+  "view": "B",
+  "depth": 10,
+  "file": "Art/Layers/B_Hair.Edge.R.png",
+  "rect": [
+   1004,
+   45,
+   82,
+   124
+  ],
+  "color": [
+   41,
+   129,
+   230
+  ],
+  "visible": 4303,
+  "filled": 278,
+  "basis": "Nano Banana 3 整件原图 Art/Originals/B_Hair.Edge.R.png，发根遮挡区由模型补全",
+  "slot": [
+   930,
+   134,
+   82,
+   124
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Hair.Back",
+  "name": "Hair.Back",
+  "view": "B",
+  "depth": 11,
+  "file": "Art/Layers/B_Hair.Back.png",
+  "rect": [
+   915,
+   42,
+   170,
+   130
+  ],
+  "color": [
+   195,
+   230,
+   87
+  ],
+  "visible": 9842,
+  "filled": 4981,
+  "basis": "Nano Banana 3 整件原图 Art/Originals/B_Hair.Back.png，发根遮挡区由模型补全",
+  "slot": [
+   492,
+   417,
+   170,
+   130
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Head.S",
+  "name": "Head.S",
+  "view": "B",
+  "depth": 12,
+  "file": "Art/Layers/B_Head.S.png",
+  "rect": [
+   933,
+   47,
+   140,
+   116
+  ],
+  "color": [
+   221,
+   41,
+   230
+  ],
+  "visible": 46,
+  "filled": 11401,
+  "basis": "正背独立后脑和两侧发束",
+  "slot": [
+   936,
+   797,
+   67,
+   56
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Sleeve.R",
+  "name": "Sleeve.R",
+  "view": "B",
+  "depth": 13,
+  "file": "Art/Layers/B_Sleeve.R.png",
+  "rect": [
+   1031,
+   159,
+   61,
+   83
+  ],
+  "color": [
+   37,
+   219,
+   104
+  ],
+  "visible": 3024,
+  "filled": 10,
+  "basis": "沿用首版原部件",
+  "slot": [
+   845,
+   615,
+   61,
+   83
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Shorts",
+  "name": "Shorts",
+  "view": "B",
+  "depth": 14,
+  "file": "Art/Layers/B_Shorts.png",
+  "rect": [
+   772,
+   213,
+   312,
+   179
+  ],
+  "color": [
+   219,
+   88,
+   77
+  ],
+  "visible": 27616,
+  "filled": 3653,
+  "basis": "Nano Banana 3 独立无包短裤。保留可见口袋与明线，补齐裤腰和两侧布面",
+  "slot": [
+   2,
+   806,
+   312,
+   179
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Body",
+  "name": "Body",
+  "view": "B",
+  "depth": 15,
+  "file": "Art/Layers/B_Body.png",
+  "rect": [
+   882,
+   148,
+   208,
+   122
+  ],
+  "color": [
+   42,
+   87,
+   250
+  ],
+  "visible": 7609,
+  "filled": 6002,
+  "basis": "延续腰包内侧的衣身搭口",
+  "slot": [
+   492,
+   291,
+   208,
+   122
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Arm.R",
+  "name": "Arm.R",
+  "view": "B",
+  "depth": 16,
+  "file": "Art/Layers/B_Arm.R.png",
+  "rect": [
+   1038,
+   209,
+   68,
+   88
+  ],
+  "color": [
+   149,
+   219,
+   77
+  ],
+  "visible": 2060,
+  "filled": 995,
+  "basis": "沿臂弯补齐腰包内侧的上臂底片",
+  "slot": [
+   765,
+   895,
+   68,
+   88
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Band.L",
+  "name": "Band.L",
+  "view": "B",
+  "depth": 17,
+  "file": "Art/Layers/B_Band.L.png",
+  "rect": [
+   786,
+   392,
+   120,
+   52
+  ],
+  "color": [
+   219,
+   37,
+   183
+  ],
+  "visible": 2395,
+  "filled": 0,
+  "basis": "沿用首版原部件",
+  "slot": [
+   636,
+   840,
+   120,
+   52
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Shoe.L",
+  "name": "Shoe.L",
+  "view": "B",
+  "depth": 18,
+  "file": "Art/Layers/B_Shoe.L.png",
+  "rect": [
+   637,
+   778,
+   128,
+   128
+  ],
+  "color": [
+   87,
+   250,
+   235
+  ],
+  "visible": 10590,
+  "filled": 0,
+  "basis": "沿用首版原部件",
+  "slot": [
+   877,
+   2,
+   128,
+   128
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Shoe.R",
+  "name": "Shoe.R",
+  "view": "B",
+  "depth": 19,
+  "file": "Art/Layers/B_Shoe.R.png",
+  "rect": [
+   1191,
+   756,
+   110,
+   128
+  ],
+  "color": [
+   219,
+   150,
+   37
+  ],
+  "visible": 8891,
+  "filled": 0,
+  "basis": "沿用首版原部件",
+  "slot": [
+   912,
+   480,
+   110,
+   128
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Sock.L",
+  "name": "Sock.L",
+  "view": "B",
+  "depth": 20,
+  "file": "Art/Layers/B_Sock.L.png",
+  "rect": [
+   669,
+   725,
+   83,
+   83
+  ],
+  "color": [
+   123,
+   77,
+   219
+  ],
+  "visible": 3261,
+  "filled": 682,
+  "basis": "沿用首版原部件",
+  "slot": [
+   845,
+   710,
+   83,
+   83
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Sock.R",
+  "name": "Sock.R",
+  "view": "B",
+  "depth": 21,
+  "file": "Art/Layers/B_Sock.R.png",
+  "rect": [
+   1176,
+   708,
+   83,
+   83
+  ],
+  "color": [
+   42,
+   250,
+   50
+  ],
+  "visible": 2866,
+  "filled": 591,
+  "basis": "沿用首版原部件",
+  "slot": [
+   932,
+   710,
+   83,
+   83
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Leg.L",
+  "name": "Leg.L",
+  "view": "B",
+  "depth": 22,
+  "file": "Art/Layers/B_Leg.L.png",
+  "rect": [
+   694,
+   297,
+   225,
+   460
+  ],
+  "color": [
+   219,
+   77,
+   113
+  ],
+  "visible": 33124,
+  "filled": 5622,
+  "basis": "裤脚边界像素按归属收回，沿用原腿形与落点",
+  "slot": [
+   297,
+   2,
+   189,
+   386
+  ],
+  "page": 1
+ },
+ {
+  "key": "B_Leg.R",
+  "name": "Leg.R",
+  "view": "B",
+  "depth": 23,
+  "file": "Art/Layers/B_Leg.R.png",
+  "rect": [
+   919,
+   312,
+   312,
+   433
+  ],
+  "color": [
+   37,
+   137,
+   219
+  ],
+  "visible": 38637,
+  "filled": 3528,
+  "basis": "沿用首版原部件",
+  "slot": [
+   226,
+   406,
+   262,
+   364
+  ],
+  "page": 1
+ },
+ {
+  "key": "R_Buckle.L",
+  "name": "Buckle.L",
+  "view": "R",
+  "depth": 1,
+  "file": "Art/Layers/R_Buckle.L.png",
+  "rect": [
+   911,
+   255,
+   41,
+   50
+  ],
+  "color": [
+   205,
+   87,
+   230
+  ],
+  "visible": 1025,
+  "filled": 0,
+  "basis": "原画分出包身、翻盖和扣件，另续遮挡下的橙色面料",
+  "slot": [
+   935,
+   60,
+   41,
+   50
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Flap.L",
+  "name": "Flap.L",
+  "view": "R",
+  "depth": 2,
+  "file": "Art/Layers/R_Flap.L.png",
+  "rect": [
+   900,
+   237,
+   69,
+   64
+  ],
+  "color": [
+   41,
+   230,
+   142
+  ],
+  "visible": 1010,
+  "filled": 541,
+  "basis": "原画分出包身、翻盖和扣件，另续遮挡下的橙色面料",
+  "slot": [
+   323,
+   3,
+   69,
+   64
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Bag.L",
+  "name": "Bag.L",
+  "view": "R",
+  "depth": 3,
+  "file": "Art/Layers/R_Bag.L.png",
+  "rect": [
+   900,
+   236,
+   81,
+   99
+  ],
+  "color": [
+   217,
+   250,
+   42
+  ],
+  "visible": 2729,
+  "filled": 2035,
+  "basis": "原画分出包身、翻盖和扣件，另续遮挡下的橙色面料",
+  "slot": [
+   932,
+   422,
+   81,
+   99
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Buckle.R",
+  "name": "Buckle.R",
+  "view": "R",
+  "depth": 4,
+  "file": "Art/Layers/R_Buckle.R.png",
+  "rect": [
+   1080,
+   235,
+   24,
+   26
+  ],
+  "color": [
+   41,
+   51,
+   230
+  ],
+  "visible": 270,
+  "filled": 0,
+  "basis": "原画分出包身、翻盖和扣件，另续遮挡下的橙色面料",
+  "slot": [
+   678,
+   303,
+   24,
+   26
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Flap.R",
+  "name": "Flap.R",
+  "view": "R",
+  "depth": 5,
+  "file": "Art/Layers/R_Flap.R.png",
+  "rect": [
+   1055,
+   221,
+   79,
+   51
+  ],
+  "color": [
+   136,
+   230,
+   87
+  ],
+  "visible": 1455,
+  "filled": 270,
+  "basis": "原画分出包身、翻盖和扣件，另续遮挡下的橙色面料",
+  "slot": [
+   398,
+   3,
+   79,
+   51
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Bag.R",
+  "name": "Bag.R",
+  "view": "R",
+  "depth": 6,
+  "file": "Art/Layers/R_Bag.R.png",
+  "rect": [
+   1052,
+   221,
+   99,
+   77
+  ],
+  "color": [
+   200,
+   77,
+   219
+  ],
+  "visible": 743,
+  "filled": 1611,
+  "basis": "原画分出包身、翻盖和扣件，另续遮挡下的橙色面料",
+  "slot": [
+   573,
+   303,
+   99,
+   77
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Goggles",
+  "name": "Goggles",
+  "view": "R",
+  "depth": 7,
+  "file": "Art/Layers/R_Goggles.png",
+  "rect": [
+   796,
+   86,
+   56,
+   51
+  ],
+  "color": [
+   87,
+   219,
+   230
+  ],
+  "visible": 1233,
+  "filled": 0,
+  "basis": "Nano Banana 右视 1/2/3 轮与原图套准",
+  "slot": [
+   323,
+   73,
+   56,
+   51
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Clip",
+  "name": "Clip",
+  "view": "R",
+  "depth": 8,
+  "file": "Art/Layers/R_Clip.png",
+  "rect": [
+   811,
+   126,
+   22,
+   26
+  ],
+  "color": [
+   230,
+   189,
+   41
+  ],
+  "visible": 160,
+  "filled": 0,
+  "basis": "Nano Banana 右视 1/2/3 轮与原图套准",
+  "slot": [
+   686,
+   335,
+   22,
+   26
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Earring",
+  "name": "Earring",
+  "view": "R",
+  "depth": 9,
+  "file": "Art/Layers/R_Earring.png",
+  "rect": [
+   838,
+   170,
+   17,
+   25
+  ],
+  "color": [
+   157,
+   87,
+   230
+  ],
+  "visible": 188,
+  "filled": 0,
+  "basis": "Nano Banana 右视 1/2/3 轮与原图套准",
+  "slot": [
+   678,
+   3,
+   17,
+   25
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Hair.Side",
+  "name": "Hair.Side",
+  "view": "R",
+  "depth": 10,
+  "file": "Art/Layers/R_Hair.Side.png",
+  "rect": [
+   802,
+   103,
+   41,
+   99
+  ],
+  "color": [
+   41,
+   230,
+   79
+  ],
+  "visible": 1686,
+  "filled": 572,
+  "basis": "Nano Banana 3 整件原图 Art/Originals/R_Hair.Side.png，发根遮挡区由模型补全",
+  "slot": [
+   660,
+   127,
+   41,
+   99
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Hair.Bangs",
+  "name": "Hair.Bangs",
+  "view": "R",
+  "depth": 11,
+  "file": "Art/Layers/R_Hair.Bangs.png",
+  "rect": [
+   780,
+   104,
+   54,
+   103
+  ],
+  "color": [
+   230,
+   87,
+   100
+  ],
+  "visible": 1822,
+  "filled": 765,
+  "basis": "Nano Banana 3 整件原图 Art/Originals/R_Hair.Bangs.png，发根遮挡区由模型补全",
+  "slot": [
+   932,
+   295,
+   54,
+   103
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Hair.Edge.R",
+  "name": "Hair.Edge.R",
+  "view": "R",
+  "depth": 12,
+  "file": "Art/Layers/R_Hair.Edge.R.png",
+  "rect": [
+   871,
+   86,
+   92,
+   123
+  ],
+  "color": [
+   183,
+   230,
+   87
+  ],
+  "visible": 2887,
+  "filled": 0,
+  "basis": "Nano Banana 3 整件原图 Art/Originals/R_Hair.Edge.R.png，发根遮挡区由模型补全",
+  "slot": [
+   562,
+   173,
+   92,
+   123
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Hair.Back",
+  "name": "Hair.Back",
+  "view": "R",
+  "depth": 13,
+  "file": "Art/Layers/R_Hair.Back.png",
+  "rect": [
+   802,
+   83,
+   154,
+   134
+  ],
+  "color": [
+   230,
+   41,
+   224
+  ],
+  "visible": 9579,
+  "filled": 2951,
+  "basis": "Nano Banana 3 整件原图 Art/Originals/R_Hair.Back.png，发根遮挡区由模型补全",
+  "slot": [
+   323,
+   130,
+   154,
+   134
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Hair.Edge.L",
+  "name": "Hair.Edge.L",
+  "view": "R",
+  "depth": 14,
+  "file": "Art/Layers/R_Hair.Edge.L.png",
+  "rect": [
+   834,
+   124,
+   62,
+   94
+  ],
+  "color": [
+   41,
+   114,
+   230
+  ],
+  "visible": 130,
+  "filled": 1279,
+  "basis": "Nano Banana 3 整件原图 Art/Originals/R_Hair.Edge.L.png，发根遮挡区由模型补全",
+  "slot": [
+   483,
+   248,
+   62,
+   94
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Sleeve.L",
+  "name": "Sleeve.L",
+  "view": "R",
+  "depth": 15,
+  "file": "Art/Layers/R_Sleeve.L.png",
+  "rect": [
+   763,
+   195,
+   71,
+   79
+  ],
+  "color": [
+   37,
+   39,
+   219
+  ],
+  "visible": 2966,
+  "filled": 0,
+  "basis": "沿用首版原部件",
+  "slot": [
+   490,
+   88,
+   71,
+   79
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Palm.L",
+  "name": "Palm.L",
+  "view": "R",
+  "depth": 16,
+  "file": "Art/Layers/R_Palm.L.png",
+  "rect": [
+   668,
+   244,
+   65,
+   51
+  ],
+  "color": [
+   120,
+   219,
+   77
+  ],
+  "visible": 1443,
+  "filled": 0,
+  "basis": "沿用首版原部件",
+  "slot": [
+   935,
+   3,
+   65,
+   51
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Arm.L",
+  "name": "Arm.L",
+  "view": "R",
+  "depth": 17,
+  "file": "Art/Layers/R_Arm.L.png",
+  "rect": [
+   683,
+   227,
+   131,
+   107
+  ],
+  "color": [
+   250,
+   42,
+   165
+  ],
+  "visible": 4277,
+  "filled": 1449,
+  "basis": "沿用首版原部件",
+  "slot": [
+   702,
+   3,
+   131,
+   107
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Shorts",
+  "name": "Shorts",
+  "view": "R",
+  "depth": 18,
+  "file": "Art/Layers/R_Shorts.png",
+  "rect": [
+   887,
+   227,
+   280,
+   173
+  ],
+  "color": [
+   77,
+   203,
+   219
+  ],
+  "visible": 18451,
+  "filled": 5450,
+  "basis": "Nano Banana 3 独立无包短裤。保留可见口袋与明线，补齐裤腰和两侧布面",
+  "slot": [
+   714,
+   116,
+   280,
+   173
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Body",
+  "name": "Body",
+  "view": "R",
+  "depth": 19,
+  "file": "Art/Layers/R_Body.png",
+  "rect": [
+   763,
+   187,
+   212,
+   180
+  ],
+  "color": [
+   219,
+   187,
+   37
+  ],
+  "visible": 14555,
+  "filled": 5269,
+  "basis": "延续腰包内侧的衣身搭口",
+  "slot": [
+   714,
+   295,
+   212,
+   180
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Head.S",
+  "name": "Head.S",
+  "view": "R",
+  "depth": 20,
+  "file": "Art/Layers/R_Head.S.png",
+  "rect": [
+   801,
+   98,
+   98,
+   118
+  ],
+  "color": [
+   41,
+   177,
+   230
+  ],
+  "visible": 1209,
+  "filled": 7261,
+  "basis": "Nano Banana 右视 1/2/3 轮与原图套准",
+  "slot": [
+   574,
+   3,
+   98,
+   118
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Palm.R",
+  "name": "Palm.R",
+  "view": "R",
+  "depth": 21,
+  "file": "Art/Layers/R_Palm.R.png",
+  "rect": [
+   764,
+   269,
+   66,
+   69
+  ],
+  "color": [
+   174,
+   87,
+   250
+  ],
+  "visible": 1717,
+  "filled": 633,
+  "basis": "沿用首版原部件",
+  "slot": [
+   490,
+   173,
+   66,
+   69
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Arm.R",
+  "name": "Arm.R",
+  "view": "R",
+  "depth": 22,
+  "file": "Art/Layers/R_Arm.R.png",
+  "rect": [
+   841,
+   342,
+   45,
+   25
+  ],
+  "color": [
+   37,
+   219,
+   81
+  ],
+  "visible": 126,
+  "filled": 390,
+  "basis": "腰包邻边按原画归属",
+  "slot": [
+   153,
+   910,
+   45,
+   25
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Prop",
+  "name": "Prop",
+  "view": "R",
+  "depth": 23,
+  "file": "Art/Layers/R_Prop.png",
+  "rect": [
+   617,
+   195,
+   198,
+   141
+  ],
+  "color": [
+   219,
+   77,
+   84
+  ],
+  "visible": 5023,
+  "filled": 2893,
+  "basis": "沿用首版原部件",
+  "slot": [
+   204,
+   842,
+   198,
+   141
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Band.L",
+  "name": "Band.L",
+  "view": "R",
+  "depth": 24,
+  "file": "Art/Layers/R_Band.L.png",
+  "rect": [
+   881,
+   373,
+   135,
+   85
+  ],
+  "color": [
+   42,
+   114,
+   250
+  ],
+  "visible": 3424,
+  "filled": 0,
+  "basis": "沿用首版原部件",
+  "slot": [
+   573,
+   925,
+   135,
+   85
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Shoe.L",
+  "name": "Shoe.L",
+  "view": "R",
+  "depth": 25,
+  "file": "Art/Layers/R_Shoe.L.png",
+  "rect": [
+   657,
+   795,
+   159,
+   127
+  ],
+  "color": [
+   167,
+   219,
+   77
+  ],
+  "visible": 12550,
+  "filled": 0,
+  "basis": "沿用首版原部件",
+  "slot": [
+   408,
+   842,
+   159,
+   127
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Shoe.R",
+  "name": "Shoe.R",
+  "view": "R",
+  "depth": 26,
+  "file": "Art/Layers/R_Shoe.R.png",
+  "rect": [
+   1054,
+   761,
+   144,
+   106
+  ],
+  "color": [
+   219,
+   37,
+   206
+  ],
+  "visible": 9572,
+  "filled": 0,
+  "basis": "沿用首版原部件",
+  "slot": [
+   3,
+   910,
+   144,
+   106
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Sock.L",
+  "name": "Sock.L",
+  "view": "R",
+  "depth": 27,
+  "file": "Art/Layers/R_Sock.L.png",
+  "rect": [
+   735,
+   739,
+   90,
+   87
+  ],
+  "color": [
+   87,
+   250,
+   214
+  ],
+  "visible": 3288,
+  "filled": 742,
+  "basis": "沿用首版原部件",
+  "slot": [
+   839,
+   3,
+   90,
+   87
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Sock.R",
+  "name": "Sock.R",
+  "view": "R",
+  "depth": 28,
+  "file": "Art/Layers/R_Sock.R.png",
+  "rect": [
+   1085,
+   710,
+   78,
+   79
+  ],
+  "color": [
+   219,
+   127,
+   37
+  ],
+  "visible": 2595,
+  "filled": 608,
+  "basis": "沿用首版原部件",
+  "slot": [
+   490,
+   3,
+   78,
+   79
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Leg.L",
+  "name": "Leg.L",
+  "view": "R",
+  "depth": 29,
+  "file": "Art/Layers/R_Leg.L.png",
+  "rect": [
+   768,
+   306,
+   314,
+   461
+  ],
+  "color": [
+   105,
+   77,
+   219
+  ],
+  "visible": 38847,
+  "filled": 8372,
+  "basis": "裤脚边界像素按归属收回，沿用原腿形与落点",
+  "slot": [
+   3,
+   3,
+   314,
+   461
+  ],
+  "page": 2
+ },
+ {
+  "key": "R_Leg.R",
+  "name": "Leg.R",
+  "view": "R",
+  "depth": 30,
+  "file": "Art/Layers/R_Leg.R.png",
+  "rect": [
+   971,
+   310,
+   195,
+   434
+  ],
+  "color": [
+   62,
+   250,
+   42
+  ],
+  "visible": 31481,
+  "filled": 5055,
+  "basis": "沿用首版原部件",
+  "slot": [
+   3,
+   470,
+   195,
+   434
+  ],
+  "page": 2
+ }
+]

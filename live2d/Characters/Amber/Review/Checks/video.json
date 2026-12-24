@@ -1,0 +1,432 @@
+{
+  "file": "Amber_第一阶段_四章对照.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "frames": 1800,
+  "duration": 75.0,
+  "chapters": [
+    [
+      "0.000000",
+      "10.000000",
+      "01 三姿定稿"
+    ],
+    [
+      "10.000000",
+      "25.000000",
+      "02 拆件补画"
+    ],
+    [
+      "25.000000",
+      "40.000000",
+      "03 图集与固定 UV"
+    ],
+    [
+      "40.000000",
+      "75.000000",
+      "04 绑定实渲与车载替换"
+    ]
+  ],
+  "checks": [
+    {
+      "frame": 1,
+      "shot": 1,
+      "local": 1,
+      "mae_left": 1.342,
+      "mae_right": 0.937
+    },
+    {
+      "frame": 49,
+      "shot": 1,
+      "local": 49,
+      "mae_left": 1.347,
+      "mae_right": 0.897
+    },
+    {
+      "frame": 120,
+      "shot": 1,
+      "local": 120,
+      "mae_left": 1.215,
+      "mae_right": 0.857
+    },
+    {
+      "frame": 121,
+      "shot": 2,
+      "local": 1,
+      "mae_left": 1.056,
+      "mae_right": 1.021
+    },
+    {
+      "frame": 179,
+      "shot": 2,
+      "local": 59,
+      "mae_left": 1.073,
+      "mae_right": 1.051
+    },
+    {
+      "frame": 240,
+      "shot": 2,
+      "local": 120,
+      "mae_left": 1.062,
+      "mae_right": 1.021
+    },
+    {
+      "frame": 241,
+      "shot": 3,
+      "local": 1,
+      "mae_left": 0.999,
+      "mae_right": 0.947
+    },
+    {
+      "frame": 325,
+      "shot": 3,
+      "local": 85,
+      "mae_left": 1.002,
+      "mae_right": 1.091
+    },
+    {
+      "frame": 360,
+      "shot": 3,
+      "local": 120,
+      "mae_left": 1.005,
+      "mae_right": 0.983
+    },
+    {
+      "frame": 361,
+      "shot": 4,
+      "local": 1,
+      "mae_left": 1.028,
+      "mae_right": 0.967
+    },
+    {
+      "frame": 401,
+      "shot": 4,
+      "local": 41,
+      "mae_left": 0.986,
+      "mae_right": 0.948
+    },
+    {
+      "frame": 480,
+      "shot": 4,
+      "local": 120,
+      "mae_left": 0.994,
+      "mae_right": 0.97
+    },
+    {
+      "frame": 481,
+      "shot": 5,
+      "local": 1,
+      "mae_left": 1.024,
+      "mae_right": 0.947
+    },
+    {
+      "frame": 564,
+      "shot": 5,
+      "local": 84,
+      "mae_left": 1.027,
+      "mae_right": 1.075
+    },
+    {
+      "frame": 600,
+      "shot": 5,
+      "local": 120,
+      "mae_left": 1.03,
+      "mae_right": 0.984
+    },
+    {
+      "frame": 601,
+      "shot": 6,
+      "local": 1,
+      "mae_left": 1.14,
+      "mae_right": 1.073
+    },
+    {
+      "frame": 604,
+      "shot": 6,
+      "local": 4,
+      "mae_left": 1.137,
+      "mae_right": 1.073
+    },
+    {
+      "frame": 720,
+      "shot": 6,
+      "local": 120,
+      "mae_left": 1.283,
+      "mae_right": 1.073
+    },
+    {
+      "frame": 721,
+      "shot": 7,
+      "local": 1,
+      "mae_left": 0.908,
+      "mae_right": 0.841
+    },
+    {
+      "frame": 779,
+      "shot": 7,
+      "local": 59,
+      "mae_left": 0.914,
+      "mae_right": 0.803
+    },
+    {
+      "frame": 840,
+      "shot": 7,
+      "local": 120,
+      "mae_left": 0.952,
+      "mae_right": 0.804
+    },
+    {
+      "frame": 841,
+      "shot": 8,
+      "local": 1,
+      "mae_left": 1.202,
+      "mae_right": 1.086
+    },
+    {
+      "frame": 897,
+      "shot": 8,
+      "local": 57,
+      "mae_left": 1.297,
+      "mae_right": 1.179
+    },
+    {
+      "frame": 960,
+      "shot": 8,
+      "local": 120,
+      "mae_left": 1.212,
+      "mae_right": 1.108
+    },
+    {
+      "frame": 961,
+      "shot": 9,
+      "local": 1,
+      "mae_left": 1.06,
+      "mae_right": 0.971
+    },
+    {
+      "frame": 976,
+      "shot": 9,
+      "local": 16,
+      "mae_left": 1.053,
+      "mae_right": 0.988
+    },
+    {
+      "frame": 1000,
+      "shot": 9,
+      "local": 40,
+      "mae_left": 1.052,
+      "mae_right": 1.033
+    },
+    {
+      "frame": 1021,
+      "shot": 9,
+      "local": 61,
+      "mae_left": 1.054,
+      "mae_right": 1.024
+    },
+    {
+      "frame": 1044,
+      "shot": 9,
+      "local": 84,
+      "mae_left": 1.053,
+      "mae_right": 1.037
+    },
+    {
+      "frame": 1066,
+      "shot": 9,
+      "local": 106,
+      "mae_left": 1.048,
+      "mae_right": 1.021
+    },
+    {
+      "frame": 1080,
+      "shot": 9,
+      "local": 120,
+      "mae_left": 1.057,
+      "mae_right": 1.047
+    },
+    {
+      "frame": 1081,
+      "shot": 10,
+      "local": 1,
+      "mae_left": 1.081,
+      "mae_right": 0.999
+    },
+    {
+      "frame": 1096,
+      "shot": 10,
+      "local": 16,
+      "mae_left": 1.074,
+      "mae_right": 1.004
+    },
+    {
+      "frame": 1120,
+      "shot": 10,
+      "local": 40,
+      "mae_left": 1.028,
+      "mae_right": 1.001
+    },
+    {
+      "frame": 1141,
+      "shot": 10,
+      "local": 61,
+      "mae_left": 1.03,
+      "mae_right": 1.005
+    },
+    {
+      "frame": 1164,
+      "shot": 10,
+      "local": 84,
+      "mae_left": 1.03,
+      "mae_right": 0.988
+    },
+    {
+      "frame": 1186,
+      "shot": 10,
+      "local": 106,
+      "mae_left": 1.03,
+      "mae_right": 1.006
+    },
+    {
+      "frame": 1200,
+      "shot": 10,
+      "local": 120,
+      "mae_left": 1.041,
+      "mae_right": 1.022
+    },
+    {
+      "frame": 1201,
+      "shot": 11,
+      "local": 1,
+      "mae_left": 1.063,
+      "mae_right": 0.991
+    },
+    {
+      "frame": 1216,
+      "shot": 11,
+      "local": 16,
+      "mae_left": 1.057,
+      "mae_right": 1.008
+    },
+    {
+      "frame": 1240,
+      "shot": 11,
+      "local": 40,
+      "mae_left": 1.055,
+      "mae_right": 1.047
+    },
+    {
+      "frame": 1261,
+      "shot": 11,
+      "local": 61,
+      "mae_left": 1.057,
+      "mae_right": 1.042
+    },
+    {
+      "frame": 1284,
+      "shot": 11,
+      "local": 84,
+      "mae_left": 1.056,
+      "mae_right": 1.051
+    },
+    {
+      "frame": 1306,
+      "shot": 11,
+      "local": 106,
+      "mae_left": 1.051,
+      "mae_right": 1.044
+    },
+    {
+      "frame": 1320,
+      "shot": 11,
+      "local": 120,
+      "mae_left": 1.066,
+      "mae_right": 1.072
+    },
+    {
+      "frame": 1321,
+      "shot": 12,
+      "local": 1,
+      "mae_left": 1.645,
+      "mae_right": 1.608
+    },
+    {
+      "frame": 1341,
+      "shot": 12,
+      "local": 21,
+      "mae_left": 1.64,
+      "mae_right": 1.61
+    },
+    {
+      "frame": 1440,
+      "shot": 12,
+      "local": 120,
+      "mae_left": 1.754,
+      "mae_right": 1.733
+    },
+    {
+      "frame": 1441,
+      "shot": 13,
+      "local": 1,
+      "mae_left": 1.539,
+      "mae_right": 1.529
+    },
+    {
+      "frame": 1463,
+      "shot": 13,
+      "local": 23,
+      "mae_left": 1.531,
+      "mae_right": 1.524
+    },
+    {
+      "frame": 1560,
+      "shot": 13,
+      "local": 120,
+      "mae_left": 1.54,
+      "mae_right": 1.544
+    },
+    {
+      "frame": 1561,
+      "shot": 14,
+      "local": 1,
+      "mae_left": 1.38,
+      "mae_right": 1.399
+    },
+    {
+      "frame": 1582,
+      "shot": 14,
+      "local": 22,
+      "mae_left": 1.376,
+      "mae_right": 1.4
+    },
+    {
+      "frame": 1680,
+      "shot": 14,
+      "local": 120,
+      "mae_left": 1.462,
+      "mae_right": 1.5
+    },
+    {
+      "frame": 1681,
+      "shot": 15,
+      "local": 1,
+      "mae_left": 1.424,
+      "mae_right": 1.334
+    },
+    {
+      "frame": 1706,
+      "shot": 15,
+      "local": 26,
+      "mae_left": 1.31,
+      "mae_right": 1.238
+    },
+    {
+      "frame": 1800,
+      "shot": 15,
+      "local": 120,
+      "mae_left": 1.409,
+      "mae_right": 1.337
+    }
+  ],
+  "max_half_mae": 1.754
+}

@@ -1,0 +1,238 @@
+{
+  "sha256": {
+    "coast": "6e98eefa87b39fe135480b04d3d26e73d7bf70a7c037c58311ecc64c4e7f1111",
+    "frostline": "c57b27aaac29c98897a25a78d253fa33a3244419e248de56e65488e2bde7c53f"
+  },
+  "units": "metres",
+  "objects": 545,
+  "roadside": {
+    "Wreck": 18,
+    "Traffic": 3,
+    "Shoulder": 39
+  },
+  "inherited": [
+    "Pickup_Trim",
+    "Pickup_Top",
+    "WheelLRear_Trim",
+    "WheelLRear_Hub",
+    "WheelLFront_Trim",
+    "WheelLFront_Hub",
+    "WheelRRear_Trim",
+    "WheelRRear_Hub",
+    "WheelRFront_Trim",
+    "WheelRFront_Hub",
+    "Pickup_Tint",
+    "Pickup_Brake",
+    "Pickup_Side",
+    "Pickup_Bed",
+    "Strip0_Glass",
+    "Strip1_Glass",
+    "Strip2_Glass",
+    "Strip0_Retired",
+    "Strip0_Contact",
+    "Strip1_Retired",
+    "Strip1_Contact",
+    "Strip2_Retired",
+    "Strip2_Contact",
+    "Strip3_Retired",
+    "Strip3_Contact"
+  ],
+  "geometry": {
+    "inherited": 68536,
+    "salvage": 74514,
+    "environment": 19762,
+    "zeroArea": {
+      "inherited": 580,
+      "salvage": 0,
+      "environment": 0
+    },
+    "cyclicIndexRotations": 14140
+  },
+  "sheets": {
+    "Pacific": "Sky",
+    "Asphalt": "Road",
+    "Buildings": "Shops",
+    "Town": "Towers",
+    "Palms": "Props",
+    "Drape": "Props"
+  },
+  "images": [
+    "Top",
+    "TopNormal",
+    "Side",
+    "SideNormal",
+    "Glass",
+    "Retired",
+    "Contact",
+    "Asphalt",
+    "Pacific",
+    "Buildings",
+    "Town",
+    "Drape"
+  ],
+  "corridor": {
+    "lanes": [
+      -2.5,
+      0,
+      2.5
+    ],
+    "halfWidth": 3.75,
+    "above": 0.025,
+    "minimumAbsX": {
+      "Strip0": {
+        "inherited": 4.6943359375,
+        "salvage": 4.7236328125,
+        "environment": 5.550000190734863
+      },
+      "Strip1": {
+        "inherited": 4.62109375,
+        "salvage": 4.25048828125,
+        "environment": 5.550000190734863
+      },
+      "Strip2": {
+        "inherited": 4.3232421875,
+        "salvage": 4.48681640625,
+        "environment": 5.550000190734863
+      },
+      "Strip3": {
+        "inherited": 4.89892578125,
+        "salvage": 4.9541015625,
+        "environment": 5.550000190734863
+      }
+    }
+  },
+  "supports": {
+    "counts": {
+      "Block": 40,
+      "Lamp": 24,
+      "WinterTree": 32,
+      "Masonry": 20,
+      "Sandbags": 20,
+      "ConcreteBarricade": 12
+    },
+    "total": 148,
+    "shadows": 108,
+    "maxFootError": 0.000008513831028054252,
+    "maxShadeError": 0.000012592520257920977
+  },
+  "timeline": {
+    "fps": 24,
+    "speed": 6.35,
+    "frames": 931,
+    "firstFrame": 0,
+    "lastFrame": 930,
+    "lastDistance": 246.0625,
+    "exactLoop": {
+      "distance": 246,
+      "initialOffsets": [
+        0,
+        0,
+        0,
+        246
+      ],
+      "finalOffsets": [
+        0,
+        0,
+        0,
+        246
+      ]
+    },
+    "coverage": {
+      "rear": [
+        -75.46458333333331,
+        -14.081249999999997
+      ],
+      "front": [
+        170.5354166666667,
+        231.91875
+      ]
+    },
+    "recycles": [
+      {
+        "frame": 65,
+        "strip": "Strip3",
+        "distance": 17.197916666666668
+      },
+      {
+        "frame": 297,
+        "strip": "Strip0",
+        "distance": 78.58125
+      },
+      {
+        "frame": 530,
+        "strip": "Strip1",
+        "distance": 140.22916666666666
+      },
+      {
+        "frame": 762,
+        "strip": "Strip2",
+        "distance": 201.61249999999998
+      }
+    ]
+  },
+  "surfaces": {
+    "asphalt": -0.004999999888241291,
+    "walkHeight": 0.12899999320507027,
+    "roadRange": [
+      -40,
+      305
+    ],
+    "sidewalkRange": [
+      -45,
+      305
+    ]
+  },
+  "samples": {
+    "sidewalk": 133247,
+    "roadside": 53095,
+    "shadows": 96945,
+    "behindFixedSurface": 7306
+  },
+  "worst": {
+    "seam": {
+      "error": -2.842170943040401e-14,
+      "frame": 58,
+      "label": "joint 1"
+    },
+    "asphaltScroll": {
+      "error": 0,
+      "frame": 0,
+      "label": "Highway_Asphalt"
+    },
+    "longitudinal": {
+      "error": -0.00000796172275840945,
+      "frame": 14,
+      "label": "WinterTree_027"
+    },
+    "sidewalk": {
+      "error": 2.220446049250313e-16,
+      "frame": 0,
+      "label": "Shop_2_001"
+    },
+    "paverOverlay": {
+      "error": -0.003000006079673767,
+      "frame": 0,
+      "label": "ConcreteBarricade_001"
+    },
+    "shadowLift": {
+      "error": 0.0040000081062319115,
+      "frame": 0,
+      "label": "WinterTree_004"
+    },
+    "roadside": {
+      "error": 0.00011718738824129105,
+      "frame": 0,
+      "label": "Traffic • 2"
+    }
+  },
+  "tolerances": {
+    "seam": 0.000001,
+    "asphaltScroll": 0.000001,
+    "longitudinal": 0.0001,
+    "roadside": 0.00025,
+    "sidewalk": 0.00001,
+    "paverOverlay": 0.00401,
+    "shadowLift": 0.00401
+  },
+  "passed": true
+}

@@ -1,0 +1,39 @@
+{
+  "model": "gemini-nano-banana-3",
+  "base_url": "https://llm-api-proxy.hnfunny.com",
+  "endpoint": "https://llm-api-proxy.hnfunny.com/v1beta/models/gemini-nano-banana-3:generateContent",
+  "protocol": "gemini-native",
+  "returned_image_count": 1,
+  "saved_image_count": 1,
+  "outputs": [
+    "/Users/summercards/Documents/maid-shooter/live2d/Characters/Rosalia/Art/Candidates/L_hair.png"
+  ],
+  "usage": {
+    "promptTokenCount": 1181,
+    "candidatesTokenCount": 2155,
+    "totalTokenCount": 5832,
+    "trafficType": "ON_DEMAND",
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 61
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1120
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1120
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 1035
+      }
+    ],
+    "thoughtsTokenCount": 2496
+  },
+  "response_id": "57gca7HtELWsjMwP_4z3wQw"
+}

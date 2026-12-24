@@ -1,0 +1,262 @@
+{
+  "L": {
+    "Shoe.L": {
+      "ortho": [
+        685.5,
+        888.5
+      ],
+      "screen": [
+        365.22,
+        951.23
+      ],
+      "in_frame": true,
+      "reference": "Boot contact • 0",
+      "shadow_center": [
+        365.57,
+        947.82
+      ],
+      "offset_xy": [
+        -0.35,
+        3.41
+      ],
+      "visibility": "in_frame"
+    },
+    "Shoe.R": {
+      "ortho": [
+        1265.0,
+        895.5
+      ],
+      "screen": [
+        802.93,
+        956.15
+      ],
+      "in_frame": true,
+      "reference": "Boot contact • 1",
+      "shadow_center": [
+        796.32,
+        953.58
+      ],
+      "offset_xy": [
+        6.61,
+        2.57
+      ],
+      "visibility": "partial"
+    },
+    "Body": {
+      "ortho": [
+        1156.5,
+        362.5
+      ],
+      "screen": [
+        720.46,
+        554.08
+      ],
+      "in_frame": true,
+      "reference": "V104 • Left idle • torso contact on roof",
+      "shadow_center": [
+        818.61,
+        555.5
+      ],
+      "offset_xy": [
+        -98.15,
+        -1.42
+      ],
+      "visibility": "in_frame"
+    }
+  },
+  "B": {
+    "Shoe.L": {
+      "ortho": [
+        685.0,
+        902.5
+      ],
+      "screen": [
+        733.68,
+        977.89
+      ],
+      "in_frame": true,
+      "reference": "Boot contact • 0",
+      "shadow_center": [
+        726.98,
+        974.66
+      ],
+      "offset_xy": [
+        6.7,
+        3.23
+      ],
+      "visibility": "in_frame"
+    },
+    "Shoe.R": {
+      "ortho": [
+        1244.5,
+        880.5
+      ],
+      "screen": [
+        1213.72,
+        948.88
+      ],
+      "in_frame": true,
+      "reference": "Boot contact • 1",
+      "shadow_center": [
+        1219.28,
+        944.07
+      ],
+      "offset_xy": [
+        -5.56,
+        4.81
+      ],
+      "visibility": "in_frame"
+    },
+    "Body": {
+      "ortho": [
+        1047.5,
+        244.5
+      ],
+      "screen": [
+        1033.92,
+        406.66
+      ],
+      "in_frame": true,
+      "reference": "Cab roof • chest contact shadow",
+      "shadow_center": [
+        997.5,
+        479.1
+      ],
+      "offset_xy": [
+        36.42,
+        -72.44
+      ],
+      "visibility": "occluded"
+    }
+  },
+  "R": {
+    "Shoe.L": {
+      "ortho": [
+        763.5,
+        918.5
+      ],
+      "screen": [
+        1301.58,
+        1098.82
+      ],
+      "in_frame": false,
+      "reference": "Boot contact • 0",
+      "shadow_center": [
+        1337.92,
+        1096.81
+      ],
+      "offset_xy": [
+        -36.34,
+        2.01
+      ],
+      "visibility": "outside"
+    },
+    "Shoe.R": {
+      "ortho": [
+        1133.5,
+        864.5
+      ],
+      "screen": [
+        1654.26,
+        1044.96
+      ],
+      "in_frame": true,
+      "reference": "Boot contact • 1",
+      "shadow_center": [
+        1643.39,
+        1044.28
+      ],
+      "offset_xy": [
+        10.87,
+        0.68
+      ],
+      "visibility": "in_frame"
+    },
+    "Body": {
+      "ortho": [
+        866.5,
+        357.5
+      ],
+      "screen": [
+        1399.13,
+        562.47
+      ],
+      "in_frame": true,
+      "reference": "Cab roof • chest contact shadow",
+      "shadow_center": [
+        1368.15,
+        541.73
+      ],
+      "offset_xy": [
+        30.98,
+        20.74
+      ],
+      "visibility": "in_frame"
+    }
+  },
+  "L_close": {
+    "Shoe.L": {
+      "ortho": [
+        685.5,
+        888.5
+      ],
+      "screen": [
+        -112.77,
+        1796.44
+      ],
+      "in_frame": false,
+      "reference": "Boot contact • 0",
+      "shadow_center": [
+        -111.94,
+        1789.56
+      ],
+      "offset_xy": [
+        -0.83,
+        6.88
+      ],
+      "visibility": "outside"
+    },
+    "Shoe.R": {
+      "ortho": [
+        1265.0,
+        895.5
+      ],
+      "screen": [
+        1051.12,
+        1812.59
+      ],
+      "in_frame": false,
+      "reference": "Boot contact • 1",
+      "shadow_center": [
+        1033.45,
+        1804.51
+      ],
+      "offset_xy": [
+        17.67,
+        8.08
+      ],
+      "visibility": "outside"
+    },
+    "Body": {
+      "ortho": [
+        1156.5,
+        362.5
+      ],
+      "screen": [
+        834.41,
+        742.37
+      ],
+      "in_frame": true,
+      "reference": "V104 • Left idle • torso contact on roof",
+      "shadow_center": [
+        1099.02,
+        789.1
+      ],
+      "offset_xy": [
+        -264.61,
+        -46.73
+      ],
+      "visibility": "in_frame"
+    }
+  }
+}

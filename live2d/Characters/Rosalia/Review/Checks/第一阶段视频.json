@@ -1,0 +1,11 @@
+{
+  "file": "Rosalia_第一阶段_四章对照.mp4",
+  "codec": "h264",
+  "width": 1920,
+  "height": 1080,
+  "decoded_frames": 1440,
+  "fps": 24.0,
+  "seconds": 60.0,
+  "sha256": "0abc7f0b3821c95b968ab0ef885bebb83df27859855f86ae6743002dadc1917f",
+  "container_metadata": ";FFMETADATA1\nmajor_brand=isom\nminor_version=512\ncompatible_brands=isomiso2avc1mp41\ntitle=罗莎莉娅 · 第一阶段\nencoder=Lavf61.7.100\n[CHAPTER]\nTIMEBASE=1/1000\nSTART=0\nEND=10000\ntitle=三姿与原图\n[CHAPTER]\nTIMEBASE=1/1000\nSTART=10000\nEND=20000\ntitle=拆件与补画\n[CHAPTER]\nTIMEBASE=1/1000\nSTART=20000\nEND=30000\ntitle=图集与 UV\n[CHAPTER]\nTIMEBASE=1/1000\nSTART=30000\nEND=60000\ntitle=母版与绑定\n"
+}

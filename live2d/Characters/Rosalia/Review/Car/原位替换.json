@@ -1,0 +1,251 @@
+{
+  "L": {
+    "frame": 1,
+    "rig": "Rosalia",
+    "parent": "Maid • suspension roll in screen plane",
+    "camera": "Camera • chase springs",
+    "lens": 27.016679763793945,
+    "instance_matrix_error": 0.0,
+    "camera_matrix_error": 0.0,
+    "transform_vs_original": 0.0,
+    "scale": [
+      1.090000033378601,
+      1.090000033378601,
+      1.090000033378601
+    ],
+    "active_meshes": 22,
+    "library": "//../../Stage01/Rosalia_Base.blend",
+    "contacts": {
+      "Shoe.L": {
+        "orthographic_px": [
+          681.5,
+          888.5
+        ],
+        "car_screen_px": [
+          357.014,
+          954.854
+        ],
+        "car_marker": "Boot contact • 0",
+        "marker_screen_px": [
+          365.57,
+          947.817
+        ],
+        "delta_to_marker_center_px": [
+          -8.556,
+          7.037
+        ],
+        "marker_in_rig_BU": [
+          -0.5510635375976562,
+          0.019212961196899414,
+          -0.0012645944952964783
+        ]
+      },
+      "Shoe.R": {
+        "orthographic_px": [
+          1263.5,
+          896.5
+        ],
+        "car_screen_px": [
+          800.225,
+          961.128
+        ],
+        "car_marker": "Boot contact • 1",
+        "marker_screen_px": [
+          796.319,
+          953.575
+        ],
+        "delta_to_marker_center_px": [
+          3.905,
+          7.552
+        ],
+        "marker_in_rig_BU": [
+          0.6062229871749878,
+          -0.017055153846740723,
+          -0.006103795021772385
+        ]
+      },
+      "Bodice": {
+        "orthographic_px": [
+          1131.5,
+          390.5
+        ],
+        "car_screen_px": [
+          699.203,
+          575.643
+        ],
+        "car_marker": "V104 • Left idle • torso contact on roof",
+        "marker_screen_px": [
+          818.613,
+          555.501
+        ],
+        "delta_to_marker_center_px": [
+          -119.41,
+          20.143
+        ],
+        "marker_in_rig_BU": [
+          0.5513578653335571,
+          1.144612431526184,
+          1.0316964387893677
+        ]
+      }
+    }
+  },
+  "B": {
+    "frame": 217,
+    "rig": "Rosalia",
+    "parent": "Maid • suspension roll in screen plane",
+    "camera": "Camera • chase springs",
+    "lens": 35.427120208740234,
+    "instance_matrix_error": 0.0,
+    "camera_matrix_error": 0.0,
+    "transform_vs_original": 0.0,
+    "scale": [
+      1.090000033378601,
+      1.090000033378601,
+      1.090000033378601
+    ],
+    "active_meshes": 19,
+    "library": "//../../Stage01/Rosalia_Base.blend",
+    "contacts": {
+      "Shoe.L": {
+        "orthographic_px": [
+          684.5,
+          903.5
+        ],
+        "car_screen_px": [
+          732.102,
+          982.338
+        ],
+        "car_marker": "Boot contact • 0",
+        "marker_screen_px": [
+          726.983,
+          974.66
+        ],
+        "delta_to_marker_center_px": [
+          5.12,
+          7.678
+        ],
+        "marker_in_rig_BU": [
+          -0.5511025786399841,
+          -0.03475652262568474,
+          -0.017536768689751625
+        ]
+      },
+      "Shoe.R": {
+        "orthographic_px": [
+          1258.5,
+          883.5
+        ],
+        "car_screen_px": [
+          1227.529,
+          955.377
+        ],
+        "car_marker": "Boot contact • 1",
+        "marker_screen_px": [
+          1219.279,
+          944.072
+        ],
+        "delta_to_marker_center_px": [
+          8.25,
+          11.305
+        ],
+        "marker_in_rig_BU": [
+          0.6076433658599854,
+          0.058339059352874756,
+          -0.0013481639325618744
+        ]
+      }
+    }
+  },
+  "R": {
+    "frame": 88,
+    "rig": "Rosalia",
+    "parent": "Maid • suspension roll in screen plane",
+    "camera": "Camera • chase springs",
+    "lens": 34.08070755004883,
+    "instance_matrix_error": 0.0,
+    "camera_matrix_error": 0.0,
+    "transform_vs_original": 0.0,
+    "scale": [
+      1.090000033378601,
+      1.090000033378601,
+      1.090000033378601
+    ],
+    "active_meshes": 23,
+    "library": "//../../Stage01/Rosalia_Base.blend",
+    "contacts": {
+      "Shoe.L": {
+        "orthographic_px": [
+          784.5,
+          919.5
+        ],
+        "car_screen_px": [
+          1325.118,
+          1105.24
+        ],
+        "car_marker": "Boot contact • 0",
+        "marker_screen_px": [
+          1337.921,
+          1096.807
+        ],
+        "delta_to_marker_center_px": [
+          -12.803,
+          8.433
+        ],
+        "marker_in_rig_BU": [
+          -0.31625285744667053,
+          -0.08273950219154358,
+          -0.03417693078517914
+        ]
+      },
+      "Shoe.R": {
+        "orthographic_px": [
+          1161.5,
+          866.5
+        ],
+        "car_screen_px": [
+          1688.84,
+          1052.479
+        ],
+        "car_marker": "Boot contact • 1",
+        "marker_screen_px": [
+          1643.394,
+          1044.276
+        ],
+        "delta_to_marker_center_px": [
+          45.445,
+          8.204
+        ],
+        "marker_in_rig_BU": [
+          0.4054233729839325,
+          0.16432437300682068,
+          -0.0012538954615592957
+        ]
+      },
+      "Bodice": {
+        "orthographic_px": [
+          871.5,
+          361.5
+        ],
+        "car_screen_px": [
+          1407.238,
+          566.637
+        ],
+        "car_marker": "Cab roof • chest contact shadow",
+        "marker_screen_px": [
+          1368.155,
+          541.729
+        ],
+        "delta_to_marker_center_px": [
+          39.084,
+          24.908
+        ],
+        "marker_in_rig_BU": [
+          0.0744740441441536,
+          1.354344367980957,
+          1.0876033306121826
+        ]
+      }
+    }
+  }
+}

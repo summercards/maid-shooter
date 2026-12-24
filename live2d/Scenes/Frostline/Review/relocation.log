@@ -1,0 +1,58 @@
+Info: Saved as "Frostline_White.blend"
+Info: Saved as "Frostline_White_Drive.blend"
+Frostline: /Users/summercards/Documents/maid-shooter/live2d/Scenes/Frostline/Review/Frostline_White.blend and /Users/summercards/Documents/maid-shooter/live2d/Scenes/Frostline/Review/Frostline_White_Drive.blend (6 groups, 288 frames)
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+
+Blender quit
+Info: Saved as "Frostline_Base.blend"
+Info: Saved as "Frostline_Drive.blend"
+Frostline: /Users/summercards/Documents/maid-shooter/live2d/Scenes/Frostline/Frostline_Base.blend and /Users/summercards/Documents/maid-shooter/live2d/Scenes/Frostline/Review/Frostline_Drive.blend (6 groups, 288 frames)
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+
+Blender quit
+00:02.794  blend            | Read blend: "/private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Frostline_Base.blend"
+00:03.964  blend            | Read blend: "/private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Review/Frostline_Drive.blend"
+00:05.890  blend            | Read blend: "/private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Review/Frostline_White.blend"
+00:06.233  blend            | Read blend: "/private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Review/Frostline_White_Drive.blend"
+00:07.195  blend            | Read blend: "/private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Frostline_Base.blend"
+00:07.399  blend            | Read blend: "/private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Review/Frostline_Drive.blend"
+REOPEN /private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Frostline_Base.blend
+IMAGE Contact.webp //Contact.webp /private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Contact.webp (160, 160) True
+IMAGE Props.webp //Textures/Props.webp /private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Textures/Props.webp (2720, 1530) False
+IMAGE Road.webp //Textures/Road.webp /private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Textures/Road.webp (2048, 2048) False
+IMAGE Shops.webp //Textures/Shops.webp /private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Textures/Shops.webp (2720, 1530) False
+IMAGE Sky.webp //Textures/Sky.webp /private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Textures/Sky.webp (4096, 1024) False
+IMAGE Towers.webp //Textures/Towers.webp /private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Textures/Towers.webp (2048, 2048) False
+GEO 545 maxerr 1.5078124988576747e-05
+PASS Frostline_Base
+REOPEN /private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Review/Frostline_Drive.blend
+Info: Read library: '/private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Frostline_Base.blend', '//../Frostline_Base.blend', parent '<direct>'
+LIBRARY Frostline_Base.blend //../Frostline_Base.blend False
+IMAGE Contact.webp //Contact.webp /private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Contact.webp (160, 160) True
+IMAGE Props.webp //Textures/Props.webp /private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Textures/Props.webp (2720, 1530) False
+IMAGE Road.webp //Textures/Road.webp /private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Textures/Road.webp (2048, 2048) False
+IMAGE Shops.webp //Textures/Shops.webp /private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Textures/Shops.webp (2720, 1530) False
+IMAGE Sky.webp //Textures/Sky.webp /private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Textures/Sky.webp (4096, 1024) False
+IMAGE Towers.webp //Textures/Towers.webp /private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Textures/Towers.webp (2048, 2048) False
+GEO 545 maxerr 1.5078124988576747e-05
+MAX ERROR 0.002530409922816593
+PASS Frostline_Drive
+REOPEN /private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Review/Frostline_White.blend
+GEO 283 maxerr 1.5078124988576747e-05
+PASS Frostline_White
+REOPEN /private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Review/Frostline_White_Drive.blend
+Info: Read library: '/private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Review/Frostline_White.blend', '//Frostline_White.blend', parent '<direct>'
+LIBRARY Frostline_White.blend //Frostline_White.blend False
+GEO 283 maxerr 1.5078124988576747e-05
+MAX ERROR 0.002530409922816593
+PASS Frostline_White_Drive
+WIND_COUNT 42
+WIND_ERR 2.6688559771059772e-06 3.552713678800501e-15
+PASS /private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Frostline_Base.blend
+Info: Read library: '/private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Frostline_Base.blend', '//../Frostline_Base.blend', parent '<direct>'
+WIND_COUNT 42
+WIND_ERR 2.6688559771059772e-06 3.552713678800501e-15
+PASS /private/var/folders/m6/jk1g96896k79k8kzh51m4hvc0000gn/T/tmp.nXkmlxZaYP/Review/Frostline_Drive.blend
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+
+Blender quit

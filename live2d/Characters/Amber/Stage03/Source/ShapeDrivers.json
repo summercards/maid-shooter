@@ -1,0 +1,2212 @@
+{
+ "AM_L_Buckle.L": {
+  "Angle.0.X-": {
+   "expression": "(t)*-13.15531024396",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": -13.15531024396
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*1.25935559641",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": 1.25935559641
+  }
+ },
+ "AM_L_Flap.L": {
+  "Angle.0.X-": {
+   "expression": "(t)*-15.83889657832",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": -15.83889657832
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*2.44851708165",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": 2.44851708165
+  }
+ },
+ "AM_L_Bag.L": {
+  "Angle.0.X-": {
+   "expression": "(t)*-16.38399999879",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": -16.38399999879
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*2.55999951731",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": 2.55999951731
+  }
+ },
+ "AM_L_Buckle.R": {
+  "Angle.0.X-": {
+   "expression": "(t)*-6.91200000000",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": -6.912
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*4.14771692748",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": 4.14771692748
+  }
+ },
+ "AM_L_Flap.R": {
+  "Angle.0.X-": {
+   "expression": "(t)*-6.91200000000",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": -6.912
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*4.43733305950",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": 4.4373330595
+  }
+ },
+ "AM_L_Bag.R": {
+  "Angle.0.X-": {
+   "expression": "(t)*-6.91200000000",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": -6.912
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*5.11999956834",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": 5.11999956834
+  }
+ },
+ "AM_L_Sleeve.R": {
+  "Angle.0.X-": {
+   "expression": "(t)*-40.19200101359",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[0]"
+   },
+   "divisor": -40.19200101359
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*16.12799921776",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[0]"
+   },
+   "divisor": 16.12799921776
+  }
+ },
+ "AM_L_Palm.R": {
+  "Angle.0.X-": {
+   "expression": "(t)*-74.91072062651",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[0]"
+   },
+   "divisor": -74.91072062651
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*20.35200245605",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[0]"
+   },
+   "divisor": 20.35200245605
+  }
+ },
+ "AM_L_Palm.L": {
+  "Angle.0.X-": {
+   "expression": "(t)*-84.89471705596",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[0]"
+   },
+   "divisor": -84.89471705596
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*15.99999745117",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[0]"
+   },
+   "divisor": 15.99999745117
+  }
+ },
+ "AM_L_Goggles": {
+  "Angle.0.X-": {
+   "expression": "(t)*-55.16992932051",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": -55.16992932051
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*11.46129873694",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": 11.46129873694
+  }
+ },
+ "AM_L_Clip": {
+  "Angle.0.X-": {
+   "expression": "(t)*-49.22370163399",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": -49.22370163399
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*12.55704345915",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": 12.55704345915
+  }
+ },
+ "AM_L_Earring": {
+  "Angle.0.X-": {
+   "expression": "(t)*-46.34588352771",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": -46.34588352771
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*14.97681566195",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": 14.97681566195
+  }
+ },
+ "AM_L_Arm.R": {
+  "Angle.0.X-": {
+   "expression": "(t)*-58.11200007815",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[0]"
+   },
+   "divisor": -58.11200007815
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*23.55200215762",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[0]"
+   },
+   "divisor": 23.55200215762
+  }
+ },
+ "AM_L_Prop": {
+  "Angle.0.X-": {
+   "expression": "(t)*-97.67423915068",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[0]"
+   },
+   "divisor": -97.67423915068
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*21.63200123535",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[0]"
+   },
+   "divisor": 21.63200123535
+  }
+ },
+ "AM_L_Shorts": {
+  "Angle.0.X-": {
+   "expression": "(t)*-8.13000563913",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": -8.13000563913
+  },
+  "Angle.0.Z-": {
+   "expression": "(t)*-12.55214406134",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": -12.55214406134
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*11.07967901915",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": 11.07967901915
+  }
+ },
+ "AM_L_Body": {
+  "Angle.0.X-": {
+   "expression": "(t)*-40.70400006530",
+   "variables": {
+    "t": "pose.bones[\"MaterialFrame\"].location[0]"
+   },
+   "divisor": -40.7040000653
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*26.36799913750",
+   "variables": {
+    "t": "pose.bones[\"MaterialFrame\"].location[0]"
+   },
+   "divisor": 26.3679991375
+  }
+ },
+ "AM_L_Head.S": {
+  "Angle.0.X-": {
+   "expression": "(t)*-54.78829614460",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": -54.7882961446
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*16.66608956907",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": 16.66608956907
+  }
+ },
+ "AM_L_Band.L": {
+  "Angle.0.X-": {
+   "expression": "(t)*-8.56098486500",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": -8.560984865
+  },
+  "Angle.0.Z-": {
+   "expression": "(t)*-4.51272780972",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": -4.51272780972
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*4.56592646489",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": 4.56592646489
+  }
+ },
+ "AM_L_Shoe.L": {
+  "Angle.0.X-": {
+   "expression": "(t)*-4.35200002975",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[0]"
+   },
+   "divisor": -4.35200002975
+  },
+  "Angle.0.Z-": {
+   "expression": "(t)*-4.34937158356",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[0]"
+   },
+   "divisor": -4.34937158356
+  }
+ },
+ "AM_L_Shoe.R": {
+  "Angle.0.X-": {
+   "expression": "(t)*-13.05599977614",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[0]"
+   },
+   "divisor": -13.05599977614
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*4.09599999608",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[0]"
+   },
+   "divisor": 4.09599999608
+  }
+ },
+ "AM_L_Sock.L": {
+  "Angle.0.X-": {
+   "expression": "(t)*-0.51200000000",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[0]"
+   },
+   "divisor": -0.512
+  },
+  "Angle.0.Z-": {
+   "expression": "(t)*-4.35200000000",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[0]"
+   },
+   "divisor": -4.352
+  }
+ },
+ "AM_L_Sock.R": {
+  "Angle.0.X-": {
+   "expression": "(t)*-6.33895651857",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[0]"
+   },
+   "divisor": -6.33895651857
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*1.30477549811",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[0]"
+   },
+   "divisor": 1.30477549811
+  }
+ },
+ "AM_L_Leg.L": {
+  "Angle.0.X-": {
+   "expression": "(t)*-11.77484705609",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": -11.77484705609
+  },
+  "Angle.0.X+": {
+   "expression": "(t)*2.98459051482",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": 2.98459051482
+  },
+  "Angle.0.Z-": {
+   "expression": "(t)*-4.57905957445",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": -4.57905957445
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*4.57021487539",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": 4.57021487539
+  },
+  "Angle.1.X-": {
+   "expression": "(t)*-0.94976456673",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[0]"
+   },
+   "divisor": -0.94976456673
+  },
+  "Angle.1.X+": {
+   "expression": "(t)*1.17371917406",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[0]"
+   },
+   "divisor": 1.17371917406
+  },
+  "Angle.1.Z-": {
+   "expression": "(t)*-4.35200000000",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[0]"
+   },
+   "divisor": -4.352
+  },
+  "Angle.1.Z+": {
+   "expression": "(t)*0.33164296729",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[0]"
+   },
+   "divisor": 0.33164296729
+  }
+ },
+ "AM_L_Leg.R": {
+  "Angle.0.X-": {
+   "expression": "(t)*-10.74296509418",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": -10.74296509418
+  },
+  "Angle.0.X+": {
+   "expression": "(t)*7.61001186565",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": 7.61001186565
+  },
+  "Angle.0.Z-": {
+   "expression": "(t)*-5.88799997590",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": -5.8879999759
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*2.87368806951",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]"
+   },
+   "divisor": 2.87368806951
+  },
+  "Angle.1.X-": {
+   "expression": "(t)*-6.49817912063",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[0]"
+   },
+   "divisor": -6.49817912063
+  },
+  "Angle.1.X+": {
+   "expression": "(t)*1.73717314749",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[0]"
+   },
+   "divisor": 1.73717314749
+  },
+  "Angle.1.Z-": {
+   "expression": "(t)*-0.06572507675",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[0]"
+   },
+   "divisor": -0.06572507675
+  },
+  "Angle.1.Z+": {
+   "expression": "(t)*2.26988231443",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[0]"
+   },
+   "divisor": 2.26988231443
+  }
+ },
+ "AM_L_Hair.Side": {
+  "Angle.0.X-": {
+   "expression": "(t)*-51.58073696620",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": -51.5807369662
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*15.79862488393",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": 15.79862488393
+  }
+ },
+ "AM_L_Hair.Bangs": {
+  "Angle.0.X-": {
+   "expression": "(t)*-56.48361709431",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": -56.48361709431
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*15.57034484686",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": 15.57034484686
+  }
+ },
+ "AM_L_Hair.Edge.L": {
+  "Angle.0.X-": {
+   "expression": "(t)*-48.50424121424",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": -48.50424121424
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*14.97681566195",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": 14.97681566195
+  }
+ },
+ "AM_L_Hair.Crown": {
+  "Angle.0.X-": {
+   "expression": "(t)*-53.28010710008",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": -53.28010710008
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*10.36555401473",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": 10.36555401473
+  }
+ },
+ "AM_L_Hair.Back": {
+  "Angle.0.X-": {
+   "expression": "(t)*-55.16992932051",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": -55.16992932051
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*15.25075116217",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": 15.25075116217
+  }
+ },
+ "AM_L_Hair.Edge.R": {
+  "Angle.0.X-": {
+   "expression": "(t)*-44.13263738710",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": -44.1326373871
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*15.34206480979",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]"
+   },
+   "divisor": 15.34206480979
+  }
+ },
+ "AM_B_Buckle.L": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*14.92981455446",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 14.92981455446
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-2.26794282268",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -2.26794282268
+  },
+  "Angle.1.X+": {
+   "expression": "(1-t if v==2 else 0)*27.95414418734",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 27.95414418734
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==2 else 0)*-12.73509653307",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -12.73509653307
+  }
+ },
+ "AM_B_Flap.L": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*15.83241245375",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 15.83241245375
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-2.55999926902",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -2.55999926902
+  },
+  "Angle.1.X+": {
+   "expression": "(1-t if v==2 else 0)*27.99637107704",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 27.99637107704
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==2 else 0)*-12.23030828208",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -12.23030828208
+  }
+ },
+ "AM_B_Bag.L": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*16.38400007962",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 16.38400007962
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-2.55999926902",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -2.55999926902
+  },
+  "Angle.1.X+": {
+   "expression": "(1-t if v==2 else 0)*28.67200005376",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 28.67200005376
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==2 else 0)*-15.36000025226",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -15.36000025226
+  }
+ },
+ "AM_B_Buckle.R": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*6.91200000000",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 6.912
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-4.46734097313",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -4.46734097313
+  },
+  "Angle.1.X+": {
+   "expression": "(1-t if v==2 else 0)*17.63368441205",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 17.63368441205
+  },
+  "Angle.1.Z+": {
+   "expression": "(1-t if v==2 else 0)*3.72184670297",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 3.72184670297
+  }
+ },
+ "AM_B_Flap.R": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*6.91200000000",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 6.912
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-4.24228624270",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -4.2422862427
+  },
+  "Angle.1.X+": {
+   "expression": "(1-t if v==2 else 0)*17.71115767604",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 17.71115767604
+  },
+  "Angle.1.Z+": {
+   "expression": "(1-t if v==2 else 0)*3.32800092473",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 3.32800092473
+  }
+ },
+ "AM_B_Bag.R": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*6.91200000000",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 6.912
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-5.11999995965",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -5.11999995965
+  },
+  "Angle.1.X+": {
+   "expression": "(1-t if v==2 else 0)*18.17599956888",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 18.17599956888
+  },
+  "Angle.1.Z+": {
+   "expression": "(1-t if v==2 else 0)*4.86399992939",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 4.86399992939
+  }
+ },
+ "AM_B_Goggles": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*58.67374552185",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 58.67374552185
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-11.50412493823",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -11.50412493823
+  },
+  "Angle.1.X-": {
+   "expression": "(1-t if v==2 else 0)*-37.10674483523",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -37.10674483523
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==2 else 0)*-10.82344195767",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -10.82344195767
+  }
+ },
+ "AM_B_Earring": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*57.69399018073",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 57.69399018073
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-15.28260327974",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -15.28260327974
+  },
+  "Angle.1.X-": {
+   "expression": "(1-t if v==2 else 0)*-36.35984414995",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -36.35984414995
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==2 else 0)*-11.22827892283",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -11.22827892283
+  }
+ },
+ "AM_B_Head.S": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*59.47923189063",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 59.47923189063
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-15.11590775148",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -15.11590775148
+  },
+  "Angle.1.X-": {
+   "expression": "(1-t if v==2 else 0)*-37.59667710740",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -37.5966771074
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==2 else 0)*-11.21041868766",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -11.21041868766
+  }
+ },
+ "AM_B_Sleeve.R": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*40.19200075996",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 40.19200075996
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-16.12800034362",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -16.12800034362
+  },
+  "Angle.1.X-": {
+   "expression": "(1-t if v==2 else 0)*-49.66400025871",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -49.66400025871
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==2 else 0)*-3.83999953196",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -3.83999953196
+  },
+  "Angle.1.Z+": {
+   "expression": "(1-t if v==2 else 0)*2.81600081219",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 2.81600081219
+  }
+ },
+ "AM_B_Shorts": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*8.15542849880",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 8.1554284988
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-12.97919894678",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -12.97919894678
+  },
+  "Angle.0.Z+": {
+   "expression": "(1-t if v==0 else 0)*9.68508841491",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 9.68508841491
+  },
+  "Angle.1.X+": {
+   "expression": "(1-t if v==2 else 0)*37.31017144772",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 37.31017144772
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==2 else 0)*-11.00800000000",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -11.008
+  },
+  "Angle.1.Z+": {
+   "expression": "(1-t if v==2 else 0)*10.20869391600",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 10.208693916
+  }
+ },
+ "AM_B_Body": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*40.70399999852",
+   "variables": {
+    "t": "pose.bones[\"MaterialFrame\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 40.70399999852
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-25.88422117557",
+   "variables": {
+    "t": "pose.bones[\"MaterialFrame\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -25.88422117557
+  },
+  "Angle.1.X-": {
+   "expression": "(1-t if v==2 else 0)*-46.29216522458",
+   "variables": {
+    "t": "pose.bones[\"MaterialFrame\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -46.29216522458
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==2 else 0)*-23.01782754802",
+   "variables": {
+    "t": "pose.bones[\"MaterialFrame\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -23.01782754802
+  },
+  "Spring.Travel": {
+   "expression": "128*w",
+   "variables": {
+    "w": "pose.bones[\"Bust.Follow\"].location[0]"
+   },
+   "divisor": 128.0
+  },
+  "Spring.Breath": {
+   "expression": "128*w",
+   "variables": {
+    "w": "pose.bones[\"Bust.Follow\"].location[1]"
+   },
+   "divisor": 128.0
+  },
+  "Spring.Rim": {
+   "expression": "128*w",
+   "variables": {
+    "w": "pose.bones[\"Bust.Shape\"].location[1]"
+   },
+   "divisor": 128.0
+  },
+  "Spring.Outer": {
+   "expression": "128*w",
+   "variables": {
+    "w": "pose.bones[\"Bust.Shape\"].location[0]"
+   },
+   "divisor": 128.0
+  },
+  "Spring.Inner": {
+   "expression": "-128*w",
+   "variables": {
+    "w": "pose.bones[\"Bust.Shape\"].location[0]"
+   },
+   "divisor": 128.0
+  }
+ },
+ "AM_B_Arm.R": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*50.68800026446",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 50.68800026446
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-23.04000180975",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -23.04000180975
+  },
+  "Angle.1.X-": {
+   "expression": "(1-t if v==2 else 0)*-51.20000020063",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -51.20000020063
+  },
+  "Angle.1.Z+": {
+   "expression": "(1-t if v==2 else 0)*12.54400135731",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 12.54400135731
+  }
+ },
+ "AM_B_Band.L": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*8.77006959856",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 8.77006959856
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-4.54456664969",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -4.54456664969
+  },
+  "Angle.0.Z+": {
+   "expression": "(1-t if v==0 else 0)*4.53292777972",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 4.53292777972
+  },
+  "Angle.1.X+": {
+   "expression": "(1-t if v==2 else 0)*33.18340893598",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 33.18340893598
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==2 else 0)*-4.93126217950",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -4.9312621795
+  },
+  "Angle.1.Z+": {
+   "expression": "(1-t if v==2 else 0)*5.54407450742",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 5.54407450742
+  }
+ },
+ "AM_B_Shoe.L": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*4.35199993003",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 4.35199993003
+  },
+  "Angle.0.Z+": {
+   "expression": "(1-t if v==0 else 0)*4.34937159006",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 4.34937159006
+  },
+  "Angle.1.X+": {
+   "expression": "(1-t if v==2 else 0)*14.32285794865",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 14.32285794865
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==2 else 0)*-4.35199999998",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -4.35199999998
+  }
+ },
+ "AM_B_Shoe.R": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*13.05599977983",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 13.05599977983
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-4.09599999826",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -4.09599999826
+  },
+  "Angle.1.X-": {
+   "expression": "(1-t if v==2 else 0)*-35.07200032713",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -35.07200032713
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==2 else 0)*-1.02662840323",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -1.02662840323
+  },
+  "Angle.1.Z+": {
+   "expression": "(1-t if v==2 else 0)*4.35199999454",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 4.35199999454
+  }
+ },
+ "AM_B_Sock.L": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*0.51200000000",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 0.512
+  },
+  "Angle.0.Z+": {
+   "expression": "(1-t if v==0 else 0)*4.35200000000",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 4.352
+  },
+  "Angle.1.X+": {
+   "expression": "(1-t if v==2 else 0)*14.99098725018",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 14.99098725018
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==2 else 0)*-4.35200000000",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -4.352
+  }
+ },
+ "AM_B_Sock.R": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*7.01890351114",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 7.01890351114
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-2.13135568146",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -2.13135568146
+  },
+  "Angle.1.X-": {
+   "expression": "(1-t if v==2 else 0)*-23.10588734702",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -23.10588734702
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==2 else 0)*-1.02400000000",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -1.024
+  }
+ },
+ "AM_B_Leg.L": {
+  "Angle.0.X-": {
+   "expression": "(1-t if v==0 else 0)*-3.23039677342",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -3.23039677342
+  },
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*13.01518564283",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 13.01518564283
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-4.55393366814",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -4.55393366814
+  },
+  "Angle.0.Z+": {
+   "expression": "(1-t if v==0 else 0)*4.60814501114",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 4.60814501114
+  },
+  "Angle.1.X-": {
+   "expression": "(1-t if v==0 else 0)*-1.17980296319",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -1.17980296319
+  },
+  "Angle.1.X+": {
+   "expression": "(1-t if v==0 else 0)*0.72601548297",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 0.72601548297
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==0 else 0)*-0.33307374578",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -0.33307374578
+  },
+  "Angle.1.Z+": {
+   "expression": "(1-t if v==0 else 0)*4.35200000000",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 4.352
+  },
+  "Angle.2.X+": {
+   "expression": "(1-t if v==2 else 0)*48.48969999358",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 48.48969999358
+  },
+  "Angle.2.Z-": {
+   "expression": "(1-t if v==2 else 0)*-5.01688169680",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -5.0168816968
+  },
+  "Angle.2.Z+": {
+   "expression": "(1-t if v==2 else 0)*5.56080600296",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 5.56080600296
+  },
+  "Angle.3.X+": {
+   "expression": "(1-t if v==2 else 0)*15.87485845038",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 15.87485845038
+  },
+  "Angle.3.Z-": {
+   "expression": "(1-t if v==2 else 0)*-4.35200000000",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -4.352
+  },
+  "Angle.3.Z+": {
+   "expression": "(1-t if v==2 else 0)*0.39908501056",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 0.39908501056
+  }
+ },
+ "AM_B_Leg.R": {
+  "Angle.0.X-": {
+   "expression": "(1-t if v==0 else 0)*-9.56670413366",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -9.56670413366
+  },
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*12.22227036245",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 12.22227036245
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-0.76942153004",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -0.76942153004
+  },
+  "Angle.0.Z+": {
+   "expression": "(1-t if v==0 else 0)*5.88799992639",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 5.88799992639
+  },
+  "Angle.1.X-": {
+   "expression": "(1-t if v==0 else 0)*-1.84568406055",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -1.84568406055
+  },
+  "Angle.1.X+": {
+   "expression": "(1-t if v==0 else 0)*6.57633807596",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 6.57633807596
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==0 else 0)*-2.47915098420",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -2.4791509842
+  },
+  "Angle.1.Z+": {
+   "expression": "(1-t if v==0 else 0)*0.07209999646",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 0.07209999646
+  },
+  "Angle.2.X-": {
+   "expression": "(1-t if v==2 else 0)*-22.36886652340",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -22.3688665234
+  },
+  "Angle.2.X+": {
+   "expression": "(1-t if v==2 else 0)*33.56160001928",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 33.56160001928
+  },
+  "Angle.2.Z-": {
+   "expression": "(1-t if v==2 else 0)*-0.02829682629",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -0.02829682629
+  },
+  "Angle.2.Z+": {
+   "expression": "(1-t if v==2 else 0)*0.51199999360",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 0.5119999936
+  },
+  "Angle.3.X-": {
+   "expression": "(1-t if v==2 else 0)*-22.11743750176",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -22.11743750176
+  },
+  "Angle.3.Z-": {
+   "expression": "(1-t if v==2 else 0)*-1.02061312292",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -1.02061312292
+  },
+  "Angle.3.Z+": {
+   "expression": "(1-t if v==2 else 0)*0.09463813755",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 0.09463813755
+  }
+ },
+ "AM_B_Hair.Edge.L": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*53.38128786230",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 53.3812878623
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-15.44930211997",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -15.44930211997
+  },
+  "Angle.1.X-": {
+   "expression": "(1-t if v==2 else 0)*-32.76015600734",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -32.76015600734
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==2 else 0)*-11.24613951285",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -11.24613951285
+  }
+ },
+ "AM_B_Hair.Edge.R": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*60.48530432444",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 60.48530432444
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-15.44930211997",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -15.44930211997
+  },
+  "Angle.1.X-": {
+   "expression": "(1-t if v==2 else 0)*-37.88800000000",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -37.888
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==2 else 0)*-11.24613951285",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -11.24613951285
+  }
+ },
+ "AM_B_Hair.Back": {
+  "Angle.0.X+": {
+   "expression": "(1-t if v==0 else 0)*60.41533921942",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": 60.41533921942
+  },
+  "Angle.0.Z-": {
+   "expression": "(1-t if v==0 else 0)*-15.61600096021",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[0]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -15.61600096021
+  },
+  "Angle.1.X-": {
+   "expression": "(1-t if v==2 else 0)*-37.88613002388",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -37.88613002388
+  },
+  "Angle.1.Z-": {
+   "expression": "(1-t if v==2 else 0)*-11.26400010288",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]",
+    "v": "[\"View\"]"
+   },
+   "divisor": -11.26400010288
+  }
+ },
+ "AM_R_Buckle.L": {
+  "Angle.0.X-": {
+   "expression": "(t)*-28.11575316738",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": -28.11575316738
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*13.18787689729",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": 13.18787689729
+  }
+ },
+ "AM_R_Flap.L": {
+  "Angle.0.X-": {
+   "expression": "(t)*-28.67200007794",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": -28.67200007794
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*12.89826446437",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": 12.89826446437
+  }
+ },
+ "AM_R_Bag.L": {
+  "Angle.0.X-": {
+   "expression": "(t)*-28.67200007794",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": -28.67200007794
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*15.36000035354",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": 15.36000035354
+  }
+ },
+ "AM_R_Buckle.R": {
+  "Angle.0.X-": {
+   "expression": "(t)*-15.38068677170",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": -15.3806867717
+  },
+  "Angle.0.Z-": {
+   "expression": "(t)*-3.14181836470",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": -3.1418183647
+  }
+ },
+ "AM_R_Flap.R": {
+  "Angle.0.X-": {
+   "expression": "(t)*-17.16492926684",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": -17.16492926684
+  },
+  "Angle.0.Z-": {
+   "expression": "(t)*-3.65381732156",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": -3.65381732156
+  }
+ },
+ "AM_R_Bag.R": {
+  "Angle.0.X-": {
+   "expression": "(t)*-18.17600025042",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": -18.17600025042
+  },
+  "Angle.0.Z-": {
+   "expression": "(t)*-4.86400020508",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": -4.86400020508
+  }
+ },
+ "AM_R_Goggles": {
+  "Angle.0.X+": {
+   "expression": "(t)*30.30805069607",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]"
+   },
+   "divisor": 30.30805069607
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*10.80436358432",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]"
+   },
+   "divisor": 10.80436358432
+  }
+ },
+ "AM_R_Clip": {
+  "Angle.0.X+": {
+   "expression": "(t)*29.37973005411",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]"
+   },
+   "divisor": 29.37973005411
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*10.89163622836",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]"
+   },
+   "divisor": 10.89163622836
+  }
+ },
+ "AM_R_Earring": {
+  "Angle.0.X+": {
+   "expression": "(t)*28.06013719757",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]"
+   },
+   "divisor": 28.06013719757
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*11.14181829346",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]"
+   },
+   "divisor": 11.14181829346
+  }
+ },
+ "AM_R_Sleeve.L": {
+  "Angle.0.X+": {
+   "expression": "(t)*36.60800073029",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[1]"
+   },
+   "divisor": 36.60800073029
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*12.03200099634",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[1]"
+   },
+   "divisor": 12.03200099634
+  }
+ },
+ "AM_R_Palm.L": {
+  "Angle.0.X+": {
+   "expression": "(t)*62.79167823091",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[1]"
+   },
+   "divisor": 62.79167823091
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*19.71199787842",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[1]"
+   },
+   "divisor": 19.71199787842
+  }
+ },
+ "AM_R_Arm.L": {
+  "Angle.0.X+": {
+   "expression": "(t)*51.71200088325",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[1]"
+   },
+   "divisor": 51.71200088325
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*21.50400203928",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[1]"
+   },
+   "divisor": 21.50400203928
+  }
+ },
+ "AM_R_Shorts": {
+  "Angle.0.X-": {
+   "expression": "(t)*-37.32884215703",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": -37.32884215703
+  },
+  "Angle.0.Z-": {
+   "expression": "(t)*-13.53880738200",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": -13.538807382
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*11.00800000000",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": 11.008
+  }
+ },
+ "AM_R_Body": {
+  "Angle.0.X+": {
+   "expression": "(t)*30.46400003494",
+   "variables": {
+    "t": "pose.bones[\"MaterialFrame\"].location[1]"
+   },
+   "divisor": 30.46400003494
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*23.55200076343",
+   "variables": {
+    "t": "pose.bones[\"MaterialFrame\"].location[1]"
+   },
+   "divisor": 23.55200076343
+  }
+ },
+ "AM_R_Head.S": {
+  "Angle.0.X+": {
+   "expression": "(t)*29.98847270175",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]"
+   },
+   "divisor": 29.98847270175
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*11.26399992576",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]"
+   },
+   "divisor": 11.26399992576
+  }
+ },
+ "AM_R_Palm.R": {
+  "Angle.0.X+": {
+   "expression": "(t)*43.62240103975",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[1]"
+   },
+   "divisor": 43.62240103975
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*25.21600331055",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[1]"
+   },
+   "divisor": 25.21600331055
+  }
+ },
+ "AM_R_Arm.R": {
+  "Angle.0.X+": {
+   "expression": "(t)*19.71199980260",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[1]"
+   },
+   "divisor": 19.7119998026
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*34.30400114082",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[1]"
+   },
+   "divisor": 34.30400114082
+  },
+  "Spring.CoverX": {
+   "expression": "128*w",
+   "variables": {
+    "w": "pose.bones[\"Bust.Follow\"].location[0]"
+   },
+   "divisor": 128.0
+  },
+  "Spring.CoverZ": {
+   "expression": "128*(w+0.23*abs(w))",
+   "variables": {
+    "w": "pose.bones[\"Bust.Follow\"].location[1]"
+   },
+   "divisor": 128.0
+  },
+  "Spring.CoverRim": {
+   "expression": "128*(w+0.23*abs(w))",
+   "variables": {
+    "w": "pose.bones[\"Bust.Shape\"].location[1]"
+   },
+   "divisor": 128.0
+  }
+ },
+ "AM_R_Prop": {
+  "Angle.0.X+": {
+   "expression": "(t)*72.97535804048",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[1]"
+   },
+   "divisor": 72.97535804048
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*24.95999897705",
+   "variables": {
+    "t": "pose.bones[\"Turn.Arms\"].location[1]"
+   },
+   "divisor": 24.95999897705
+  }
+ },
+ "AM_R_Band.L": {
+  "Angle.0.X-": {
+   "expression": "(t)*-36.15032611600",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": -36.150326116
+  },
+  "Angle.0.Z-": {
+   "expression": "(t)*-5.54641565913",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": -5.54641565913
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*4.85973906856",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": 4.85973906856
+  }
+ },
+ "AM_R_Shoe.L": {
+  "Angle.0.X-": {
+   "expression": "(t)*-14.32285796658",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[1]"
+   },
+   "divisor": -14.32285796658
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*4.35200000003",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[1]"
+   },
+   "divisor": 4.35200000003
+  }
+ },
+ "AM_R_Shoe.R": {
+  "Angle.0.X+": {
+   "expression": "(t)*35.07199991843",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[1]"
+   },
+   "divisor": 35.07199991843
+  },
+  "Angle.0.Z-": {
+   "expression": "(t)*-4.35200004329",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[1]"
+   },
+   "divisor": -4.35200004329
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*1.02662841133",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[1]"
+   },
+   "divisor": 1.02662841133
+  }
+ },
+ "AM_R_Sock.L": {
+  "Angle.0.X-": {
+   "expression": "(t)*-14.46187852276",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[1]"
+   },
+   "divisor": -14.46187852276
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*4.35200000000",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[1]"
+   },
+   "divisor": 4.352
+  }
+ },
+ "AM_R_Sock.R": {
+  "Angle.0.X+": {
+   "expression": "(t)*23.04511888706",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[1]"
+   },
+   "divisor": 23.04511888706
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*1.02400000000",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[1]"
+   },
+   "divisor": 1.024
+  }
+ },
+ "AM_R_Leg.L": {
+  "Angle.0.X-": {
+   "expression": "(t)*-41.28581332385",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": -41.28581332385
+  },
+  "Angle.0.X+": {
+   "expression": "(t)*0.49283736555",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": 0.49283736555
+  },
+  "Angle.0.Z-": {
+   "expression": "(t)*-5.54622151261",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": -5.54622151261
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*8.76173659358",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": 8.76173659358
+  },
+  "Angle.1.X-": {
+   "expression": "(t)*-16.19200089380",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[1]"
+   },
+   "divisor": -16.1920008938
+  },
+  "Angle.1.X+": {
+   "expression": "(t)*0.32373476662",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[1]"
+   },
+   "divisor": 0.32373476662
+  },
+  "Angle.1.Z-": {
+   "expression": "(t)*-0.39806566489",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[1]"
+   },
+   "divisor": -0.39806566489
+  },
+  "Angle.1.Z+": {
+   "expression": "(t)*4.35200000000",
+   "variables": {
+    "t": "pose.bones[\"Step.L\"].location[1]"
+   },
+   "divisor": 4.352
+  }
+ },
+ "AM_R_Leg.R": {
+  "Angle.0.X-": {
+   "expression": "(t)*-43.69919992982",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": -43.69919992982
+  },
+  "Angle.0.X+": {
+   "expression": "(t)*23.77190952164",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": 23.77190952164
+  },
+  "Angle.0.Z-": {
+   "expression": "(t)*-0.51199993872",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": -0.51199993872
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*0.02804275203",
+   "variables": {
+    "t": "pose.bones[\"Turn.Hips\"].location[1]"
+   },
+   "divisor": 0.02804275203
+  },
+  "Angle.1.X+": {
+   "expression": "(t)*22.24703743566",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[1]"
+   },
+   "divisor": 22.24703743566
+  },
+  "Angle.1.Z-": {
+   "expression": "(t)*-0.09661368168",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[1]"
+   },
+   "divisor": -0.09661368168
+  },
+  "Angle.1.Z+": {
+   "expression": "(t)*1.01801983788",
+   "variables": {
+    "t": "pose.bones[\"Step.R\"].location[1]"
+   },
+   "divisor": 1.01801983788
+  }
+ },
+ "AM_R_Hair.Side": {
+  "Angle.0.X+": {
+   "expression": "(t)*29.92560424099",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]"
+   },
+   "divisor": 29.92560424099
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*11.18254538863",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]"
+   },
+   "divisor": 11.18254538863
+  }
+ },
+ "AM_R_Hair.Bangs": {
+  "Angle.0.X+": {
+   "expression": "(t)*31.23200000000",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]"
+   },
+   "divisor": 31.232
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*11.21163626998",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]"
+   },
+   "divisor": 11.21163626998
+  }
+ },
+ "AM_R_Hair.Edge.R": {
+  "Angle.0.X+": {
+   "expression": "(t)*31.23200000000",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]"
+   },
+   "divisor": 31.232
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*11.22327283059",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]"
+   },
+   "divisor": 11.22327283059
+  }
+ },
+ "AM_R_Hair.Back": {
+  "Angle.0.X+": {
+   "expression": "(t)*30.76659446323",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]"
+   },
+   "divisor": 30.76659446323
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*11.26981803267",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]"
+   },
+   "divisor": 11.26981803267
+  }
+ },
+ "AM_R_Hair.Edge.L": {
+  "Angle.0.X+": {
+   "expression": "(t)*28.21793087551",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]"
+   },
+   "divisor": 28.21793087551
+  },
+  "Angle.0.Z+": {
+   "expression": "(t)*11.27563648637",
+   "variables": {
+    "t": "pose.bones[\"Turn.Head\"].location[1]"
+   },
+   "divisor": 11.27563648637
+  }
+ }
+}

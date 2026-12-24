@@ -1,0 +1,79 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "hold": 24,
+  "filmWidth": 36,
+  "focalLength": 26,
+  "eyeHeight": 2.62,
+  "white": false,
+  "smoke": false,
+  "environmentOnly": true,
+  "camera": {
+    "sourceSize": [
+      2720,
+      1530
+    ],
+    "speed": 6.35,
+    "hidden": [
+      "Lark",
+      "Strip0_Retired",
+      "Strip0_Contact",
+      "Strip0_Glass",
+      "Strip0_SalvageTrim",
+      "Strip1_Retired",
+      "Strip1_Contact",
+      "Strip1_Glass",
+      "Strip1_SalvageTrim",
+      "Strip2_Retired",
+      "Strip2_Contact",
+      "Strip2_Glass",
+      "Strip2_SalvageTrim",
+      "Strip3_Retired",
+      "Strip3_Contact",
+      "Strip3_SalvageTrim"
+    ],
+    "eye": [
+      0,
+      2.62,
+      0
+    ],
+    "direction": [
+      0,
+      0,
+      -1
+    ],
+    "projection": [
+      1.4444444444444444,
+      0,
+      0,
+      0,
+      0,
+      2.5679012345679015,
+      0,
+      0,
+      0,
+      0,
+      -1.0003333888981498,
+      -1,
+      0,
+      0,
+      -0.20003333888981498,
+      0
+    ],
+    "verticalFov": 42.55417341315535,
+    "focalPixels": 1964.4444444444443
+  },
+  "video": {
+    "decoded": 120,
+    "seconds": 5,
+    "audio": false
+  },
+  "input": "public/street/frostline.glb",
+  "inputSha256": "c57b27aaac29c98897a25a78d253fa33a3244419e248de56e65488e2bde7c53f",
+  "request": "/street/frostline.glb",
+  "reference": "live2d/Scenes/Frostline/Source/Frostline.jpg",
+  "referenceSha256": "18907b1392a8bc0dfa285e782e9ba542394287ce30f003b108c57c6959cbb64f",
+  "endDistance": 25.4,
+  "errors": []
+}

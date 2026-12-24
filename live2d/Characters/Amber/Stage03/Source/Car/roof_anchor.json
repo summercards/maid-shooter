@@ -1,0 +1,16 @@
+{
+  "frame": 1061,
+  "xyz": [
+    -0.46466618793442915,
+    0.9454550035352431,
+    1.8108
+  ],
+  "normal": [
+    0,
+    0,
+    1
+  ],
+  "space": "AmberRoof",
+  "reference": "V107 / camera-facing sheet",
+  "units_per_pixel": 0.00218
+}

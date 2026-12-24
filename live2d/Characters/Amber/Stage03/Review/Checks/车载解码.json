@@ -1,0 +1,23 @@
+{
+  "Amber_原车与固定接触_15s.mp4": {
+    "frames": 360,
+    "fps": 24,
+    "duration": 15.0,
+    "sha256": "d21d5f6d89481f8e69beb24a368f3bd3268a7b0f02c5f204fb14c430f4d28e25",
+    "decoded": "1133adc4c1357d8fee16ca5d39c75232537379191d0ba2f804babef6370c0c41"
+  },
+  "左待机_回挂近景_5s.mp4": {
+    "frames": 120,
+    "fps": 24,
+    "duration": 5.0,
+    "sha256": "0fe876d6b7d62a746f66f8a6158879da7a0b3aa8bd32c127d3e5a069a2616114",
+    "decoded": "dfd749343e028f5e916d64e199b687b06800ef8cdf500286beba9d5a0ba9afd4"
+  },
+  "原车切换_原速.mp4": {
+    "frames": 46,
+    "fps": 24,
+    "duration": 1.9166666666666667,
+    "sha256": "1d16b2467ce8a77fd5d8500667eae81ff51a86cebb588c93cdc2e5a2b6b00cf8",
+    "decoded": "3dc98eb5f0d35ed6f54e2d67113f7c73ed83f0df4349745a04785b403127391a"
+  }
+}

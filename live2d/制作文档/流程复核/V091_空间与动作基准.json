@@ -1,0 +1,251 @@
+{
+  "base": "Maid_Base.blend",
+  "world_matrix": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "unit": [
+    "METRIC",
+    1.0
+  ],
+  "rest_bone_heads_BU": {
+    "Root": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Foot.L": [
+      -0.508721,
+      -0.07,
+      0.0860945
+    ],
+    "Foot.R": [
+      0.6352788,
+      -0.07,
+      0.0760945
+    ],
+    "Hips": [
+      0.0059092,
+      -0.07,
+      1.202383
+    ],
+    "Chest": [
+      0.3733861,
+      -0.07,
+      1.2090646
+    ],
+    "Head": [
+      0.5121465,
+      -0.07,
+      1.4656261
+    ]
+  },
+  "review_camera": {
+    "world_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -0.23408
+      ],
+      [
+        0.0,
+        -0.0,
+        -1.0,
+        -6.0
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        0.83749
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "type": "ORTHO",
+    "ortho_scale": 3.3440001010894775,
+    "shift": [
+      0.0,
+      0.0
+    ],
+    "resolution": [
+      1672,
+      941,
+      100
+    ],
+    "pixel_aspect": [
+      1.0,
+      1.0
+    ]
+  },
+  "clips": {
+    "Idle_Left": {
+      "fps": 24.0,
+      "scene": [
+        1,
+        37
+      ],
+      "action_range": [
+        1.0,
+        37.0
+      ],
+      "local_actions": [
+        "Idle_Left"
+      ]
+    },
+    "Idle_Back": {
+      "fps": 24.0,
+      "scene": [
+        1,
+        37
+      ],
+      "action_range": [
+        1.0,
+        37.0
+      ],
+      "local_actions": [
+        "Idle_Back"
+      ]
+    },
+    "Idle_Right": {
+      "fps": 24.0,
+      "scene": [
+        1,
+        37
+      ],
+      "action_range": [
+        1.0,
+        37.0
+      ],
+      "local_actions": [
+        "Idle_Right"
+      ]
+    },
+    "Fire_Left": {
+      "fps": 24.0,
+      "scene": [
+        1,
+        12
+      ],
+      "action_range": [
+        1.0,
+        12.0
+      ],
+      "local_actions": [
+        "Fire_Left"
+      ]
+    },
+    "Fire_Back": {
+      "fps": 24.0,
+      "scene": [
+        1,
+        12
+      ],
+      "action_range": [
+        1.0,
+        12.0
+      ],
+      "local_actions": [
+        "Fire_Back"
+      ]
+    },
+    "Fire_Right": {
+      "fps": 24.0,
+      "scene": [
+        1,
+        12
+      ],
+      "action_range": [
+        1.0,
+        12.0
+      ],
+      "local_actions": [
+        "Fire_Right"
+      ]
+    },
+    "Turn_Left_Back": {
+      "fps": 24.0,
+      "scene": [
+        1,
+        55
+      ],
+      "action_range": [
+        1.0,
+        55.0
+      ],
+      "local_actions": [
+        "Turn_Left_Back"
+      ]
+    },
+    "Turn_Back_Right": {
+      "fps": 24.0,
+      "scene": [
+        1,
+        55
+      ],
+      "action_range": [
+        1.0,
+        55.0
+      ],
+      "local_actions": [
+        "Turn_Back_Right"
+      ]
+    },
+    "Settle_Left": {
+      "fps": 24.0,
+      "scene": [
+        1,
+        35
+      ],
+      "action_range": [
+        1.0,
+        35.0
+      ],
+      "local_actions": [
+        "Settle_Left"
+      ]
+    },
+    "Settle_Right": {
+      "fps": 24.0,
+      "scene": [
+        1,
+        35
+      ],
+      "action_range": [
+        1.0,
+        35.0
+      ],
+      "local_actions": [
+        "Settle_Right"
+      ]
+    }
+  },
+  "errors": []
+}

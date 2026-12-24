@@ -1,0 +1,42 @@
+{
+  "model": "gemini-nano-banana-3",
+  "base_url": "https://llm-api-proxy.hnfunny.com",
+  "endpoint": "https://llm-api-proxy.hnfunny.com/v1beta/models/gemini-nano-banana-3:generateContent",
+  "protocol": "gemini-native",
+  "returned_image_count": 1,
+  "saved_image_count": 1,
+  "outputs": [
+    "/Users/summercards/Documents/maid-shooter/live2d/Scenes/Frostline/Art/Towers.jpg"
+  ],
+  "usage": {
+    "promptTokenCount": 2573,
+    "candidatesTokenCount": 1680,
+    "totalTokenCount": 5730,
+    "trafficType": "ON_DEMAND",
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 2240
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 333
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1680
+      }
+    ],
+    "thoughtsTokenCount": 1477
+  },
+  "response_id": "rSsra6bvBq33rtoPzPLXqQY",
+  "output_format_adjustments": [
+    {
+      "requested": "/Users/summercards/Documents/maid-shooter/live2d/Scenes/Frostline/Art/Towers.png",
+      "saved": "/Users/summercards/Documents/maid-shooter/live2d/Scenes/Frostline/Art/Towers.jpg",
+      "detected": "image/jpeg"
+    }
+  ]
+}

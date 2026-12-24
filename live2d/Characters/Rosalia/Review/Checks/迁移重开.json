@@ -1,0 +1,24 @@
+{
+  "base_only": {
+    "actions": 0,
+    "meshes": 64,
+    "packed_file_images": 7,
+    "external_libraries": 0
+  },
+  "shot_and_base": {
+    "relative_library": "//../../Rosalia_Base.blend",
+    "missing_external_images": [],
+    "frame": 217,
+    "active_meshes": 19,
+    "comparison_to_review": {
+      "max_linear_rgba": 0.0,
+      "mean_linear_rgba": 0.0,
+      "fraction_channels_over_one_percent": 0.0
+    },
+    "same_cold_start": {
+      "max_linear_rgba": 0.0,
+      "mean_linear_rgba": 0.0,
+      "fraction_channels_over_one_percent": 0.0
+    }
+  }
+}

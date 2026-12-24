@@ -1,0 +1,106 @@
+{
+  "base_local_actions": 0,
+  "base_bones": 82,
+  "clips": {
+    "Idle_Left": {
+      "relative_library": "//../Rosalia_Base.blend",
+      "first_view": "L",
+      "visible_parts": 22,
+      "editable_action": "Idle_Left",
+      "range": [
+        1,
+        37
+      ]
+    },
+    "Idle_Back": {
+      "relative_library": "//../Rosalia_Base.blend",
+      "first_view": "B",
+      "visible_parts": 19,
+      "editable_action": "Idle_Back",
+      "range": [
+        1,
+        37
+      ]
+    },
+    "Idle_Right": {
+      "relative_library": "//../Rosalia_Base.blend",
+      "first_view": "R",
+      "visible_parts": 23,
+      "editable_action": "Idle_Right",
+      "range": [
+        1,
+        37
+      ]
+    },
+    "Fire_Left": {
+      "relative_library": "//../Rosalia_Base.blend",
+      "first_view": "L",
+      "visible_parts": 22,
+      "editable_action": "Fire_Left",
+      "range": [
+        1,
+        12
+      ]
+    },
+    "Fire_Back": {
+      "relative_library": "//../Rosalia_Base.blend",
+      "first_view": "B",
+      "visible_parts": 19,
+      "editable_action": "Fire_Back",
+      "range": [
+        1,
+        12
+      ]
+    },
+    "Fire_Right": {
+      "relative_library": "//../Rosalia_Base.blend",
+      "first_view": "R",
+      "visible_parts": 23,
+      "editable_action": "Fire_Right",
+      "range": [
+        1,
+        12
+      ]
+    },
+    "Turn_Left_Back": {
+      "relative_library": "//../Rosalia_Base.blend",
+      "first_view": "L",
+      "visible_parts": 22,
+      "editable_action": "Turn_Left_Back",
+      "range": [
+        1,
+        55
+      ]
+    },
+    "Turn_Back_Right": {
+      "relative_library": "//../Rosalia_Base.blend",
+      "first_view": "B",
+      "visible_parts": 19,
+      "editable_action": "Turn_Back_Right",
+      "range": [
+        1,
+        55
+      ]
+    },
+    "Settle_Left": {
+      "relative_library": "//../Rosalia_Base.blend",
+      "first_view": "L",
+      "visible_parts": 22,
+      "editable_action": "Settle_Left",
+      "range": [
+        1,
+        35
+      ]
+    },
+    "Settle_Right": {
+      "relative_library": "//../Rosalia_Base.blend",
+      "first_view": "R",
+      "visible_parts": 23,
+      "editable_action": "Settle_Right",
+      "range": [
+        1,
+        35
+      ]
+    }
+  }
+}

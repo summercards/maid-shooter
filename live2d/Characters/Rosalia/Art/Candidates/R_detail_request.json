@@ -1,0 +1,12 @@
+{
+  "model": "gemini-nano-banana-3",
+  "prompt": "Return a single registered transparent cutout of only the character’s flowing lavender hair and its rose-and-black bow, copied from the input sprite. Keep the original canvas, scale and placement. All other body parts, clothing and the background should be fully transparent. Game animation layer, RGBA PNG.",
+  "inputs": [
+    "R_clean.png"
+  ],
+  "additional": [
+    "--thinking-level",
+    "high"
+  ],
+  "target": "R_hair.png"
+}

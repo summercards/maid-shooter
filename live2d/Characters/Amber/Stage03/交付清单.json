@@ -1,0 +1,1955 @@
+{
+  "character": "Amber",
+  "stage": "03",
+  "blender": "5.2.2 LTS",
+  "files": {
+    "Amber_Base.blend": {
+      "bytes": 5817853,
+      "sha256": "6fa3f2f8921cdf11838f68e68202adf40f3587c2a3f02889a0ea142ad502ea7d"
+    },
+    "Animations/Fire_Back.blend": {
+      "bytes": 222460,
+      "sha256": "8e73049b6fe143b5b3c4bc9e65c7639ebda18e5bc70160881fb65b10602d3978"
+    },
+    "Animations/Fire_Left.blend": {
+      "bytes": 220528,
+      "sha256": "51646005a1a5546b0c3764f7ed7ec72400c301cc5ab165a007804997b70b2a43"
+    },
+    "Animations/Fire_Right.blend": {
+      "bytes": 225287,
+      "sha256": "0a95fc6ce5f59db60b54619dbc13e8f71922e711c412014f5638cd73f61607f5"
+    },
+    "Animations/Idle_Back.blend": {
+      "bytes": 226865,
+      "sha256": "7e4e96f68a8be3413be29a0ef4fb98baa28a763a524154263338e25ea1df8c15"
+    },
+    "Animations/Idle_Left.blend": {
+      "bytes": 227791,
+      "sha256": "61756c5f45867d0384f9c180a2ee02052decb630a3ccb2f66a776a7beaf6f1a7"
+    },
+    "Animations/Idle_Right.blend": {
+      "bytes": 232854,
+      "sha256": "71eddeb788dfa256df1cf72b3c11ccbd823acdb5b1b26402a84efd6f72297c1b"
+    },
+    "Animations/Settle_Left.blend": {
+      "bytes": 223553,
+      "sha256": "f5578d7823cc2fd7760747db9feadeccda74535a92b2ffb992e07d11f61ee123"
+    },
+    "Animations/Settle_Right.blend": {
+      "bytes": 227759,
+      "sha256": "c9cd9799c6f18d4bba45eba489bcddf649c8dd27439cc5163b6965d5f6db73f1"
+    },
+    "Animations/Turn_Back_Right.blend": {
+      "bytes": 231379,
+      "sha256": "f1ae31a4c832911ab8e5690b6a140d8a614593bb3dc7e11e3dfba71e0224e173"
+    },
+    "Animations/Turn_Left_Back.blend": {
+      "bytes": 224305,
+      "sha256": "237f032849955775ed97dac612deba5ec1ae172ba085b3f0446d90113ee4ec8c"
+    },
+    "Art/B.ora": {
+      "bytes": 837204,
+      "sha256": "edd29f81f7c81b47a245e63160d5ed04f70c3a285cc037d8291f2dd9ec4a6e2a"
+    },
+    "Art/B_Hair.ora": {
+      "bytes": 3626128,
+      "sha256": "963b3754c5170945028283612bf21759c6c84aaa5f28318e91af113fb6dbe10b"
+    },
+    "Art/B_ID.png": {
+      "bytes": 41470,
+      "sha256": "e66716b3c106f53c88e688e78eee8e77c620a2aa254af38c1aa18b9c4f21d8c6"
+    },
+    "Art/L.ora": {
+      "bytes": 1060299,
+      "sha256": "880eaf701596a991f84e954b9ff053494da35ade6c38c6e4d394f743c2607e16"
+    },
+    "Art/L_Hair.ora": {
+      "bytes": 3444449,
+      "sha256": "5d053076d18035681030f92bf9ed3d9c4f1fc926ca6c194c86080cb7a48c2493"
+    },
+    "Art/L_ID.png": {
+      "bytes": 57081,
+      "sha256": "c5b1416ec421336f0123bff1167dcb9b6937b15d26af54478669295b6a2d9dea"
+    },
+    "Art/Layers/B_Arm.R.png": {
+      "bytes": 6303,
+      "sha256": "990ccfdb017b34f545eef07558437de098844f12a624e6943b041736b04b6eaa"
+    },
+    "Art/Layers/B_Bag.L.png": {
+      "bytes": 8843,
+      "sha256": "037a4f1dbc805dee49bdbe59b7b6bb8fb453fbe74d8afcc548277227887ff9f8"
+    },
+    "Art/Layers/B_Bag.R.png": {
+      "bytes": 8664,
+      "sha256": "5f21d72abc2024a14c678661837837b52633add6522fbf1a1e652bdab87c4e96"
+    },
+    "Art/Layers/B_Band.L.png": {
+      "bytes": 6098,
+      "sha256": "3b6e7d6468c90c18994020b5e54fe3814f530de122d197d73726fc462fba9d25"
+    },
+    "Art/Layers/B_Body.png": {
+      "bytes": 27072,
+      "sha256": "da7ddd0a53d71276fbd573e750ea64e7207d08c3796b7e58bfd0636b63cb1bbe"
+    },
+    "Art/Layers/B_Buckle.L.png": {
+      "bytes": 2208,
+      "sha256": "9c85d59d31505328a01eb225fd4202709cdf80b8bd3faf3da51d2de2b7cf4e74"
+    },
+    "Art/Layers/B_Buckle.R.png": {
+      "bytes": 2565,
+      "sha256": "6a180f2fb82e2642be3c59d81040de4d5ccc79fcafa23aa891861ed244699026"
+    },
+    "Art/Layers/B_Earring.png": {
+      "bytes": 368,
+      "sha256": "70a6dc2488b4237fa761cc04e9853f3f0ebfe6e3afe26e9097e59c982e0bb6db"
+    },
+    "Art/Layers/B_Flap.L.png": {
+      "bytes": 2872,
+      "sha256": "2ea12005ea04e58b2a7e4bda725af9fc9db95be2d15eb76d1472d52c07b463de"
+    },
+    "Art/Layers/B_Flap.R.png": {
+      "bytes": 3617,
+      "sha256": "80e7da7937be1a35475e3da17018fcbc7c83a231706ad6e4d97e31e3307409be"
+    },
+    "Art/Layers/B_Goggles.png": {
+      "bytes": 3725,
+      "sha256": "b457ef2c90e53567821aaa58061497dd20c677e6656a5e42c463717e5f7af804"
+    },
+    "Art/Layers/B_Hair.Back.png": {
+      "bytes": 37029,
+      "sha256": "5e690a17705ef5e9933c3a34b24197ef67fbf5e57ea90ea7029941f4da362dc1"
+    },
+    "Art/Layers/B_Hair.Edge.L.png": {
+      "bytes": 12743,
+      "sha256": "8181a0cb91423c3940255eeef41fcc820e3ecbcb63a417d315b1fe33ecc5843b"
+    },
+    "Art/Layers/B_Hair.Edge.R.png": {
+      "bytes": 13920,
+      "sha256": "694acac98557e723f3da21ff865785ccfda8be0484362afd4bc9643eda408fb9"
+    },
+    "Art/Layers/B_Head.S.png": {
+      "bytes": 13947,
+      "sha256": "d4e07cafc46d0bb24364a16a1a47547bfed18be74a5bab3a36a38ff9cd535c3f"
+    },
+    "Art/Layers/B_Leg.L.png": {
+      "bytes": 62821,
+      "sha256": "8b62806bef95adf08772469d80a4ddbc2f86c65a6e2773ecda9bf71bb22da548"
+    },
+    "Art/Layers/B_Leg.R.png": {
+      "bytes": 71285,
+      "sha256": "98108d11c79b879f9cc6a5c8b0b1c5fe90bb5de178046b490ff286706e53a44e"
+    },
+    "Art/Layers/B_Shoe.L.png": {
+      "bytes": 26442,
+      "sha256": "5d45366e0206037eabb9c0b09ac17995380506bf561275818e7c9c585a435cd6"
+    },
+    "Art/Layers/B_Shoe.R.png": {
+      "bytes": 23540,
+      "sha256": "b31600ad306b2bcbe2af9155a3b950562d9406f7322d1e26e1e68b1d21235b09"
+    },
+    "Art/Layers/B_Shorts.png": {
+      "bytes": 72448,
+      "sha256": "59b09dae5a4d642ffa1e237180bc0dc2e21121e031a3686b2389a1186edf58ec"
+    },
+    "Art/Layers/B_Sleeve.R.png": {
+      "bytes": 7410,
+      "sha256": "0e40236dbc680e5e7c18ac6335dedb197a066a65570b7e0e4b22e3712faa61ea"
+    },
+    "Art/Layers/B_Sock.L.png": {
+      "bytes": 8744,
+      "sha256": "7c50b6b67a998e47c4789e2826f1490fe4116f4cd0b6d943bcde9291a0f38f11"
+    },
+    "Art/Layers/B_Sock.R.png": {
+      "bytes": 8347,
+      "sha256": "489d66620638eea0187e63baf149fe91cd3a900ee97f378a8378e3571212fef6"
+    },
+    "Art/Layers/L_Arm.R.png": {
+      "bytes": 19182,
+      "sha256": "b6364f4b6a1ede699ab1fdce8c54391e4bcde3e054ccbf2365dda4c9b6c90b62"
+    },
+    "Art/Layers/L_Bag.L.png": {
+      "bytes": 7170,
+      "sha256": "587e7bf671ed8931ed4bcca34cb75c2d614a1639a89d55f848f5cf1e0732df38"
+    },
+    "Art/Layers/L_Bag.R.png": {
+      "bytes": 9607,
+      "sha256": "4dfd03c42d4527c940c63405fd3397a07a628549e58dc4323c56c1e820d36f7a"
+    },
+    "Art/Layers/L_Band.L.png": {
+      "bytes": 6081,
+      "sha256": "bcc25f1979c8abe46bb579ce49ef118097178f58a09c6384a7ba0ebf4d178909"
+    },
+    "Art/Layers/L_Body.png": {
+      "bytes": 37350,
+      "sha256": "7ce3f2a0aaefc534294b3cd42a97a82071a835ce65ef74ddf6dfc7d87ba897c7"
+    },
+    "Art/Layers/L_Buckle.L.png": {
+      "bytes": 649,
+      "sha256": "da4bdae621147661817fc45d260d720610aa456b4bf33aba1559a76f6102d53c"
+    },
+    "Art/Layers/L_Buckle.R.png": {
+      "bytes": 1299,
+      "sha256": "e0c9c71e547ed8f83dad57fd143be5a2c43a64aa318ad3efae565bbdb9043aeb"
+    },
+    "Art/Layers/L_Clip.png": {
+      "bytes": 1427,
+      "sha256": "f0c9603c99d000da92559eabba8d2ec9a3f18af5e326cfa01f7836be1ddbe523"
+    },
+    "Art/Layers/L_Earring.png": {
+      "bytes": 662,
+      "sha256": "12da27292257f1c634d97b52802a72d1ab3b42beb06d4c5969d51f12ceba1cd2"
+    },
+    "Art/Layers/L_Flap.L.png": {
+      "bytes": 6256,
+      "sha256": "7a0be3173da3d2f6c3c85ad44d3df2389c94039683150269c7c01734581e367f"
+    },
+    "Art/Layers/L_Flap.R.png": {
+      "bytes": 5222,
+      "sha256": "bf29dbab08b1aed86d94d22081aec571183794b340617b9a559351ab364e1a80"
+    },
+    "Art/Layers/L_Goggles.png": {
+      "bytes": 7187,
+      "sha256": "ddb94340e0c82752c59f5af572de6ce122e4671f95e48d4ef5485581acdba8ef"
+    },
+    "Art/Layers/L_Hair.Back.png": {
+      "bytes": 44405,
+      "sha256": "b144d3dd1799aee7e5dc7dfc3a970962d1d2414093bf31d46ffa1a6d91cff3bb"
+    },
+    "Art/Layers/L_Hair.Bangs.png": {
+      "bytes": 20009,
+      "sha256": "fccc486a90723eb94e0e4705221830edc7463773aeb27db3090b06972b354a82"
+    },
+    "Art/Layers/L_Hair.Crown.png": {
+      "bytes": 2351,
+      "sha256": "8ad2cd581a9901cddaf71c717141e2bb9756da523908552fdc362ec41b3df817"
+    },
+    "Art/Layers/L_Hair.Edge.L.png": {
+      "bytes": 27259,
+      "sha256": "a6c5feaed61f83ccc8c5d20a905218c80654281d0dcd736463bc1804ba07508a"
+    },
+    "Art/Layers/L_Hair.Edge.R.png": {
+      "bytes": 6169,
+      "sha256": "7d8ae6ccb17bf88131a68163c114a9a6ff1b19c22b972b3ef85687bb290720b9"
+    },
+    "Art/Layers/L_Hair.Side.png": {
+      "bytes": 7729,
+      "sha256": "75b27cc30587c3474f1aca453b12e52868ce05be1cd9cf74376374b1923994fd"
+    },
+    "Art/Layers/L_Head.S.png": {
+      "bytes": 19733,
+      "sha256": "02e3687d46961cb3811c673bcc12eeeb3ded9ed044c082f1358decbbaf98c294"
+    },
+    "Art/Layers/L_Leg.L.png": {
+      "bytes": 70370,
+      "sha256": "686d8bed576ed00e0dae040a58543d57b3d3c6a70a5dcfd2c5d6c438930cd572"
+    },
+    "Art/Layers/L_Leg.R.png": {
+      "bytes": 79892,
+      "sha256": "e3a016ed662868ea99da6e3b502f63632ae951c97b29190b09fa733870c6b4f3"
+    },
+    "Art/Layers/L_Palm.L.png": {
+      "bytes": 1835,
+      "sha256": "d7fba6c22f6df3e8e017d7b6011c6a87814d6f1d3226ef678560a6738011568d"
+    },
+    "Art/Layers/L_Palm.R.png": {
+      "bytes": 6926,
+      "sha256": "248ddf3b630cbdecf9bf96fb85db99441d7c8b4bada451056bc737ed435a640b"
+    },
+    "Art/Layers/L_Prop.png": {
+      "bytes": 33129,
+      "sha256": "290de135bec60129b82cc0150a82487ecc5e9bc863673ca3aaa31f650e739455"
+    },
+    "Art/Layers/L_Shoe.L.png": {
+      "bytes": 29361,
+      "sha256": "fb23d45e862a7afbee5a012f5d64a3f1c6cc40b740f7c231bd7869602baad007"
+    },
+    "Art/Layers/L_Shoe.R.png": {
+      "bytes": 29411,
+      "sha256": "f71df247ece9f170a20ccc0c07af92e3ba65f9ed6fc7bdc2f05011698602d509"
+    },
+    "Art/Layers/L_Shorts.png": {
+      "bytes": 56626,
+      "sha256": "394bea989fa6e46a96e202665cc593d2912a9f4c30dbe5a05558811c73a97e1f"
+    },
+    "Art/Layers/L_Sleeve.R.png": {
+      "bytes": 12471,
+      "sha256": "ea7d029c37fed47ea4665418adfbbcaabf17b7d8aa5ce58b68432e59cde2f739"
+    },
+    "Art/Layers/L_Sock.L.png": {
+      "bytes": 6560,
+      "sha256": "6a0168a3457a7d06d4a76b075d0ecc787b25648eec1d09a55463dce780fab2f9"
+    },
+    "Art/Layers/L_Sock.R.png": {
+      "bytes": 6084,
+      "sha256": "5eb6d5b49e25e9b6f94736874a9f2eaf25c63b3d52d8ef187d741a0e01a0c375"
+    },
+    "Art/Layers/R_Arm.L.png": {
+      "bytes": 12118,
+      "sha256": "0aaf10fd9ca56979f1203570b5bcc36afe8de1c315484956fa5e74279e4f515a"
+    },
+    "Art/Layers/R_Arm.R.png": {
+      "bytes": 1188,
+      "sha256": "b7ddfed7d7dd9c8d2bf001b013d7226ff4a0e9bf936432c8093cebc771b73730"
+    },
+    "Art/Layers/R_Bag.L.png": {
+      "bytes": 10124,
+      "sha256": "39b3a90ddea5f2bf49e864653c36d8f0c41f202e53da2c81ac284ba742d12016"
+    },
+    "Art/Layers/R_Bag.R.png": {
+      "bytes": 3790,
+      "sha256": "224419c18f725a4f642a83dcc8f498b9274e65f6ac5b3481d67f0dc98a039d3f"
+    },
+    "Art/Layers/R_Band.L.png": {
+      "bytes": 8997,
+      "sha256": "b6bb7baecbc40feda1fd360db98e79daafa51fd092cd47979b3389f3546dd219"
+    },
+    "Art/Layers/R_Body.png": {
+      "bytes": 41050,
+      "sha256": "4f83e8cde9a07525926698678451b08313d51f87bd0e58182fed020d098ab186"
+    },
+    "Art/Layers/R_Buckle.L.png": {
+      "bytes": 3541,
+      "sha256": "8856d31dba2e01aca133bbc83d0479c4c961b0b5f07aede26bfcd018147006e1"
+    },
+    "Art/Layers/R_Buckle.R.png": {
+      "bytes": 1054,
+      "sha256": "379d1150842d7256e61a81f2940defe51b299a8cedc8bae974e31e7defb46617"
+    },
+    "Art/Layers/R_Clip.png": {
+      "bytes": 810,
+      "sha256": "2ec18831a206b2307a27df586cbb522f75a6d59ffde14c29459f834cbb5893f2"
+    },
+    "Art/Layers/R_Earring.png": {
+      "bytes": 793,
+      "sha256": "a9433db935586345c2fafd4a4948b629e14ae4d8e2f8d9fee49fc15af3dcb30e"
+    },
+    "Art/Layers/R_Flap.L.png": {
+      "bytes": 4626,
+      "sha256": "d95084715a4a5aff02e73c17528ab7a9bc72a8ff96df871f8aadade66c090482"
+    },
+    "Art/Layers/R_Flap.R.png": {
+      "bytes": 5324,
+      "sha256": "3097ff98d2d2cabcf623d7fe28b7f1b42468d5f05fe4f93b99f7f21eedc879e2"
+    },
+    "Art/Layers/R_Goggles.png": {
+      "bytes": 4034,
+      "sha256": "2abec93641c4667f6164943be5815345af458a6064870e6f8c190ffa49946042"
+    },
+    "Art/Layers/R_Hair.Back.png": {
+      "bytes": 34553,
+      "sha256": "a4f72bdf3716a41516f5ec6fc127c7c832367bacd17f9141e204b63f48b85d1d"
+    },
+    "Art/Layers/R_Hair.Bangs.png": {
+      "bytes": 8488,
+      "sha256": "322faba577faed4e14e910f8e2d594246cfc0d54e8c787b714812ef78f50da49"
+    },
+    "Art/Layers/R_Hair.Edge.L.png": {
+      "bytes": 5726,
+      "sha256": "fd53befe0f139f1f07e66c35eb6c30f986ce657832d766cde04dcdef9954ae81"
+    },
+    "Art/Layers/R_Hair.Edge.R.png": {
+      "bytes": 10955,
+      "sha256": "f2856361aa53812fa7f3f8ea888978081f25546991ba4029e265272927e432c7"
+    },
+    "Art/Layers/R_Hair.Side.png": {
+      "bytes": 6425,
+      "sha256": "9961bc2190a8d14ceb8bda714fc600fc8a042d10e73b1d55040c7c6aa995d190"
+    },
+    "Art/Layers/R_Head.S.png": {
+      "bytes": 12097,
+      "sha256": "630adf7973e9fcd29a1f0a591d27e4eb6a1955909273429c2fb97bd9668fd1c6"
+    },
+    "Art/Layers/R_Leg.L.png": {
+      "bytes": 74666,
+      "sha256": "c6e06807d2549c268e50af2781ff9627dc1bf503913739c3b5699e7270297ac5"
+    },
+    "Art/Layers/R_Leg.R.png": {
+      "bytes": 55739,
+      "sha256": "be6efef65bcee7a625d90c5257bc9a8b7981986c2abf5a6943cdde9fe8f86236"
+    },
+    "Art/Layers/R_Palm.L.png": {
+      "bytes": 4732,
+      "sha256": "a77dcd1b4a25d5a5e46fe96b3cfeae745a371816e31739e2396440294ecd8226"
+    },
+    "Art/Layers/R_Palm.R.png": {
+      "bytes": 5940,
+      "sha256": "3de6bb0c66262519b1d0aa42a973aa61182a3308af415995c675fdf79c45c568"
+    },
+    "Art/Layers/R_Prop.png": {
+      "bytes": 20496,
+      "sha256": "200d16e12aa877de042090131de1e6053ae8135896b138cd71534c5ab320aae4"
+    },
+    "Art/Layers/R_Shoe.L.png": {
+      "bytes": 32512,
+      "sha256": "1f6471da131b352bd55eb95d0931f8f1b74edcde2189abd4d5cdcd1e44e1e745"
+    },
+    "Art/Layers/R_Shoe.R.png": {
+      "bytes": 25126,
+      "sha256": "0424e72364db71beaf1f0f886aff47c973d328b8e02185982d3488a3decb9a77"
+    },
+    "Art/Layers/R_Shorts.png": {
+      "bytes": 58629,
+      "sha256": "28b2a98513a8ad8084d06f5a3ba51a77b3bfa8d287a3c962dfb05929d619dc1e"
+    },
+    "Art/Layers/R_Sleeve.L.png": {
+      "bytes": 7223,
+      "sha256": "f0baadf7dfc0a8c7ea656a7030d0a1f3e7b08412552d73ab6119c85e3a372b29"
+    },
+    "Art/Layers/R_Sock.L.png": {
+      "bytes": 8831,
+      "sha256": "f9b7d07a5918db157b919266df87b4ac340113686b70410fb958067c3b8afe1c"
+    },
+    "Art/Layers/R_Sock.R.png": {
+      "bytes": 7247,
+      "sha256": "479dec31b1640d3533b1b8929d65266d2639dc0f6b24fa6339f5e439c35a8f1d"
+    },
+    "Art/Masks/B_Arm.R_patch.png": {
+      "bytes": 342,
+      "sha256": "b25d76da8e68e73069ad87857179905eff4a96dff4410af2cad6ca54226b86f9"
+    },
+    "Art/Masks/B_Arm.R_visible.png": {
+      "bytes": 551,
+      "sha256": "dfbf70736a2cd9dd34367b30a2e038078c31c3a3c863e64245deafb9d06a8e57"
+    },
+    "Art/Masks/B_Bag.L_patch.png": {
+      "bytes": 265,
+      "sha256": "4df6ef38c9e1eb4fcd16d9f3d0a9071e7ceb3ac996432e861b514de9ced5c817"
+    },
+    "Art/Masks/B_Bag.L_visible.png": {
+      "bytes": 561,
+      "sha256": "85bc58df4c091c7e00dc7b28e3b45f05c1af60b452077f8f12989696f6c667df"
+    },
+    "Art/Masks/B_Bag.R_patch.png": {
+      "bytes": 333,
+      "sha256": "fe7ba3199e30296acf221931699bba2da70c8df007d40a4f3a9bd6721b613bd1"
+    },
+    "Art/Masks/B_Bag.R_visible.png": {
+      "bytes": 499,
+      "sha256": "8094f56bf47d8ff6e7c9e292cfa2bd2dc3f40c7c52fb745f1d3a6bfb47b90bab"
+    },
+    "Art/Masks/B_Band.L_patch.png": {
+      "bytes": 86,
+      "sha256": "97d3b142423b7ba0a70c7bf3ca9d3bd80dbffb0bc84c12f5f594ae0b714fcce7"
+    },
+    "Art/Masks/B_Band.L_visible.png": {
+      "bytes": 517,
+      "sha256": "78c97e02c395086f3b3dfdde13a3b749695bb31ed3027a67284ced7af2afcd6e"
+    },
+    "Art/Masks/B_Body_patch.png": {
+      "bytes": 803,
+      "sha256": "46b5c437904430823b843a8ba6c07adb0d2ccd2488dbe71529ea6a620188d819"
+    },
+    "Art/Masks/B_Body_visible.png": {
+      "bytes": 895,
+      "sha256": "045259912e1b4c6f430cc2b700f17b06f1c4e8cbe66482523eb2372e251fd22b"
+    },
+    "Art/Masks/B_Buckle.L_patch.png": {
+      "bytes": 80,
+      "sha256": "89404fea0b8171ed3e215e9e66546962fce36b5e8e5370181450ece2ef2a1631"
+    },
+    "Art/Masks/B_Buckle.L_visible.png": {
+      "bytes": 205,
+      "sha256": "2607be34409bde32a2554b07b91413230a952d218c376d6d746981f007d99c63"
+    },
+    "Art/Masks/B_Buckle.R_patch.png": {
+      "bytes": 79,
+      "sha256": "02f2a355cb84be8d8d53804fe626d05f3b499d357ca67ef27c55c3c081bf900e"
+    },
+    "Art/Masks/B_Buckle.R_visible.png": {
+      "bytes": 217,
+      "sha256": "8351be685f1398e52f0ccb0734ec567bc1d57e73778eb5f57e28172b49d9ecc9"
+    },
+    "Art/Masks/B_Earring_patch.png": {
+      "bytes": 71,
+      "sha256": "8e839398ea59f2f78364717c5448e33de63cec205e921673a489c098e307603d"
+    },
+    "Art/Masks/B_Earring_visible.png": {
+      "bytes": 152,
+      "sha256": "ec89eacf9d1f4e641e8050ce25f744408bd61e7da16e5f0a9cadc06b8355a3f4"
+    },
+    "Art/Masks/B_Flap.L_patch.png": {
+      "bytes": 204,
+      "sha256": "fd9cd954976cf15be31c1198a4f9ad6a35173a0e38094f2591a1489fea253cd3"
+    },
+    "Art/Masks/B_Flap.L_visible.png": {
+      "bytes": 354,
+      "sha256": "f73506e1f0ad5b796d43b345496c058290e656b821b53d3115822bbfd501187a"
+    },
+    "Art/Masks/B_Flap.R_patch.png": {
+      "bytes": 226,
+      "sha256": "45a7e63eb2c55d4b89e3699c3a9b1fece4f1dea497b55cc08165e1e4213f218d"
+    },
+    "Art/Masks/B_Flap.R_visible.png": {
+      "bytes": 346,
+      "sha256": "26d5f492fd2f585c884d9400adc904014cf4014161f4681edab20c62fef87b8e"
+    },
+    "Art/Masks/B_Goggles_patch.png": {
+      "bytes": 86,
+      "sha256": "960095b691e46391615b92a0be8b5a60915e4317955804c8bea59f3c21c43d1d"
+    },
+    "Art/Masks/B_Goggles_visible.png": {
+      "bytes": 544,
+      "sha256": "a09ee442acb40c889f2ab88d7a406a46873e843f5dc01470ba7cc5338d79d431"
+    },
+    "Art/Masks/B_Hair.Back_patch.png": {
+      "bytes": 2233,
+      "sha256": "77ed59d47a66f46006f9f195acf8fd760f18b3a1a78cb97f1c149a0a0ff95d97"
+    },
+    "Art/Masks/B_Hair.Back_visible.png": {
+      "bytes": 3205,
+      "sha256": "95634718fe5bc4621c1dc8d7d74500d62ce0e7794505944900275dac25f9a710"
+    },
+    "Art/Masks/B_Hair.Edge.L_patch.png": {
+      "bytes": 368,
+      "sha256": "e455d6c642753a1cca68b201aae9adfd6be9088e66da1c89bc748c30af3940b2"
+    },
+    "Art/Masks/B_Hair.Edge.L_visible.png": {
+      "bytes": 2384,
+      "sha256": "87b1ac5c22056ddba40b31d1d5a481d75a14e59d89e2ebdc562df2cdabcc9e5b"
+    },
+    "Art/Masks/B_Hair.Edge.R_patch.png": {
+      "bytes": 493,
+      "sha256": "bc296be8de86ba84cd6d72d3cc21ded72d39317171119a07482e1d884cb1cbbf"
+    },
+    "Art/Masks/B_Hair.Edge.R_visible.png": {
+      "bytes": 2138,
+      "sha256": "a618308e8bff1bf3cbc65037be07abc64ac285c0c3ec9c04e0ab5c0a8298a8f7"
+    },
+    "Art/Masks/B_Head.S_patch.png": {
+      "bytes": 630,
+      "sha256": "a280440fc16e00c67580909c22d5a7c9326863899a98151fe914f604802c300a"
+    },
+    "Art/Masks/B_Head.S_visible.png": {
+      "bytes": 199,
+      "sha256": "72249be4de0b66e448b16e7cbd373c3b530bffa6de4e8ae5ae3814c78057b88e"
+    },
+    "Art/Masks/B_Leg.L_patch.png": {
+      "bytes": 1086,
+      "sha256": "2ee708c424e930bd1f0fa84df27d810ebcb6bd4236ab3a36c364cedd45efcd38"
+    },
+    "Art/Masks/B_Leg.L_visible.png": {
+      "bytes": 3689,
+      "sha256": "e6cf6b86e1345710cba482168fa8f6d70c994d7b4a09effaae55b9a6ea3cc824"
+    },
+    "Art/Masks/B_Leg.R_patch.png": {
+      "bytes": 872,
+      "sha256": "209b2d8bc7ecfe48d285d90c5cb2b3a264f25dc6d145981b06542bc2c4b75319"
+    },
+    "Art/Masks/B_Leg.R_visible.png": {
+      "bytes": 3839,
+      "sha256": "9e243d9c87db7741a822f7879dcf66cea65c1a688819fd98339a6fe39bbadbe6"
+    },
+    "Art/Masks/B_Shoe.L_patch.png": {
+      "bytes": 95,
+      "sha256": "99ff0b3aac9b9f3f257ac04938f62d1817c6fdadd2c6a4040830dc3965598968"
+    },
+    "Art/Masks/B_Shoe.L_visible.png": {
+      "bytes": 1438,
+      "sha256": "948d71c77095a3ebc365f2523a2f511da2daa2613976c05268ab054ecc90bd3a"
+    },
+    "Art/Masks/B_Shoe.R_patch.png": {
+      "bytes": 94,
+      "sha256": "209f92e5655f981c3ce857288c3ce40e95569a188b7ddf05e80c30a7b05b8b87"
+    },
+    "Art/Masks/B_Shoe.R_visible.png": {
+      "bytes": 1366,
+      "sha256": "da4a091d3f052cf42cfc72b11d89f2ffba56db26897595ed12d418e5f3172059"
+    },
+    "Art/Masks/B_Shorts_patch.png": {
+      "bytes": 673,
+      "sha256": "8cd0784ef14d526aed53c52b063ec4c2f5ccba1bf50f6912def16b39fa2400d7"
+    },
+    "Art/Masks/B_Shorts_visible.png": {
+      "bytes": 2069,
+      "sha256": "33276319b9087d1539bf738101279b7a61445687ab5d3f4e5433c36b5d272566"
+    },
+    "Art/Masks/B_Sleeve.R_patch.png": {
+      "bytes": 106,
+      "sha256": "ac84e82717a00e7e8670c0c1cda0c4669e6546ee9cd71dee5f2ad5b79ffb8c74"
+    },
+    "Art/Masks/B_Sleeve.R_visible.png": {
+      "bytes": 499,
+      "sha256": "dff3ec7865fd835a48e86a62b47e75557b587ce723f311ce103939f63dc28454"
+    },
+    "Art/Masks/B_Sock.L_patch.png": {
+      "bytes": 234,
+      "sha256": "bc596d1e4075fa0af411c23f0514ba9612821308456e77c74405e51e08c066ad"
+    },
+    "Art/Masks/B_Sock.L_visible.png": {
+      "bytes": 649,
+      "sha256": "dfc66ea42aba48edcc176170e54c4d5ecebc3cbc22f2b1a36586ad97a74f8010"
+    },
+    "Art/Masks/B_Sock.R_patch.png": {
+      "bytes": 248,
+      "sha256": "b76159c79f1a30841661202431c2e64db2555d7261d7f9e481454e6c47e03cb4"
+    },
+    "Art/Masks/B_Sock.R_visible.png": {
+      "bytes": 620,
+      "sha256": "89137a197951896736ec87ceb23d4402096a677d63cc97869209389979277ca1"
+    },
+    "Art/Masks/L_Arm.R_patch.png": {
+      "bytes": 471,
+      "sha256": "ed953ef8d3aa0f0bcccaf73a5f9e4b4c5c2c26cceb19cb63f2e82887af207016"
+    },
+    "Art/Masks/L_Arm.R_visible.png": {
+      "bytes": 1763,
+      "sha256": "692abc6b04532a3ee3fa791305d01f23376e33f4abffeee0e6d06624f1e1233f"
+    },
+    "Art/Masks/L_Bag.L_patch.png": {
+      "bytes": 320,
+      "sha256": "bd623f9863f2394f94f2c017702fe7ce34f998dcb9c1a678e9be2de5dcb9a14c"
+    },
+    "Art/Masks/L_Bag.L_visible.png": {
+      "bytes": 830,
+      "sha256": "28363fec52394af85a046169dd83bf1b7c2ac947170f803022c81c84b28b4305"
+    },
+    "Art/Masks/L_Bag.R_patch.png": {
+      "bytes": 349,
+      "sha256": "37d0c186f3a7d280d661902dc743ab901125d4180709d986bcb4d4335987ccd6"
+    },
+    "Art/Masks/L_Bag.R_visible.png": {
+      "bytes": 481,
+      "sha256": "54e966e6785151e09dae30443eb2e0b191bdcc4da692492caa53e6be69dfa177"
+    },
+    "Art/Masks/L_Band.L_patch.png": {
+      "bytes": 87,
+      "sha256": "b602752d707ed593c60737e7601664ed2a924cab0e920ae48ab663bb81ce04fb"
+    },
+    "Art/Masks/L_Band.L_visible.png": {
+      "bytes": 582,
+      "sha256": "4443621a0404d7ad3eb2ebb02bb1ee8b5888a56a2e8a09c938999267791dce70"
+    },
+    "Art/Masks/L_Body_patch.png": {
+      "bytes": 1140,
+      "sha256": "fad0dfae8bd691bfbb8f7fa68c7d951a9be65e9c6522dfd1e4c0470fbc46fd44"
+    },
+    "Art/Masks/L_Body_visible.png": {
+      "bytes": 1665,
+      "sha256": "1c76cb08a358cab6d9d154809998924f7934f8ca3006ced7a91647daf3333e39"
+    },
+    "Art/Masks/L_Buckle.L_patch.png": {
+      "bytes": 71,
+      "sha256": "ebb9139cb3ef1bf233133bca919ecfbcc5d3d88af1f5aa27b76db65b72a7cbeb"
+    },
+    "Art/Masks/L_Buckle.L_visible.png": {
+      "bytes": 136,
+      "sha256": "ba01cc4e7e8296061a0abdfda83aea171e598f6644003aa7a9a26f9b22e95cd4"
+    },
+    "Art/Masks/L_Buckle.R_patch.png": {
+      "bytes": 72,
+      "sha256": "ef79091556391300ff91badd20814e80f98bb85bee4b839390297cdfe146c7e3"
+    },
+    "Art/Masks/L_Buckle.R_visible.png": {
+      "bytes": 150,
+      "sha256": "d45ccfa80705f6cc7f8bc0ba2729fda1529754d927660c975b824108a46ccc3b"
+    },
+    "Art/Masks/L_Clip_patch.png": {
+      "bytes": 75,
+      "sha256": "4244c10bfe19e2e33c9e06496e340de2808f9907f6637bfcf9b1beeb48a7d15a"
+    },
+    "Art/Masks/L_Clip_visible.png": {
+      "bytes": 194,
+      "sha256": "1882058c6d192cbe03846509fc1cd727e94a6e0d7cd6c3e1990cfd203bfccca3"
+    },
+    "Art/Masks/L_Earring_patch.png": {
+      "bytes": 71,
+      "sha256": "49cad6ade2c1fdd0f2e6145ec92638e7e25819744c71ee066a9d8df15e44e120"
+    },
+    "Art/Masks/L_Earring_visible.png": {
+      "bytes": 141,
+      "sha256": "c02ec97f2717336095e98296c31045f8892e9a04035bfc37a78e55beefc9d476"
+    },
+    "Art/Masks/L_Flap.L_patch.png": {
+      "bytes": 164,
+      "sha256": "14961fa02904cbe3e12b0868d8c85fe041678aca0cf84dbdb70b88ba60cc0a4c"
+    },
+    "Art/Masks/L_Flap.L_visible.png": {
+      "bytes": 498,
+      "sha256": "951f1158d9cfe8b9b77d4dd422ccb501530ad9e682895dcdd08c0a005bd17477"
+    },
+    "Art/Masks/L_Flap.R_patch.png": {
+      "bytes": 171,
+      "sha256": "ea7d446ad53749d2c509eb7620134739d833abac95bd5651a42e91ef41a0c9f9"
+    },
+    "Art/Masks/L_Flap.R_visible.png": {
+      "bytes": 400,
+      "sha256": "37fd63f4b214927b18c79171f73418c6474e1d74b0b0efcc7519c25e3e6620a8"
+    },
+    "Art/Masks/L_Goggles_patch.png": {
+      "bytes": 85,
+      "sha256": "5f8a1660bd6c74f4d519bd4de7b48a63290cb9c01a92c7561892e2f74a72d364"
+    },
+    "Art/Masks/L_Goggles_visible.png": {
+      "bytes": 464,
+      "sha256": "1ce2dfc1784ff78fc64b6f1f594992239cea2ea95da7f9ffde9708a5f78c732b"
+    },
+    "Art/Masks/L_Hair.Back_patch.png": {
+      "bytes": 2832,
+      "sha256": "16809b12cda30d1c268ca5fccfa0a1771712c73b773477fb32ee41bed075e961"
+    },
+    "Art/Masks/L_Hair.Back_visible.png": {
+      "bytes": 3095,
+      "sha256": "050bfaa5b3f675e69e5b007885bda61e1f3d1f7167715af41ac46cf51dbaed47"
+    },
+    "Art/Masks/L_Hair.Bangs_patch.png": {
+      "bytes": 954,
+      "sha256": "1214b033f45f9050287ec31591b874b502808c81e561eb423cefee285a6b7cbb"
+    },
+    "Art/Masks/L_Hair.Bangs_visible.png": {
+      "bytes": 2769,
+      "sha256": "b42544a4edf2862e7ec8817f1dc2bda06fada65fcfc6341a29bd9673fb899312"
+    },
+    "Art/Masks/L_Hair.Crown_patch.png": {
+      "bytes": 223,
+      "sha256": "630971b9159a96f4636272af951fdc3b7cb2d6685dca2c1e9734734dc5872f5a"
+    },
+    "Art/Masks/L_Hair.Crown_visible.png": {
+      "bytes": 692,
+      "sha256": "a00981626e1e62b907f17dfa38677930b344c06cf32c8be028bf2fdbadb30d3d"
+    },
+    "Art/Masks/L_Hair.Edge.L_patch.png": {
+      "bytes": 159,
+      "sha256": "1445a6dbc7195373e97fdac26d0863d756cee2614d062dbbf5380318f2404c22"
+    },
+    "Art/Masks/L_Hair.Edge.L_visible.png": {
+      "bytes": 3676,
+      "sha256": "69c95156fd9da79ff6f97212d74ade851798ebcc6278b9a3c96d0ddaf2809c34"
+    },
+    "Art/Masks/L_Hair.Edge.R_patch.png": {
+      "bytes": 1034,
+      "sha256": "896d496e0082ba7dc2a534168395cf4ced006936afe46b24c24cf8a557bb5c4d"
+    },
+    "Art/Masks/L_Hair.Edge.R_visible.png": {
+      "bytes": 411,
+      "sha256": "716b26ae8f071761e2b86b027b03b2d7267c4bfe2a11aae39ff698326652ac56"
+    },
+    "Art/Masks/L_Hair.Side_patch.png": {
+      "bytes": 845,
+      "sha256": "9ba9a1523ea7f7884cab818fedefc6b2c0f29e1872a6be3908a7a75055544015"
+    },
+    "Art/Masks/L_Hair.Side_visible.png": {
+      "bytes": 1216,
+      "sha256": "294954b944baf0acb25a36b5b87bc5a5354cf9b534dd0492bb1929770811270a"
+    },
+    "Art/Masks/L_Head.S_patch.png": {
+      "bytes": 1144,
+      "sha256": "a09b18ce277de8fbf7fe33b4a25400fe845594ba6de6c62e00eda89ea3c2d810"
+    },
+    "Art/Masks/L_Head.S_visible.png": {
+      "bytes": 896,
+      "sha256": "b5afc9c3bfeaded52500aa3889422fbf240adcd9f44806996415de9ddfe4fe11"
+    },
+    "Art/Masks/L_Leg.L_patch.png": {
+      "bytes": 1401,
+      "sha256": "76d5c3739f37d6cc6ca756e4c0a77d8fbb862ad7acb087183712a67bb7213888"
+    },
+    "Art/Masks/L_Leg.L_visible.png": {
+      "bytes": 5157,
+      "sha256": "fac2a3444e364203fccda8f6b54da1b0c5f835481bada5d3ee9cd4975ec30654"
+    },
+    "Art/Masks/L_Leg.R_patch.png": {
+      "bytes": 1204,
+      "sha256": "e0297839b76c4311fbf82b5579c1c839e881526dfc18dbde73929ff2dec768ee"
+    },
+    "Art/Masks/L_Leg.R_visible.png": {
+      "bytes": 5777,
+      "sha256": "e229a6d9bd19c7ff3d3917835092a032d3538c6eb4fc852fa9982d92d6b7a675"
+    },
+    "Art/Masks/L_Palm.L_patch.png": {
+      "bytes": 75,
+      "sha256": "c074efc426581a68616d0db5c659193fc39493363ca9e4b4c0b4d3ed1aa14ae5"
+    },
+    "Art/Masks/L_Palm.L_visible.png": {
+      "bytes": 315,
+      "sha256": "72ade1b904ad321d300f95de470741dd9468fdadabc670006643ffd33dc48dbc"
+    },
+    "Art/Masks/L_Palm.R_patch.png": {
+      "bytes": 84,
+      "sha256": "66bc5a2f19b22a09c3638a54d4a62a5c48cb2a6cbd566e236053f8203a5f4d78"
+    },
+    "Art/Masks/L_Palm.R_visible.png": {
+      "bytes": 576,
+      "sha256": "68ce016ff1b2511e442f906aef541d6314c854a455f9da03200b2b208fe68d18"
+    },
+    "Art/Masks/L_Prop_patch.png": {
+      "bytes": 576,
+      "sha256": "d291adc0ceb8660879da1fc499bb6467c8ebea38595ad998b087a03e2df3a7b8"
+    },
+    "Art/Masks/L_Prop_visible.png": {
+      "bytes": 2117,
+      "sha256": "1121bf46be7527f1894ce5ea68244945680ffa4adfcd166f989bc29bb4a3db90"
+    },
+    "Art/Masks/L_Shoe.L_patch.png": {
+      "bytes": 98,
+      "sha256": "26ced644db6a756728a5c3f8c4e95e87d8d601c0e2e236ff39ffcee293d0d0a1"
+    },
+    "Art/Masks/L_Shoe.L_visible.png": {
+      "bytes": 1851,
+      "sha256": "679cc51679b04471c1013996098a987eac2de78cc1909d635fa1e0d153d9cc2f"
+    },
+    "Art/Masks/L_Shoe.R_patch.png": {
+      "bytes": 97,
+      "sha256": "a0a0e8433a4dd4a168ab53c2f7317b2a602c7808e62b5afbea0aec2fc5dc1ae2"
+    },
+    "Art/Masks/L_Shoe.R_visible.png": {
+      "bytes": 1759,
+      "sha256": "f85d125d8107834d307514633c0049867a6e915815316f3a2141b2ff68e4195e"
+    },
+    "Art/Masks/L_Shorts_patch.png": {
+      "bytes": 676,
+      "sha256": "5fd6d930a218576d24fcb92cdb99593efba0a85de657240bd7b03fe776f43fd2"
+    },
+    "Art/Masks/L_Shorts_visible.png": {
+      "bytes": 2388,
+      "sha256": "6d5c7609b8e8c7dcc4f113eee12110602a67fac9e619a09c58c78e5e899e43ea"
+    },
+    "Art/Masks/L_Sleeve.R_patch.png": {
+      "bytes": 90,
+      "sha256": "7a6e34eddfc9157ac1bd878f402210ade15f2d7be1e40820672c08477d0268c2"
+    },
+    "Art/Masks/L_Sleeve.R_visible.png": {
+      "bytes": 433,
+      "sha256": "6ee0e73f5a5193e43f854d42ba5bff6e928fd89966a2d83f1cdcb157d203989c"
+    },
+    "Art/Masks/L_Sock.L_patch.png": {
+      "bytes": 259,
+      "sha256": "2bad633277b3ccb25454ba695afe7c92306c573633391126aacb0106dcbca3ac"
+    },
+    "Art/Masks/L_Sock.L_visible.png": {
+      "bytes": 645,
+      "sha256": "efb34cb1e3bad5b0f8db0da413bbfd22af37c2e9630c7293c5217225b7573efc"
+    },
+    "Art/Masks/L_Sock.R_patch.png": {
+      "bytes": 239,
+      "sha256": "27e8f0b07c27cfa1b3715179445884fe797d308ca1bc23b436c408fd87bb17ee"
+    },
+    "Art/Masks/L_Sock.R_visible.png": {
+      "bytes": 687,
+      "sha256": "6d8ab7eee09edf752d41e7d7f17101823a90db12e8a8c47dd4a0b426817f8a0b"
+    },
+    "Art/Masks/R_Arm.L_patch.png": {
+      "bytes": 419,
+      "sha256": "c7bd43b4d531e0819e17a7e06b923dd042fa5c233014b168e7e184b6ea299e7d"
+    },
+    "Art/Masks/R_Arm.L_visible.png": {
+      "bytes": 803,
+      "sha256": "e4260aa9e27daeb4489424d946ad9557d3f5b40d72e99461701c9145713f6a95"
+    },
+    "Art/Masks/R_Arm.R_patch.png": {
+      "bytes": 148,
+      "sha256": "9a277386f941cd6907bc56114589730d6c34fa29979771af83fbe164bad9e8ea"
+    },
+    "Art/Masks/R_Arm.R_visible.png": {
+      "bytes": 164,
+      "sha256": "17dc2c7db077e915c546141d9777b6aee2baf11e17dfeb125855558892b0ee25"
+    },
+    "Art/Masks/R_Bag.L_patch.png": {
+      "bytes": 355,
+      "sha256": "cc6c4881865dfb2c8bb594d37c5b61cce3df66e98dac9a030dc0f1c312f7e7ab"
+    },
+    "Art/Masks/R_Bag.L_visible.png": {
+      "bytes": 507,
+      "sha256": "55c2a06e1f40aa19e7a1ea670245a1803386a47bf401ea9ceb4a4242b9c04c95"
+    },
+    "Art/Masks/R_Bag.R_patch.png": {
+      "bytes": 318,
+      "sha256": "3023ff12ad395e23d5923074605f18c13d758208ce8ce9066900826542796c6c"
+    },
+    "Art/Masks/R_Bag.R_visible.png": {
+      "bytes": 474,
+      "sha256": "05b328bca9d6ca6e007da7b169a434dc9cf3f3a0f9424d34a87f09d2e951547f"
+    },
+    "Art/Masks/R_Band.L_patch.png": {
+      "bytes": 91,
+      "sha256": "8275f809722d2f679fd14a7f7957986b3181ec26aa1bd140145bba8889803aad"
+    },
+    "Art/Masks/R_Band.L_visible.png": {
+      "bytes": 647,
+      "sha256": "3e1aaa4af17162bd82f7b627e4d114b2c659c55f8b92eec7958afde45145659f"
+    },
+    "Art/Masks/R_Body_patch.png": {
+      "bytes": 1032,
+      "sha256": "c7bb6dd7cc95dbacb776ae1789ff6035e146e734a572492d0981b6b714809408"
+    },
+    "Art/Masks/R_Body_visible.png": {
+      "bytes": 1356,
+      "sha256": "bc23d8a46b13bc9f23f177edfb8fa23163a04fa5e61393f2fa4bb7b8f2664ac7"
+    },
+    "Art/Masks/R_Buckle.L_patch.png": {
+      "bytes": 82,
+      "sha256": "34e165dbab653ea7d1ee4dfe7ab6117875a9d82f7635bb1597e7cbd0286c8701"
+    },
+    "Art/Masks/R_Buckle.L_visible.png": {
+      "bytes": 236,
+      "sha256": "1d640e0f175259243045e905cabfc3510ef72719f59223a8db413c9dcb3cabc5"
+    },
+    "Art/Masks/R_Buckle.R_patch.png": {
+      "bytes": 72,
+      "sha256": "29c374e062b55af4d6810857d97a876364edeb635f88beb9b77ce959b552d960"
+    },
+    "Art/Masks/R_Buckle.R_visible.png": {
+      "bytes": 154,
+      "sha256": "91da798e32c4d4ca188fbecf54768130433a8bf3ce935d6832690b8e6ac767e0"
+    },
+    "Art/Masks/R_Clip_patch.png": {
+      "bytes": 72,
+      "sha256": "7f15600f5655c9b2f82d5c1d9a57268ed519ee5347f31d551f5bba6430d9f321"
+    },
+    "Art/Masks/R_Clip_visible.png": {
+      "bytes": 163,
+      "sha256": "e22d8d85d41cb1649f7f5c96b6e2688c7cfcf2ae55d0dfb2e2c7e403a1b28715"
+    },
+    "Art/Masks/R_Earring_patch.png": {
+      "bytes": 71,
+      "sha256": "1a984b2a8d0bcdfe69335fe5856ad60fe0f170557fff93cf02a8a3fa84c69585"
+    },
+    "Art/Masks/R_Earring_visible.png": {
+      "bytes": 140,
+      "sha256": "2b7806d0d247e12ef8c192fba895fd22a87fce3317396280e25c8895fcda5ef8"
+    },
+    "Art/Masks/R_Flap.L_patch.png": {
+      "bytes": 230,
+      "sha256": "c63b78d4e624177fc874219e61a148e2ec26cd5f59b1b5a75bfa965d952aa2cc"
+    },
+    "Art/Masks/R_Flap.L_visible.png": {
+      "bytes": 318,
+      "sha256": "17214f754af2338d78f49980295ea40719aa2a7692e5073ed1722e2f5c87a74f"
+    },
+    "Art/Masks/R_Flap.R_patch.png": {
+      "bytes": 175,
+      "sha256": "1f0f8f205d818af5b2553c1c3b12874067d7090c5b97db989c7f4700be8b31c4"
+    },
+    "Art/Masks/R_Flap.R_visible.png": {
+      "bytes": 467,
+      "sha256": "5856130b1a9e430cd0602fb1d6cbdfa5a90608e595bba636fc9f5a78147965c1"
+    },
+    "Art/Masks/R_Goggles_patch.png": {
+      "bytes": 83,
+      "sha256": "b10350b3e4a09bb05de97b0fad2e222f4c5261194ec50c7fcdc3cb8779e2bcca"
+    },
+    "Art/Masks/R_Goggles_visible.png": {
+      "bytes": 396,
+      "sha256": "28732370372ebad9a9eb7cf32cb4206072bea97c086e404feeb98faeabc32fe6"
+    },
+    "Art/Masks/R_Hair.Back_patch.png": {
+      "bytes": 1795,
+      "sha256": "8f96fe37d56e173028b12b465abe8508d00afdf03036faa37b3dae16a2b34d73"
+    },
+    "Art/Masks/R_Hair.Back_visible.png": {
+      "bytes": 2882,
+      "sha256": "926b48ffede1dd4029f86568648f2f6ea3c936acfc10deec66cb0ee7ceca5b09"
+    },
+    "Art/Masks/R_Hair.Bangs_patch.png": {
+      "bytes": 707,
+      "sha256": "691de4baa1802c7d623389096a5dcedbb61914da777545cadb856ae668d23e7f"
+    },
+    "Art/Masks/R_Hair.Bangs_visible.png": {
+      "bytes": 1323,
+      "sha256": "ed8e5d2c2e5af8cc11476f8fa2b26f93f61fe335046e902ded56d7f6ae6acb55"
+    },
+    "Art/Masks/R_Hair.Edge.L_patch.png": {
+      "bytes": 1285,
+      "sha256": "9d0930d188c610d585b379afac7cba7c0b164fda5174e9cdb03f599e99b33329"
+    },
+    "Art/Masks/R_Hair.Edge.L_visible.png": {
+      "bytes": 325,
+      "sha256": "7d2983e7ed3e85c04315121141aec88989b9ff826fe84c20acb1e671dacb4b9c"
+    },
+    "Art/Masks/R_Hair.Edge.R_patch.png": {
+      "bytes": 91,
+      "sha256": "5a830587629a09597df7b7f313d33f026148aa74f6136e5a7301c535cdf5447d"
+    },
+    "Art/Masks/R_Hair.Edge.R_visible.png": {
+      "bytes": 2281,
+      "sha256": "cae96d29afe1976d7f151e911e670a18e895e191d4c6f602896fc4f7f0649f8d"
+    },
+    "Art/Masks/R_Hair.Side_patch.png": {
+      "bytes": 476,
+      "sha256": "6fad94f23ce7b8807cc9c494fe9c0b8567c53e17c4f4fe40f51c7d3fc1500722"
+    },
+    "Art/Masks/R_Hair.Side_visible.png": {
+      "bytes": 1159,
+      "sha256": "df6d62ee90018c5e17f4f1f11a8d600a026e05791313b38fa58bef97ad9da9c1"
+    },
+    "Art/Masks/R_Head.S_patch.png": {
+      "bytes": 788,
+      "sha256": "3694bb6e585ca4f8d2b2b28e31f72a2eb861b7440bdbf8a969170300e6781c23"
+    },
+    "Art/Masks/R_Head.S_visible.png": {
+      "bytes": 521,
+      "sha256": "537e29ff4684fc5cc28205f04c69cff00796c8ab2e65d02c5a5d6b53d480c1eb"
+    },
+    "Art/Masks/R_Leg.L_patch.png": {
+      "bytes": 1522,
+      "sha256": "19780cdc50ccfff792235cc265c03dcc99daaa45f2df23cba53e3627506443f2"
+    },
+    "Art/Masks/R_Leg.L_visible.png": {
+      "bytes": 4139,
+      "sha256": "cd3377a0e03cea8d46eb5ed39b6fd938d8c8bac5e031e1ee100d7f80b07e5d1d"
+    },
+    "Art/Masks/R_Leg.R_patch.png": {
+      "bytes": 1084,
+      "sha256": "760ebc7a894af0f4858e693c674eacd1c73b1dfefd261ab71284c4d8af9ba944"
+    },
+    "Art/Masks/R_Leg.R_visible.png": {
+      "bytes": 3579,
+      "sha256": "7099ed105d764c799da268109ddef227deb53df0e0a40c0a4d573023ac02b2b7"
+    },
+    "Art/Masks/R_Palm.L_patch.png": {
+      "bytes": 83,
+      "sha256": "2a550cab3e8e44c5e0f3046c6a4bf86106357c0fbbe743261990c4fe40cea94f"
+    },
+    "Art/Masks/R_Palm.L_visible.png": {
+      "bytes": 406,
+      "sha256": "a0300211d908ec9d758e932f5e7032038a32aafc25e13041c7128da620f5c680"
+    },
+    "Art/Masks/R_Palm.R_patch.png": {
+      "bytes": 264,
+      "sha256": "b989bf30c92795bb46dd4ffbaab588da20b48ba0e7217dca6cb2441c2e651d98"
+    },
+    "Art/Masks/R_Palm.R_visible.png": {
+      "bytes": 605,
+      "sha256": "a9860de4607793f5bbcb05271e2782ad48004ee6feccabd924884f3747bea8b0"
+    },
+    "Art/Masks/R_Prop_patch.png": {
+      "bytes": 751,
+      "sha256": "95c38d9d458e7628bb1e4bb491dda1c62ba76f17afaee80a6b0b9b72e0ede2af"
+    },
+    "Art/Masks/R_Prop_visible.png": {
+      "bytes": 1750,
+      "sha256": "ef55df8aab48263e2010ac140ec4789d88a0c3fbeb1768e891062805a63ff825"
+    },
+    "Art/Masks/R_Shoe.L_patch.png": {
+      "bytes": 100,
+      "sha256": "83c6f2d1414d6d382068e7feef04c588d6df4a8c0f3906eb59c89fcd434f3f3a"
+    },
+    "Art/Masks/R_Shoe.L_visible.png": {
+      "bytes": 1523,
+      "sha256": "3421c196d5db71baf982c191ff5c4319f3678867521a983fa6514b81394b1a0f"
+    },
+    "Art/Masks/R_Shoe.R_patch.png": {
+      "bytes": 95,
+      "sha256": "25476b2c1084c64ea4154d9f5c513035487ad023db2fc150c2bf99e1538fa0ad"
+    },
+    "Art/Masks/R_Shoe.R_visible.png": {
+      "bytes": 1334,
+      "sha256": "d97a9387d3d182da29896aec2b7575e0e016bc3f6c029af3f504eb6994e9177d"
+    },
+    "Art/Masks/R_Shorts_patch.png": {
+      "bytes": 812,
+      "sha256": "6d326839c77cd63788ea2dcc08220e4d14ee5230421af4690dcaf60ecd295c73"
+    },
+    "Art/Masks/R_Shorts_visible.png": {
+      "bytes": 1811,
+      "sha256": "6c7c71f011c209550b8b75f5b72f81d7bb58fddef7536a06cb27e6464f223084"
+    },
+    "Art/Masks/R_Sleeve.L_patch.png": {
+      "bytes": 85,
+      "sha256": "10570bc06eb8d81c1da8c81ffb091aca263e247fdb1fba39aaf379a04020908c"
+    },
+    "Art/Masks/R_Sleeve.L_visible.png": {
+      "bytes": 503,
+      "sha256": "2666bbe981a45bfe83003f6a1b98d826f54a8a8f224859cf37c43ccd7988e8f2"
+    },
+    "Art/Masks/R_Sock.L_patch.png": {
+      "bytes": 250,
+      "sha256": "9eef80f68a953be6a66b566534e25ffd6423d6c4a67e5aa6ade45cc51fb5cc1d"
+    },
+    "Art/Masks/R_Sock.L_visible.png": {
+      "bytes": 677,
+      "sha256": "c58dd9d8d2cf6f088325da2301b7632e15228556b05d482ebc45306bec1d2709"
+    },
+    "Art/Masks/R_Sock.R_patch.png": {
+      "bytes": 232,
+      "sha256": "3a34e59363c7a14bbc708c6417089b49d786e515796ce9e294eb06114584f0f8"
+    },
+    "Art/Masks/R_Sock.R_visible.png": {
+      "bytes": 595,
+      "sha256": "7cac4cb29c0408f6691e3991afb774277eccce37765cf110feacbe769ed92737"
+    },
+    "Art/Originals/B_Hair.Back.png": {
+      "bytes": 1504940,
+      "sha256": "d45f7de6c3e744789e0844cf8fb8d693aa6deec6e6c84a9b1d5219b271834953"
+    },
+    "Art/Originals/B_Hair.Edge.L.png": {
+      "bytes": 1636812,
+      "sha256": "021901ca5be69cd0a6bb13f4dba534826e32490a8602964fd7e21c06ef710ec5"
+    },
+    "Art/Originals/B_Hair.Edge.R.png": {
+      "bytes": 1474825,
+      "sha256": "60f8569622bca8f78818da0e070ec928f4ea05a1c6e3cf973a3ca524c431fd77"
+    },
+    "Art/Originals/L_Hair.Back.png": {
+      "bytes": 1674471,
+      "sha256": "94e9621766a8b4f6697587b042bacab24f82e9cc787118c89f075aeac9752031"
+    },
+    "Art/Originals/L_Hair.Bangs.png": {
+      "bytes": 6349071,
+      "sha256": "96aa2dfaab637a8d2b97ff93700873983d1cf4178b102223a9232de2a18e56d1"
+    },
+    "Art/Originals/L_Hair.Crown.png": {
+      "bytes": 5541042,
+      "sha256": "84a0c94a1d6ff7c7b38f782f88ce55cc9071ecef92f2f6e5b1876c25e4e52740"
+    },
+    "Art/Originals/L_Hair.Edge.L.png": {
+      "bytes": 1595380,
+      "sha256": "34f0a5546086289768df222c691d9842f3d5fdaa0dd2cf3a8a252470472edd4f"
+    },
+    "Art/Originals/L_Hair.Edge.R.png": {
+      "bytes": 1597585,
+      "sha256": "a8b55dfbb0da4e3bf76e83ce25a26497aa2493d731a33f7a590f7ca5aaf60e93"
+    },
+    "Art/Originals/L_Hair.Side.png": {
+      "bytes": 1534807,
+      "sha256": "45b95db825b53be32538a5fab25dcae93eb7069a3e07f298c3cbd2ed2406b1c6"
+    },
+    "Art/Originals/R_Hair.Back.png": {
+      "bytes": 1662791,
+      "sha256": "235cc6ec3cca71d3a49ef11fc6932d64ca773bb1eb4d0989f259cd12265ebbd7"
+    },
+    "Art/Originals/R_Hair.Bangs.png": {
+      "bytes": 1576355,
+      "sha256": "c8f31ab73454652b6af1d06cc18f09f7468af31f9e6fa7e82e52bf1fb6853507"
+    },
+    "Art/Originals/R_Hair.Edge.L.png": {
+      "bytes": 1487536,
+      "sha256": "248e8031c0454409ec314c17c98b30ba49e05e45d857336c5abcb361f2a1f873"
+    },
+    "Art/Originals/R_Hair.Edge.R.png": {
+      "bytes": 5465048,
+      "sha256": "ac38db0733ba8c1bda0560f45734f2b29c64e34d4e80d3c73600f2d23177704a"
+    },
+    "Art/Originals/R_Hair.Side.png": {
+      "bytes": 5541541,
+      "sha256": "b8a7c0d97bf7cb5604055e7d012cb50442c8171e5bc4448f207be3d76c26c1d8"
+    },
+    "Art/R.ora": {
+      "bytes": 912584,
+      "sha256": "ed227d6910753e46c80618b7aa000f9e3ac4c7b4d3d78d0186cf1b4e90b16d7f"
+    },
+    "Art/R_Hair.ora": {
+      "bytes": 3686945,
+      "sha256": "bfe69b4d39a6e83552e4fd3cc62aeda6ef2816575ca8aa64950ff524ed56819c"
+    },
+    "Art/R_ID.png": {
+      "bytes": 45246,
+      "sha256": "1cb63bab89303698fe1d2123d8587e28319a8bb4a89be56f47b6ef72a2503b7e"
+    },
+    "Art/layers.json": {
+      "bytes": 30190,
+      "sha256": "eee239ca1ca4e633fd97d4a016f1d8d1fe3b4cb210ab3ece74bfc852d1109e3f"
+    },
+    "Art/pivots.json": {
+      "bytes": 1687,
+      "sha256": "962a52621dc4ed2f2d32b1f38e23bef951b867cd69f2b334403421ef0601631d"
+    },
+    "Art/placement.json": {
+      "bytes": 1362,
+      "sha256": "47dd3dfc7eabf0bc96bc10000414b4f81273dad7dc5e9c8779bde3329e3628a2"
+    },
+    "Art/provenance.json": {
+      "bytes": 7898,
+      "sha256": "036054e36998639370a12398db43b81e91ee66a9c70b852505b0779a993bf88c"
+    },
+    "Art/slots.json": {
+      "bytes": 30190,
+      "sha256": "eee239ca1ca4e633fd97d4a016f1d8d1fe3b4cb210ab3ece74bfc852d1109e3f"
+    },
+    "Art/法线与部件UV.csv": {
+      "bytes": 5296,
+      "sha256": "47e190e80b9e905f49ed3c1601e50813c428d3157c1bc660c86b138e936b05c1"
+    },
+    "Export/Amber_Base.glb": {
+      "bytes": 7082084,
+      "sha256": "6aef497c24cd6cb5b254b599a41b2a7491befafa99007b5f0237a47fbb6ff185"
+    },
+    "Export/Fire_Back.fbx": {
+      "bytes": 694572,
+      "sha256": "d7e41dbda2ed0ae4b65fb4dbad46bebf55818b2a68fbaf8c22517ae1244bd7f2"
+    },
+    "Export/Fire_Left.fbx": {
+      "bytes": 694572,
+      "sha256": "e1d20c2be8e660fbce840fcc92f096044ff934bf16ba672321cf56de7d74bad5"
+    },
+    "Export/Fire_Right.fbx": {
+      "bytes": 694572,
+      "sha256": "ec37c5d7cb6758db701fc90ae83b4e7da2c57fe532f978438d5c64d0936027f1"
+    },
+    "Export/Idle_Back.fbx": {
+      "bytes": 833756,
+      "sha256": "d1ab446fc4a49296cc404ca1a2f169ea77a3f93b94b2e0be228b7729ae724d86"
+    },
+    "Export/Idle_Left.fbx": {
+      "bytes": 834108,
+      "sha256": "ce2f9dad8889eab8852cf9585762015839e41d5a23d4827f3f4a3d5695a261b9"
+    },
+    "Export/Idle_Right.fbx": {
+      "bytes": 834060,
+      "sha256": "de2cf8448d207667f15044b87f92983765681ea04c32091d8ff6938d154ba4cc"
+    },
+    "Export/Settle_Left.fbx": {
+      "bytes": 820140,
+      "sha256": "4532929615918b8872900c943e9e6bca20a88c2e3617e51a78b8d48728cff5ba"
+    },
+    "Export/Settle_Right.fbx": {
+      "bytes": 820316,
+      "sha256": "a62ea82d269094532f455a4c10d53c609fa90bacf85ef7d32c6f62badc44f8eb"
+    },
+    "Export/Turn_Back_Right.fbx": {
+      "bytes": 940124,
+      "sha256": "76012ad40e3bda9570b71df66d898521b82df26826b6acd0d0882376da21426a"
+    },
+    "Export/Turn_Left_Back.fbx": {
+      "bytes": 939212,
+      "sha256": "21705e4ab807831058549c442faafb76989bfcef9120906fa46cec1d8630e686"
+    },
+    "Review/Amber_三姿法线同轨对照_30s.mp4": {
+      "bytes": 5621299,
+      "sha256": "416f0a85ef97f68a21367033679cab17339c0128d8e3e79bce64e8a8a07307d1"
+    },
+    "Review/Amber_三姿预览.jpg": {
+      "bytes": 304288,
+      "sha256": "f11675dbbec26b21e5bccf39484cdbf99203d2d377217eb972f0a2112afc85f8"
+    },
+    "Review/Amber_十段回挂对照_50s.mp4": {
+      "bytes": 14481183,
+      "sha256": "c349ccfb0b74e0032616c0f6b4abb416091dd0826c35eda36b9054469d30f921"
+    },
+    "Review/Art/Amber_B_2x.png": {
+      "bytes": 2973615,
+      "sha256": "fb5c33973a3114ecf116c5768c5b6e5d5cce89bf717efc1f24c48edc12be4de2"
+    },
+    "Review/Art/Amber_L_2x.png": {
+      "bytes": 3359669,
+      "sha256": "440fe83b11d1a10c47778740d74510395010a4f6b5367191baf7ca6fa02657e8"
+    },
+    "Review/Art/Amber_R_2x.png": {
+      "bytes": 3104549,
+      "sha256": "59c6f875e9c25afeaf63f8a92452c598f7e7abe5a9bd28ca593b26060227f378"
+    },
+    "Review/Art/Amber_三姿高清.png": {
+      "bytes": 3060321,
+      "sha256": "3b5adbe606f7ad0147cba22c4724170f0085e8f142243793f5f86e6cb56b20a2"
+    },
+    "Review/Art/B_no_bags.png": {
+      "bytes": 374760,
+      "sha256": "a030ced65cb69b3e3abb7ceaf9efcb798ecd5a692ddb5d519d39b19809bc31bf"
+    },
+    "Review/Art/B_patches.png": {
+      "bytes": 12071,
+      "sha256": "5a9de45d89d085116eee9bd5a39e242c12a9db8418cd6717738faffc278f395b"
+    },
+    "Review/Art/B_reassembled.png": {
+      "bytes": 385186,
+      "sha256": "6d09410c031cb4fa3d22ce7bcb55550a6ad78e0cf2f39c92c4e3fbf046c08eda"
+    },
+    "Review/Art/B_render_denim.png": {
+      "bytes": 833921,
+      "sha256": "db388232530218af448fbfe64553b38d7dda53a621cdf2f514313c80dc70e8db"
+    },
+    "Review/Art/B_render_inner.png": {
+      "bytes": 811034,
+      "sha256": "40927f8f713f95eb46adc37971fdd70a1a2115827a1dd86714ee353f3016b2d2"
+    },
+    "Review/Art/B_逐件对照.jpg": {
+      "bytes": 472232,
+      "sha256": "d42d307a2c2ed0902d1a62bbfca9175fe701662d2c821ddd6ffac3b4f543b5a4"
+    },
+    "Review/Art/L_no_bags.png": {
+      "bytes": 459680,
+      "sha256": "ac30d62df74a990f25668da58e99b2c606316a89ce3cb21533935e79428f1858"
+    },
+    "Review/Art/L_patches.png": {
+      "bytes": 13994,
+      "sha256": "0cf1a87c41b48493e105881eccab8a9e3c5a37906c975c05ac42bcd24387bbab"
+    },
+    "Review/Art/L_reassembled.png": {
+      "bytes": 471769,
+      "sha256": "b1236c81638a7fe7271c1bad052c1bd41fdeb25d38552b9500078715b78e1177"
+    },
+    "Review/Art/L_render_denim.png": {
+      "bytes": 944632,
+      "sha256": "34c0180e66a92d39951438e1b737d3ccde114f377e29605d0800bb4018d38d94"
+    },
+    "Review/Art/L_render_inner.png": {
+      "bytes": 894957,
+      "sha256": "11f16eff28434e4134877833cfeb09c18606317e7ac94143a1c8ab231482e37f"
+    },
+    "Review/Art/L_逐件对照.jpg": {
+      "bytes": 825173,
+      "sha256": "23733516ddbc7c8ad95b1244b927a8ab012a9dd260c8c5e53dbf357b8cbb4503"
+    },
+    "Review/Art/R_no_bags.png": {
+      "bytes": 404904,
+      "sha256": "32a6dc0b9f87337068906d193fa50f65874a9131c9633eebca4d01b9c8c70ac0"
+    },
+    "Review/Art/R_patches.png": {
+      "bytes": 13435,
+      "sha256": "3d25f1f95139510fd07f37c787288ade39c35c6fcffff91d1bf2897beded3f78"
+    },
+    "Review/Art/R_reassembled.png": {
+      "bytes": 411892,
+      "sha256": "66d86464b48a0c334225d8afea1dbb4d4600cad7aa4b2728d5d43dd421a4ade9"
+    },
+    "Review/Art/R_render_denim.png": {
+      "bytes": 887652,
+      "sha256": "2aca7b71af73d64aebfaaf6d1237376cdd517e8f8c36becf54621fd83a599ad3"
+    },
+    "Review/Art/R_render_inner.png": {
+      "bytes": 860150,
+      "sha256": "43e9704599c7aaa6d23e0e62efda5db8479c8e51fc0200e41a24ac04897687fd"
+    },
+    "Review/Art/R_逐件对照.jpg": {
+      "bytes": 621200,
+      "sha256": "1fcea5a0a85d86779406815e608691ca301ccac986acd3518e54eb5f2cedff6b"
+    },
+    "Review/Art/三姿依据与补画.png": {
+      "bytes": 944634,
+      "sha256": "fae2edd10863f8b5e09fcc7ae115476777d2c9642c97d60abff867a4ba2d9f44"
+    },
+    "Review/Art/三姿定稿.png": {
+      "bytes": 1225320,
+      "sha256": "03ba8fb2e24f9581d97028ed2692cda2ee36f952b51d03c9a4de43b2c210da39"
+    },
+    "Review/Art/头部实渲对照.jpg": {
+      "bytes": 721931,
+      "sha256": "fed521678f2a976bd9326bc24cd5745f3fa56e2c4407baddd0550de12643658c"
+    },
+    "Review/Car/Amber_原车与固定接触_15s.mp4": {
+      "bytes": 6404043,
+      "sha256": "d21d5f6d89481f8e69beb24a368f3bd3268a7b0f02c5f204fb14c430f4d28e25"
+    },
+    "Review/Car/B_FBX.png": {
+      "bytes": 2616809,
+      "sha256": "f9ac8eb4a428e5cbf339bdb009ef9bdd04ce68c2e0caf7ce1bc4eac43d19fcbd"
+    },
+    "Review/Car/B_V107.png": {
+      "bytes": 2617264,
+      "sha256": "8016623f091620d17263cd668c3e124f8d2bc6827dc20bc914bc74735cafb415"
+    },
+    "Review/Car/B_原位替换.jpg": {
+      "bytes": 645233,
+      "sha256": "204f4db95afda9027aa6e943971bf9929a3cf3a0846a41fa103ac5591060a21d"
+    },
+    "Review/Car/Idle_Left_贴顶特写.blend": {
+      "bytes": 101337628,
+      "sha256": "d77d353dba9bb9e8ce4873537ea809f542182e5c391d0bea71244589e6f5d6ac"
+    },
+    "Review/Car/L_FBX.png": {
+      "bytes": 2730016,
+      "sha256": "48f76a1b4491938aa1c76e8f1c2dcde6aabc346c702041aabf25435fa0bd2f41"
+    },
+    "Review/Car/L_V107.png": {
+      "bytes": 2735899,
+      "sha256": "80f13d8f88afd31a553f5dda58f3ed7d800a82fff207db206b7786797e3f657d"
+    },
+    "Review/Car/L_原位替换.jpg": {
+      "bytes": 718993,
+      "sha256": "43faf05c783f9263094883e7f7fc148828d943746520ac6c825a277d22c24cda"
+    },
+    "Review/Car/R_FBX.png": {
+      "bytes": 2491057,
+      "sha256": "af3708989aeb7f89d00c34630568050ea7a9f03e8578b0539f466b90a02f637d"
+    },
+    "Review/Car/R_V107.png": {
+      "bytes": 2489447,
+      "sha256": "94c534bed702f5cfdee6c39dbfd96428fdf75c162f6e35a647f780e0b1d7ff8e"
+    },
+    "Review/Car/R_原位替换.jpg": {
+      "bytes": 617267,
+      "sha256": "c2fa3d37eefb3d3344606c712c55230eba91ef0d9e14ee919ea04358a992cdc6"
+    },
+    "Review/Car/V107_Amber.blend": {
+      "bytes": 101338129,
+      "sha256": "aec7340c74380d193e5a5eb12d75bf5f345ccb417c3fd0c70c03bdfbd5f84568"
+    },
+    "Review/Car/下压时序.csv": {
+      "bytes": 89771,
+      "sha256": "abb45f40ebdae7899ab702ede02e26937823471a19617cb0aaad095a5a7f128a"
+    },
+    "Review/Car/原车切换_原速.mp4": {
+      "bytes": 3049854,
+      "sha256": "1d16b2467ce8a77fd5d8500667eae81ff51a86cebb588c93cdc2e5a2b6b00cf8"
+    },
+    "Review/Car/回挂帧间接触.csv": {
+      "bytes": 3129,
+      "sha256": "34a1710f6b05b4739ffdf76f665fa94a100a6ef56d1fb044be35a87e3ab79ba3"
+    },
+    "Review/Car/固定碰撞点.csv": {
+      "bytes": 113525,
+      "sha256": "08d72c500bd7eca0bbaf3e2414db55ceed09f973f19023f4fc4998e6a872f4c3"
+    },
+    "Review/Car/左待机_回挂近景_5s.mp4": {
+      "bytes": 2467003,
+      "sha256": "0fe876d6b7d62a746f66f8a6158879da7a0b3aa8bd32c127d3e5a069a2616114"
+    },
+    "Review/Car/左待机接触位置.csv": {
+      "bytes": 70992,
+      "sha256": "99e4bac36abfca16cc29b81fa3cb921c3132f73ebb20f1390b29fd09eee9c2ae"
+    },
+    "Review/Car/帧间接触.csv": {
+      "bytes": 4351,
+      "sha256": "0dad8db33048b4d642fa6b4458a5a64182145350105d7b0e3b851761b1062f1f"
+    },
+    "Review/Car/特写半帧接触.csv": {
+      "bytes": 2181,
+      "sha256": "4a5e4417ea7ad7d95a7612860c1f293e1347293368802db2bf56dab30c309fba"
+    },
+    "Review/Car/贴合误差逐帧.csv": {
+      "bytes": 74843,
+      "sha256": "ce99045e2f4e6941b9981bfa662155266eb19f51ef698dbba7a8cc4ab17ce254"
+    },
+    "Review/Car/车顶42帧.jpg": {
+      "bytes": 1760004,
+      "sha256": "fca0b1836bd07e4ebef5feb72fee13312bac48f5c08902af44da2a70ec2a995e"
+    },
+    "Review/Car/车顶核对.json": {
+      "bytes": 1455,
+      "sha256": "43cc73e5c72d7ecb05f95d9c281d1b87e789a3a7e1c0921d7f10282ed483c71e"
+    },
+    "Review/Car/逐帧作用范围.csv": {
+      "bytes": 68255,
+      "sha256": "2c30b4e5c8175a1c938d7fb174e7c378619bc5e96914ca5622414f9d0137dff3"
+    },
+    "Review/Car/镜头动作来源.csv": {
+      "bytes": 55364,
+      "sha256": "af5d4b2837f2086f87b191db17c45944b468e90a159a1838c1b7294a6367f74c"
+    },
+    "Review/Checks/Atlas_1.json": {
+      "bytes": 386,
+      "sha256": "dfe2880d6ef39c2e80135d139cd50ce0b929b2b0ceb2d3a4ad0ca1808419dbcc"
+    },
+    "Review/Checks/Atlas_2.json": {
+      "bytes": 386,
+      "sha256": "f11b47d96364e42e262e266f5fcf1a5f7285a10e4e254d928e4306fc138715c8"
+    },
+    "Review/Checks/GLB回读.json": {
+      "bytes": 344,
+      "sha256": "7ee1e7c33a248d6714f47af046e84df7901d8d986178973f5314095512e0341a"
+    },
+    "Review/Checks/R02同帧部件位移.csv": {
+      "bytes": 12399,
+      "sha256": "c870e08647c502c76d338653036155660f7597710d4c9309ee0f4d385bd45e4c"
+    },
+    "Review/Checks/binding.csv": {
+      "bytes": 45212,
+      "sha256": "353554a6ecaae56527abcee1f86620d6d1b82aa2b261ffa07f6c06165e184628"
+    },
+    "Review/Checks/三姿投射.csv": {
+      "bytes": 5645,
+      "sha256": "1e84684fc720c70a58f16e78c1d75119b0f077da81d7ae9c6af98e7ef58b6229"
+    },
+    "Review/Checks/交付件逐帧.csv": {
+      "bytes": 19362,
+      "sha256": "ef3ad4e775b3b14426a918242f046dc2ab9aa68d4c4f3b8f9ccfcc596f09c083"
+    },
+    "Review/Checks/交付规格.json": {
+      "bytes": 3412,
+      "sha256": "2c14c555ec6954f3fc2b3f013b966c555a8798b6a4b18ffbed0798da30e0187f"
+    },
+    "Review/Checks/光照响应.csv": {
+      "bytes": 47197,
+      "sha256": "7dafe72c3ed559909f5be0b3eff754463e5082640909caaf41a47fe3a9d615dd"
+    },
+    "Review/Checks/光照解码.json": {
+      "bytes": 273,
+      "sha256": "25da475d44e65fb157674acdbb97446527c10c5bb1472fde68df346a94a6aa60"
+    },
+    "Review/Checks/冷启动复核.json": {
+      "bytes": 1923,
+      "sha256": "1910dfe562c65917df34ca33c8cf71e11b57995f1f651dcdba6ef46caf7670c4"
+    },
+    "Review/Checks/动作与彩页一致性.json": {
+      "bytes": 1494,
+      "sha256": "0ceee392475bda81e1c55c598cf0c68f8ea9839933a72cd7bb919264db020f96"
+    },
+    "Review/Checks/动作解码.json": {
+      "bytes": 2766,
+      "sha256": "83fe4a42378f9b020f5a6aad3350104b79d13bf7e80d01dd6636225b33eadc61"
+    },
+    "Review/Checks/发件来源校验.csv": {
+      "bytes": 2224,
+      "sha256": "e5789337bbd92a174996e602ca22211a335fd0c27e6c2386fe79431998e5ed76"
+    },
+    "Review/Checks/同轨光照.csv": {
+      "bytes": 109861,
+      "sha256": "3011c66805d62b87ce963716677018039724b4d9aa72f7f4b3159d7db5210b73"
+    },
+    "Review/Checks/峰值与灯向.json": {
+      "bytes": 713,
+      "sha256": "c48e1f317773e1ed9dcf4af5a3997fba43d2de704339581a698bab90b31f866c"
+    },
+    "Review/Checks/左待机独立骨骼.csv": {
+      "bytes": 5989,
+      "sha256": "65d43681c4ea31260b19babd3c1eb51ccae592c1452d552b6d8401572d85ab80"
+    },
+    "Review/Checks/左待机独立骨骼.json": {
+      "bytes": 571,
+      "sha256": "7879fe66e9f8246b536c8e75b5b73528b74df0872f04f1e646b3d2a4e1b4fcaa"
+    },
+    "Review/Checks/独立骨骼开关复核.json": {
+      "bytes": 1011,
+      "sha256": "edcc38289c89b42e79019e4c0ed413461f0d3dc89d017787e2d85433901a6cbf"
+    },
+    "Review/Checks/编辑再导出.json": {
+      "bytes": 497,
+      "sha256": "d254b28609ed3f5d30587ea732483e4462524ba95e997c36c27b0c9f96336373"
+    },
+    "Review/Checks/车载解码.json": {
+      "bytes": 800,
+      "sha256": "247634397b69e5c7b9aaab7227a8457d7a4cb540851aa45c81109a3dfbc33367"
+    },
+    "Review/Checks/车顶接触拟合.csv": {
+      "bytes": 113490,
+      "sha256": "0d91a17098c4ee47b818d7e7c343732832c7d10f2e2ca16d3f80599c10554fe7"
+    },
+    "Review/Checks/逐帧几何.csv": {
+      "bytes": 21004,
+      "sha256": "d63d3aa3f6a9512ecd182ae9c2cb3b11502feea4f8e9db52495eeb01d617f5ba"
+    },
+    "Review/Checks/逐帧画面对照.csv": {
+      "bytes": 17929,
+      "sha256": "20df66c5fbe5dedcdca2ba5462ab77c41d5f0c1577629e920afb83a0054d4321"
+    },
+    "Review/Fire_Back_5s.mp4": {
+      "bytes": 1207490,
+      "sha256": "1db51ada75be05d98a9bb4b0f4da431faa46658a32f6bec4e76f8f12ddfe50fe"
+    },
+    "Review/Fire_Left_5s.mp4": {
+      "bytes": 1743287,
+      "sha256": "78b6c1fd4b871f6dea0d55bfc4a8bba698bbee9b4d929fbe4e4036ec5c3a2c19"
+    },
+    "Review/Fire_Right_5s.mp4": {
+      "bytes": 1681474,
+      "sha256": "c8200b6f5d4591556e66bcf487fc38a3045ad5cec40e7dc57829bb46f1041449"
+    },
+    "Review/Frames/B_光照_016.jpg": {
+      "bytes": 336951,
+      "sha256": "94bca4881b12040d1b82b770b56f90a1ec8454e121e768e0195295378b7db483"
+    },
+    "Review/Frames/B_光照_077.jpg": {
+      "bytes": 334463,
+      "sha256": "80517b5b3f8070cc94a8b201bb8a711c8482756fd9be6c95879bb19419e33143"
+    },
+    "Review/Frames/B_光照_144.jpg": {
+      "bytes": 369634,
+      "sha256": "90cb1a028f8adb22911d84b6feecbca3343e8e45a8c01a129db4ab2fe40c8e41"
+    },
+    "Review/Frames/B_光照_224.jpg": {
+      "bytes": 369955,
+      "sha256": "e78152882cbf9e9f56125cda079418583374c576d032f010c7935156e76f35fb"
+    },
+    "Review/Frames/Fire_Back.jpg": {
+      "bytes": 343367,
+      "sha256": "1ac6ea236f55082c0b95289741471d9723c29d2c5a0d62718b1e98a19498d76c"
+    },
+    "Review/Frames/Fire_Left.jpg": {
+      "bytes": 389945,
+      "sha256": "1143aa037f80063f4c28aaede65861a1308a49580a6781eb81ae6677aac1c405"
+    },
+    "Review/Frames/Fire_Right.jpg": {
+      "bytes": 375027,
+      "sha256": "16aa637d7e940527cdc6e406079c6a6ba41301164dd6eed347dbfb63604ad4c8"
+    },
+    "Review/Frames/Idle_Back.jpg": {
+      "bytes": 340351,
+      "sha256": "6dba2ce99fa9511182d447e206ebd420eb893ebd09a44e787a3173b944f007a7"
+    },
+    "Review/Frames/Idle_Left.jpg": {
+      "bytes": 382299,
+      "sha256": "124443d08ba7b89665734550a6438e13e7dcffd6cced62a32b4b2910d3000bd0"
+    },
+    "Review/Frames/Idle_Right.jpg": {
+      "bytes": 366789,
+      "sha256": "e0d1cffab9d6733ac88823148d812b7c3145c052b0235a2e394b6c30d8ac6c44"
+    },
+    "Review/Frames/L_光照_016.jpg": {
+      "bytes": 376101,
+      "sha256": "4544a139ef4b435b6fd3e9fb05f47419d8016458d1116aa00d91554867a8fadf"
+    },
+    "Review/Frames/L_光照_077.jpg": {
+      "bytes": 369284,
+      "sha256": "80c46e24e65c6f861d8df21ffebfc8a8ff4098be38fed3d93d7cd13b36147144"
+    },
+    "Review/Frames/L_光照_144.jpg": {
+      "bytes": 447740,
+      "sha256": "faaa1cdd53487592228f91e9639a1c95c42370c7be3ea30eecbb0d7d273a8a94"
+    },
+    "Review/Frames/L_光照_224.jpg": {
+      "bytes": 445049,
+      "sha256": "d8554b19f9a98543c51fe8b00e1265f7d70722eb30687c6acc324047a2bea8a4"
+    },
+    "Review/Frames/R_光照_016.jpg": {
+      "bytes": 369314,
+      "sha256": "ca5404e4d71a8ad6654a96e4525145094efb7b0a58f0783fdea0ca1ff782c4ae"
+    },
+    "Review/Frames/R_光照_077.jpg": {
+      "bytes": 363699,
+      "sha256": "c6a5f0ce1909f377f3547b6e6d5ddbd5546ac52455c9b42e287f6cc2d81cc3a0"
+    },
+    "Review/Frames/R_光照_144.jpg": {
+      "bytes": 426602,
+      "sha256": "1ac79de20579d57c4a2b58c627459bb463d2b18112042d8f5e711af6170d9b79"
+    },
+    "Review/Frames/R_光照_224.jpg": {
+      "bytes": 423914,
+      "sha256": "a35c44fcbbb331485db226f0ca768eb9c0d6145f6e985de5aedaf3ef8a5b5dfb"
+    },
+    "Review/Frames/Settle_Left.jpg": {
+      "bytes": 374318,
+      "sha256": "4abb497c61290a8b6a4caf51e705f62f121ee130e751c7d4e2180f9ea551be89"
+    },
+    "Review/Frames/Settle_Right.jpg": {
+      "bytes": 359988,
+      "sha256": "b514bfa3f7089ace21d7459fd628ef47b742a71657ecfad6f04a070eec637e92"
+    },
+    "Review/Frames/Turn_Back_Right.jpg": {
+      "bytes": 343908,
+      "sha256": "864775d71fcfe4b346d48410033e02850161a3f178cd672caf7d807225af0429"
+    },
+    "Review/Frames/Turn_Left_Back.jpg": {
+      "bytes": 357353,
+      "sha256": "f0ef66e062f96901cd09c578204d405d4b1a710634ddbd0aada5c08ac872657e"
+    },
+    "Review/Frames/复核_单点差.png": {
+      "bytes": 35698,
+      "sha256": "08d1d3b37b5b412558a1a99a5d8f2b64aa987d15f963184a8d5f49c7d51792d0"
+    },
+    "Review/Frames/复核_帧均差.png": {
+      "bytes": 78359,
+      "sha256": "ac5cc34af5c8a8d1f71a7a132ec9f72c6004f52343d1771461f7d2c8c1c4d1c0"
+    },
+    "Review/Frames/复核_轮廓差.png": {
+      "bytes": 64558,
+      "sha256": "d2cd32c8e9df8bed993816beb8930960a560029358803689722f0c723ac8562e"
+    },
+    "Review/Idle_Back_5s.mp4": {
+      "bytes": 1045902,
+      "sha256": "e77edbe40eeeed2599426c4978d448c1765272a1d8322431b1f2e17604d7d384"
+    },
+    "Review/Idle_Left_5s.mp4": {
+      "bytes": 1321688,
+      "sha256": "52a6b04fda856ed8ddaa39007e72cdc4e2813ca40e17f9a017b54f393d8d890c"
+    },
+    "Review/Idle_Right_5s.mp4": {
+      "bytes": 1274789,
+      "sha256": "e33e970f7663696dda7ff45bf781e7234c1a3ca8f15b5f44f017f57035085959"
+    },
+    "Review/Settle_Left_5s.mp4": {
+      "bytes": 1483790,
+      "sha256": "1a8fc809ab4aff7fbd7e5d0fa20dd671c46c146494ceece5631d655b5578fba4"
+    },
+    "Review/Settle_Right_5s.mp4": {
+      "bytes": 1411742,
+      "sha256": "264bf1f8c3e7b0fe6109e9fea376927fcb4d732694578b848b44208b7062e44d"
+    },
+    "Review/Turn_Back_Right_5s.mp4": {
+      "bytes": 1668414,
+      "sha256": "e7e48980bc6ce66e0f9e337a0b715a0bd244291c1bbfd77d28fdb0054f237cbd"
+    },
+    "Review/Turn_Left_Back_5s.mp4": {
+      "bytes": 1648343,
+      "sha256": "64d3f8afd3df19bfeae29829326d6d151e1770da496d99c52a04501f95ab1867"
+    },
+    "Review/十段关键帧.jpg": {
+      "bytes": 560054,
+      "sha256": "e4654a986fe02a6e8509a2c77de60146640b2e38f9d5c5f24e4c72121e1695e2"
+    },
+    "Review/验收记录.md": {
+      "bytes": 5580,
+      "sha256": "f542863bbd4fc09f5ed3724f48fc377bef20ec700c0aef3d221fad634c6380e5"
+    },
+    "Source/01_Left.jpg": {
+      "bytes": 1005151,
+      "sha256": "39cd9095317b9a5a1b2264fccef8091bc16e4cfad4db50d999d6d8bdb6d9990e"
+    },
+    "Source/02_Right.jpg": {
+      "bytes": 469568,
+      "sha256": "fff7f103eacc4b9f5467d032220fab313fc24698ba7a9b898cf8c57e10a9247b"
+    },
+    "Source/B.png": {
+      "bytes": 385186,
+      "sha256": "6d09410c031cb4fa3d22ce7bcb55550a6ad78e0cf2f39c92c4e3fbf046c08eda"
+    },
+    "Source/B_anchors.jpg": {
+      "bytes": 159659,
+      "sha256": "b78a3a6980751ccbc4af5301f4aa65106030910c7d38a428dcce29f911d325eb"
+    },
+    "Source/B_silhouette.png": {
+      "bytes": 32745,
+      "sha256": "7ff29ca284482cd8fb2827a5ff650c991eac77bcc78bb2940b64920c33873847"
+    },
+    "Source/B_source_anchors.jpg": {
+      "bytes": 451814,
+      "sha256": "1385013a81b1f1f5bc0747645d3a50ec925e97f4a9fc7ae6f0da495cd2007fe7"
+    },
+    "Source/Car/Chest_Y.json": {
+      "bytes": 6677,
+      "sha256": "5691d8688b307e322906d6f5ff1c94714e6b053d668aac2a0f690de18ae5ed4d"
+    },
+    "Source/Car/R07_原压力.json": {
+      "bytes": 9517,
+      "sha256": "66a001bbd3b5aebc8610f34b4564905f1caddb26ea2e29009ecbea38d77f3d45"
+    },
+    "Source/Car/V104_接触位置.csv": {
+      "bytes": 6634,
+      "sha256": "e5e4fa677991b4d48fcf9fb24ca0ec37fe4c8588d2cb6fab155df75b5d1c6259"
+    },
+    "Source/Car/after_schedule.json": {
+      "bytes": 26961,
+      "sha256": "89a98b735357369506d630c5e5e05c6f32676cacaae1a41a5b050c96edae43c0"
+    },
+    "Source/Car/before_schedule.json": {
+      "bytes": 26961,
+      "sha256": "89a98b735357369506d630c5e5e05c6f32676cacaae1a41a5b050c96edae43c0"
+    },
+    "Source/Car/receiver.json": {
+      "bytes": 83800,
+      "sha256": "08fd259a0bfb22809f0552fd706237a1df25571d1a1069089f58146b65ea46f5"
+    },
+    "Source/Car/roof_anchor.json": {
+      "bytes": 234,
+      "sha256": "f0c834a8b86d49cab94c5193b179fc8d395bab90ae8731bf41930d7a789d4186"
+    },
+    "Source/Car/solve.json": {
+      "bytes": 159269,
+      "sha256": "b22e79d7b338de5a2f2f201b9f3b3bad4ca478b4d50b639b3e6c662282f42437"
+    },
+    "Source/Coverage.npy": {
+      "bytes": 325820,
+      "sha256": "06ec565fddfb034324c57a25d4d5b6d8ed9207964996ccc7710d5258175e69a1"
+    },
+    "Source/Details/B_Head.png": {
+      "bytes": 393306,
+      "sha256": "8650d8f66fa0a381a4a9016f04309e9d868518a1a2b7076155fa015808abd622"
+    },
+    "Source/Details/L_Head.png": {
+      "bytes": 131439,
+      "sha256": "e5e1eb6f189b8cc9683ceaf153cb988cdcb92164415f28fc092335c6cb335919"
+    },
+    "Source/Details/R_Head.png": {
+      "bytes": 140891,
+      "sha256": "6891e6e367b5c53d4777dfa551069939b776461c395eb6a0e466217e1ddb16ad"
+    },
+    "Source/Details/crops.json": {
+      "bytes": 398,
+      "sha256": "5399e8d972bf200c59f36a093c37b9d70c7f24832be3b3cad3fa0cda68601b29"
+    },
+    "Source/Details/头部标记.png": {
+      "bytes": 183663,
+      "sha256": "5fa82a05614f58705cf21e3716f2e744ff43095559662c81f3764fdedf5ef137"
+    },
+    "Source/L.png": {
+      "bytes": 471769,
+      "sha256": "b1236c81638a7fe7271c1bad052c1bd41fdeb25d38552b9500078715b78e1177"
+    },
+    "Source/L_anchors.jpg": {
+      "bytes": 185115,
+      "sha256": "812812df2145b1a76991290064150c716a8ebc6842fb0ecb9f29ef01b94e2164"
+    },
+    "Source/L_silhouette.png": {
+      "bytes": 45801,
+      "sha256": "cb6e621b96a189ce88d4da50246542eaa834b3a222be018544a97e0473245b97"
+    },
+    "Source/L_source_anchors.jpg": {
+      "bytes": 621978,
+      "sha256": "e906946963c90eebf9963a84e9175812fa58bbf3eed20c97cecdf8a1ff53149f"
+    },
+    "Source/PoseGrid.npz": {
+      "bytes": 89307,
+      "sha256": "5f2e3bcafa3fee24849bd00fb538a28774666bfe87a62df69a15ed24bac03eef"
+    },
+    "Source/R.png": {
+      "bytes": 411892,
+      "sha256": "66d86464b48a0c334225d8afea1dbb4d4600cad7aa4b2728d5d43dd421a4ade9"
+    },
+    "Source/R_anchors.jpg": {
+      "bytes": 172368,
+      "sha256": "5dff4e9363c3fed5f5c88ffcd68853dab5bcf3683a9ca94fa9ecb18589f44592"
+    },
+    "Source/R_silhouette.png": {
+      "bytes": 34425,
+      "sha256": "ac169b1927f48fbaad5fbb93b6f9ce00d7c4cb493980096d3eccb5609589d87b"
+    },
+    "Source/R_source_anchors.jpg": {
+      "bytes": 303938,
+      "sha256": "65455cdf941ebb2e16c8bd7a89ad132c8ba62f78192800a53a81c6b42805ab0d"
+    },
+    "Source/ShapeDrivers.json": {
+      "bytes": 51203,
+      "sha256": "0348cecebea0a9e74bc596a53fd476bdeea7c24518a8cfad70444b4b00d92f86"
+    },
+    "Source/Timeline.json": {
+      "bytes": 18924,
+      "sha256": "c156c48887b084ff5230bff86b650946d7137a2f97202720bb9d353f6973cdd8"
+    },
+    "Source/anchors.json": {
+      "bytes": 10938,
+      "sha256": "150f2fe0ff3b0e84467c72cfe6cf2ef54fa40bd2d98144bdaaf1f597ba3876a9"
+    },
+    "Source/rects.json": {
+      "bytes": 3800,
+      "sha256": "70d905ae26c4fe1672da09b3be0583643f4e33b3f76df8a45cd5555a4a73aece"
+    },
+    "Source/rim.json": {
+      "bytes": 1336,
+      "sha256": "37d7a9ca89be222559df62b19630db3d82d53fabd9bf3c250a2f5b7c5ee5f3aa"
+    },
+    "Source/sections.json": {
+      "bytes": 52262,
+      "sha256": "f5c14320401495be842f233b54a297406e41ff9d9a420b501e4d0abc87266564"
+    },
+    "Textures/Amber_1_Color.png": {
+      "bytes": 1103345,
+      "sha256": "a5ade32dbc6d0f240aa0dde4e41f8f8f3ebae42a37e994c8cdc8a9040588bf4c"
+    },
+    "Textures/Amber_1_ID.png": {
+      "bytes": 240279,
+      "sha256": "90a0afde70663263966fd5ba16f6b47bcaa01353fd4cce9409e749502dd5b3f0"
+    },
+    "Textures/Amber_2_Color.png": {
+      "bytes": 596008,
+      "sha256": "0e03698da3a1503537c43dab5c0400bff0c15f5c7e16371677459b18eae11f97"
+    },
+    "Textures/Amber_2_ID.png": {
+      "bytes": 110192,
+      "sha256": "893b375d8d0fefe96399d2c5334fe6c0e1dd03b73b54be15d24ff3f7c917af7a"
+    },
+    "Textures/Amber_Coverage.png": {
+      "bytes": 4114,
+      "sha256": "d24305613bba119aebe5607b10e811ad505c2fd70588d6cafce197652b6a402c"
+    },
+    "Textures/Amber_Flash.png": {
+      "bytes": 1094,
+      "sha256": "ae8adf10240141c86999a9a8a1f10331e2ce0fdcf214f160c8303a7d6b8d794d"
+    },
+    "Textures/Amber_Normal.png": {
+      "bytes": 1073744,
+      "sha256": "2c73ac009e79b107c21a43a2e950cbafb741963ef7619312ec79bca495bd45c7"
+    },
+    "Tools/attach_action.py": {
+      "bytes": 3133,
+      "sha256": "79398e7e021463db784c1e5adcfba4efbff2b7307660ea0444cff52897d23541"
+    },
+    "Tools/board.py": {
+      "bytes": 3241,
+      "sha256": "4891c723f8467deb9eea548062ded93dafebec7cdfa46db96533a218a7322e9c"
+    },
+    "Tools/brand.py": {
+      "bytes": 2249,
+      "sha256": "90d1d357300aac5ac924317f3678601e809a6d745251ad5eecb657297234ec9b"
+    },
+    "Tools/cab.py": {
+      "bytes": 1666,
+      "sha256": "442174f903f9bf4f0ac4849b8ebb7ace28f3829fd77eb8c888d974493bf6ec5c"
+    },
+    "Tools/car_check.py": {
+      "bytes": 16139,
+      "sha256": "62a3d10e4befd3c347459702c81dc3c463866e4b403c7a947fe3d07212fa6bcb"
+    },
+    "Tools/car_render.py": {
+      "bytes": 857,
+      "sha256": "1e232c178dbf1bd8d32577b8420ae394cbb66bd68406a59f496437371e790def"
+    },
+    "Tools/car_review.py": {
+      "bytes": 4026,
+      "sha256": "366f289479f039d3ca570f65177278af9d2521c90fc9ba7fba17831a6df3bca1"
+    },
+    "Tools/check_boundaries.py": {
+      "bytes": 2496,
+      "sha256": "3e8a024e3ee3a1bcdd788190ca7378bee8f38b0d4f4a7cf2b2e722650393cb64"
+    },
+    "Tools/encode.py": {
+      "bytes": 1529,
+      "sha256": "b6f9115bf7ae1eb7bcb2a42563f4970b02d2b80cb760839eed4babb7b8c07266"
+    },
+    "Tools/export_action.py": {
+      "bytes": 3439,
+      "sha256": "b48d28334f230e539ac7497b1203a83119050b8a970dc0447a510d86629f88a9"
+    },
+    "Tools/export_base.py": {
+      "bytes": 7676,
+      "sha256": "486c2cb64e9ce6cbb5d0f28e2afba239d82e339601432cbe7a95b37a9aeae5e8"
+    },
+    "Tools/finish_base.py": {
+      "bytes": 4652,
+      "sha256": "8e0071db16cf55a1dec4a722347cff6063f06aeda29f999d5ab8915308908fe0"
+    },
+    "Tools/frames.py": {
+      "bytes": 4084,
+      "sha256": "7437295b485a836db66e645304eaa237c0c22cdbcb202d13eaf487875c5e818e"
+    },
+    "Tools/iterate.py": {
+      "bytes": 2526,
+      "sha256": "22f5ebdd09abf22b405946f3e07985433932e5da2c11bf9e6c32560c46d41910"
+    },
+    "Tools/lights.py": {
+      "bytes": 5234,
+      "sha256": "3fd6dfbb3d5213c52c7d0271dadd00215ef3bc626afa026cbaad993d2ce038b2"
+    },
+    "Tools/motion.py": {
+      "bytes": 1063,
+      "sha256": "1f68a71456de529aee79dc1aaceca3a6f9a366a93830a822baf3a64c71b3930e"
+    },
+    "Tools/normal_atlas.py": {
+      "bytes": 6749,
+      "sha256": "1ff61ba59719be8f332d9800b18dce62a670d505e77ebdcdd2280ee5613cf822"
+    },
+    "Tools/package.py": {
+      "bytes": 6584,
+      "sha256": "fce1bcda05bf41ff7b7e04e1f0a6696932882ae0929c9cfc572cb030cb972af6"
+    },
+    "Tools/pose_uv.py": {
+      "bytes": 3055,
+      "sha256": "f710b08dbb6af699566bda897602ecf449ae44dec0ea7a595dc3ba5a8daec520"
+    },
+    "Tools/projection.py": {
+      "bytes": 247,
+      "sha256": "d13e9436cd1140b6017e690dcaafa99cb7884e011fab5ee340e4ce3f884c9efc"
+    },
+    "Tools/relocate.py": {
+      "bytes": 4323,
+      "sha256": "cc561a0682d9f82948f6e8bf6382ee7e291e04f731a824fea5edf070d149e41f"
+    },
+    "Tools/remount.py": {
+      "bytes": 4397,
+      "sha256": "fc5ab63eb80a5406d5f3ae6424ffaf650b4ef1d3e9c8d46a40f074611e290be0"
+    },
+    "Tools/render_half.py": {
+      "bytes": 2372,
+      "sha256": "7f043cd63d7b27fc72145139cb0ab99feda69be20df8f0b7ad85b7c21e773881"
+    },
+    "Tools/review.py": {
+      "bytes": 9461,
+      "sha256": "42aa189c933d31a9764a67d80bfca180f5010edb60315ed7404ce0121ed9c92a"
+    },
+    "Tools/verify_glb.py": {
+      "bytes": 6204,
+      "sha256": "ca68e93fe88344bf9fa39fa44f54940757bffbae6e3021e15d846e9b88a7bdc5"
+    },
+    "Tools/核对交付规格.py": {
+      "bytes": 2748,
+      "sha256": "80638007c259411ff58f92d0be43a4b0837f850995a2b5e6682b54d8b07b7429"
+    },
+    "Tools/核对回挂.py": {
+      "bytes": 6238,
+      "sha256": "36dc8d8bba003164702c16f828e8ab4d727b66290bcbab7d9317dfcc943f6684"
+    },
+    "Tools/核对图集.py": {
+      "bytes": 5227,
+      "sha256": "920959381fd91e995479cf1e3d6748f103bc79eae77d87a6d03a12435540e539"
+    },
+    "使用说明.md": {
+      "bytes": 7499,
+      "sha256": "01a03e975752044cab3fa6e736cadf0f1713b38c4014ca04c152cc991844dbc4"
+    },
+    "制作任务单.md": {
+      "bytes": 4262,
+      "sha256": "5b4c65ea307c4431548f772f8f0c8d3ac0fe7eda91f1fd654dd847b3ce7827a9"
+    },
+    "部件登记表.csv": {
+      "bytes": 38206,
+      "sha256": "7b46aed6e002f533c1b8c17ed2dd5cd07f3e9f34b763dd1c6961a9c76b5827c2"
+    }
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "L": {
+    "Shoe.L": {
+      "in_camera_frame": true,
+      "screen_px": [
+        357.014,
+        954.854
+      ],
+      "vehicle_ray_hits": [
+        {
+          "surface": "Lark103 • Deck and roof plan",
+          "face": 12,
+          "local_BU": [
+            -0.52887,
+            -0.8165,
+            0.81253
+          ],
+          "local_normal": [
+            0.96268,
+            0.0,
+            0.27063
+          ],
+          "camera_distance_BU": 4.67873,
+          "hidden": false
+        }
+      ]
+    },
+    "Shoe.R": {
+      "in_camera_frame": true,
+      "screen_px": [
+        800.225,
+        961.128
+      ],
+      "vehicle_ray_hits": [
+        {
+          "surface": "Lark103 • Stamped liner and rail caps",
+          "face": 10825,
+          "local_BU": [
+            1.129,
+            -1.10973,
+            1.21794
+          ],
+          "local_normal": [
+            1.0,
+            -0.0,
+            0.0
+          ],
+          "camera_distance_BU": 3.32998,
+          "hidden": false
+        },
+        {
+          "surface": "Lark103 • Deck and roof plan",
+          "face": 51,
+          "local_BU": [
+            0.65565,
+            -0.31737,
+            0.80715
+          ],
+          "local_normal": [
+            0.96268,
+            0.0,
+            0.27063
+          ],
+          "camera_distance_BU": 4.34026,
+          "hidden": false
+        }
+      ]
+    },
+    "Bodice": {
+      "in_camera_frame": true,
+      "screen_px": [
+        699.203,
+        575.643
+      ],
+      "vehicle_ray_hits": [
+        {
+          "surface": "V104 • Left idle • torso contact on roof",
+          "face": 53,
+          "local_BU": [
+            -0.17834,
+            0.43564,
+            1.76011
+          ],
+          "local_normal": [
+            0.0,
+            -0.75258,
+            0.6585
+          ],
+          "camera_distance_BU": 5.11503,
+          "hidden": false
+        },
+        {
+          "surface": "Lark • enamel panels",
+          "face": 143,
+          "local_BU": [
+            -0.17875,
+            0.43624,
+            1.75999
+          ],
+          "local_normal": [
+            0.0,
+            -0.75258,
+            0.6585
+          ],
+          "camera_distance_BU": 5.11577,
+          "hidden": false
+        }
+      ]
+    }
+  },
+  "B": {
+    "Shoe.L": {
+      "in_camera_frame": true,
+      "screen_px": [
+        732.102,
+        982.338
+      ],
+      "vehicle_ray_hits": [
+        {
+          "surface": "Lark103 • Deck and roof plan",
+          "face": 0,
+          "local_BU": [
+            -0.57066,
+            -0.57544,
+            0.7879
+          ],
+          "local_normal": [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          "camera_distance_BU": 5.14579,
+          "hidden": false
+        }
+      ]
+    },
+    "Shoe.R": {
+      "in_camera_frame": true,
+      "screen_px": [
+        1227.529,
+        955.377
+      ],
+      "vehicle_ray_hits": [
+        {
+          "surface": "Lark103 • Deck and roof plan",
+          "face": 0,
+          "local_BU": [
+            0.70267,
+            -0.48987,
+            0.7879
+          ],
+          "local_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "camera_distance_BU": 5.22554,
+          "hidden": false
+        }
+      ]
+    }
+  },
+  "R": {
+    "Shoe.L": {
+      "in_camera_frame": false,
+      "screen_px": [
+        1325.118,
+        1105.24
+      ],
+      "vehicle_ray_hits": [
+        {
+          "surface": "Lark103 • Deck and roof plan",
+          "face": 17,
+          "local_BU": [
+            -0.38007,
+            -0.52967,
+            0.813
+          ],
+          "local_normal": [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          "camera_distance_BU": 4.32759,
+          "hidden": false
+        }
+      ]
+    },
+    "Shoe.R": {
+      "in_camera_frame": true,
+      "screen_px": [
+        1688.84,
+        1052.479
+      ],
+      "vehicle_ray_hits": [
+        {
+          "surface": "Lark103 • Deck and roof plan",
+          "face": 0,
+          "local_BU": [
+            0.61188,
+            -0.57282,
+            0.7879
+          ],
+          "local_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "camera_distance_BU": 4.878,
+          "hidden": false
+        }
+      ]
+    },
+    "Bodice": {
+      "in_camera_frame": true,
+      "screen_px": [
+        1407.238,
+        566.637
+      ],
+      "vehicle_ray_hits": [
+        {
+          "surface": "Lark • enamel panels",
+          "face": 146,
+          "local_BU": [
+            0.5295,
+            0.50543,
+            1.81
+          ],
+          "local_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "camera_distance_BU": 5.34712,
+          "hidden": false
+        }
+      ]
+    }
+  }
+}

@@ -33,3 +33,8 @@ desktop.ini
 .vscode/
 __pycache__/
 *.pyc
+
+# Three.js
+node_modules/
+dist/
+playtest-output/

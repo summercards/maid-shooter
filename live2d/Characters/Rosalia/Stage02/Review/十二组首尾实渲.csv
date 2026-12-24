@@ -1,0 +1,13 @@
+﻿image_a,image_b,width,height,channels,unequal_pixels,maximum_channel_delta_8bit
+Idle_Left_0001,Idle_Left_0037,1086,611,4,0,0
+Idle_Back_0001,Idle_Back_0037,1086,611,4,0,0
+Idle_Right_0001,Idle_Right_0037,1086,611,4,0,0
+Fire_Left_0001,Fire_Left_0012,1086,611,4,0,0
+Fire_Back_0001,Fire_Back_0012,1086,611,4,0,0
+Fire_Right_0001,Fire_Right_0012,1086,611,4,0,0
+Settle_Left_0001,Settle_Left_0035,1086,611,4,0,0
+Settle_Right_0001,Settle_Right_0035,1086,611,4,0,0
+Turn_Left_Back_0001,Idle_Left_0001,1086,611,4,0,0
+Turn_Left_Back_0055,Idle_Back_0001,1086,611,4,0,0
+Turn_Back_Right_0001,Idle_Back_0001,1086,611,4,0,0
+Turn_Back_Right_0055,Idle_Right_0001,1086,611,4,0,0

@@ -1,0 +1,16 @@
+{
+  "clip": "Idle_Left",
+  "frame": 19,
+  "bone": "Hem.L",
+  "location_x_delta_BU": 0.032,
+  "source_peak_displacement_BU": {
+    "L_Shoe.L": 0.0,
+    "L_Shoe.R": 0.0,
+    "L_Skirt.Outer.L": 0.03200000897049904
+  },
+  "FBX_recovery_peak_residual_BU": {
+    "L_Shoe.L": 0.0,
+    "L_Shoe.R": 0.0,
+    "L_Skirt.Outer.L": 1.2287812012345967e-07
+  }
+}

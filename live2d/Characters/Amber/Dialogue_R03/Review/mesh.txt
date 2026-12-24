@@ -1,0 +1,50 @@
+{
+  beat: 0,
+  pinned: 711,
+  maxError: 0.000042964384512615444,
+  peaks: {
+    near: { min: -28.214, max: 19.336, frame: 22, idle: 1.918 },
+    far: { min: -31.149, max: 20.878, frame: 23, idle: 2.08 },
+    nearEdge: { min: -13.663, max: 15.057, frame: 24, idle: 1.921 },
+    farEdge: { min: -29.844, max: 20.167, frame: 25, idle: 2.121 },
+    hem: { min: -0, max: 0, frame: 2, idle: 0 },
+    belly: { min: -0, max: 0, frame: 3, idle: 0 },
+    left: { min: -15.342, max: 25.559, frame: 10, idle: 2.196 },
+    right: { min: -23.482, max: 39.685, frame: 12, idle: 2.967 }
+  }
+}
+{
+  beat: 1,
+  pinned: 711,
+  maxError: 0.00004295523729077362,
+  peaks: {
+    near: { min: -26.219, max: 16.705, frame: 19, idle: 1.918 },
+    far: { min: -28.918, max: 18.34, frame: 21, idle: 2.081 },
+    nearEdge: { min: -13.025, max: 13.163, frame: 21, idle: 1.921 },
+    farEdge: { min: -27.769, max: 17.53, frame: 22, idle: 2.121 },
+    hem: { min: -0, max: 0, frame: 8, idle: 0 },
+    belly: { min: -0, max: 0, frame: 6, idle: 0 },
+    left: { min: -13.461, max: 23.582, frame: 9, idle: 2.349 },
+    right: { min: -20.783, max: 36.666, frame: 10, idle: 3.174 }
+  }
+}
+{
+  beat: 2,
+  pinned: 711,
+  maxError: 0.000043025032984744455,
+  peaks: {
+    near: { min: -31.635, max: 19.127, frame: 19, idle: 1.918 },
+    far: { min: -34.837, max: 21.042, frame: 21, idle: 2.081 },
+    nearEdge: { min: -15.941, max: 14.891, frame: 21, idle: 1.921 },
+    farEdge: { min: -33.565, max: 20.005, frame: 22, idle: 2.121 },
+    hem: { min: -0, max: 0, frame: 85, idle: 0 },
+    belly: { min: -0, max: 0, frame: 2, idle: 0 },
+    left: { min: -15.472, max: 28.32, frame: 9, idle: 2.374 },
+    right: { min: -24.006, max: 43.917, frame: 10, idle: 3.206 }
+  }
+}
+No folded triangles {
+  low: 0.2005628550087016,
+  high: 6.155119731031806,
+  triangles: 23795194
+}

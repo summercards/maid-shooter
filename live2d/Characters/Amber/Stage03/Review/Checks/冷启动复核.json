@@ -1,0 +1,174 @@
+{
+  "base": {
+    "actions": 0,
+    "bones": 99,
+    "packed_images": 10
+  },
+  "Fire_Back": [
+    1,
+    12,
+    "Fire_Back"
+  ],
+  "Fire_Left": [
+    1,
+    12,
+    "Fire_Left"
+  ],
+  "Fire_Right": [
+    1,
+    12,
+    "Fire_Right"
+  ],
+  "Idle_Back": [
+    1,
+    37,
+    "Idle_Back"
+  ],
+  "Idle_Left": [
+    1,
+    37,
+    "Idle_Left"
+  ],
+  "Idle_Right": [
+    1,
+    37,
+    "Idle_Right"
+  ],
+  "Settle_Left": [
+    1,
+    35,
+    "Settle_Left"
+  ],
+  "Settle_Right": [
+    1,
+    35,
+    "Settle_Right"
+  ],
+  "Turn_Back_Right": [
+    1,
+    55,
+    "Turn_Back_Right"
+  ],
+  "Turn_Left_Back": [
+    1,
+    55,
+    "Turn_Left_Back"
+  ],
+  "V107": {
+    "5": [
+      0.0,
+      true
+    ],
+    "14": [
+      9.9535,
+      true
+    ],
+    "17": [
+      0.0,
+      false
+    ],
+    "330": [
+      0.0,
+      false
+    ],
+    "338": [
+      13.8549,
+      true
+    ],
+    "341": [
+      0.0,
+      false
+    ],
+    "704": [
+      0.0,
+      false
+    ],
+    "705": [
+      0.0,
+      true
+    ],
+    "1043": [
+      0.0,
+      true
+    ],
+    "1050": [
+      0.0,
+      true
+    ],
+    "1053": [
+      0.0,
+      true
+    ],
+    "1054": [
+      1.5022,
+      true
+    ],
+    "1061": [
+      14.2166,
+      true
+    ],
+    "1063": [
+      12.2731,
+      true
+    ]
+  },
+  "close": {
+    "5": [
+      0.0,
+      true
+    ],
+    "14": [
+      9.9535,
+      true
+    ],
+    "17": [
+      0.0,
+      false
+    ],
+    "330": [
+      0.0,
+      false
+    ],
+    "338": [
+      13.8549,
+      true
+    ],
+    "341": [
+      0.0,
+      false
+    ],
+    "704": [
+      0.0,
+      false
+    ],
+    "705": [
+      0.0,
+      true
+    ],
+    "1043": [
+      0.0,
+      true
+    ],
+    "1050": [
+      0.0,
+      true
+    ],
+    "1053": [
+      0.0,
+      true
+    ],
+    "1054": [
+      1.5022,
+      true
+    ],
+    "1061": [
+      14.2166,
+      true
+    ],
+    "1063": [
+      12.2731,
+      true
+    ]
+  },
+  "missing_files": 0
+}

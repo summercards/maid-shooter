@@ -1,0 +1,80 @@
+{
+  "release_base": "8f014105911a405b79403a17e46d179d404bf8c548e4b9e9fceca4a17d6b1d8f",
+  "glb": {
+    "meshes": 70,
+    "skins": 1,
+    "animations": 0,
+    "materials": [
+      "M00_LeftBack",
+      "M01_Right",
+      "M02_Flash"
+    ],
+    "visibility_drivers": 70
+  },
+  "fbx": {
+    "Fire_Back": "393d35c8e569bc53f69f06698426476b1526585e779b61075bb200e578654c4b",
+    "Fire_Left": "e19a85a51c6b1ac1f514d740fda1bc7921e8899e1660dfe5bec092dde38ecdaf",
+    "Fire_Right": "05ca96a93b65468a47c5e284467630db2d9aac88109d99b308bb59d5f6ace5ef",
+    "Idle_Back": "e7c8e640fa8839eede8f6c21c4be65583bde84e502515a651b8c16927fdee2db",
+    "Idle_Left": "e81283609b4450ca7d28c73d6cb78506284a806b7ff0207d7adc506727fe062f",
+    "Idle_Right": "af2b388c3d675760952eed3f507359b2fd86140f90019525293b7f434a642563",
+    "Settle_Left": "d2df8468020ce157b34ea935b6b6d4133ba64f5d1a594a0a228c568b1c8b942f",
+    "Settle_Right": "4aede66bd0c19d95a94a9a14af00b411dd5039d7bc949f97f682c0c2b5d575d0",
+    "Turn_Back_Right": "a7f500314adc9c849567ea9423c2d4408b8e068ee9cab3b73fc03bde4394db51",
+    "Turn_Left_Back": "75bd3a64d5391268eb93908564741d46f34ecf35077307052d5e087ff2ddd4b6"
+  },
+  "sources": {
+    "Fire_Back": "e232e84bcd144cabf38d262dd6f08ffb26f940163a52c7559cee08aab983e520",
+    "Fire_Left": "f084fc1fcf6082d3ad64154a835971943b41929cdc6ea191d1c3efc165f0fdf6",
+    "Fire_Right": "17db27c4918db3d0a1406400f880c39b706944a7dd07ea95231ef80dbe7accf3",
+    "Idle_Back": "79bea4d7e619cda31c93500625b9df2b33b4d23afe9c0a0b160f33c2cff18301",
+    "Idle_Left": "b02216d1a21955188758c83f973070c88a83d401525278f48e0cb98a0b9581da",
+    "Idle_Right": "56a61cd82bc310269afa6956500278bda19d9d21df37799a7f44f18eb7eebe6a",
+    "Settle_Left": "296cd158fdc0ef9936e187a88fd410e57451842e81ff5df200a9e96e96eec8e4",
+    "Settle_Right": "ab3a567e34cf4c04807776e6f10b5fbccc1b6dccebe4f5ea2a328066c1518860",
+    "Turn_Back_Right": "fbd5a050dc7994c8b7be18cac0f76c5101805788ae23d49cb026c397a71802dc",
+    "Turn_Left_Back": "9373e39b6ad844df95b7d8982edd444eb7eae2418dffb9de010f1b1fcb87199f"
+  },
+  "coverage": [
+    327,
+    70
+  ],
+  "original_hashes": [
+    {
+      "file": "live2d/V107_CoastalRun/CoastalRun_V107.blend",
+      "sha256": "dcb3d696f419de01453a105fa87cf6fab251806abf5b8d177e3d3e9f04b14e28"
+    },
+    {
+      "file": "live2d/V091_Blender/Maid_Base.blend",
+      "sha256": "2dd258bec409b9e512221ca34573d592b54faabb519ce8f3d6a708d34ab42e9c"
+    },
+    {
+      "file": "live2d/Characters/Rosalia/References/01_Left.jpg",
+      "sha256": "207bf6360d1fd722d97110e7ecb9d4dc57d0c63640f9f2448356ef7f9ef9ccf5"
+    },
+    {
+      "file": "live2d/Characters/Rosalia/References/02_Right.jpg",
+      "sha256": "18aa8072dafd4a5727df09fad15cc05deada1f9fffdae428ef20cd8f4c212b0b"
+    }
+  ],
+  "main": {
+    "file": "CoastalRun_V107/Rosalia_V107_完整模拟交互_50s.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "frames": 1200,
+    "sha256": "a66dae62db78a7ebcdaaa37a548150d33db3d36585950d2dc50860a2d6b3ecd1"
+  },
+  "close": {
+    "file": "CoastalRun_V107/Rosalia_V107_车顶近景_10s.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "frames": 240,
+    "sha256": "c9139654137028ded4ea11566adfd4a1f9ca1e69d7ad974c62f7ec20d002e5a3"
+  },
+  "tail_compared_frames": 240,
+  "tail_different_frames": 0,
+  "tail_decoded_max_difference": 0,
+  "tail_decoded_mean_difference": 0.0
+}

@@ -1,0 +1,11 @@
+{
+  "left": "live2d/Scenes/Frostline/Review/white.glb",
+  "right": "public/street/frostline.glb",
+  "samePath": true,
+  "video": {
+    "file": "comparison.mp4",
+    "decoded": 288,
+    "seconds": 12,
+    "audio": false
+  }
+}

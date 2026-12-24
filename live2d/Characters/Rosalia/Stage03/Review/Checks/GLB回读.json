@@ -1,0 +1,15 @@
+{
+  "meshes": 70,
+  "visible": 22,
+  "bones": 82,
+  "images": 4,
+  "materials": [
+    "M00_LeftBack",
+    "M01_Right",
+    "M02_Flash"
+  ],
+  "shape_targets": 6,
+  "initial_pose_max_BU": 2.4620757699267415e-07,
+  "weight_error": 1.0803341865539551e-07,
+  "normal_uv_error": 0
+}

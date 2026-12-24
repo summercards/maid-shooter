@@ -1,0 +1,17 @@
+{
+  "meshes": 86,
+  "visible": 30,
+  "hidden": 56,
+  "joints": 99,
+  "morphs": 275,
+  "images": 4,
+  "materials": [
+    "M00_LeftBack",
+    "M01_Right",
+    "M02_Flash"
+  ],
+  "inverse_bind_residual": 0.0,
+  "weight_sum_error": 1.1920928955078125e-07,
+  "normal_uv_error": 0.0,
+  "max_imported_initial_position_error_BU": 3.58872313199754e-07
+}

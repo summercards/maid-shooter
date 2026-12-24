@@ -1,0 +1,242 @@
+{
+  "L": {
+    "source": {
+      "box": [
+        647,
+        76,
+        1460,
+        896
+      ],
+      "w": 813,
+      "h": 820,
+      "area": 0.128741,
+      "sole.L": [
+        685.0,
+        888
+      ],
+      "sole.R": [
+        1264.5,
+        895
+      ]
+    },
+    "old": {
+      "box": [
+        649,
+        78,
+        1453,
+        896
+      ],
+      "w": 804,
+      "h": 818,
+      "area": 0.129313,
+      "sole.L": [
+        680.0,
+        887
+      ],
+      "sole.R": [
+        1259.0,
+        895
+      ]
+    },
+    "base": {
+      "box": [
+        647,
+        76,
+        1460,
+        896
+      ],
+      "w": 813,
+      "h": 820,
+      "area": 0.128758,
+      "sole.L": [
+        685.0,
+        888
+      ],
+      "sole.R": [
+        1264.0,
+        895
+      ]
+    },
+    "render": {
+      "silhouette_iou": 0.9994225843545036,
+      "rgb_mae": 1.6196967363357544,
+      "rgba_mismatch": 262509
+    },
+    "atlas": {
+      "silhouette_iou": 0.9998124197847764,
+      "rgb_mae": 0.25913456082344055,
+      "rgba_mismatch": 41726
+    },
+    "reassembly": {
+      "silhouette_iou": 1.0,
+      "rgb_mae": 0.0,
+      "rgba_mismatch": 0
+    },
+    "return": {
+      "silhouette_iou": 1.0,
+      "rgb_mae": 0.0,
+      "rgba_mismatch": 0
+    },
+    "max_shoe_change_px": 0
+  },
+  "B": {
+    "source": {
+      "box": [
+        640,
+        43,
+        1299,
+        903
+      ],
+      "w": 659,
+      "h": 860,
+      "area": 0.101694,
+      "sole.L": [
+        684.5,
+        902
+      ],
+      "sole.R": [
+        1244.0,
+        880
+      ]
+    },
+    "old": {
+      "box": [
+        657,
+        44,
+        1302,
+        903
+      ],
+      "w": 645,
+      "h": 859,
+      "area": 0.099219,
+      "sole.L": [
+        682.0,
+        902
+      ],
+      "sole.R": [
+        1259.0,
+        881
+      ]
+    },
+    "base": {
+      "box": [
+        640,
+        43,
+        1299,
+        903
+      ],
+      "w": 659,
+      "h": 860,
+      "area": 0.101705,
+      "sole.L": [
+        684.5,
+        902
+      ],
+      "sole.R": [
+        1244.0,
+        880
+      ]
+    },
+    "render": {
+      "silhouette_iou": 0.9995126462061381,
+      "rgb_mae": 1.7323766946792603,
+      "rgba_mismatch": 239161
+    },
+    "atlas": {
+      "silhouette_iou": 0.9997875278869648,
+      "rgb_mae": 0.45767006278038025,
+      "rgba_mismatch": 43602
+    },
+    "reassembly": {
+      "silhouette_iou": 1.0,
+      "rgb_mae": 0.0,
+      "rgba_mismatch": 0
+    },
+    "return": {
+      "silhouette_iou": 1.0,
+      "rgb_mae": 0.0,
+      "rgba_mismatch": 0
+    },
+    "max_shoe_change_px": 0
+  },
+  "R": {
+    "source": {
+      "box": [
+        619,
+        87,
+        1195,
+        919
+      ],
+      "w": 576,
+      "h": 832,
+      "area": 0.108428,
+      "sole.L": [
+        763.0,
+        918
+      ],
+      "sole.R": [
+        1133.0,
+        864
+      ]
+    },
+    "old": {
+      "box": [
+        625,
+        85,
+        1190,
+        920
+      ],
+      "w": 565,
+      "h": 835,
+      "area": 0.116409,
+      "sole.L": [
+        783.0,
+        919
+      ],
+      "sole.R": [
+        1156.0,
+        865
+      ]
+    },
+    "base": {
+      "box": [
+        619,
+        87,
+        1195,
+        919
+      ],
+      "w": 576,
+      "h": 832,
+      "area": 0.108438,
+      "sole.L": [
+        763.0,
+        918
+      ],
+      "sole.R": [
+        1133.0,
+        864
+      ]
+    },
+    "render": {
+      "silhouette_iou": 0.9996366492023864,
+      "rgb_mae": 1.7831921577453613,
+      "rgba_mismatch": 221686
+    },
+    "atlas": {
+      "silhouette_iou": 1.0,
+      "rgb_mae": 0.0,
+      "rgba_mismatch": 0
+    },
+    "reassembly": {
+      "silhouette_iou": 1.0,
+      "rgb_mae": 0.0,
+      "rgba_mismatch": 0
+    },
+    "return": {
+      "silhouette_iou": 1.0,
+      "rgb_mae": 0.0,
+      "rgba_mismatch": 0
+    },
+    "max_shoe_change_px": 0
+  }
+}

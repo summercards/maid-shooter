@@ -1,0 +1,22 @@
+after 0 [ '巡航', 20, null, '', 0 ]
+after 60 [ '巡航', 46.88, null, '', 0 ]
+after 120 [ '巡航', 78.1775, null, '', 0 ]
+after 180 [ '火力门', 20, '-12', '', 0 ]
+after 240 [ '火力门', 20, '2', '', 0 ]
+after 300 [ '火力门', 20, '20', '', 0 ]
+after 360 [ 'WAVE 1/6', 20, null, '火力 +21%', 0 ]
+PASS after playtest-output/amber-review/after/gameplay.mp4
+Visible pixel changes (below HUD) {
+  left: { count: 4486, bounds: [ 1, 172, 551, 707 ] },
+  'left-to-center': { count: 4551, bounds: [ 15, 159, 556, 711 ] },
+  center: { count: 100, bounds: [ 524, 198, 882, 710 ] },
+  'center-to-right': { count: 55, bounds: [ 899, 194, 1259, 673 ] },
+  right: { count: 61, bounds: [ 897, 184, 1189, 689 ] },
+  'return-center': { count: 72, bounds: [ 434, 206, 809, 708 ] },
+  'return-left': { count: 4723, bounds: [ 4, 173, 549, 703 ] },
+  idle: { count: 4595, bounds: [ 1, 167, 551, 713 ] },
+  red: { count: 4625, bounds: [ 1, 158, 552, 710 ] },
+  blue: { count: 4613, bounds: [ 1, 162, 529, 707 ] },
+  boost: { count: 4628, bounds: [ 1, 158, 552, 713 ] },
+  combat: { count: 4665, bounds: [ 1, 168, 552, 718 ] }
+}

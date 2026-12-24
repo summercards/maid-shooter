@@ -1,0 +1,93 @@
+/* A slot change redraws this panel. Keep the sheet still between taps. */
+.modal.workshop-overlay,.panel.workshop{animation:none}
+.panel.workshop{--cyan:#7bf4fb;--line:#d5bbe52b;width:min(57em,94vw);gap:1em;padding:1.35em 1.9em 1.5em;max-height:min(94vh,calc(100vh - var(--top,0px) - var(--bottom,0px)));overflow-y:auto;touch-action:pan-y}
+.workshop>*{flex:none}
+.workshop small{display:block;font:600 .9em/1.4 'PingFang SC','Microsoft Yahei',sans-serif;color:#dfd7ed}
+.bench-head,.power-bank>div,.power-bank span,.socket,.part,.part strong,.contract,.challenge strong,.premium,.switch-track{display:flex;align-items:center}
+.bench-head{gap:1.55em}
+.bench-head header{margin-right:auto}
+.bench-head h1{font-size:1.88em}
+.bench-head .control{position:static}
+.power-bank{text-align:right;white-space:nowrap}
+.power-bank>div{gap:.32em;color:var(--cyan);justify-content:flex-end}
+.power-bank b{font-size:1.45em;color:white}
+.power-bank span{gap:.19em;transform:skew(-11deg);margin:0 .15em 0 .32em}
+.power-bank i{width:.78em;height:1.26em;background:#4e425e;border:1px solid #807391}
+.power-bank .filled{background:var(--cyan);border-color:#c0fbff;box-shadow:0 0 .7em #57dbff60}
+.power-bank small{font-size:.83em;color:#cfc1df;margin-top:.17em}
+
+.bench-body{display:grid;grid-template-columns:minmax(0,30%) minmax(0,1fr);grid-template-areas:"sockets list" "preset list" "note note";gap:.78em 1.45em}
+.sockets{grid-area:sockets;display:grid;grid-template-rows:repeat(3,1fr);gap:.57em}
+.socket{gap:.86em;justify-content:start;text-align:left;min-height:4.2em;transform:skewX(-6deg);margin:0 .23em;border:2px solid #685370;border-radius:.36em;background:linear-gradient(125deg,#4b3b5d,#30253f);padding:.52em .82em}
+.socket[aria-pressed=true]{border-color:var(--gold);background:linear-gradient(120deg,#793240,#47273d)}
+.socket>.icon:first-child{width:1.9em;height:1.9em;color:#dbcde6}
+.socket[aria-pressed=true]>.icon:first-child,.socket[aria-pressed=true] small{color:var(--gold)}
+.socket>.icon:last-child{margin-left:auto;opacity:.46}
+.socket strong{font-size:1.18em;white-space:nowrap}
+.socket b,.part b{font-size:1.2em;color:var(--cyan);white-space:nowrap}
+.socket b{margin-left:auto}
+.workshop b .icon{width:.8em;height:.88em;vertical-align:-.01em}
+.workshop .preset{grid-area:preset;margin:0 .35em .2em;height:2.75em;font-size:1.13em}
+.part-list{grid-area:list;display:grid;gap:.39em}
+.part{width:100%;border:1px solid var(--line);border-radius:.34em;padding:.46em .8em .46em 1em;min-height:3.88em;background:#47395473;text-align:left;gap:.86em;justify-content:space-between}
+.part strong{gap:.55em;line-height:1.3;font-size:1.05em}
+.part[aria-pressed=true]{background:linear-gradient(90deg,#22465b,#273751);border-color:#63d7e3;box-shadow:inset .23em 0 var(--cyan)}
+.part:disabled{opacity:1;background:#15122680;color:#bcaecf}
+.part:disabled small,.part:disabled b{color:#afa2c2}
+.part .fit{white-space:nowrap;text-align:center;min-width:5.2em;color:#211528;background:var(--gold);padding:.49em .58em;border-radius:.26em;font-size:.88em;transform:skew(-7deg)}
+.part[aria-pressed=true] .fit{background:#10203999;color:var(--cyan)}
+.part:disabled .fit{background:none;color:#c5b4d6;padding-inline:0}
+.part.short .fit{color:#ffae9d;background:#6d263980}
+.workshop .bench-note{grid-area:note;text-align:center;color:#c0b1d6;font-size:.84em}
+
+.contract{gap:.8em;justify-content:space-between;text-align:left;background:linear-gradient(100deg,#4a2a41,#2c1d34);border:1px solid #9b5b70;border-radius:.38em;padding:.74em 1em}
+.contract[aria-checked=true]{background:linear-gradient(100deg,#7e2344,#401a30);border-color:#ff5a89}
+.challenge strong{font-size:1.12em;color:#ff94b3;gap:.5em}
+.premium{font-size:.82em;color:var(--gold);gap:.35em}
+.premium .coin{font-size:.86em}
+.challenge>small{margin-top:.18em}
+.challenge .medals{display:flex;align-items:center;gap:.33em;font-size:.84em;color:#ffe9b3}
+.medals .icon{color:var(--gold)}
+.switch-track{gap:.52em;color:#ede2f8;white-space:nowrap}
+.switch-track i{position:relative;width:3.2em;height:1.75em;border-radius:1em;background:#645c78;box-shadow:inset 0 0 0 1px #ffffff30}
+.switch-track i:after{content:'';position:absolute;top:.19em;left:.2em;width:1.37em;height:1.37em;background:white;border-radius:50%}
+.contract[aria-checked=true] .switch-track i{background:var(--pink)}
+.contract[aria-checked=true] .switch-track i:after{left:auto;right:.2em}
+
+@media (min-aspect-ratio:6/5) and (max-height:520px) {
+  .panel.workshop{font-size:clamp(10px,2.75vh,14px);padding:.94em 1.45em;gap:.64em;width:min(62em,94vw)}
+  .bench-body{row-gap:.54em}
+  .part{min-height:3.64em;padding-block:.27em}
+  .contract{padding-block:.44em}
+}
+@media (max-aspect-ratio:6/5), (max-width:550px) {
+  .panel.workshop{width:min(35em,95vw);padding:1em 1.15em 1.2em;gap:.86em}
+  .bench-head{gap:.76em}
+  .bench-head h1{font-size:1.6em}
+  .bench-head .kicker{font-size:.86em}
+  .power-bank>div{font-size:.9em}
+  .power-bank i{width:.55em}
+  .bench-body{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"sockets sockets" "list list" "preset note";gap:.68em .9em}
+  .sockets{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto;gap:.34em}
+  .socket{display:block;text-align:center;min-height:3.85em;margin:0 .12em;padding:.22em}
+  .socket>.icon,.socket b{display:none}
+  .socket strong{font-size:1.04em}
+  .workshop .preset{font-size:.94em;padding-inline:.62em;gap:.28em;min-height:40px}
+  .workshop .bench-note{text-align:left;align-self:center}
+  .part{padding:.46em .52em;gap:.58em;min-height:46px}
+  .part small{font-size:.84em}
+  .part .fit{font-size:.81em}
+  .contract{padding:.64em;gap:.52em}
+  .challenge strong{font-size:.99em;gap:.28em;flex-wrap:wrap}
+  .challenge small{font-size:.84em}
+  .challenge .medals{font-size:.78em}
+  .switch-track{flex-direction:column;font-size:.86em}
+}
+@media(max-width:380px){
+  .workshop .bench-head h1{font-size:1.35em;white-space:nowrap}
+  .workshop .bench-head .kicker{font-size:.65em}
+  .workshop .power-bank small{font-size:.7em}
+  .workshop .bench-head{gap:.36em}
+  .workshop .story-mode{font-size:.78em}
+  .workshop .power-bank>div{font-size:.81em}
+}

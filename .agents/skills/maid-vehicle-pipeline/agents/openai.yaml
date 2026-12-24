@@ -1,0 +1,4 @@
+interface:
+  display_name: "女仆射击 · 车辆制作"
+  short_description: "从车辆参考图完成正交定型、独立建模、车漆材质与挂点验收"
+  default_prompt: "用 $maid-vehicle-pipeline 根据这张车辆参考图制作新车，按项目标准开始。"

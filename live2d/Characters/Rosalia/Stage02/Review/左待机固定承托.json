@@ -1,0 +1,28 @@
+{
+  "source": "CoastalRun V107 • F1 (fixed camera and vehicle)",
+  "receiver": "V104 • Left idle • torso contact on roof",
+  "point_vehicle_local": [
+    -0.19462370872497559,
+    0.4313497543334961,
+    1.755199909210205
+  ],
+  "normal_vehicle_local": [
+    0.0,
+    -0.7525762319564819,
+    0.6585051417350769
+  ],
+  "face": 53,
+  "plane_slope": 0.07946524971870614,
+  "plane_y_at_1133_px": 392.74602211585557,
+  "neutral_clearance_px": 1.6500327429652657,
+  "first_contact": 6.0,
+  "maximum_contact": 14.0,
+  "released": 31.5,
+  "peak_compression_px": 3.1182441760009283,
+  "max_spread_px": 1.0602030198403156,
+  "maximum_edge_error_px": 4.440892098500626e-16,
+  "outside_envelope_max_px": 9.441435605550552e-06,
+  "min_triangle_area": 0.926263188394218,
+  "support_drift_BU": 0.0,
+  "samples": 145
+}

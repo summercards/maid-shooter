@@ -1,0 +1,66 @@
+{
+  "base": "a1aeb5c9d6d728b74ab32d0f069b51a2e9a24c2b8b92c19d0f7be8a66dad6be2",
+  "scene": "V107_Amber.blend",
+  "frames": {
+    "L": {
+      "frame": 1,
+      "active": 18,
+      "same_parent": "Maid • suspension roll in screen plane",
+      "linked": "//../../Amber_Base.blend",
+      "old_new_matrix_delta": 0.0,
+      "vs_vehicle_matrix_delta": 4.823303312306848e-09,
+      "vs_camera_delta": 4.440860748577968e-09,
+      "lens": 27.016679763793945,
+      "scale": [
+        1.090000033378601,
+        1.090000033378601,
+        1.090000033378601
+      ]
+    },
+    "B": {
+      "frame": 217,
+      "active": 15,
+      "same_parent": "Maid • suspension roll in screen plane",
+      "linked": "//../../Amber_Base.blend",
+      "old_new_matrix_delta": 0.0,
+      "vs_vehicle_matrix_delta": 4.511718998401193e-09,
+      "vs_camera_delta": 3.3601379456627e-09,
+      "lens": 35.427120208740234,
+      "scale": [
+        1.090000033378601,
+        1.090000033378601,
+        1.090000033378601
+      ]
+    },
+    "R": {
+      "frame": 88,
+      "active": 19,
+      "same_parent": "Maid • suspension roll in screen plane",
+      "linked": "//../../Amber_Base.blend",
+      "old_new_matrix_delta": 0.0,
+      "vs_vehicle_matrix_delta": 3.4980773833126477e-09,
+      "vs_camera_delta": 4.042358399403145e-09,
+      "lens": 34.08070755004883,
+      "scale": [
+        1.090000033378601,
+        1.090000033378601,
+        1.090000033378601
+      ]
+    },
+    "L_close": {
+      "frame": 1050,
+      "active": 18,
+      "same_parent": "Maid • suspension roll in screen plane",
+      "linked": "//../../Amber_Base.blend",
+      "old_new_matrix_delta": 0.0,
+      "vs_vehicle_matrix_delta": 4.628753713653566e-09,
+      "vs_camera_delta": 4.447631818393916e-09,
+      "lens": 73.92306518554688,
+      "scale": [
+        1.090000033378601,
+        1.090000033378601,
+        1.090000033378601
+      ]
+    }
+  }
+}

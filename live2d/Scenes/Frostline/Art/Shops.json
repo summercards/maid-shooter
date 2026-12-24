@@ -1,0 +1,42 @@
+{
+  "model": "gemini-nano-banana-3",
+  "base_url": "https://llm-api-proxy.hnfunny.com",
+  "endpoint": "https://llm-api-proxy.hnfunny.com/v1beta/models/gemini-nano-banana-3:generateContent",
+  "protocol": "gemini-native",
+  "returned_image_count": 1,
+  "saved_image_count": 1,
+  "outputs": [
+    "/Users/summercards/Documents/maid-shooter/live2d/Scenes/Frostline/Art/Shops.jpg"
+  ],
+  "usage": {
+    "promptTokenCount": 2629,
+    "candidatesTokenCount": 1680,
+    "totalTokenCount": 7421,
+    "trafficType": "ON_DEMAND",
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 2240
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 389
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1680
+      }
+    ],
+    "thoughtsTokenCount": 3112
+  },
+  "response_id": "risra-jQB4SNjMwPxI6LsQM",
+  "output_format_adjustments": [
+    {
+      "requested": "/Users/summercards/Documents/maid-shooter/live2d/Scenes/Frostline/Art/Shops.png",
+      "saved": "/Users/summercards/Documents/maid-shooter/live2d/Scenes/Frostline/Art/Shops.jpg",
+      "detected": "image/jpeg"
+    }
+  ]
+}

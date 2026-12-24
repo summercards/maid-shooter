@@ -1,0 +1,14 @@
+{
+  "file": "Amber_Stage03_完整交付.zip",
+  "bytes": 382437940,
+  "sha256": "43f87bcf90220d3873617f457d7f809115f611561b98b044438aef0b0ed03eaf",
+  "entries": 488,
+  "crc_verified": true,
+  "extracted_sha256_verified": true,
+  "extracted_blender_5_2_2_results_identical": {
+    "冷启动复核.json": true,
+    "GLB回读.json": true,
+    "交付件逐帧.csv": true,
+    "逐帧几何.csv": true
+  }
+}

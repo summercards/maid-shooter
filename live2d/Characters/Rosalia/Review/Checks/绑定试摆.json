@@ -1,0 +1,52 @@
+{
+  "L": {
+    "sample_count": 120,
+    "max_foot_px": 0.0,
+    "max_hand_vs_prop_px": 1.909211277961731e-05,
+    "return_max_px": 0.0,
+    "min_triangle_signed_area_ratio": 0.8803880214691162,
+    "single_bone": {
+      "main": {
+        "frame": 106,
+        "body_max_px": 4.44871187210083,
+        "other_mesh_max_px": 0.0,
+        "target": "Bust"
+      },
+      "lower": {
+        "frame": 115,
+        "body_max_px": 4.4561920166015625,
+        "other_mesh_max_px": 0.0,
+        "target": "Bust.Lower"
+      }
+    }
+  },
+  "B": {
+    "sample_count": 120,
+    "max_foot_px": 0.0,
+    "max_hand_vs_prop_px": 0.0,
+    "return_max_px": 0.0,
+    "min_triangle_signed_area_ratio": 0.8932177424430847,
+    "single_bone": {}
+  },
+  "R": {
+    "sample_count": 120,
+    "max_foot_px": 0.0,
+    "max_hand_vs_prop_px": 4.516914486885071e-05,
+    "return_max_px": 0.0,
+    "min_triangle_signed_area_ratio": 0.7657929062843323,
+    "single_bone": {
+      "main": {
+        "frame": 106,
+        "body_max_px": 4.504084587097168,
+        "other_mesh_max_px": 0.0,
+        "target": "R.Bust"
+      },
+      "lower": {
+        "frame": 115,
+        "body_max_px": 4.456162452697754,
+        "other_mesh_max_px": 0.0,
+        "target": "R.Bust.Lower"
+      }
+    }
+  }
+}

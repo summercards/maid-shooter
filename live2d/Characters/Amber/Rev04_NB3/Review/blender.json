@@ -1,0 +1,12 @@
+{
+  "Fire_Back": 12,
+  "Fire_Left": 12,
+  "Fire_Right": 12,
+  "Idle_Back": 37,
+  "Idle_Left": 37,
+  "Idle_Right": 37,
+  "Settle_Left": 35,
+  "Settle_Right": 35,
+  "Turn_Back_Right": 55,
+  "Turn_Left_Back": 55
+}

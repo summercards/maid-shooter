@@ -1,0 +1,182 @@
+[
+ {
+  "file": "L_split-1.png",
+  "mode": "RGBA",
+  "canvas": [
+   2720,
+   1530
+  ],
+  "alpha128_box": [
+   1080,
+   77,
+   1311,
+   250
+  ],
+  "inside_reference": 0.9727
+ },
+ {
+  "file": "L_split-2.png",
+  "mode": "RGBA",
+  "canvas": [
+   2720,
+   1530
+  ],
+  "alpha128_box": [
+   1004,
+   195,
+   1247,
+   363
+  ],
+  "inside_reference": 1.0
+ },
+ {
+  "file": "L_split-3.png",
+  "mode": "RGBA",
+  "canvas": [
+   2720,
+   1530
+  ],
+  "alpha128_box": [
+   1156,
+   198,
+   1460,
+   385
+  ],
+  "inside_reference": 0.9352
+ },
+ {
+  "file": "L_split-4.png",
+  "mode": "RGBA",
+  "canvas": [
+   2720,
+   1530
+  ],
+  "alpha128_box": [
+   647,
+   219,
+   1348,
+   896
+  ],
+  "inside_reference": 0.9998
+ },
+ {
+  "file": "B_split-1.png",
+  "mode": "RGBA",
+  "canvas": [
+   2720,
+   1530
+  ],
+  "alpha128_box": [
+   910,
+   43,
+   1081,
+   167
+  ],
+  "inside_reference": 0.9993
+ },
+ {
+  "file": "B_split-2.png",
+  "mode": "RGBA",
+  "canvas": [
+   2720,
+   1530
+  ],
+  "alpha128_box": [
+   878,
+   149,
+   1089,
+   268
+  ],
+  "inside_reference": 0.9999
+ },
+ {
+  "file": "B_split-3.png",
+  "mode": "RGBA",
+  "canvas": [
+   2720,
+   1530
+  ],
+  "alpha128_box": [
+   1030,
+   200,
+   1104,
+   295
+  ],
+  "inside_reference": 1.0
+ },
+ {
+  "file": "B_split-4.png",
+  "mode": "RGBA",
+  "canvas": [
+   2720,
+   1530
+  ],
+  "alpha128_box": [
+   640,
+   206,
+   1299,
+   903
+  ],
+  "inside_reference": 1.0
+ },
+ {
+  "file": "R_split-1.png",
+  "mode": "RGBA",
+  "canvas": [
+   2720,
+   1530
+  ],
+  "alpha128_box": [
+   780,
+   88,
+   962,
+   237
+  ],
+  "inside_reference": 0.9998
+ },
+ {
+  "file": "R_split-2.png",
+  "mode": "RGBA",
+  "canvas": [
+   2720,
+   1530
+  ],
+  "alpha128_box": [
+   770,
+   171,
+   991,
+   362
+  ],
+  "inside_reference": 0.9997
+ },
+ {
+  "file": "R_split-3.png",
+  "mode": "RGBA",
+  "canvas": [
+   2720,
+   1530
+  ],
+  "alpha128_box": [
+   619,
+   198,
+   922,
+   364
+  ],
+  "inside_reference": 0.9996
+ },
+ {
+  "file": "R_split-4.png",
+  "mode": "RGBA",
+  "canvas": [
+   2720,
+   1530
+  ],
+  "alpha128_box": [
+   660,
+   224,
+   1195,
+   919
+  ],
+  "inside_reference": 0.9999
+ }
+]

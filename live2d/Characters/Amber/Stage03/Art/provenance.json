@@ -1,0 +1,534 @@
+{
+  "L_Hair.Side": {
+    "raw": "L_b-4.png",
+    "sha256": "45b95db825b53be32538a5fab25dcae93eb7069a3e07f298c3cbd2ed2406b1c6",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "registration": [
+      573,
+      415,
+      777,
+      831
+    ],
+    "placement": [
+      1209,
+      115,
+      54,
+      119
+    ],
+    "resampled": [
+      271,
+      293
+    ],
+    "packed_rectangle": [
+      147,
+      115,
+      210,
+      241
+    ],
+    "unused_margin_max_alpha": 1,
+    "soft_alpha": 4551,
+    "file_rect": [
+      1204,
+      111,
+      63,
+      126
+    ]
+  },
+  "L_Hair.Bangs": {
+    "raw": "L_front.png",
+    "sha256": "96aa2dfaab637a8d2b97ff93700873983d1cf4178b102223a9232de2a18e56d1",
+    "canvas": [
+      2048,
+      2048
+    ],
+    "registration": [
+      452,
+      378,
+      1761,
+      1787
+    ],
+    "placement": [
+      1204,
+      105,
+      99,
+      123
+    ],
+    "resampled": [
+      155,
+      179
+    ],
+    "packed_rectangle": [
+      30,
+      29,
+      138,
+      160
+    ],
+    "unused_margin_max_alpha": 1,
+    "soft_alpha": 52280,
+    "file_rect": [
+      1200,
+      101,
+      108,
+      131
+    ]
+  },
+  "L_Hair.Edge.L": {
+    "raw": "L_b-2.png",
+    "sha256": "34f0a5546086289768df222c691d9842f3d5fdaa0dd2cf3a8a252470472edd4f",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "registration": [
+      124,
+      282,
+      677,
+      769
+    ],
+    "placement": [
+      1076,
+      83,
+      158,
+      132
+    ],
+    "resampled": [
+      293,
+      278
+    ],
+    "packed_rectangle": [
+      32,
+      72,
+      198,
+      213
+    ],
+    "unused_margin_max_alpha": 1,
+    "soft_alpha": 7835,
+    "file_rect": [
+      1073,
+      78,
+      166,
+      141
+    ]
+  },
+  "L_Hair.Edge.R": {
+    "raw": "L_nape.png",
+    "sha256": "a8b55dfbb0da4e3bf76e83ce25a26497aa2493d731a33f7a590f7ca5aaf60e93",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "registration": [
+      273,
+      243,
+      719,
+      814
+    ],
+    "placement": [
+      1120,
+      161,
+      55,
+      62
+    ],
+    "resampled": [
+      126,
+      111
+    ],
+    "packed_rectangle": [
+      29,
+      22,
+      93,
+      92
+    ],
+    "unused_margin_max_alpha": 0,
+    "soft_alpha": 7911,
+    "file_rect": [
+      1115,
+      157,
+      64,
+      70
+    ]
+  },
+  "L_Hair.Crown": {
+    "raw": "L_a-6.png",
+    "sha256": "84a0c94a1d6ff7c7b38f782f88ce55cc9071ecef92f2f6e5b1876c25e4e52740",
+    "canvas": [
+      2048,
+      2048
+    ],
+    "registration": [
+      1103,
+      574,
+      1566,
+      939
+    ],
+    "placement": [
+      1209,
+      78,
+      68,
+      37
+    ],
+    "resampled": [
+      301,
+      208
+    ],
+    "packed_rectangle": [
+      158,
+      54,
+      234,
+      98
+    ],
+    "unused_margin_max_alpha": 0,
+    "soft_alpha": 11497,
+    "file_rect": [
+      1205,
+      74,
+      76,
+      44
+    ]
+  },
+  "L_Hair.Back": {
+    "raw": "L_c-1.png",
+    "sha256": "94e9621766a8b4f6697587b042bacab24f82e9cc787118c89f075aeac9752031",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "registration": [
+      131,
+      304,
+      833,
+      771
+    ],
+    "placement": [
+      1082,
+      84,
+      210,
+      137
+    ],
+    "resampled": [
+      306,
+      300
+    ],
+    "packed_rectangle": [
+      35,
+      85,
+      253,
+      230
+    ],
+    "unused_margin_max_alpha": 2,
+    "soft_alpha": 9437,
+    "file_rect": [
+      1078,
+      80,
+      218,
+      145
+    ]
+  },
+  "B_Hair.Edge.L": {
+    "raw": "B_b-2.png",
+    "sha256": "021901ca5be69cd0a6bb13f4dba534826e32490a8602964fd7e21c06ef710ec5",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "registration": [
+      79,
+      221,
+      551,
+      782
+    ],
+    "placement": [
+      907,
+      49,
+      97,
+      116
+    ],
+    "resampled": [
+      210,
+      212
+    ],
+    "packed_rectangle": [
+      12,
+      41,
+      124,
+      166
+    ],
+    "unused_margin_max_alpha": 1,
+    "soft_alpha": 14906,
+    "file_rect": [
+      903,
+      44,
+      112,
+      125
+    ]
+  },
+  "B_Hair.Edge.R": {
+    "raw": "B_b-3.png",
+    "sha256": "60f8569622bca8f78818da0e070ec928f4ea05a1c6e3cf973a3ca524c431fd77",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "registration": [
+      539,
+      224,
+      882,
+      793
+    ],
+    "placement": [
+      1007,
+      49,
+      74,
+      116
+    ],
+    "resampled": [
+      221,
+      209
+    ],
+    "packed_rectangle": [
+      113,
+      42,
+      195,
+      166
+    ],
+    "unused_margin_max_alpha": 1,
+    "soft_alpha": 8070,
+    "file_rect": [
+      1004,
+      45,
+      82,
+      124
+    ]
+  },
+  "B_Hair.Back": {
+    "raw": "B_b-1.png",
+    "sha256": "d45f7de6c3e744789e0844cf8fb8d693aa6deec6e6c84a9b1d5219b271834953",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "registration": [
+      141,
+      220,
+      882,
+      805
+    ],
+    "placement": [
+      919,
+      47,
+      162,
+      121
+    ],
+    "resampled": [
+      224,
+      212
+    ],
+    "packed_rectangle": [
+      27,
+      41,
+      197,
+      171
+    ],
+    "unused_margin_max_alpha": 0,
+    "soft_alpha": 6562,
+    "file_rect": [
+      915,
+      42,
+      170,
+      130
+    ]
+  },
+  "R_Hair.Side": {
+    "raw": "R_a-4.png",
+    "sha256": "b8a7c0d97bf7cb5604055e7d012cb50442c8171e5bc4448f207be3d76c26c1d8",
+    "canvas": [
+      2048,
+      2048
+    ],
+    "registration": [
+      489,
+      619,
+      718,
+      1493
+    ],
+    "placement": [
+      807,
+      107,
+      34,
+      91
+    ],
+    "resampled": [
+      304,
+      213
+    ],
+    "packed_rectangle": [
+      68,
+      60,
+      109,
+      159
+    ],
+    "unused_margin_max_alpha": 1,
+    "soft_alpha": 18765,
+    "file_rect": [
+      802,
+      103,
+      41,
+      99
+    ]
+  },
+  "R_Hair.Bangs": {
+    "raw": "R_b-5.png",
+    "sha256": "c8f31ab73454652b6af1d06cc18f09f7468af31f9e6fa7e82e52bf1fb6853507",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "registration": [
+      133,
+      348,
+      282,
+      714
+    ],
+    "placement": [
+      784,
+      108,
+      46,
+      96
+    ],
+    "resampled": [
+      316,
+      269
+    ],
+    "packed_rectangle": [
+      37,
+      87,
+      91,
+      190
+    ],
+    "unused_margin_max_alpha": 1,
+    "soft_alpha": 3762,
+    "file_rect": [
+      780,
+      104,
+      54,
+      103
+    ]
+  },
+  "R_Hair.Edge.L": {
+    "raw": "R_lock.png",
+    "sha256": "248e8031c0454409ec314c17c98b30ba49e05e45d857336c5abcb361f2a1f873",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "registration": [
+      158,
+      102,
+      842,
+      951
+    ],
+    "placement": [
+      838,
+      128,
+      54,
+      86
+    ],
+    "resampled": [
+      81,
+      104
+    ],
+    "packed_rectangle": [
+      8,
+      6,
+      70,
+      100
+    ],
+    "unused_margin_max_alpha": 0,
+    "soft_alpha": 10735,
+    "file_rect": [
+      834,
+      124,
+      62,
+      94
+    ]
+  },
+  "R_Hair.Edge.R": {
+    "raw": "R_a-3.png",
+    "sha256": "ac38db0733ba8c1bda0560f45734f2b29c64e34d4e80d3c73600f2d23177704a",
+    "canvas": [
+      2048,
+      2048
+    ],
+    "registration": [
+      1008,
+      455,
+      1832,
+      1508
+    ],
+    "placement": [
+      873,
+      90,
+      87,
+      116
+    ],
+    "resampled": [
+      216,
+      226
+    ],
+    "packed_rectangle": [
+      104,
+      46,
+      196,
+      169
+    ],
+    "unused_margin_max_alpha": 1,
+    "soft_alpha": 37781,
+    "file_rect": [
+      871,
+      86,
+      92,
+      123
+    ]
+  },
+  "R_Hair.Back": {
+    "raw": "R_b-1.png",
+    "sha256": "235cc6ec3cca71d3a49ef11fc6932d64ca773bb1eb4d0989f259cd12265ebbd7",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "registration": [
+      231,
+      226,
+      893,
+      758
+    ],
+    "placement": [
+      806,
+      87,
+      146,
+      125
+    ],
+    "resampled": [
+      226,
+      241
+    ],
+    "packed_rectangle": [
+      47,
+      49,
+      201,
+      183
+    ],
+    "unused_margin_max_alpha": 0,
+    "soft_alpha": 9417,
+    "file_rect": [
+      802,
+      83,
+      154,
+      134
+    ]
+  }
+}
