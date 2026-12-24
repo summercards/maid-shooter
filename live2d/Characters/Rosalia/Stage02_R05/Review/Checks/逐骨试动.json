@@ -1,0 +1,452 @@
+{
+  "L.Lock.Air.01": {
+    "own_max_px": 23.48308,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Air.02": {
+    "own_max_px": 19.3575,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Air.03": {
+    "own_max_px": 16.07259,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Air.04": {
+    "own_max_px": 13.309546,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Air.05": {
+    "own_max_px": 9.206377,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Air.06": {
+    "own_max_px": 7.070805,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Thread.01": {
+    "own_max_px": 28.953754,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Thread.02": {
+    "own_max_px": 24.409147,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Thread.03": {
+    "own_max_px": 19.060598,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Thread.04": {
+    "own_max_px": 14.570993,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Thread.05": {
+    "own_max_px": 11.101716,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Thread.06": {
+    "own_max_px": 6.446632,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Core.01": {
+    "own_max_px": 20.345831,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Core.02": {
+    "own_max_px": 18.079071,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Core.03": {
+    "own_max_px": 15.089134,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Core.04": {
+    "own_max_px": 11.702656,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Core.05": {
+    "own_max_px": 9.000769,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Core.06": {
+    "own_max_px": 6.460515,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Wave.01": {
+    "own_max_px": 24.29952,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Wave.02": {
+    "own_max_px": 20.385004,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Wave.03": {
+    "own_max_px": 15.735226,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Wave.04": {
+    "own_max_px": 11.854611,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Wave.05": {
+    "own_max_px": 8.715791,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Wave.06": {
+    "own_max_px": 6.343108,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Spiral.01": {
+    "own_max_px": 21.530252,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Spiral.02": {
+    "own_max_px": 18.409908,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Spiral.03": {
+    "own_max_px": 14.797043,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Spiral.04": {
+    "own_max_px": 11.854449,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Spiral.05": {
+    "own_max_px": 8.121699,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "L.Lock.Spiral.06": {
+    "own_max_px": 4.86294,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Air.01": {
+    "own_max_px": 16.248667,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Air.02": {
+    "own_max_px": 13.392521,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Air.03": {
+    "own_max_px": 10.203434,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Air.04": {
+    "own_max_px": 8.049682,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Air.05": {
+    "own_max_px": 5.816062,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Air.06": {
+    "own_max_px": 4.354996,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Thread.01": {
+    "own_max_px": 20.520355,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Thread.02": {
+    "own_max_px": 16.934639,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Thread.03": {
+    "own_max_px": 14.18771,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Thread.04": {
+    "own_max_px": 11.492449,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Thread.05": {
+    "own_max_px": 8.037677,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Thread.06": {
+    "own_max_px": 4.868876,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Core.01": {
+    "own_max_px": 15.821691,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Core.02": {
+    "own_max_px": 12.953826,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Core.03": {
+    "own_max_px": 10.207854,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Core.04": {
+    "own_max_px": 7.511225,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Core.05": {
+    "own_max_px": 5.257316,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Core.06": {
+    "own_max_px": 3.809688,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Wave.01": {
+    "own_max_px": 19.794443,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Wave.02": {
+    "own_max_px": 15.453058,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Wave.03": {
+    "own_max_px": 12.228632,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Wave.04": {
+    "own_max_px": 10.625438,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Wave.05": {
+    "own_max_px": 7.975887,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Wave.06": {
+    "own_max_px": 5.222599,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Spiral.01": {
+    "own_max_px": 14.476631,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Spiral.02": {
+    "own_max_px": 11.69361,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Spiral.03": {
+    "own_max_px": 9.277546,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Spiral.04": {
+    "own_max_px": 8.587955,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Spiral.05": {
+    "own_max_px": 6.298028,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "B.Lock.Spiral.06": {
+    "own_max_px": 4.06088,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Air.01": {
+    "own_max_px": 17.77739,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Air.02": {
+    "own_max_px": 14.900301,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Air.03": {
+    "own_max_px": 11.766612,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Air.04": {
+    "own_max_px": 8.675039,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Air.05": {
+    "own_max_px": 7.031787,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Air.06": {
+    "own_max_px": 5.103636,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Thread.01": {
+    "own_max_px": 26.781223,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Thread.02": {
+    "own_max_px": 21.773119,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Thread.03": {
+    "own_max_px": 17.752319,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Thread.04": {
+    "own_max_px": 13.350657,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Thread.05": {
+    "own_max_px": 8.220734,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Thread.06": {
+    "own_max_px": 5.119291,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Core.01": {
+    "own_max_px": 18.47205,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Core.02": {
+    "own_max_px": 15.506166,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Core.03": {
+    "own_max_px": 12.096216,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Core.04": {
+    "own_max_px": 8.748497,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Core.05": {
+    "own_max_px": 7.126613,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Core.06": {
+    "own_max_px": 5.843526,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Wave.01": {
+    "own_max_px": 23.914127,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Wave.02": {
+    "own_max_px": 19.506418,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Wave.03": {
+    "own_max_px": 15.059858,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Wave.04": {
+    "own_max_px": 11.04985,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Wave.05": {
+    "own_max_px": 9.073965,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Wave.06": {
+    "own_max_px": 6.833005,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Spiral.01": {
+    "own_max_px": 15.823584,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Spiral.02": {
+    "own_max_px": 12.843009,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Spiral.03": {
+    "own_max_px": 10.149777,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Spiral.04": {
+    "own_max_px": 7.904984,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Spiral.05": {
+    "own_max_px": 6.177074,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  },
+  "R.Lock.Spiral.06": {
+    "own_max_px": 4.191103,
+    "other_max_px": 0.0,
+    "restored_error_px": 0.0
+  }
+}

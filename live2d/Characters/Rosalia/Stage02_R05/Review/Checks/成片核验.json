@@ -1,0 +1,94 @@
+{
+  "file": "Rosalia_R05_长发拆层与动态验收.mp4",
+  "frames": 2160,
+  "seconds": 90.0,
+  "sha256": "644762aac469f2aa0d3ea867fa89a98fefb706e61e1a74dfaccff28d2e80a491",
+  "fps": 24,
+  "size": [
+    1280,
+    720
+  ],
+  "chapters": [
+    "左视到位回摆",
+    "右视到位回摆",
+    "三视角单层动画",
+    "左视骨链慢放",
+    "正背骨链慢放",
+    "右视骨链慢放",
+    "左视待机",
+    "正背待机",
+    "右视待机",
+    "左视连续攻击",
+    "正背连续攻击",
+    "右视连续攻击",
+    "左视与正背互转",
+    "正背与右视互转",
+    "左视快移衔接",
+    "右视快移衔接",
+    "左视慢移衔接",
+    "右视慢移衔接"
+  ],
+  "actions": {
+    "Settle_Left": {
+      "file": "Settle_Left_5s.mp4",
+      "frames": 120,
+      "seconds": 5.0,
+      "sha256": "dec4051a4f19ca5dc759d0b4f40acc7771ead613d69199a515ba4ff189e233c4"
+    },
+    "Settle_Right": {
+      "file": "Settle_Right_5s.mp4",
+      "frames": 120,
+      "seconds": 5.0,
+      "sha256": "dc706a02249cf92381b0f553565fbeeb430a00eda98b500a34fff88153883d4f"
+    },
+    "Idle_Left": {
+      "file": "Idle_Left_5s.mp4",
+      "frames": 120,
+      "seconds": 5.0,
+      "sha256": "56cb994d28ed7b75e67b68e0ac944bde871d0d49b0f2a310be4853f4b23c5cf6"
+    },
+    "Idle_Back": {
+      "file": "Idle_Back_5s.mp4",
+      "frames": 120,
+      "seconds": 5.0,
+      "sha256": "d156921ec5cf8cf6d2bf406fb5e77cb438a00c2f316fc92a9234450c3d2a00fb"
+    },
+    "Idle_Right": {
+      "file": "Idle_Right_5s.mp4",
+      "frames": 120,
+      "seconds": 5.0,
+      "sha256": "7f423d580466aa60d04f312b2a0c5c798d5dbfd79089e98d32ac2c18439eb459"
+    },
+    "Fire_Left": {
+      "file": "Fire_Left_5s.mp4",
+      "frames": 120,
+      "seconds": 5.0,
+      "sha256": "087883c93bf11b7957fa440fb537aba80779ce5e9e102bee4f37e93ae69d01f2"
+    },
+    "Fire_Back": {
+      "file": "Fire_Back_5s.mp4",
+      "frames": 120,
+      "seconds": 5.0,
+      "sha256": "b482e01416baa3ee3dfa532acc259d2fbd29c3f70ce084e264dcf8f75f96169c"
+    },
+    "Fire_Right": {
+      "file": "Fire_Right_5s.mp4",
+      "frames": 120,
+      "seconds": 5.0,
+      "sha256": "be35508be42d87f98d7e3ed4454ca84ea50bc59960de61ba0a287b9c61e50a96"
+    },
+    "Turn_Left_Back": {
+      "file": "Turn_Left_Back_5s.mp4",
+      "frames": 120,
+      "seconds": 5.0,
+      "sha256": "e32fd3cf1fed5b7b77724ef51246a577a591db5a9499550bb3cc33bae77aff25"
+    },
+    "Turn_Back_Right": {
+      "file": "Turn_Back_Right_5s.mp4",
+      "frames": 120,
+      "seconds": 5.0,
+      "sha256": "33923cd865001a8774a5859cad84474717a44434443ce57547292aabc5acf1be"
+    }
+  },
+  "source_sha256": "66a1a61dc46e7e224c36591aca3259e3b6c77ba1f29083e226dd93245a5db1d1"
+}

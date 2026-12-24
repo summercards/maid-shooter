@@ -1,0 +1,1026 @@
+{
+  "frames": 327,
+  "sample_count": 644,
+  "other57_changed": 0,
+  "max_bone_length_error_px": 4.0657170810587395e-05,
+  "max_root_gap_px": 0.0,
+  "max_chain_gap_px": 0.0,
+  "tested_bones": 90,
+  "min_response_px": 3.809688,
+  "worst_other_px": 0.0,
+  "worst_reset_px": 0.0,
+  "R04": {
+    "by_action": {
+      "Idle_Left": {
+        "mean": 2.03794,
+        "p95": 7.61532,
+        "p99": 9.96876,
+        "max": 14.04033
+      },
+      "Idle_Back": {
+        "mean": 2.75556,
+        "p95": 9.60258,
+        "p99": 12.40618,
+        "max": 17.9875
+      },
+      "Idle_Right": {
+        "mean": 2.05917,
+        "p95": 7.28196,
+        "p99": 9.86787,
+        "max": 12.69451
+      },
+      "Fire_Left": {
+        "mean": 1.70914,
+        "p95": 7.88836,
+        "p99": 11.82874,
+        "max": 15.24662
+      },
+      "Fire_Back": {
+        "mean": 1.26415,
+        "p95": 6.0869,
+        "p99": 9.42313,
+        "max": 11.54632
+      },
+      "Fire_Right": {
+        "mean": 2.12224,
+        "p95": 9.21627,
+        "p99": 12.25967,
+        "max": 16.30644
+      },
+      "Settle_Left": {
+        "mean": 2.41171,
+        "p95": 10.64415,
+        "p99": 14.96748,
+        "max": 19.34126
+      },
+      "Settle_Right": {
+        "mean": 2.70058,
+        "p95": 11.16243,
+        "p99": 16.28718,
+        "max": 20.80163
+      }
+    },
+    "fixed_angle": {
+      "mean": 2.25847,
+      "p95": 8.87954,
+      "p99": 13.53041,
+      "max": 20.80163
+    }
+  },
+  "R05": {
+    "by_action": {
+      "Idle_Left": {
+        "mean": 0.28005,
+        "p95": 1.19962,
+        "p99": 2.2477,
+        "max": 5.26909
+      },
+      "Idle_Back": {
+        "mean": 0.31572,
+        "p95": 1.2575,
+        "p99": 3.14151,
+        "max": 12.49311
+      },
+      "Idle_Right": {
+        "mean": 0.38213,
+        "p95": 1.45243,
+        "p99": 2.67564,
+        "max": 6.58637
+      },
+      "Fire_Left": {
+        "mean": 0.27427,
+        "p95": 1.33701,
+        "p99": 3.00069,
+        "max": 8.41525
+      },
+      "Fire_Back": {
+        "mean": 0.3009,
+        "p95": 1.3517,
+        "p99": 3.58701,
+        "max": 17.81314
+      },
+      "Fire_Right": {
+        "mean": 0.35903,
+        "p95": 1.67288,
+        "p99": 3.44824,
+        "max": 8.53408
+      },
+      "Settle_Left": {
+        "mean": 0.40037,
+        "p95": 1.84688,
+        "p99": 4.16079,
+        "max": 14.3152
+      },
+      "Settle_Right": {
+        "mean": 0.53778,
+        "p95": 2.35395,
+        "p99": 4.66599,
+        "max": 15.4954
+      }
+    },
+    "fixed_angle": {
+      "mean": 0.36947,
+      "p95": 1.59859,
+      "p99": 3.41023,
+      "max": 17.81314
+    }
+  },
+  "movement": {
+    "Idle_Left": {
+      "L_Hair.Air": {
+        "vertical_range_px": [
+          0.0,
+          1.45,
+          4.88,
+          10.5,
+          16.0,
+          22.44,
+          33.4
+        ],
+        "tip_up_frame": 17,
+        "tip_down_frame": 31,
+        "joint_peak_frames": [
+          7,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "end_distance_px": 0.0
+      },
+      "L_Hair.Thread": {
+        "vertical_range_px": [
+          0.0,
+          1.57,
+          6.37,
+          13.05,
+          21.72,
+          31.82,
+          38.44
+        ],
+        "tip_up_frame": 20,
+        "tip_down_frame": 34,
+        "joint_peak_frames": [
+          16,
+          17,
+          19,
+          20,
+          22,
+          24
+        ],
+        "end_distance_px": 0.0
+      },
+      "L_Hair.Core": {
+        "vertical_range_px": [
+          0.0,
+          0.27,
+          1.74,
+          4.62,
+          7.7,
+          10.83,
+          15.35
+        ],
+        "tip_up_frame": 18,
+        "tip_down_frame": 32,
+        "joint_peak_frames": [
+          14,
+          15,
+          16,
+          18,
+          19,
+          20
+        ],
+        "end_distance_px": 0.0
+      },
+      "L_Hair.Wave": {
+        "vertical_range_px": [
+          0.0,
+          1.15,
+          4.67,
+          9.35,
+          15.88,
+          23.5,
+          25.49
+        ],
+        "tip_up_frame": 18,
+        "tip_down_frame": 32,
+        "joint_peak_frames": [
+          14,
+          16,
+          17,
+          18,
+          20,
+          22
+        ],
+        "end_distance_px": 0.0
+      },
+      "L_Hair.Spiral": {
+        "vertical_range_px": [
+          0.0,
+          0.64,
+          3.03,
+          6.87,
+          10.8,
+          15.5,
+          21.0
+        ],
+        "tip_up_frame": 19,
+        "tip_down_frame": 33,
+        "joint_peak_frames": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          22
+        ],
+        "end_distance_px": 0.0
+      }
+    },
+    "Idle_Back": {
+      "B_Hair.Air": {
+        "vertical_range_px": [
+          0.0,
+          1.22,
+          4.81,
+          9.85,
+          14.85,
+          17.81,
+          25.99
+        ],
+        "tip_up_frame": 16,
+        "tip_down_frame": 30,
+        "joint_peak_frames": [
+          6,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "end_distance_px": 0.0
+      },
+      "B_Hair.Thread": {
+        "vertical_range_px": [
+          0.0,
+          1.28,
+          5.08,
+          11.49,
+          19.23,
+          25.84,
+          31.81
+        ],
+        "tip_up_frame": 19,
+        "tip_down_frame": 34,
+        "joint_peak_frames": [
+          16,
+          17,
+          18,
+          20,
+          21,
+          23
+        ],
+        "end_distance_px": 0.0
+      },
+      "B_Hair.Core": {
+        "vertical_range_px": [
+          0.0,
+          0.42,
+          1.87,
+          4.39,
+          7.09,
+          9.73,
+          12.17
+        ],
+        "tip_up_frame": 17,
+        "tip_down_frame": 31,
+        "joint_peak_frames": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          20
+        ],
+        "end_distance_px": 0.0
+      },
+      "B_Hair.Wave": {
+        "vertical_range_px": [
+          0.0,
+          1.28,
+          4.74,
+          9.62,
+          15.06,
+          14.5,
+          20.5
+        ],
+        "tip_up_frame": 17,
+        "tip_down_frame": 32,
+        "joint_peak_frames": [
+          14,
+          15,
+          17,
+          18,
+          19,
+          20
+        ],
+        "end_distance_px": 0.0
+      },
+      "B_Hair.Spiral": {
+        "vertical_range_px": [
+          0.0,
+          0.57,
+          2.75,
+          5.65,
+          10.05,
+          9.87,
+          12.53
+        ],
+        "tip_up_frame": 18,
+        "tip_down_frame": 32,
+        "joint_peak_frames": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "end_distance_px": 0.0
+      }
+    },
+    "Idle_Right": {
+      "R_Hair.Air": {
+        "vertical_range_px": [
+          0.0,
+          1.2,
+          4.23,
+          9.21,
+          13.95,
+          21.04,
+          23.75
+        ],
+        "tip_up_frame": 16,
+        "tip_down_frame": 30,
+        "joint_peak_frames": [
+          7,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "end_distance_px": 0.0
+      },
+      "R_Hair.Thread": {
+        "vertical_range_px": [
+          0.0,
+          1.66,
+          5.87,
+          12.51,
+          21.48,
+          29.89,
+          35.19
+        ],
+        "tip_up_frame": 20,
+        "tip_down_frame": 34,
+        "joint_peak_frames": [
+          16,
+          17,
+          18,
+          20,
+          22,
+          23
+        ],
+        "end_distance_px": 0.0
+      },
+      "R_Hair.Core": {
+        "vertical_range_px": [
+          0.0,
+          0.39,
+          2.17,
+          5.3,
+          8.43,
+          11.15,
+          12.78
+        ],
+        "tip_up_frame": 17,
+        "tip_down_frame": 31,
+        "joint_peak_frames": [
+          14,
+          15,
+          16,
+          18,
+          18,
+          19
+        ],
+        "end_distance_px": 0.0
+      },
+      "R_Hair.Wave": {
+        "vertical_range_px": [
+          0.0,
+          1.13,
+          4.96,
+          11.3,
+          16.35,
+          21.26,
+          20.95
+        ],
+        "tip_up_frame": 17,
+        "tip_down_frame": 31,
+        "joint_peak_frames": [
+          14,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "end_distance_px": 0.0
+      },
+      "R_Hair.Spiral": {
+        "vertical_range_px": [
+          0.0,
+          0.36,
+          1.69,
+          5.25,
+          8.91,
+          11.44,
+          10.37
+        ],
+        "tip_up_frame": 18,
+        "tip_down_frame": 32,
+        "joint_peak_frames": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "end_distance_px": 0.0
+      }
+    },
+    "Fire_Left": {
+      "L_Hair.Air": {
+        "vertical_range_px": [
+          0.0,
+          2.16,
+          7.11,
+          13.84,
+          20.65,
+          27.63,
+          32.82
+        ],
+        "tip_up_frame": 7,
+        "tip_down_frame": 4,
+        "joint_peak_frames": [
+          6,
+          6,
+          7,
+          7,
+          8,
+          8
+        ],
+        "end_distance_px": 0.0
+      },
+      "L_Hair.Thread": {
+        "vertical_range_px": [
+          0.0,
+          2.18,
+          8.99,
+          15.87,
+          24.96,
+          28.26,
+          29.94
+        ],
+        "tip_up_frame": 9,
+        "tip_down_frame": 5,
+        "joint_peak_frames": [
+          7,
+          7,
+          8,
+          9,
+          9,
+          10
+        ],
+        "end_distance_px": 0.0
+      },
+      "L_Hair.Core": {
+        "vertical_range_px": [
+          0.0,
+          0.4,
+          2.45,
+          6.45,
+          10.03,
+          11.65,
+          15.27
+        ],
+        "tip_up_frame": 8,
+        "tip_down_frame": 5,
+        "joint_peak_frames": [
+          6,
+          6,
+          7,
+          8,
+          8,
+          9
+        ],
+        "end_distance_px": 0.0
+      },
+      "L_Hair.Wave": {
+        "vertical_range_px": [
+          0.0,
+          1.69,
+          6.37,
+          12.78,
+          18.49,
+          24.0,
+          24.47
+        ],
+        "tip_up_frame": 8,
+        "tip_down_frame": 5,
+        "joint_peak_frames": [
+          6,
+          7,
+          7,
+          8,
+          9,
+          9
+        ],
+        "end_distance_px": 0.0
+      },
+      "L_Hair.Spiral": {
+        "vertical_range_px": [
+          0.0,
+          0.93,
+          4.32,
+          9.04,
+          13.31,
+          18.29,
+          20.28
+        ],
+        "tip_up_frame": 8,
+        "tip_down_frame": 5,
+        "joint_peak_frames": [
+          7,
+          7,
+          8,
+          8,
+          9,
+          9
+        ],
+        "end_distance_px": 0.0
+      }
+    },
+    "Fire_Back": {
+      "B_Hair.Air": {
+        "vertical_range_px": [
+          0.0,
+          1.83,
+          7.02,
+          13.28,
+          18.6,
+          22.48,
+          29.2
+        ],
+        "tip_up_frame": 7,
+        "tip_down_frame": 4,
+        "joint_peak_frames": [
+          6,
+          6,
+          6,
+          7,
+          7,
+          8
+        ],
+        "end_distance_px": 0.0
+      },
+      "B_Hair.Thread": {
+        "vertical_range_px": [
+          0.0,
+          1.79,
+          7.19,
+          14.4,
+          22.91,
+          27.27,
+          26.91
+        ],
+        "tip_up_frame": 9,
+        "tip_down_frame": 5,
+        "joint_peak_frames": [
+          7,
+          7,
+          8,
+          8,
+          9,
+          10
+        ],
+        "end_distance_px": 0.0
+      },
+      "B_Hair.Core": {
+        "vertical_range_px": [
+          0.0,
+          0.63,
+          2.63,
+          6.03,
+          9.56,
+          11.78,
+          12.29
+        ],
+        "tip_up_frame": 7,
+        "tip_down_frame": 4,
+        "joint_peak_frames": [
+          6,
+          6,
+          7,
+          7,
+          8,
+          8
+        ],
+        "end_distance_px": 0.0
+      },
+      "B_Hair.Wave": {
+        "vertical_range_px": [
+          0.0,
+          1.9,
+          6.56,
+          13.08,
+          19.19,
+          18.9,
+          19.18
+        ],
+        "tip_up_frame": 8,
+        "tip_down_frame": 4,
+        "joint_peak_frames": [
+          6,
+          7,
+          7,
+          8,
+          8,
+          9
+        ],
+        "end_distance_px": 0.0
+      },
+      "B_Hair.Spiral": {
+        "vertical_range_px": [
+          0.0,
+          0.83,
+          3.95,
+          7.65,
+          12.2,
+          11.96,
+          14.18
+        ],
+        "tip_up_frame": 8,
+        "tip_down_frame": 5,
+        "joint_peak_frames": [
+          7,
+          7,
+          7,
+          8,
+          8,
+          9
+        ],
+        "end_distance_px": 0.0
+      }
+    },
+    "Fire_Right": {
+      "R_Hair.Air": {
+        "vertical_range_px": [
+          0.0,
+          1.78,
+          6.27,
+          12.53,
+          17.69,
+          25.71,
+          27.18
+        ],
+        "tip_up_frame": 7,
+        "tip_down_frame": 4,
+        "joint_peak_frames": [
+          6,
+          6,
+          7,
+          7,
+          8,
+          8
+        ],
+        "end_distance_px": 0.0
+      },
+      "R_Hair.Thread": {
+        "vertical_range_px": [
+          0.0,
+          2.33,
+          8.29,
+          15.23,
+          24.81,
+          28.49,
+          29.69
+        ],
+        "tip_up_frame": 9,
+        "tip_down_frame": 5,
+        "joint_peak_frames": [
+          7,
+          7,
+          8,
+          9,
+          9,
+          10
+        ],
+        "end_distance_px": 0.0
+      },
+      "R_Hair.Core": {
+        "vertical_range_px": [
+          0.0,
+          0.58,
+          3.05,
+          7.32,
+          11.01,
+          13.23,
+          13.9
+        ],
+        "tip_up_frame": 7,
+        "tip_down_frame": 4,
+        "joint_peak_frames": [
+          6,
+          6,
+          7,
+          8,
+          8,
+          8
+        ],
+        "end_distance_px": 0.0
+      },
+      "R_Hair.Wave": {
+        "vertical_range_px": [
+          0.0,
+          1.68,
+          6.8,
+          15.52,
+          20.18,
+          22.78,
+          22.73
+        ],
+        "tip_up_frame": 7,
+        "tip_down_frame": 4,
+        "joint_peak_frames": [
+          6,
+          7,
+          7,
+          8,
+          8,
+          9
+        ],
+        "end_distance_px": 0.0
+      },
+      "R_Hair.Spiral": {
+        "vertical_range_px": [
+          0.0,
+          0.53,
+          2.47,
+          7.01,
+          11.3,
+          14.45,
+          13.34
+        ],
+        "tip_up_frame": 8,
+        "tip_down_frame": 5,
+        "joint_peak_frames": [
+          7,
+          7,
+          7,
+          8,
+          8,
+          9
+        ],
+        "end_distance_px": 0.0
+      }
+    },
+    "Settle_Left": {
+      "L_Hair.Air": {
+        "vertical_range_px": [
+          0.0,
+          3.9,
+          12.76,
+          26.48,
+          39.44,
+          51.79,
+          69.11
+        ],
+        "tip_up_frame": 9,
+        "tip_down_frame": 17,
+        "joint_peak_frames": [
+          6,
+          6,
+          7,
+          8,
+          10,
+          11
+        ],
+        "end_distance_px": 0.0
+      },
+      "L_Hair.Thread": {
+        "vertical_range_px": [
+          0.0,
+          4.14,
+          16.39,
+          31.53,
+          47.85,
+          60.45,
+          63.42
+        ],
+        "tip_up_frame": 12,
+        "tip_down_frame": 20,
+        "joint_peak_frames": [
+          8,
+          9,
+          10,
+          12,
+          14,
+          16
+        ],
+        "end_distance_px": 0.0
+      },
+      "L_Hair.Core": {
+        "vertical_range_px": [
+          0.0,
+          0.72,
+          4.64,
+          11.86,
+          18.72,
+          24.62,
+          31.09
+        ],
+        "tip_up_frame": 10,
+        "tip_down_frame": 18,
+        "joint_peak_frames": [
+          6,
+          7,
+          8,
+          10,
+          11,
+          12
+        ],
+        "end_distance_px": 0.0
+      },
+      "L_Hair.Wave": {
+        "vertical_range_px": [
+          0.0,
+          3.04,
+          12.2,
+          23.44,
+          36.67,
+          48.85,
+          50.24
+        ],
+        "tip_up_frame": 10,
+        "tip_down_frame": 18,
+        "joint_peak_frames": [
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "end_distance_px": 0.0
+      },
+      "L_Hair.Spiral": {
+        "vertical_range_px": [
+          0.0,
+          1.69,
+          7.89,
+          17.24,
+          26.0,
+          34.58,
+          42.06
+        ],
+        "tip_up_frame": 11,
+        "tip_down_frame": 19,
+        "joint_peak_frames": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          14
+        ],
+        "end_distance_px": 0.0
+      }
+    },
+    "Settle_Right": {
+      "R_Hair.Air": {
+        "vertical_range_px": [
+          0.0,
+          3.2,
+          11.27,
+          24.05,
+          34.57,
+          48.14,
+          52.19
+        ],
+        "tip_up_frame": 8,
+        "tip_down_frame": 16,
+        "joint_peak_frames": [
+          6,
+          6,
+          7,
+          8,
+          10,
+          11
+        ],
+        "end_distance_px": 0.0
+      },
+      "R_Hair.Thread": {
+        "vertical_range_px": [
+          0.0,
+          4.42,
+          15.01,
+          30.25,
+          47.3,
+          59.81,
+          63.84
+        ],
+        "tip_up_frame": 12,
+        "tip_down_frame": 20,
+        "joint_peak_frames": [
+          8,
+          9,
+          10,
+          12,
+          14,
+          15
+        ],
+        "end_distance_px": 0.0
+      },
+      "R_Hair.Core": {
+        "vertical_range_px": [
+          0.0,
+          1.04,
+          5.76,
+          13.52,
+          20.46,
+          25.92,
+          28.57
+        ],
+        "tip_up_frame": 9,
+        "tip_down_frame": 17,
+        "joint_peak_frames": [
+          6,
+          7,
+          8,
+          10,
+          10,
+          11
+        ],
+        "end_distance_px": 0.0
+      },
+      "R_Hair.Wave": {
+        "vertical_range_px": [
+          0.0,
+          3.03,
+          13.01,
+          28.34,
+          38.57,
+          47.67,
+          46.96
+        ],
+        "tip_up_frame": 9,
+        "tip_down_frame": 17,
+        "joint_peak_frames": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "end_distance_px": 0.0
+      },
+      "R_Hair.Spiral": {
+        "vertical_range_px": [
+          0.0,
+          0.96,
+          4.53,
+          13.22,
+          21.52,
+          26.84,
+          24.95
+        ],
+        "tip_up_frame": 10,
+        "tip_down_frame": 17,
+        "joint_peak_frames": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "end_distance_px": 0.0
+      }
+    }
+  }
+}

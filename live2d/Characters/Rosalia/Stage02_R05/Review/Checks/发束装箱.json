@@ -1,0 +1,12 @@
+{
+  "1": {
+    "island_count": 94,
+    "ratio": 0.75,
+    "tile_px": 64
+  },
+  "2": {
+    "island_count": 44,
+    "ratio": 1.0,
+    "tile_px": 64
+  }
+}

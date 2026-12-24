@@ -1,0 +1,1266 @@
+{
+  "L_Leg.L": {
+    "groups": {
+      "Foot.L": [
+        0,
+        1.0
+      ],
+      "Hips": [
+        0,
+        1.0
+      ],
+      "Knee.L": [
+        0,
+        0.98041
+      ]
+    },
+    "vertices": 1244,
+    "triangles": 2244
+  },
+  "L_Leg.R": {
+    "groups": {
+      "Foot.R": [
+        0,
+        1.0
+      ],
+      "Hips": [
+        0,
+        1.0
+      ],
+      "Knee.R": [
+        0,
+        0.97979
+      ]
+    },
+    "vertices": 1392,
+    "triangles": 2512
+  },
+  "L_Shoe.L": {
+    "groups": {
+      "Foot.L": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 195,
+    "triangles": 328
+  },
+  "L_Shoe.R": {
+    "groups": {
+      "Foot.R": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 179,
+    "triangles": 300
+  },
+  "L_Hip": {
+    "groups": {
+      "Hips": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 108,
+    "triangles": 168
+  },
+  "L_Head": {
+    "groups": {
+      "Head": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 229,
+    "triangles": 390
+  },
+  "L_Sleeve.Far": {
+    "groups": {
+      "Elbow": [
+        0,
+        0.78604
+      ],
+      "Shoulder": [
+        0,
+        0.37297
+      ],
+      "Support": [
+        0.06606,
+        1.0
+      ]
+    },
+    "vertices": 109,
+    "triangles": 172
+  },
+  "L_Bodice": {
+    "groups": {
+      "Bust": [
+        0,
+        0.93981
+      ],
+      "Bust.Lower": [
+        0,
+        0.8836
+      ],
+      "Chest": [
+        0.05657,
+        1.0
+      ],
+      "Hips": [
+        0,
+        0.32968
+      ]
+    },
+    "vertices": 401,
+    "triangles": 710
+  },
+  "L_UpperArm": {
+    "groups": {
+      "Chest": [
+        0,
+        0.99942
+      ],
+      "Shoulder": [
+        0.00058,
+        1.0
+      ]
+    },
+    "vertices": 121,
+    "triangles": 196
+  },
+  "L_Hair.Crown": {
+    "groups": {
+      "Head": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 195,
+    "triangles": 322
+  },
+  "L_Hair.Fringe": {
+    "groups": {
+      "Fringe": [
+        0,
+        0.73
+      ],
+      "Head": [
+        0.27,
+        1.0
+      ]
+    },
+    "vertices": 315,
+    "triangles": 526
+  },
+  "L_Hair.Rose": {
+    "groups": {
+      "Head": [
+        0.05,
+        0.65
+      ],
+      "Rose": [
+        0.35,
+        0.95
+      ]
+    },
+    "vertices": 330,
+    "triangles": 570
+  },
+  "L_Waist.Bow": {
+    "groups": {
+      "Bow": [
+        0.28,
+        1.0
+      ],
+      "Hips": [
+        0,
+        0.72
+      ]
+    },
+    "vertices": 116,
+    "triangles": 174
+  },
+  "L_Hand.Far": {
+    "groups": {
+      "Support": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 62,
+    "triangles": 92
+  },
+  "L_Prop": {
+    "groups": {
+      "Grip": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 219,
+    "triangles": 358
+  },
+  "L_Sleeve.Near": {
+    "groups": {
+      "Elbow": [
+        0,
+        1.0
+      ],
+      "Palm": [
+        0,
+        1.0
+      ],
+      "Shoulder": [
+        0,
+        0.67646
+      ]
+    },
+    "vertices": 422,
+    "triangles": 742
+  },
+  "L_Hand.Near": {
+    "groups": {
+      "Palm": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 74,
+    "triangles": 114
+  },
+  "B_Skirt.Lining": {
+    "groups": {
+      "B.Hem": [
+        0,
+        0.25604
+      ],
+      "B.Lining": [
+        0.74396,
+        1.0
+      ]
+    },
+    "vertices": 187,
+    "triangles": 320
+  },
+  "B_Leg.L": {
+    "groups": {
+      "B.Foot.L": [
+        0,
+        1.0
+      ],
+      "B.Hips": [
+        0,
+        1.0
+      ],
+      "B.Knee.L": [
+        0,
+        0.98415
+      ]
+    },
+    "vertices": 1141,
+    "triangles": 2040
+  },
+  "B_Leg.R": {
+    "groups": {
+      "B.Foot.R": [
+        0,
+        1.0
+      ],
+      "B.Hips": [
+        0,
+        1.0
+      ],
+      "B.Knee.R": [
+        0,
+        0.9838
+      ]
+    },
+    "vertices": 1259,
+    "triangles": 2248
+  },
+  "B_Shoe.L": {
+    "groups": {
+      "B.Foot.L": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 124,
+    "triangles": 200
+  },
+  "B_Shoe.R": {
+    "groups": {
+      "B.Foot.R": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 128,
+    "triangles": 208
+  },
+  "B_Hip": {
+    "groups": {
+      "B.Hips": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 237,
+    "triangles": 408
+  },
+  "B_Head": {
+    "groups": {
+      "B.Head": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 90,
+    "triangles": 144
+  },
+  "B_Bodice": {
+    "groups": {
+      "B.Chest": [
+        0,
+        1.0
+      ],
+      "B.Hips": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 539,
+    "triangles": 970
+  },
+  "B_UpperArm": {
+    "groups": {
+      "B.Chest": [
+        0,
+        1.0
+      ],
+      "B.Shoulder": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 66,
+    "triangles": 100
+  },
+  "B_Hair.Crown": {
+    "groups": {
+      "B.Head": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 267,
+    "triangles": 464
+  },
+  "B_Hair.Fringe": {
+    "groups": {
+      "B.Fringe": [
+        0,
+        0.73
+      ],
+      "B.Head": [
+        0.27,
+        1.0
+      ]
+    },
+    "vertices": 130,
+    "triangles": 208
+  },
+  "B_Hair.Rose": {
+    "groups": {
+      "B.Head": [
+        0.05,
+        0.65
+      ],
+      "B.Rose": [
+        0.35,
+        0.95
+      ]
+    },
+    "vertices": 299,
+    "triangles": 508
+  },
+  "B_Skirt.Outer.L": {
+    "groups": {
+      "B.Hem": [
+        0,
+        0.96158
+      ],
+      "B.Hem.L": [
+        0,
+        1.0
+      ],
+      "B.Hips": [
+        0,
+        0.8876
+      ]
+    },
+    "vertices": 559,
+    "triangles": 994
+  },
+  "B_Skirt.Outer.R": {
+    "groups": {
+      "B.Hem": [
+        0,
+        0.94805
+      ],
+      "B.Hem.R": [
+        0,
+        1.0
+      ],
+      "B.Hips": [
+        0,
+        0.8876
+      ]
+    },
+    "vertices": 469,
+    "triangles": 830
+  },
+  "B_Chain": {
+    "groups": {
+      "B.Charm": [
+        0.33,
+        1.0
+      ],
+      "B.Hips": [
+        0,
+        0.67
+      ]
+    },
+    "vertices": 157,
+    "triangles": 214
+  },
+  "B_Waist.Bow": {
+    "groups": {
+      "B.Bow": [
+        0.28,
+        1.0
+      ],
+      "B.Hips": [
+        0,
+        0.72
+      ]
+    },
+    "vertices": 120,
+    "triangles": 186
+  },
+  "B_Sleeve.Near": {
+    "groups": {
+      "B.Elbow": [
+        0,
+        1.0
+      ],
+      "B.Palm": [
+        0,
+        1.0
+      ],
+      "B.Shoulder": [
+        0,
+        0.08492
+      ]
+    },
+    "vertices": 159,
+    "triangles": 266
+  },
+  "R_Skirt.Lining": {
+    "groups": {
+      "R.Hem": [
+        0,
+        0.85906
+      ],
+      "R.Lining": [
+        0.14094,
+        1.0
+      ]
+    },
+    "vertices": 364,
+    "triangles": 600
+  },
+  "R_Leg.L": {
+    "groups": {
+      "R.Foot.L": [
+        0,
+        1.0
+      ],
+      "R.Hips": [
+        0,
+        1.0
+      ],
+      "R.Knee.L": [
+        0,
+        0.98071
+      ]
+    },
+    "vertices": 1319,
+    "triangles": 2368
+  },
+  "R_Leg.R": {
+    "groups": {
+      "R.Foot.R": [
+        0,
+        1.0
+      ],
+      "R.Hips": [
+        0,
+        1.0
+      ],
+      "R.Knee.R": [
+        0,
+        0.97851
+      ]
+    },
+    "vertices": 1144,
+    "triangles": 2044
+  },
+  "R_Shoe.L": {
+    "groups": {
+      "R.Foot.L": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 206,
+    "triangles": 348
+  },
+  "R_Shoe.R": {
+    "groups": {
+      "R.Foot.R": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 185,
+    "triangles": 306
+  },
+  "R_Hip": {
+    "groups": {
+      "R.Hips": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 78,
+    "triangles": 114
+  },
+  "R_Head": {
+    "groups": {
+      "R.Head": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 159,
+    "triangles": 266
+  },
+  "R_Arm.Far": {
+    "groups": {
+      "R.Elbow": [
+        0,
+        1.0
+      ],
+      "R.Shoulder": [
+        0,
+        0.6305
+      ],
+      "R.Support": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 112,
+    "triangles": 182
+  },
+  "R_Prop": {
+    "groups": {
+      "R.Grip": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 220,
+    "triangles": 358
+  },
+  "R_Bodice": {
+    "groups": {
+      "R.Bust": [
+        0,
+        0.93396
+      ],
+      "R.Bust.Lower": [
+        0,
+        0.8836
+      ],
+      "R.Chest": [
+        0.00172,
+        1.0
+      ],
+      "R.Hips": [
+        0,
+        0.99828
+      ]
+    },
+    "vertices": 495,
+    "triangles": 882
+  },
+  "R_UpperArm": {
+    "groups": {
+      "R.Chest": [
+        0,
+        1.0
+      ],
+      "R.Shoulder": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 86,
+    "triangles": 132
+  },
+  "R_Hair.Crown": {
+    "groups": {
+      "R.Head": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 360,
+    "triangles": 636
+  },
+  "R_Hair.Fringe": {
+    "groups": {
+      "R.Fringe": [
+        0,
+        0.73
+      ],
+      "R.Head": [
+        0.27,
+        1.0
+      ]
+    },
+    "vertices": 164,
+    "triangles": 272
+  },
+  "R_Hair.Rose": {
+    "groups": {
+      "R.Head": [
+        0.05,
+        0.65
+      ],
+      "R.Rose": [
+        0.35,
+        0.95
+      ]
+    },
+    "vertices": 279,
+    "triangles": 472
+  },
+  "R_Skirt.Outer.L": {
+    "groups": {
+      "R.Hem": [
+        0,
+        0.95724
+      ],
+      "R.Hem.L": [
+        0,
+        1.0
+      ],
+      "R.Hips": [
+        0,
+        0.90978
+      ]
+    },
+    "vertices": 519,
+    "triangles": 920
+  },
+  "R_Skirt.Outer.R": {
+    "groups": {
+      "R.Hem": [
+        0,
+        0.87424
+      ],
+      "R.Hem.R": [
+        0,
+        1.0
+      ],
+      "R.Hips": [
+        0,
+        0.96211
+      ]
+    },
+    "vertices": 366,
+    "triangles": 632
+  },
+  "R_Waist.Bow": {
+    "groups": {
+      "R.Bow": [
+        0.28,
+        1.0
+      ],
+      "R.Hips": [
+        0,
+        0.72
+      ]
+    },
+    "vertices": 110,
+    "triangles": 160
+  },
+  "R_Chain": {
+    "groups": {
+      "R.Charm": [
+        0.33,
+        1.0
+      ],
+      "R.Hips": [
+        0,
+        0.67
+      ]
+    },
+    "vertices": 78,
+    "triangles": 106
+  },
+  "R_Hand.Far": {
+    "groups": {
+      "R.Support": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 56,
+    "triangles": 82
+  },
+  "R_Hand.Near": {
+    "groups": {
+      "R.Palm": [
+        1.0,
+        1.0
+      ]
+    },
+    "vertices": 35,
+    "triangles": 48
+  },
+  "R_Sleeve.Near": {
+    "groups": {
+      "R.Elbow": [
+        0,
+        1.0
+      ],
+      "R.Palm": [
+        0,
+        1.0
+      ],
+      "R.Shoulder": [
+        0,
+        0.25613
+      ]
+    },
+    "vertices": 290,
+    "triangles": 504
+  },
+  "L_Skirt.Front": {
+    "groups": {
+      "Hips": [
+        0.0,
+        0.9641951540195342
+      ],
+      "Hem": [
+        0.0,
+        0.9143043701115287
+      ],
+      "Hem.L": [
+        0.0,
+        0.666062702585712
+      ],
+      "Hem.R": [
+        0.0,
+        1.0
+      ],
+      "Lining": [
+        0.0,
+        0.0
+      ]
+    },
+    "vertices": 638,
+    "triangles": 1118
+  },
+  "L_Skirt.Back": {
+    "groups": {
+      "Hips": [
+        0.0,
+        0.7897022915101427
+      ],
+      "Hem": [
+        0.0,
+        0.9143043701115287
+      ],
+      "Hem.L": [
+        0.0,
+        0.8350562386658
+      ],
+      "Hem.R": [
+        0.0,
+        1.0
+      ],
+      "Lining": [
+        0.0,
+        1.0
+      ]
+    },
+    "vertices": 1316,
+    "triangles": 2468
+  },
+  "L_Hair.Air": {
+    "groups": {
+      "L.Lock.Air.01": [
+        0,
+        1.0
+      ],
+      "L.Lock.Air.02": [
+        0,
+        0.86306
+      ],
+      "L.Lock.Air.03": [
+        0,
+        0.85725
+      ],
+      "L.Lock.Air.04": [
+        0,
+        0.7259
+      ],
+      "L.Lock.Air.05": [
+        0,
+        0.68639
+      ],
+      "L.Lock.Air.06": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 1697,
+    "triangles": 3160
+  },
+  "L_Hair.Thread": {
+    "groups": {
+      "L.Lock.Thread.01": [
+        0,
+        1.0
+      ],
+      "L.Lock.Thread.02": [
+        0,
+        0.88294
+      ],
+      "L.Lock.Thread.03": [
+        0,
+        0.85856
+      ],
+      "L.Lock.Thread.04": [
+        0,
+        0.82643
+      ],
+      "L.Lock.Thread.05": [
+        0,
+        0.84651
+      ],
+      "L.Lock.Thread.06": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 1621,
+    "triangles": 2976
+  },
+  "L_Hair.Core": {
+    "groups": {
+      "L.Lock.Core.01": [
+        0,
+        1.0
+      ],
+      "L.Lock.Core.02": [
+        0,
+        1.0
+      ],
+      "L.Lock.Core.03": [
+        0,
+        0.996
+      ],
+      "L.Lock.Core.04": [
+        0,
+        0.9694
+      ],
+      "L.Lock.Core.05": [
+        0,
+        0.92107
+      ],
+      "L.Lock.Core.06": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 1537,
+    "triangles": 2872
+  },
+  "L_Hair.Wave": {
+    "groups": {
+      "L.Lock.Wave.01": [
+        0,
+        1.0
+      ],
+      "L.Lock.Wave.02": [
+        0,
+        0.87679
+      ],
+      "L.Lock.Wave.03": [
+        0,
+        0.86919
+      ],
+      "L.Lock.Wave.04": [
+        0,
+        0.87113
+      ],
+      "L.Lock.Wave.05": [
+        0,
+        0.94403
+      ],
+      "L.Lock.Wave.06": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 1491,
+    "triangles": 2760
+  },
+  "L_Hair.Spiral": {
+    "groups": {
+      "L.Lock.Spiral.01": [
+        0,
+        1.0
+      ],
+      "L.Lock.Spiral.02": [
+        0,
+        0.99902
+      ],
+      "L.Lock.Spiral.03": [
+        0,
+        0.93391
+      ],
+      "L.Lock.Spiral.04": [
+        0,
+        0.97374
+      ],
+      "L.Lock.Spiral.05": [
+        0,
+        0.94064
+      ],
+      "L.Lock.Spiral.06": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 929,
+    "triangles": 1672
+  },
+  "B_Hair.Air": {
+    "groups": {
+      "B.Lock.Air.01": [
+        0,
+        1.0
+      ],
+      "B.Lock.Air.02": [
+        0,
+        0.99396
+      ],
+      "B.Lock.Air.03": [
+        0,
+        0.98468
+      ],
+      "B.Lock.Air.04": [
+        0,
+        0.99983
+      ],
+      "B.Lock.Air.05": [
+        0,
+        0.85172
+      ],
+      "B.Lock.Air.06": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 709,
+    "triangles": 1264
+  },
+  "B_Hair.Thread": {
+    "groups": {
+      "B.Lock.Thread.01": [
+        0,
+        1.0
+      ],
+      "B.Lock.Thread.02": [
+        0,
+        0.99996
+      ],
+      "B.Lock.Thread.03": [
+        0,
+        0.96312
+      ],
+      "B.Lock.Thread.04": [
+        0,
+        0.98103
+      ],
+      "B.Lock.Thread.05": [
+        0,
+        0.99851
+      ],
+      "B.Lock.Thread.06": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 1063,
+    "triangles": 1944
+  },
+  "B_Hair.Core": {
+    "groups": {
+      "B.Lock.Core.01": [
+        0,
+        1.0
+      ],
+      "B.Lock.Core.02": [
+        0,
+        0.99978
+      ],
+      "B.Lock.Core.03": [
+        0,
+        0.98308
+      ],
+      "B.Lock.Core.04": [
+        0,
+        0.98295
+      ],
+      "B.Lock.Core.05": [
+        0,
+        0.99991
+      ],
+      "B.Lock.Core.06": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 829,
+    "triangles": 1520
+  },
+  "B_Hair.Wave": {
+    "groups": {
+      "B.Lock.Wave.01": [
+        0,
+        1.0
+      ],
+      "B.Lock.Wave.02": [
+        0,
+        0.97313
+      ],
+      "B.Lock.Wave.03": [
+        0,
+        0.88277
+      ],
+      "B.Lock.Wave.04": [
+        0,
+        0.97175
+      ],
+      "B.Lock.Wave.05": [
+        0,
+        0.82775
+      ],
+      "B.Lock.Wave.06": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 1109,
+    "triangles": 2040
+  },
+  "B_Hair.Spiral": {
+    "groups": {
+      "B.Lock.Spiral.01": [
+        0,
+        1.0
+      ],
+      "B.Lock.Spiral.02": [
+        0,
+        1.0
+      ],
+      "B.Lock.Spiral.03": [
+        0,
+        0.81309
+      ],
+      "B.Lock.Spiral.04": [
+        0,
+        0.99358
+      ],
+      "B.Lock.Spiral.05": [
+        0,
+        0.88682
+      ],
+      "B.Lock.Spiral.06": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 709,
+    "triangles": 1280
+  },
+  "R_Hair.Air": {
+    "groups": {
+      "R.Lock.Air.01": [
+        0,
+        1.0
+      ],
+      "R.Lock.Air.02": [
+        0,
+        0.89308
+      ],
+      "R.Lock.Air.03": [
+        0,
+        0.98198
+      ],
+      "R.Lock.Air.04": [
+        0,
+        0.88908
+      ],
+      "R.Lock.Air.05": [
+        0,
+        0.9682
+      ],
+      "R.Lock.Air.06": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 899,
+    "triangles": 1648
+  },
+  "R_Hair.Thread": {
+    "groups": {
+      "R.Lock.Thread.01": [
+        0,
+        1.0
+      ],
+      "R.Lock.Thread.02": [
+        0,
+        0.93094
+      ],
+      "R.Lock.Thread.03": [
+        0,
+        0.95886
+      ],
+      "R.Lock.Thread.04": [
+        0,
+        0.99762
+      ],
+      "R.Lock.Thread.05": [
+        0,
+        0.77939
+      ],
+      "R.Lock.Thread.06": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 1361,
+    "triangles": 2480
+  },
+  "R_Hair.Core": {
+    "groups": {
+      "R.Lock.Core.01": [
+        0,
+        1.0
+      ],
+      "R.Lock.Core.02": [
+        0,
+        1.0
+      ],
+      "R.Lock.Core.03": [
+        0,
+        0.90324
+      ],
+      "R.Lock.Core.04": [
+        0,
+        0.75176
+      ],
+      "R.Lock.Core.05": [
+        0,
+        0.68732
+      ],
+      "R.Lock.Core.06": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 1387,
+    "triangles": 2600
+  },
+  "R_Hair.Wave": {
+    "groups": {
+      "R.Lock.Wave.01": [
+        0,
+        0.2068
+      ],
+      "R.Lock.Wave.02": [
+        0,
+        0.97804
+      ],
+      "R.Lock.Wave.03": [
+        0,
+        0.9108
+      ],
+      "R.Lock.Wave.04": [
+        0,
+        0.81376
+      ],
+      "R.Lock.Wave.05": [
+        0,
+        0.99905
+      ],
+      "R.Lock.Wave.06": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 1217,
+    "triangles": 2256
+  },
+  "R_Hair.Spiral": {
+    "groups": {
+      "R.Lock.Spiral.01": [
+        0,
+        1.0
+      ],
+      "R.Lock.Spiral.02": [
+        0,
+        1.0
+      ],
+      "R.Lock.Spiral.03": [
+        0,
+        0.69371
+      ],
+      "R.Lock.Spiral.04": [
+        0,
+        0.64328
+      ],
+      "R.Lock.Spiral.05": [
+        0,
+        0.87331
+      ],
+      "R.Lock.Spiral.06": [
+        0,
+        1.0
+      ]
+    },
+    "vertices": 717,
+    "triangles": 1280
+  }
+}

@@ -1,0 +1,1446 @@
+[
+  {
+    "key": "L_Hair.Thread",
+    "name": "Hair.Thread",
+    "view": "L",
+    "source": "Art/Layers/L/Hair.Thread.png",
+    "rank": 0.3,
+    "rect": [
+      806,
+      130,
+      363,
+      125
+    ],
+    "visible_px": 1273,
+    "lap_px": 9958,
+    "lap_limit": 231
+  },
+  {
+    "key": "L_Hair.Air",
+    "name": "Hair.Air",
+    "view": "L",
+    "source": "Art/Layers/L/Hair.Air.png",
+    "rank": 0.65,
+    "rect": [
+      865,
+      96,
+      314,
+      116
+    ],
+    "visible_px": 5730,
+    "lap_px": 7034,
+    "lap_limit": 51
+  },
+  {
+    "key": "L_Hair.Core",
+    "name": "Hair.Core",
+    "view": "L",
+    "source": "Art/Layers/L/Hair.Core.png",
+    "rank": 1,
+    "rect": [
+      912,
+      153,
+      261,
+      124
+    ],
+    "visible_px": 6003,
+    "lap_px": 9916,
+    "lap_limit": 62
+  },
+  {
+    "view": "L",
+    "name": "Skirt.Back",
+    "rect": [
+      756,
+      272,
+      380,
+      232
+    ],
+    "rank": 2,
+    "color": [
+      192,
+      35,
+      51
+    ],
+    "source": "Art/Layers/L/Skirt.Back.png",
+    "visible_px": 10995,
+    "lap_px": 51862,
+    "lap_limit": 82,
+    "key": "L_Skirt.Back"
+  },
+  {
+    "view": "L",
+    "name": "Leg.L",
+    "rect": [
+      655,
+      275,
+      281,
+      568
+    ],
+    "rank": 3,
+    "color": [
+      109,
+      219,
+      92
+    ],
+    "source": "Art/Layers/L/Leg.L.png",
+    "visible_px": 37933,
+    "lap_px": 6277,
+    "lap_limit": 58,
+    "key": "L_Leg.L",
+    "rest_uv_rect": [
+      655,
+      321,
+      281,
+      522
+    ],
+    "uv_source": "Art/UV/L_Leg.L.png"
+  },
+  {
+    "view": "L",
+    "name": "Leg.R",
+    "rect": [
+      934,
+      311,
+      392,
+      549
+    ],
+    "rank": 4,
+    "color": [
+      84,
+      111,
+      246
+    ],
+    "source": "Art/Layers/L/Leg.R.png",
+    "visible_px": 39305,
+    "lap_px": 11513,
+    "lap_limit": 52,
+    "key": "L_Leg.R"
+  },
+  {
+    "view": "L",
+    "name": "Shoe.L",
+    "rect": [
+      646,
+      727,
+      106,
+      161
+    ],
+    "rank": 5,
+    "color": [
+      192,
+      50,
+      79
+    ],
+    "source": "Art/Layers/L/Shoe.L.png",
+    "visible_px": 11858,
+    "lap_px": 129,
+    "lap_limit": 2,
+    "key": "L_Shoe.L"
+  },
+  {
+    "view": "L",
+    "name": "Shoe.R",
+    "rect": [
+      1210,
+      739,
+      120,
+      158
+    ],
+    "rank": 6,
+    "color": [
+      82,
+      219,
+      40
+    ],
+    "source": "Art/Layers/L/Shoe.R.png",
+    "visible_px": 11220,
+    "lap_px": 121,
+    "lap_limit": 2,
+    "key": "L_Shoe.R"
+  },
+  {
+    "view": "L",
+    "name": "Hip",
+    "rect": [
+      867,
+      306,
+      104,
+      102
+    ],
+    "rank": 7,
+    "color": [
+      103,
+      141,
+      246
+    ],
+    "source": "Art/Layers/L/Hip.png",
+    "visible_px": 4037,
+    "lap_px": 942,
+    "lap_limit": 15,
+    "key": "L_Hip"
+  },
+  {
+    "view": "L",
+    "name": "Head",
+    "rect": [
+      1132,
+      126,
+      145,
+      156
+    ],
+    "rank": 8,
+    "color": [
+      137,
+      219,
+      75
+    ],
+    "source": "Art/Layers/L/Head.png",
+    "visible_px": 4869,
+    "lap_px": 9895,
+    "lap_limit": 40,
+    "key": "L_Head"
+  },
+  {
+    "view": "L",
+    "name": "Sleeve.Far",
+    "rect": [
+      1243,
+      297,
+      87,
+      60
+    ],
+    "rank": 9,
+    "color": [
+      111,
+      219,
+      58
+    ],
+    "source": "Art/Layers/L/Sleeve.Far.png",
+    "visible_px": 702,
+    "lap_px": 1949,
+    "lap_limit": 27,
+    "key": "L_Sleeve.Far"
+  },
+  {
+    "view": "L",
+    "name": "Bodice",
+    "rect": [
+      1044,
+      227,
+      139,
+      165
+    ],
+    "rank": 10,
+    "color": [
+      45,
+      119,
+      246
+    ],
+    "source": "Art/Layers/L/Bodice.png",
+    "visible_px": 9950,
+    "lap_px": 3850,
+    "lap_limit": 31,
+    "key": "L_Bodice"
+  },
+  {
+    "key": "L_Hair.Wave",
+    "name": "Hair.Wave",
+    "view": "L",
+    "source": "Art/Layers/L/Hair.Wave.png",
+    "rank": 10.65,
+    "rect": [
+      868,
+      150,
+      294,
+      114
+    ],
+    "visible_px": 9913,
+    "lap_px": 4453,
+    "lap_limit": 51
+  },
+  {
+    "key": "L_Hair.Spiral",
+    "name": "Hair.Spiral",
+    "view": "L",
+    "source": "Art/Layers/L/Hair.Spiral.png",
+    "rank": 11,
+    "rect": [
+      917,
+      169,
+      230,
+      111
+    ],
+    "visible_px": 5984,
+    "lap_px": 2184,
+    "lap_limit": 35
+  },
+  {
+    "view": "L",
+    "name": "UpperArm",
+    "rect": [
+      1133,
+      237,
+      94,
+      118
+    ],
+    "rank": 12,
+    "color": [
+      192,
+      81,
+      125
+    ],
+    "source": "Art/Layers/L/UpperArm.png",
+    "visible_px": 5813,
+    "lap_px": 1106,
+    "lap_limit": 18,
+    "key": "L_UpperArm"
+  },
+  {
+    "view": "L",
+    "name": "Hair.Crown",
+    "rect": [
+      1117,
+      143,
+      102,
+      102
+    ],
+    "rank": 13,
+    "color": [
+      65,
+      149,
+      246
+    ],
+    "source": "Art/Layers/L/Hair.Crown.png",
+    "visible_px": 1795,
+    "lap_px": 3430,
+    "lap_limit": 35,
+    "key": "L_Hair.Crown"
+  },
+  {
+    "view": "L",
+    "name": "Hair.Fringe",
+    "rect": [
+      1178,
+      119,
+      120,
+      135
+    ],
+    "rank": 14,
+    "color": [
+      192,
+      35,
+      114
+    ],
+    "source": "Art/Layers/L/Hair.Fringe.png",
+    "visible_px": 7630,
+    "lap_px": 365,
+    "lap_limit": 5,
+    "key": "L_Hair.Fringe"
+  },
+  {
+    "view": "L",
+    "name": "Hair.Rose",
+    "rect": [
+      1090,
+      79,
+      148,
+      134
+    ],
+    "rank": 15,
+    "color": [
+      160,
+      219,
+      92
+    ],
+    "source": "Art/Layers/L/Hair.Rose.png",
+    "visible_px": 9523,
+    "lap_px": 320,
+    "lap_limit": 2,
+    "key": "L_Hair.Rose"
+  },
+  {
+    "view": "L",
+    "name": "Waist.Bow",
+    "rect": [
+      884,
+      246,
+      173,
+      65
+    ],
+    "rank": 16,
+    "color": [
+      154,
+      219,
+      40
+    ],
+    "source": "Art/Layers/L/Waist.Bow.png",
+    "visible_px": 3216,
+    "lap_px": 1342,
+    "lap_limit": 25,
+    "key": "L_Waist.Bow"
+  },
+  {
+    "view": "L",
+    "name": "Hand.Far",
+    "rect": [
+      1334,
+      276,
+      41,
+      58
+    ],
+    "rank": 19,
+    "color": [
+      176,
+      219,
+      58
+    ],
+    "source": "Art/Layers/L/Hand.Far.png",
+    "visible_px": 313,
+    "lap_px": 1119,
+    "lap_limit": 22,
+    "key": "L_Hand.Far"
+  },
+  {
+    "view": "L",
+    "name": "Prop",
+    "rect": [
+      1205,
+      237,
+      233,
+      120
+    ],
+    "rank": 20,
+    "color": [
+      192,
+      66,
+      154
+    ],
+    "source": "Art/Layers/L/Prop.png",
+    "visible_px": 10690,
+    "lap_px": 1664,
+    "lap_limit": 23,
+    "key": "L_Prop"
+  },
+  {
+    "view": "L",
+    "name": "Sleeve.Near",
+    "rect": [
+      1134,
+      310,
+      178,
+      127
+    ],
+    "rank": 21,
+    "color": [
+      45,
+      199,
+      246
+    ],
+    "source": "Art/Layers/L/Sleeve.Near.png",
+    "visible_px": 12709,
+    "lap_px": 750,
+    "lap_limit": 18,
+    "key": "L_Sleeve.Near"
+  },
+  {
+    "view": "L",
+    "name": "Hand.Near",
+    "rect": [
+      1280,
+      299,
+      62,
+      47
+    ],
+    "rank": 22,
+    "color": [
+      192,
+      81,
+      170
+    ],
+    "source": "Art/Layers/L/Hand.Near.png",
+    "visible_px": 1774,
+    "lap_px": 85,
+    "lap_limit": 1,
+    "key": "L_Hand.Near"
+  },
+  {
+    "view": "L",
+    "name": "Skirt.Front",
+    "rect": [
+      766,
+      264,
+      370,
+      174
+    ],
+    "rank": 24,
+    "color": [
+      84,
+      176,
+      246
+    ],
+    "source": "Art/Layers/L/Skirt.Front.png",
+    "visible_px": 20514,
+    "lap_px": 575,
+    "lap_limit": 7,
+    "key": "L_Skirt.Front"
+  },
+  {
+    "key": "B_Hair.Thread",
+    "name": "Hair.Thread",
+    "view": "B",
+    "source": "Art/Layers/B/Hair.Thread.png",
+    "rank": 0.3,
+    "rect": [
+      715,
+      110,
+      250,
+      87
+    ],
+    "visible_px": 2985,
+    "lap_px": 4164,
+    "lap_limit": 37
+  },
+  {
+    "key": "B_Hair.Air",
+    "name": "Hair.Air",
+    "view": "B",
+    "source": "Art/Layers/B/Hair.Air.png",
+    "rank": 0.65,
+    "rect": [
+      756,
+      76,
+      212,
+      70
+    ],
+    "visible_px": 3277,
+    "lap_px": 1245,
+    "lap_limit": 15
+  },
+  {
+    "key": "B_Hair.Core",
+    "name": "Hair.Core",
+    "view": "B",
+    "source": "Art/Layers/B/Hair.Core.png",
+    "rank": 1,
+    "rect": [
+      786,
+      131,
+      180,
+      76
+    ],
+    "visible_px": 2761,
+    "lap_px": 4325,
+    "lap_limit": 35
+  },
+  {
+    "view": "B",
+    "name": "Skirt.Lining",
+    "rect": [
+      882,
+      345,
+      104,
+      74
+    ],
+    "rank": 2,
+    "color": [
+      192,
+      35,
+      51
+    ],
+    "source": "Art/Layers/B/Skirt.Lining.png",
+    "visible_px": 2724,
+    "lap_px": 3522,
+    "lap_limit": 34,
+    "key": "B_Skirt.Lining"
+  },
+  {
+    "view": "B",
+    "name": "Leg.L",
+    "rect": [
+      660,
+      322,
+      250,
+      540
+    ],
+    "rank": 3,
+    "color": [
+      109,
+      219,
+      92
+    ],
+    "source": "Art/Layers/B/Leg.L.png",
+    "visible_px": 34113,
+    "lap_px": 6690,
+    "lap_limit": 41,
+    "key": "B_Leg.L"
+  },
+  {
+    "view": "B",
+    "name": "Leg.R",
+    "rect": [
+      936,
+      295,
+      356,
+      568
+    ],
+    "rank": 4,
+    "color": [
+      84,
+      111,
+      246
+    ],
+    "source": "Art/Layers/B/Leg.R.png",
+    "visible_px": 35342,
+    "lap_px": 9414,
+    "lap_limit": 56,
+    "key": "B_Leg.R"
+  },
+  {
+    "view": "B",
+    "name": "Shoe.L",
+    "rect": [
+      659,
+      765,
+      79,
+      138
+    ],
+    "rank": 5,
+    "color": [
+      192,
+      50,
+      79
+    ],
+    "source": "Art/Layers/B/Shoe.L.png",
+    "visible_px": 7529,
+    "lap_px": 108,
+    "lap_limit": 1,
+    "key": "B_Shoe.L"
+  },
+  {
+    "view": "B",
+    "name": "Shoe.R",
+    "rect": [
+      1221,
+      746,
+      82,
+      137
+    ],
+    "rank": 6,
+    "color": [
+      82,
+      219,
+      40
+    ],
+    "source": "Art/Layers/B/Shoe.R.png",
+    "visible_px": 6932,
+    "lap_px": 111,
+    "lap_limit": 1,
+    "key": "B_Shoe.R"
+  },
+  {
+    "view": "B",
+    "name": "Hip",
+    "rect": [
+      799,
+      253,
+      186,
+      119
+    ],
+    "rank": 7,
+    "color": [
+      103,
+      141,
+      246
+    ],
+    "source": "Art/Layers/B/Hip.png",
+    "visible_px": 4921,
+    "lap_px": 11015,
+    "lap_limit": 67,
+    "key": "B_Hip"
+  },
+  {
+    "view": "B",
+    "name": "Head",
+    "rect": [
+      966,
+      97,
+      79,
+      84
+    ],
+    "rank": 8,
+    "color": [
+      137,
+      219,
+      75
+    ],
+    "source": "Art/Layers/B/Head.png",
+    "visible_px": 640,
+    "lap_px": 4790,
+    "lap_limit": 60,
+    "key": "B_Head"
+  },
+  {
+    "view": "B",
+    "name": "Bodice",
+    "rect": [
+      868,
+      159,
+      187,
+      157
+    ],
+    "rank": 9,
+    "color": [
+      45,
+      119,
+      246
+    ],
+    "source": "Art/Layers/B/Bodice.png",
+    "visible_px": 3962,
+    "lap_px": 15090,
+    "lap_limit": 104,
+    "key": "B_Bodice"
+  },
+  {
+    "key": "B_Hair.Wave",
+    "name": "Hair.Wave",
+    "view": "B",
+    "source": "Art/Layers/B/Hair.Wave.png",
+    "rank": 9.65,
+    "rect": [
+      744,
+      131,
+      218,
+      119
+    ],
+    "visible_px": 4722,
+    "lap_px": 2984,
+    "lap_limit": 116
+  },
+  {
+    "key": "B_Hair.Spiral",
+    "name": "Hair.Spiral",
+    "view": "B",
+    "source": "Art/Layers/B/Hair.Spiral.png",
+    "rank": 10,
+    "rect": [
+      815,
+      131,
+      152,
+      94
+    ],
+    "visible_px": 4712,
+    "lap_px": 95,
+    "lap_limit": 7
+  },
+  {
+    "view": "B",
+    "name": "UpperArm",
+    "rect": [
+      1008,
+      174,
+      60,
+      88
+    ],
+    "rank": 11,
+    "color": [
+      192,
+      81,
+      125
+    ],
+    "source": "Art/Layers/B/UpperArm.png",
+    "visible_px": 3477,
+    "lap_px": 175,
+    "lap_limit": 3,
+    "key": "B_UpperArm"
+  },
+  {
+    "view": "B",
+    "name": "Hair.Crown",
+    "rect": [
+      956,
+      61,
+      101,
+      116
+    ],
+    "rank": 12,
+    "color": [
+      65,
+      149,
+      246
+    ],
+    "source": "Art/Layers/B/Hair.Crown.png",
+    "visible_px": 1943,
+    "lap_px": 6533,
+    "lap_limit": 24,
+    "key": "B_Hair.Crown"
+  },
+  {
+    "view": "B",
+    "name": "Hair.Fringe",
+    "rect": [
+      1014,
+      78,
+      59,
+      99
+    ],
+    "rank": 13,
+    "color": [
+      192,
+      35,
+      114
+    ],
+    "source": "Art/Layers/B/Hair.Fringe.png",
+    "visible_px": 2282,
+    "lap_px": 233,
+    "lap_limit": 4,
+    "key": "B_Hair.Fringe"
+  },
+  {
+    "view": "B",
+    "name": "Hair.Rose",
+    "rect": [
+      879,
+      50,
+      149,
+      113
+    ],
+    "rank": 14,
+    "color": [
+      160,
+      219,
+      92
+    ],
+    "source": "Art/Layers/B/Hair.Rose.png",
+    "visible_px": 7812,
+    "lap_px": 288,
+    "lap_limit": 2,
+    "key": "B_Hair.Rose"
+  },
+  {
+    "view": "B",
+    "name": "Sleeve.Near",
+    "rect": [
+      1024,
+      244,
+      78,
+      88
+    ],
+    "rank": 19,
+    "color": [
+      45,
+      199,
+      246
+    ],
+    "source": "Art/Layers/B/Sleeve.Near.png",
+    "visible_px": 2511,
+    "lap_px": 1700,
+    "lap_limit": 28,
+    "key": "B_Sleeve.Near"
+  },
+  {
+    "view": "B",
+    "name": "Skirt.Outer.L",
+    "rect": [
+      738,
+      202,
+      195,
+      210
+    ],
+    "rank": 24,
+    "color": [
+      84,
+      176,
+      246
+    ],
+    "source": "Art/Layers/B/Skirt.Outer.L.png",
+    "visible_px": 17032,
+    "lap_px": 2965,
+    "lap_limit": 27,
+    "key": "B_Skirt.Outer.L"
+  },
+  {
+    "view": "B",
+    "name": "Skirt.Outer.R",
+    "rect": [
+      920,
+      202,
+      178,
+      182
+    ],
+    "rank": 25,
+    "color": [
+      192,
+      50,
+      135
+    ],
+    "source": "Art/Layers/B/Skirt.Outer.R.png",
+    "visible_px": 13582,
+    "lap_px": 2772,
+    "lap_limit": 23,
+    "key": "B_Skirt.Outer.R"
+  },
+  {
+    "view": "B",
+    "name": "Chain",
+    "rect": [
+      801,
+      208,
+      236,
+      62
+    ],
+    "rank": 27,
+    "color": [
+      103,
+      198,
+      246
+    ],
+    "source": "Art/Layers/B/Chain.png",
+    "visible_px": 868,
+    "lap_px": 808,
+    "lap_limit": 44,
+    "key": "B_Chain"
+  },
+  {
+    "view": "B",
+    "name": "Waist.Bow",
+    "rect": [
+      844,
+      191,
+      138,
+      77
+    ],
+    "rank": 28,
+    "color": [
+      154,
+      219,
+      40
+    ],
+    "source": "Art/Layers/B/Waist.Bow.png",
+    "visible_px": 5101,
+    "lap_px": 313,
+    "lap_limit": 1,
+    "key": "B_Waist.Bow"
+  },
+  {
+    "key": "R_Hair.Thread",
+    "name": "Hair.Thread",
+    "view": "R",
+    "source": "Art/Layers/R/Hair.Thread.png",
+    "rank": 0.3,
+    "rect": [
+      894,
+      132,
+      307,
+      166
+    ],
+    "visible_px": 2227,
+    "lap_px": 7459,
+    "lap_limit": 82
+  },
+  {
+    "key": "R_Hair.Air",
+    "name": "Hair.Air",
+    "view": "R",
+    "source": "Art/Layers/R/Hair.Air.png",
+    "rank": 0.65,
+    "rect": [
+      893,
+      129,
+      217,
+      66
+    ],
+    "visible_px": 2453,
+    "lap_px": 2606,
+    "lap_limit": 35
+  },
+  {
+    "key": "R_Hair.Core",
+    "name": "Hair.Core",
+    "view": "R",
+    "source": "Art/Layers/R/Hair.Core.png",
+    "rank": 1,
+    "rect": [
+      890,
+      144,
+      213,
+      112
+    ],
+    "visible_px": 6478,
+    "lap_px": 8482,
+    "lap_limit": 37
+  },
+  {
+    "view": "R",
+    "name": "Skirt.Lining",
+    "rect": [
+      852,
+      328,
+      335,
+      149
+    ],
+    "rank": 2,
+    "color": [
+      192,
+      35,
+      51
+    ],
+    "source": "Art/Layers/R/Skirt.Lining.png",
+    "visible_px": 3335,
+    "lap_px": 6628,
+    "lap_limit": 27,
+    "key": "R_Skirt.Lining"
+  },
+  {
+    "view": "R",
+    "name": "Leg.R",
+    "rect": [
+      995,
+      321,
+      188,
+      513
+    ],
+    "rank": 3,
+    "color": [
+      84,
+      111,
+      246
+    ],
+    "source": "Art/Layers/R/Leg.R.png",
+    "visible_px": 30361,
+    "lap_px": 10923,
+    "lap_limit": 42,
+    "key": "R_Leg.R"
+  },
+  {
+    "view": "R",
+    "name": "Leg.L",
+    "rect": [
+      697,
+      320,
+      370,
+      561
+    ],
+    "rank": 4,
+    "color": [
+      109,
+      219,
+      92
+    ],
+    "source": "Art/Layers/R/Leg.L.png",
+    "visible_px": 35491,
+    "lap_px": 12092,
+    "lap_limit": 43,
+    "key": "R_Leg.L"
+  },
+  {
+    "view": "R",
+    "name": "Shoe.L",
+    "rect": [
+      690,
+      768,
+      140,
+      152
+    ],
+    "rank": 5,
+    "color": [
+      192,
+      50,
+      79
+    ],
+    "source": "Art/Layers/R/Shoe.L.png",
+    "visible_px": 12956,
+    "lap_px": 141,
+    "lap_limit": 1,
+    "key": "R_Shoe.L"
+  },
+  {
+    "view": "R",
+    "name": "Shoe.R",
+    "rect": [
+      1057,
+      731,
+      135,
+      136
+    ],
+    "rank": 6,
+    "color": [
+      82,
+      219,
+      40
+    ],
+    "source": "Art/Layers/R/Shoe.R.png",
+    "visible_px": 11016,
+    "lap_px": 152,
+    "lap_limit": 1,
+    "key": "R_Shoe.R"
+  },
+  {
+    "view": "R",
+    "name": "Hip",
+    "rect": [
+      1038,
+      312,
+      76,
+      98
+    ],
+    "rank": 7,
+    "color": [
+      103,
+      141,
+      246
+    ],
+    "source": "Art/Layers/R/Hip.png",
+    "visible_px": 1257,
+    "lap_px": 1928,
+    "lap_limit": 28,
+    "key": "R_Hip"
+  },
+  {
+    "view": "R",
+    "name": "Head",
+    "rect": [
+      814,
+      129,
+      109,
+      126
+    ],
+    "rank": 8,
+    "color": [
+      137,
+      219,
+      75
+    ],
+    "source": "Art/Layers/R/Head.png",
+    "visible_px": 899,
+    "lap_px": 9144,
+    "lap_limit": 78,
+    "key": "R_Head"
+  },
+  {
+    "view": "R",
+    "name": "Arm.Far",
+    "rect": [
+      697,
+      278,
+      104,
+      81
+    ],
+    "rank": 9,
+    "color": [
+      192,
+      66,
+      103
+    ],
+    "source": "Art/Layers/R/Arm.Far.png",
+    "visible_px": 195,
+    "lap_px": 5859,
+    "lap_limit": 55,
+    "key": "R_Arm.Far"
+  },
+  {
+    "view": "R",
+    "name": "Prop",
+    "rect": [
+      616,
+      215,
+      233,
+      110
+    ],
+    "rank": 10,
+    "color": [
+      192,
+      66,
+      154
+    ],
+    "source": "Art/Layers/R/Prop.png",
+    "visible_px": 8400,
+    "lap_px": 3624,
+    "lap_limit": 34,
+    "key": "R_Prop"
+  },
+  {
+    "view": "R",
+    "name": "Bodice",
+    "rect": [
+      806,
+      215,
+      199,
+      152
+    ],
+    "rank": 11,
+    "color": [
+      45,
+      119,
+      246
+    ],
+    "source": "Art/Layers/R/Bodice.png",
+    "visible_px": 10785,
+    "lap_px": 6432,
+    "lap_limit": 43,
+    "key": "R_Bodice"
+  },
+  {
+    "key": "R_Hair.Wave",
+    "name": "Hair.Wave",
+    "view": "R",
+    "source": "Art/Layers/R/Hair.Wave.png",
+    "rank": 11.65,
+    "rect": [
+      959,
+      166,
+      216,
+      124
+    ],
+    "visible_px": 7455,
+    "lap_px": 2470,
+    "lap_limit": 79
+  },
+  {
+    "key": "R_Hair.Spiral",
+    "name": "Hair.Spiral",
+    "view": "R",
+    "source": "Art/Layers/R/Hair.Spiral.png",
+    "rank": 12,
+    "rect": [
+      903,
+      154,
+      156,
+      106
+    ],
+    "visible_px": 5288,
+    "lap_px": 630,
+    "lap_limit": 64
+  },
+  {
+    "view": "R",
+    "name": "UpperArm",
+    "rect": [
+      785,
+      234,
+      91,
+      85
+    ],
+    "rank": 13,
+    "color": [
+      192,
+      81,
+      125
+    ],
+    "source": "Art/Layers/R/UpperArm.png",
+    "visible_px": 3441,
+    "lap_px": 506,
+    "lap_limit": 14,
+    "key": "R_UpperArm"
+  },
+  {
+    "view": "R",
+    "name": "Hair.Crown",
+    "rect": [
+      799,
+      86,
+      128,
+      144
+    ],
+    "rank": 14,
+    "color": [
+      65,
+      149,
+      246
+    ],
+    "source": "Art/Layers/R/Hair.Crown.png",
+    "visible_px": 2911,
+    "lap_px": 8622,
+    "lap_limit": 30,
+    "key": "R_Hair.Crown"
+  },
+  {
+    "view": "R",
+    "name": "Hair.Fringe",
+    "rect": [
+      795,
+      118,
+      66,
+      112
+    ],
+    "rank": 15,
+    "color": [
+      192,
+      35,
+      114
+    ],
+    "source": "Art/Layers/R/Hair.Fringe.png",
+    "visible_px": 4077,
+    "lap_px": 204,
+    "lap_limit": 4,
+    "key": "R_Hair.Fringe"
+  },
+  {
+    "view": "R",
+    "name": "Hair.Rose",
+    "rect": [
+      850,
+      100,
+      124,
+      122
+    ],
+    "rank": 16,
+    "color": [
+      160,
+      219,
+      92
+    ],
+    "source": "Art/Layers/R/Hair.Rose.png",
+    "visible_px": 7761,
+    "lap_px": 243,
+    "lap_limit": 2,
+    "key": "R_Hair.Rose"
+  },
+  {
+    "view": "R",
+    "name": "Hand.Far",
+    "rect": [
+      680,
+      266,
+      46,
+      45
+    ],
+    "rank": 21,
+    "color": [
+      176,
+      219,
+      58
+    ],
+    "source": "Art/Layers/R/Hand.Far.png",
+    "visible_px": 422,
+    "lap_px": 584,
+    "lap_limit": 23,
+    "key": "R_Hand.Far"
+  },
+  {
+    "view": "R",
+    "name": "Hand.Near",
+    "rect": [
+      753,
+      277,
+      41,
+      26
+    ],
+    "rank": 22,
+    "color": [
+      192,
+      81,
+      170
+    ],
+    "source": "Art/Layers/R/Hand.Near.png",
+    "visible_px": 203,
+    "lap_px": 542,
+    "lap_limit": 25,
+    "key": "R_Hand.Near"
+  },
+  {
+    "view": "R",
+    "name": "Sleeve.Near",
+    "rect": [
+      693,
+      281,
+      131,
+      112
+    ],
+    "rank": 23,
+    "color": [
+      45,
+      199,
+      246
+    ],
+    "source": "Art/Layers/R/Sleeve.Near.png",
+    "visible_px": 9879,
+    "lap_px": 120,
+    "lap_limit": 2,
+    "key": "R_Sleeve.Near"
+  },
+  {
+    "view": "R",
+    "name": "Skirt.Outer.L",
+    "rect": [
+      851,
+      272,
+      202,
+      192
+    ],
+    "rank": 24,
+    "color": [
+      84,
+      176,
+      246
+    ],
+    "source": "Art/Layers/R/Skirt.Outer.L.png",
+    "visible_px": 14344,
+    "lap_px": 3634,
+    "lap_limit": 30,
+    "key": "R_Skirt.Outer.L"
+  },
+  {
+    "view": "R",
+    "name": "Skirt.Outer.R",
+    "rect": [
+      991,
+      269,
+      196,
+      111
+    ],
+    "rank": 25,
+    "color": [
+      192,
+      50,
+      135
+    ],
+    "source": "Art/Layers/R/Skirt.Outer.R.png",
+    "visible_px": 9576,
+    "lap_px": 2168,
+    "lap_limit": 26,
+    "key": "R_Skirt.Outer.R"
+  },
+  {
+    "view": "R",
+    "name": "Waist.Bow",
+    "rect": [
+      975,
+      257,
+      136,
+      72
+    ],
+    "rank": 29,
+    "color": [
+      154,
+      219,
+      40
+    ],
+    "source": "Art/Layers/R/Waist.Bow.png",
+    "visible_px": 3875,
+    "lap_px": 234,
+    "lap_limit": 2,
+    "key": "R_Waist.Bow"
+  },
+  {
+    "view": "R",
+    "name": "Chain",
+    "rect": [
+      911,
+      282,
+      79,
+      73
+    ],
+    "rank": 30,
+    "color": [
+      103,
+      198,
+      246
+    ],
+    "source": "Art/Layers/R/Chain.png",
+    "visible_px": 490,
+    "lap_px": 233,
+    "lap_limit": 2,
+    "key": "R_Chain"
+  }
+]

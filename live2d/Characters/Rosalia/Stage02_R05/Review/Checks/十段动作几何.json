@@ -1,0 +1,239 @@
+{
+  "Fire_Back": {
+    "frames": 12,
+    "half_frames": 11,
+    "join_px": 0.0,
+    "seam_band_pairs": 76,
+    "seam_band_max_px": 0.0,
+    "free_edge_probes": {},
+    "min_area_ratio": 0.734426,
+    "flipped_samples": 0,
+    "max_uv_delta": 0,
+    "both_views": []
+  },
+  "Fire_Left": {
+    "frames": 12,
+    "half_frames": 11,
+    "join_px": 0.0,
+    "seam_band_pairs": 76,
+    "seam_band_max_px": 0.0,
+    "free_edge_probes": {
+      "L_Skirt.Front": [
+        441,
+        [
+          1016,
+          368
+        ]
+      ],
+      "L_Skirt.Back": [
+        1154,
+        [
+          904,
+          472
+        ]
+      ]
+    },
+    "min_area_ratio": 0.51986,
+    "flipped_samples": 0,
+    "max_uv_delta": 0,
+    "both_views": []
+  },
+  "Fire_Right": {
+    "frames": 12,
+    "half_frames": 11,
+    "join_px": 0.0,
+    "seam_band_pairs": 76,
+    "seam_band_max_px": 0.0,
+    "free_edge_probes": {},
+    "min_area_ratio": 0.678407,
+    "flipped_samples": 0,
+    "max_uv_delta": 0,
+    "both_views": []
+  },
+  "Idle_Back": {
+    "frames": 37,
+    "half_frames": 36,
+    "join_px": 0.0,
+    "seam_band_pairs": 76,
+    "seam_band_max_px": 0.0,
+    "free_edge_probes": {},
+    "min_area_ratio": 0.802976,
+    "flipped_samples": 0,
+    "max_uv_delta": 0,
+    "both_views": []
+  },
+  "Idle_Left": {
+    "frames": 37,
+    "half_frames": 36,
+    "join_px": 0.0,
+    "seam_band_pairs": 76,
+    "seam_band_max_px": 0.0,
+    "free_edge_probes": {
+      "L_Skirt.Front": [
+        441,
+        [
+          1016,
+          368
+        ]
+      ],
+      "L_Skirt.Back": [
+        1154,
+        [
+          904,
+          472
+        ]
+      ]
+    },
+    "min_area_ratio": 0.572379,
+    "flipped_samples": 0,
+    "max_uv_delta": 0,
+    "both_views": []
+  },
+  "Idle_Right": {
+    "frames": 37,
+    "half_frames": 36,
+    "join_px": 0.0,
+    "seam_band_pairs": 76,
+    "seam_band_max_px": 0.0,
+    "free_edge_probes": {},
+    "min_area_ratio": 0.70515,
+    "flipped_samples": 0,
+    "max_uv_delta": 0,
+    "both_views": []
+  },
+  "Settle_Left": {
+    "frames": 35,
+    "half_frames": 34,
+    "join_px": 0.0,
+    "seam_band_pairs": 76,
+    "seam_band_max_px": 0.0,
+    "free_edge_probes": {
+      "L_Skirt.Front": [
+        441,
+        [
+          1016,
+          368
+        ]
+      ],
+      "L_Skirt.Back": [
+        1154,
+        [
+          904,
+          472
+        ]
+      ]
+    },
+    "min_area_ratio": 0.438615,
+    "flipped_samples": 0,
+    "max_uv_delta": 0,
+    "both_views": []
+  },
+  "Settle_Right": {
+    "frames": 35,
+    "half_frames": 34,
+    "join_px": 0.0,
+    "seam_band_pairs": 76,
+    "seam_band_max_px": 0.0,
+    "free_edge_probes": {},
+    "min_area_ratio": 0.552297,
+    "flipped_samples": 0,
+    "max_uv_delta": 0,
+    "both_views": []
+  },
+  "Turn_Back_Right": {
+    "frames": 55,
+    "half_frames": 54,
+    "join_px": 0.0,
+    "seam_band_pairs": 76,
+    "seam_band_max_px": 0.0,
+    "free_edge_probes": {},
+    "min_area_ratio": 0.178232,
+    "flipped_samples": 0,
+    "max_uv_delta": 0,
+    "both_views": [
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      18.0,
+      19.0,
+      20.0,
+      21.0,
+      22.0,
+      23.0,
+      24.0,
+      25.0,
+      26.0,
+      27.0,
+      28.0,
+      29.0,
+      30.0,
+      31.0,
+      32.0,
+      33.0,
+      34.0,
+      35.0,
+      36.0,
+      37.0,
+      38.0,
+      39.0,
+      40.0,
+      41.0,
+      42.0,
+      43.0,
+      44.0
+    ]
+  },
+  "Turn_Left_Back": {
+    "frames": 55,
+    "half_frames": 54,
+    "join_px": 0.0,
+    "seam_band_pairs": 76,
+    "seam_band_max_px": 0.0,
+    "free_edge_probes": {},
+    "min_area_ratio": 0.242605,
+    "flipped_samples": 0,
+    "max_uv_delta": 0,
+    "both_views": [
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      18.0,
+      19.0,
+      20.0,
+      21.0,
+      22.0,
+      23.0,
+      24.0,
+      25.0,
+      26.0,
+      27.0,
+      28.0,
+      29.0,
+      30.0,
+      31.0,
+      32.0,
+      33.0,
+      34.0,
+      35.0,
+      36.0,
+      37.0,
+      38.0,
+      39.0,
+      40.0,
+      41.0,
+      42.0,
+      43.0,
+      44.0,
+      45.0,
+      46.0,
+      47.0,
+      48.0,
+      49.0,
+      50.0
+    ]
+  }
+}
